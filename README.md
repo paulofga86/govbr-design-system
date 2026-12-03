@@ -68,6 +68,21 @@ python3 gerar/baixar.py && python3 gerar/montar.py
 
 `baixar.py` traz as fontes oficiais para `fonte/`. `montar.py` reescreve `dados/` e `trechos/`.
 
+## Publicar
+
+Aqui no GitHub, o envio normal para `origin` já publica a página.
+
+No catálogo de design systems da Youx, o endereço tem que ser o de lá: o catálogo não leva
+link para o GitHub pessoal. Quem faz a troca é o script, então use só ele:
+
+```
+bash gerar/publicar-youx.sh
+```
+
+Ele copia o que está confirmado no histórico, troca o endereço em todos os arquivos, confere que
+não sobrou nenhum e envia. Se sobrar, ele para antes de enviar. Por isso este repositório não tem
+um remoto para a Youx: envio direto levaria os links errados.
+
 ## Licença e origem
 
 O conteúdo é do Padrão Digital de Governo, publicado pelo governo federal em
