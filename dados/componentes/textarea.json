@@ -1,0 +1,351 @@
+{
+ "id": "textarea",
+ "tipo": "componente",
+ "titulo": "Textarea (Campo de Texto Multilinhas)",
+ "resumo": "O Textarea é um campo de entrada de texto que permite que seu aplicativo aceite um valor de texto potencialmente longo do usuário.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/textarea",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>O <em>Textarea</em> é um campo de entrada de texto que permite que seu aplicativo aceite um valor de texto potencialmente longo do usuário.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize o <em>Textarea</em> quando:</p>\n<ul>\n<li>Houver a necessidade de inserir dados de forma textual através de um sistema ou aplicação;</li>\n<li>A informação textual requerida for relativamente longa, exigindo múltiplas linhas de texto.</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>Textarea</em> é constituído por:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td><em>Label</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Campo de Entrada de Texto</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Ícone de Redimensionamento</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td><em>Placeholder</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Mensagem</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/message?tab=designer\">Componente Message</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Texto Auxiliar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<p>Abaixo segue o detalhamento dos itens do <em>Componente Textarea</em>. Para maiores informações consulte também a documentação <a href=\"https://www.gov.br/ds/padroes/design/formulario\">Padrão de Formulário</a>.</p>\n<h4>1. Label (Opcional)</h4>\n<p>Auxiliam o usuário, indicando que tipo de informação deverá ser digitada no <em>Campo de Texto</em>. O texto do <em>Label</em> deverá ser curto e objetivo.</p>\n<p>Além disso, o <em>Label</em> também tem a função de indicar ao usuário se o <em>Campo de Texto é obrigatório ou não</em>. Veja detalhes sobre a indicação de <em>Campos Obrigatórios/Opcionais</em> no documento <a href=\"https://www.gov.br/ds/padroes/design/formulario\">Padrão de Formulário</a>.</p>\n<h5>Posicionamento do Label</h5>\n<p>A - O <em>Label</em> posiciona-se por padrão no topo do <em>Campo de Texto</em>.</p>\n<p>B - Caso haja necessidade, há um posicionamento alternativo, à esquerda do <em>Campo de Texto</em>, alinhado ao topo. Observe abaixo:</p>\n<p><strong>Atenção:</strong> ao optar por um tipo de posicionamento, recomenda-se que todos os campos na página sigam o mesmo posicionamento, seja no topo ou na lateral do <em>Campo</em>.</p>\n<h4>2. Campo de Entrada de Texto (Obrigatório)</h4>\n<p>Este é o elemento essencial e obrigatório do componente. Através dele o usuário poderá inserir múltiplas linhas de texto.</p>\n<p>É recomendado que o campo <em>Textarea</em> tenha um tamanho aproximado ao texto de entrada esperado, ou seja, recomenda-se prever este tamanho aproximado, dependendo da quantidade de caracteres esperada. Observe o exemplo abaixo:</p>\n<h4>3. Ícone de Redimensionamento (Obrigatório)</h4>\n<p>Este é um elemento padrão do próprio html, que tem como funcionalidade redimensionar o componente <em>Textarea</em>. É posicionado na parte inferior direita do <em>Textarea</em> e o redimensionamento poderá ser feito tanto na horizontal quanto na vertical. Para mais detalhes consulte <em>Comportamento &gt; Redimensionamento</em>.</p>\n<h4>4. <em>Placeholder</em> (Opcional)</h4>\n<p>O <em>placeholder</em> tem a função de auxiliar o usuário em como preencher os dados solicitados. Obrigatoriamente deverá trazer uma informação mais completa que a contida no <em>Label/Label</em>. Ele desaparecerá logo ao iniciar a digitação no campo de entrada de texto. E retornar no caso de exclusão da informação.</p>\n<p>Use o <em>Placeholder</em> quando o usuário não estiver familiarizado com a entrada solicitada ou a formatação estiver em questão (por exemplo, AAAA-MM-DD).</p>\n<h4>5. Mensagem (Opcional)</h4>\n<p>O Componente <em>Message</em> é utilizado quando há necessidade de dar uma mensagem de <em>feedback</em> ao usuário. A mensagem pode ter até quatro objetivos diferentes: <em>Erro</em>, <em>Sucesso</em>, <em>Alerta</em> e <em>Informativo</em>. Observe os exemplos abaixo:</p>\n<h4>6. Texto Auxiliar (Opcional)</h4>\n<p>O <em>Texto Auxiliar</em> é opcional e tem a função de ajudar o usuário no preenchimento do texto, acrescentando alguma informação mais detalhada. É bastante útil quando a informação no <em>Label</em> e <em>Placeholder</em> não são suficientes.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<h4>Grid de 12 e 8 Colunas</h4>\n<p>Na Grid de 12 e 8 colunas o <em>Textarea</em> terá seu tamanho ajustado a um tamanho aproximado da entrada de texto esperada. Poderá variar conforme à necessidade.</p>\n<p>Ao reduzir a resolução da tela o <em>Textarea</em> poderá ter dois comportamentos esperados:</p>\n<p>1 - Adequa-se a nova largura de tela, quebrando linha e ocupando toda horizontal</p>\n<p>2 - Poderá ter sua própria largura comprimida.</p>\n<p>Observe abaixo:</p>\n<h4>Grid de 4 Colunas</h4>\n<p>Na Grid de 4 colunas, o <em>Textarea</em> deverá se estender por toda largura da tela, proporcionando mais espaço para o usuário digitar o texto solicitado. Também deverá ser utilizada uma altura razoável para melhor visualização por parte do usuário.</p>\n<h3>2. Redimensionamento</h3>\n<p>Através do <em>Ícone de Redimensionamento</em>, o <em>Textarea</em> poderá ser re-ajustado tanto na horizontal quanto na vertical ou em ambas as dimensões simultaneamente. Observe os exemplos abaixo:</p>\n<h4>Tamanho Fixo Opcional</h4>\n<p>O redimensionamento do <em>Textarea</em> é um comportamento opcional, este poderá ser configurado para permanecer com o tamanho fixo na tela. Neste caso, o <em>Ícone de Redimensionamento</em> não será exibido.</p>\n<h4>Tamanho Fixo Obrigatório - Mobile</h4>\n<p>Em dispositivos móveis, <em>Grid de 4 Colunas</em>, o tamanho do <em>Textarea</em> deve permanecer fixo, ocupando toda largura disponível, devido ao espaço reduzido para realizar o redimensionamento.</p>\n<h3>3. Barra de Rolagem</h3>\n<p>Quando o número de caracteres ultrapassa a altura do <em>Textarea</em>, este deverá apresentar uma barra de rolagem. Observe abaixo:</p>\n<p><strong>Atenção:</strong> a <em>Barra de Rolagem</em> será o elemento nativo renderizado pelo <em>Navegador</em>.</p>\n<h3>4. Contagem de Caracteres (Opcional)</h3>\n<p>O <em>Componente Textarea</em> possui o comportamento de contagem de caracteres. Este comportamento é opcional e funciona de duas formas. Observe abaixo:</p>\n<h4>A. Preenchimento com limite máximo</h4>\n<p>Compreende em definir uma quantidade máxima de caracteres e através do <em>Texto Auxiliar</em> a quantidade restante de caracteres será atualizada dinamicamente enquanto o usuário digitar. Veja o exemplo abaixo:</p>\n<p>1 - O usuário ainda não começou digitar no campo de texto. O <em>Texto Auxiliar</em> informa ao usuário o limite máximo de caracteres permitidos.</p>\n<p>2 - O usuário está digitando o texto. A informação de caracteres restantes é atualizada dinamicamente no <em>Texto Auxiliar</em>.</p>\n<p>3 - O usuário atinge o limite máximo de caracteres permitido. O <em>Textarea</em> bloqueia o acesso à digitação e o <em>Texto Auxiliar</em> informa que não restam mais caracteres a serem preenchidos.</p>\n<h4>B. Preenchimento sem limite máximo de caractere</h4>\n<p>Nesta situação o contador de caracteres indica a quantidade que já foi digitada apenas como informação ao usuário. Neste tipo, não há limitação da quantidade de caracteres digitada. Observe abaixo:</p>\n<p>1 - O usuário ainda não começou a digitar e o <em>Texto Auxiliar</em> informa que não foi digitado qualquer caractere.</p>\n<p>2 - O usuário está digitando e o <em>Texto Auxiliar</em> vai sendo atualizado dinamicamente informando a quantidade de caracteres digitada.</p>\n<p>3 - Enquanto o usuário continuar digitando a informação será atualizada no <em>Texto Auxiliar</em>. Neste caso não há limite máximo de caracteres.</p>\n<h3>5. Densidade</h3>\n<p>O <em>Textarea</em> poderá ser usado com densidades diferentes. A <em>Densidade</em> tem a ver com o espaço interno oferecido no <em>Campo de Entrada de Texto</em>. Consulte os espaçamentos em <em>Design &gt; Tokens</em>.</p>\n<h4>A. Densidade Baixa</h4>\n<p>É bastante útil quando for necessária uma área de 'respiro' maior ou quando for mais adequado ao projeto de <em>layout</em>.</p>\n<h4>B. Densidade Média</h4>\n<p>É a densidade comum utilizada nos campos de entrada de texto. Geralmente utilizada, na maioria dos casos, em resoluções para <em>Tablet</em> e <em>Desktop</em>.</p>\n<h4>C. Densidade Alta</h4>\n<p>É a situação onde o espaçamento interno do campo é bastante reduzido.</p>\n<h3>6. Estados</h3>\n<p>O componente <em>Textarea</em> é bem parecido com o componente <em>input</em>. Portanto, boa parte dos comportamentos são similares e podem ser \"reaproveitados\".</p>\n<p>Para simplificação, utilize o comportamento Estados da mesma forma como é encontrado no <a href=\"https://www.gov.br/ds/components/input?tab=designer\"><em>Input</em></a> (tanto na parte de uso em fundos claros e escuros como nas suas limitações descritas).</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label/Label</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Label/Label Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Placeholder</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Texto Auxiliar</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Campo de texto</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Borda Campo de texto</td>\n<td>background</td>\n<td><code>--gray-40</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Token Size</th>\n<th>Token Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label/Label</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Placeholder</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Texto Auxiliar</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Campo de texto</td>\n<td style=\"text-align: center;\">Width</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Campo de texto</td>\n<td style=\"text-align: center;\">Height</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Campo de texto</td>\n<td style=\"text-align: center;\">Border-Radius</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-sm</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label/Label Topo</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Label/Label Lateral</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Placeholder</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Placeholder</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Texto Auxiliar</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Campo de texto</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Campo de texto</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Baixa</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Baixa</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Baixa</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Baixa</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Média</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Média</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Média</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Média</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Alta</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Alta</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Alta</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Campo de texto Densidade Alta</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Textarea</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p><em>Textareas</em> devem ser acessíveis por meio de navegação via teclado, por meio da tecla <code>Tab</code>;</p>\n</li>\n<li>\n<p>Utilize a marcação correta para o estado de foco previsto na diretriz de estados quando o foco estiver ativo no <em>textarea</em>;</p>\n</li>\n<li>\n<p>Após o <em>textarea</em> receber o foco, permita que o usuário possa digitar imediatamente o texto sem necessidade de qualquer outro passo anterior;</p>\n</li>\n<li>\n<p>Siga uma ordem lógica para tabulação, focalizando primeiramente o rótulo associado ao <em>textarea</em>, depois ícones/botões de informação associados ao rótulo e o <em>textarea</em>;</p>\n</li>\n<li>\n<p>Por padrão, o usuário deve conseguir navegar entre as palavras do texto digitado com o uso das teclas <code>Ctrl + left/right</code> no Windows ou <code>Option + left/right</code> no Mac.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Utilize rótulos (<em>labels</em>) claros e descritivos para que o usuário compreenda o propósito do campo de texto;</p>\n</li>\n<li>\n<p>Adicione ajuda contextual, fornecendo informações adicionais ou instruções para os usuários entenderem detalhes a respeito do preenchimento do <em>textarea</em>. Utilize um texto auxiliar abaixo do <em>textarea</em> ou um ícone de informação ao lado do rótulo;</p>\n</li>\n<li>\n<p>Para validação em campos de texto, é importante fornecer <em>feedback</em> visual imediato quando o usuário preencher o <em>textarea</em>. Marque o <em>textarea</em> com a cor correspondente ao estado de sucesso, se o usuário preencher corretamente, ou cor correspondente ao estado de erro, se houver erro no preenchimento do campo.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Utilize a marcação semântica correta no código <code>HTML</code>, com a <em>tag</em> <code>&lt;textarea&gt;</code>;</p>\n</li>\n<li>\n<p>Associe o <em>textarea</em> ao rótulo usando o atributo <code>for</code> na <em>tag</em> <code>&lt;label&gt;</code> e um <code>id</code> com mesmo valor na <em>tag</em>s <code>&lt;textarea&gt;</code>;</p>\n</li>\n<li>\n<p>Caso seja necessário, use o atributo <code>aria-describedby</code> para vincular a um elemento de ajuda ou instrução e fornecer informações adicionais aos usuários que podem precisar de mais contexto.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/text-input/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/textarea\">MDN Web Docs</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-textarea",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "small ou large",
+      "Modifica a densidade."
+     ],
+     [
+      "class",
+      "string",
+      "dark-mode",
+      "Aplica cores para fundos escuros."
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Desativado",
+      "disabled",
+      ""
+     ],
+     [
+      "Erro",
+      "class",
+      "danger"
+     ],
+     [
+      "Sucesso",
+      "class",
+      "success"
+     ],
+     [
+      "Alerta",
+      "class",
+      "warning"
+     ],
+     [
+      "Informação",
+      "class",
+      "info"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const textareaList = []\nfor (const brTextArea of window.document.querySelectorAll('.br-textarea')) {\n  textareaList.push(new core.BRTextArea('br-textarea', brTextArea))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-textarea {\n  --textarea-padding: var(--textarea-medium);\n  --textarea-small: var(--spacing-scale-base);\n  --textarea-medium: var(--spacing-scale-baseh);\n  --textarea-large: var(--spacing-scale-2x);\n  color: var(--color);\n}\n.br-textarea label {\n  display: inline-block;\n  margin-bottom: var(--spacing-scale-half);\n}\n.br-textarea textarea {\n  background: var(--background-light);\n  border: 1px solid var(--border-color-alternative);\n  border-radius: 6px;\n  color: var(--color);\n  display: block;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-medium);\n  padding: var(--textarea-padding);\n  width: 100%;\n}\n.br-textarea.small textarea, .br-textarea[data-small] textarea {\n  --textarea-padding: var(--textarea-small);\n}\n.br-textarea.medium textarea, .br-textarea[data-medium] textarea {\n  --textarea-padding: var(--textarea-medium);\n}\n.br-textarea.large textarea, .br-textarea[data-large] textarea {\n  --textarea-padding: var(--textarea-large);\n}\n.br-textarea.success textarea, .br-textarea[data-success] textarea {\n  border-color: var(--success);\n  border-width: 2px;\n}\n.br-textarea.danger textarea, .br-textarea[data-danger] textarea {\n  border-color: var(--danger);\n  border-width: 2px;\n}\n.br-textarea.warning textarea, .br-textarea[data-warning] textarea {\n  border-color: var(--warning);\n  border-width: 2px;\n}\n.br-textarea.info textarea, .br-textarea[data-info] textarea {\n  border-color: var(--info);\n  border-width: 2px;\n}\n.br-textarea textarea:focus, .br-textarea textarea:focus-visible, .br-textarea textarea.focus-visible {\n  border-color: var(--focus) !important;\n  box-shadow: 0 0 0 var(--surface-width-md) var(--focus);\n  outline: none;\n}\n.br-textarea textarea:hover:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.br-textarea.inverted,\n.br-textarea.inverted label, .br-textarea.dark-mode,\n.br-textarea.dark-mode label {\n  --color: var(--color-dark);\n  --focus-color: var(--focus-color-dark);\n}\n.br-textarea.inverted textarea, .br-textarea.dark-mode textarea {\n  color: var(--color-light);\n}\n\n/*# sourceMappingURL=textarea.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/** Classe para instanciar um objeto BRTextArea*/\nclass BRTextArea {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n    this._setKeyup()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this.limit = this.component.querySelector('.limit')\n    this.current = this.component.querySelector('.current')\n    if (this.component.querySelector('textarea') !== null) {\n      this.maximum = this.component.querySelector('textarea').getAttribute('maxlength')\n    }\n\n    this.characters = this.component.querySelector('.characters')\n    this.currentValue = this.component.querySelector('.current')\n  }\n\n  /**\n   * Define ações do teclado\n   * @private\n   */\n  _setKeyup() {\n    this.component.addEventListener('keyup', () => {\n      this.updateAssist()\n    })\n\n    this.component.querySelector('textarea').addEventListener('focus', () => {\n      this.updateAssist()\n    })\n  }\n\n  updateAssist() {\n    const characterCount = this.component.querySelector('textarea').textLength\n    if (characterCount <= this.maximum && !this.characters) {\n      if (this.limit) {\n        this.limit.innerHTML = ''\n      }\n\n      const limitemax = this.maximum - characterCount\n      const mensagemRestam = `Restam ${limitemax}caracteres `\n      const mensagemRestamInner = `<span aria-live=\"polite\">Restam  <strong >${limitemax}</strong > caracteres</span>`\n      // this.currentValue.setAttribute('aria-label', mensagemRestam)\n      if (this.currentValue) {\n        // debugger\n        this.currentValue.innerHTML = mensagemRestamInner\n      }\n    }\n    // Com limite de caracteres\n    if (!this.characters && this.limit) {\n      if (characterCount === 0 && this.limit.innerHTML === '') {\n        this.limit.innerHTML = `<span aria-live=\"polite\">Limite máximo de <strong >${this.maximum}</strong> caracteres</span>`\n        this.currentValue.innerHTML = ''\n      }\n    }\n    // Sem limite de caracteres\n    else {\n      if (this.characters) {\n        this.characters.innerHTML = `<span ><strong >${characterCount}</strong> caracteres digitados</span>`\n      }\n    }\n  }\n}\n\nexport default BRTextArea",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Textarea padrão",
+    "arquivo": "textarea-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Label à esquerda",
+    "arquivo": "textarea-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "textarea-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Validação e estados",
+    "arquivo": "textarea-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Em fundo escuro",
+    "arquivo": "textarea-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Com limite e contador de caracteres",
+    "arquivo": "textarea-06.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Sem limite com contador de caracteres",
+    "arquivo": "textarea-07.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrTextarea",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrTextarea, { BrTextareaProps } from \".\";\n\nexport default {\n  title: \"Formulários/Textarea\",\n  component: BrTextarea,\n} as Meta;\n\nexport const Simples: Story<BrTextareaProps> = (args) => (\n  <BrTextarea {...args}>Conteúdo</BrTextarea>\n);"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-textarea",
+   "descricao": "O `br-textarea` captura textos longos em múltiplas linhas em formulários.\n\nConfigure `label`, `placeholder`, `maxlength` e `state` para validação. Use `show-counter` para exibir o contador de caracteres restantes.\n\n```html\n<br-textarea label=\"Observações\" placeholder=\"Digite sua mensagem\" maxlength=\"500\" show-counter></br-textarea>\n```\n\nEm formulários HTML, o componente integra-se via `ElementInternals`, participando da validação nativa com `required`.\n\n### Quando usar\n\n- Mensagens, comentários, justificativas, descrições ou textos extensos.\n\n### Quando evitar\n\n- Dados curtos de linha única (nome, CPF, e-mail): use `br-input`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/textarea?tab=designer).",
+   "atributos": [
+    {
+     "nome": "value",
+     "tipo": "string",
+     "padrao": "''",
+     "descricao": "Valor exibido no textarea.\nPode ser alterado pelo usuário se a propriedade `readonly` não estiver ativa."
+    },
+    {
+     "nome": "label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto exibido como rótulo do input."
+    },
+    {
+     "nome": "placeholder",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto exibido dentro do input quando está vazio, fornecendo uma dica ou sugestão ao usuário."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto alternativo para acessibilidade quando não há label visível.\nFornece um rótulo para tecnologias assistivas sem exibir visualmente."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único.\nCaso não seja fornecido, um ID gerado automaticamente será usado."
+    },
+    {
+     "nome": "name",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do campo para identificação no formulário.\nNecessário para participação correta no envio de formulários e integração com frameworks."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Indica se o textarea está desabilitado. Quando verdadeiro, o usuário não pode interagir com o campo."
+    },
+    {
+     "nome": "required",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o input é obrigatório e deve ser preenchido antes que o formulário possa ser enviado."
+    },
+    {
+     "nome": "readonly",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Impede edição sem remover o campo do envio do formulário."
+    },
+    {
+     "nome": "minlength",
+     "tipo": "number",
+     "padrao": "0",
+     "descricao": "Número mínimo de caracteres necessário para o valor ser válido. Deve ser um inteiro não negativo; valores inválidos usam 0."
+    },
+    {
+     "nome": "maxlength",
+     "tipo": "number",
+     "padrao": "0",
+     "descricao": "Número máximo de caracteres permitidos no textarea. Se definido como 0, não há limite.\nDeve ser um inteiro não negativo; valores inválidos usam 0."
+    },
+    {
+     "nome": "show-counter",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Mostra o contador com a quantidade máxima de caracteres."
+    },
+    {
+     "nome": "state",
+     "tipo": "'danger' | 'success' | 'warning'",
+     "padrao": "",
+     "descricao": "Define o estado visual do componente, podendo ser 'danger', 'success' ou 'warning'. Valores inválidos não aplicam estado."
+    },
+    {
+     "nome": "feedback-state",
+     "tipo": "'danger' | 'success' | 'warning'",
+     "padrao": "",
+     "descricao": "Estado de feedback. Quando informado, tem precedência sobre `state`; valores inválidos não aplicam estado."
+    },
+    {
+     "nome": "validator",
+     "tipo": "InputValidator | string",
+     "padrao": "",
+     "descricao": "Regra síncrona ou assíncrona executada no `change` ou por `validate()`.\nPode consultar um serviço remoto; o componente controla apenas loading,\nvalidade e a precedência do resultado mais recente."
+    },
+    {
+     "nome": "density",
+     "tipo": "'small' | 'medium' | 'large'",
+     "padrao": "'medium'",
+     "descricao": "Ajusta a densidade do componente, podendo ser 'small', 'medium' ou 'large'.\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "is-inline",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o rótulo e o input estarão na mesma linha (layout inline)."
+    },
+    {
+     "nome": "inline",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Exibe rótulo e controle em linha. Quando informada, tem precedência sobre `isInline`."
+    },
+    {
+     "nome": "rows",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Número de linhas visíveis no textarea.\nDefine a altura do componente em relação ao número de linhas de texto exibidas.\nDeve ser um inteiro positivo; valores inválidos são ignorados."
+    },
+    {
+     "nome": "cols",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Número de colunas (caracteres) visíveis no textarea.\nDefine a largura do componente em relação ao número de caracteres por linha.\nDeve ser um inteiro positivo; valores inválidos são ignorados."
+    },
+    {
+     "nome": "auto-grow",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Ajusta automaticamente a altura ao conteúdo sem exibir rolagem vertical.\nQuando ativo, o componente controla a dimensão vertical; `resize=\"vertical\"`\ne `resize=\"both\"` passam a se comportar como `none`, enquanto\n`resize=\"horizontal\"` continua disponível."
+    },
+    {
+     "nome": "resize",
+     "tipo": "TextareaResize",
+     "padrao": "",
+     "descricao": "Define os eixos que a pessoa usuária pode redimensionar manualmente.\nQuando omitida, preserva o comportamento nativo atual do navegador.\nValores inválidos são ignorados."
+    },
+    {
+     "nome": "wrap",
+     "tipo": "TextareaWrap",
+     "padrao": "",
+     "descricao": "Encaminha a política nativa de quebra de linha ao `<textarea>` interno.\nQuando omitida, o navegador usa o comportamento nativo `soft`.\nValores inválidos são ignorados."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para texto adicional ou instruções a serem exibidos junto ao textarea."
+    },
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de validação, normalmente um `br-message`."
+    },
+    {
+     "nome": "validation-loading",
+     "descricao": "Indicador exibido durante validação assíncrona."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "valueChange",
+     "descricao": "Valor atualizado do textarea"
+    },
+    {
+     "nome": "brTextareaValidationChange",
+     "descricao": "Informa o início e o resultado do validator; o `detail` contém\n`validating`, `valid` e `message`."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

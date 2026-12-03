@@ -1,0 +1,130 @@
+{
+ "id": "tooltip",
+ "tipo": "utilitario",
+ "titulo": "Tooltip",
+ "resumo": "Exemplo de ativar tooltip usando classes js em que procuta elemento com atributo data-tooltip-text e instancia o Tooltip",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/js/tooltip",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Como usar</h2>\n<h3>Atributos no Tooltip Texto</h3>\n<h4>Obrigatórios</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>data-tooltip-text=\"texto do tooltip\"</code></td>\n<td>atributo</td>\n<td>Texto que vai aparecer no tooltip</td>\n</tr>\n</tbody>\n</table>\n<h3>Atributo no Tooltip com elemento</h3>\n<h4>Obrigatórios</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>data-tooltip-target=\"id do elemento\"</code></td>\n<td>atributo</td>\n<td>Indica qual id do elemento em que vai ser instaciado o tooltip</td>\n</tr>\n<tr>\n<td><code>br-tooltip</code></td>\n<td>classe</td>\n<td>Indica qual o tooltip em que vai gerar o tooltip</td>\n</tr>\n</tbody>\n</table>\n<h3>JavaScript</h3>\n<pre><code class=\"language-javascript\">window.document.querySelectorAll('[data-tooltip-text]').forEach((TooltipExample) =&gt; {\n  const texttooltip = TooltipExample.getAttribute('data-tooltip-text')\n  const config = {\n    activator: TooltipExample,\n    place: 'top',\n    textTooltip: texttooltip,\n  }\n\n  TooltipExampleList.push(new core.Tooltip(config))\n})\n</code></pre>\n<h4>Objeto de configuração</h4>\n<table>\n<thead>\n<tr>\n<th>Propriedade</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>activator</code></td>\n<td>Object</td>\n<td>Referência ao elemento (DOM) acionador</td>\n</tr>\n<tr>\n<td><code>place</code></td>\n<td>String</td>\n<td>Local aonde vai ser mostado o tooltip(top, right, left, bottom)</td>\n</tr>\n<tr>\n<td><code>textTooltip</code></td>\n<td>String</td>\n<td>Texto do tooltip (Opcional)</td>\n</tr>\n<tr>\n<td><code>type</code></td>\n<td>String</td>\n<td>Tipo de tooltip(info, warning, error, success)</td>\n</tr>\n<tr>\n<td><code>timer</code></td>\n<td>String</td>\n<td>Tempo em que o tooltip fica aberto em milisegundos(Opcional)</td>\n</tr>\n<tr>\n<td><code>onActivator</code></td>\n<td>Boolean</td>\n<td>Insere elemento do tooltip ativo dentro do acionador ao invés da body(Opcional)</td>\n</tr>\n<tr>\n<td><code>component</code></td>\n<td>String</td>\n<td>Define elemento dom customizado do tooltip(Opcional)</td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Atributos no Tooltip Texto",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "data-tooltip-text=\"texto do tooltip\"",
+      "atributo",
+      "Texto que vai aparecer no tooltip"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributo no Tooltip com elemento",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "data-tooltip-target=\"id do elemento\"",
+      "atributo",
+      "Indica qual id do elemento em que vai ser instaciado o tooltip"
+     ],
+     [
+      "br-tooltip",
+      "classe",
+      "Indica qual o tooltip em que vai gerar o tooltip"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "JavaScript",
+    "rows": [
+     [
+      "Propriedade",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "activator",
+      "Object",
+      "Referência ao elemento (DOM) acionador"
+     ],
+     [
+      "place",
+      "String",
+      "Local aonde vai ser mostado o tooltip(top, right, left, bottom)"
+     ],
+     [
+      "textTooltip",
+      "String",
+      "Texto do tooltip (Opcional)"
+     ],
+     [
+      "type",
+      "String",
+      "Tipo de tooltip(info, warning, error, success)"
+     ],
+     [
+      "timer",
+      "String",
+      "Tempo em que o tooltip fica aberto em milisegundos(Opcional)"
+     ],
+     [
+      "onActivator",
+      "Boolean",
+      "Insere elemento do tooltip ativo dentro do acionador ao invés da body(Opcional)"
+     ],
+     [
+      "component",
+      "String",
+      "Define elemento dom customizado do tooltip(Opcional)"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "window.document.querySelectorAll('[data-tooltip-text]').forEach((TooltipExample) => {\n  const texttooltip = TooltipExample.getAttribute('data-tooltip-text')\n  const config = {\n    activator: TooltipExample,\n    place: 'top',\n    textTooltip: texttooltip,\n  }\n\n  TooltipExampleList.push(new core.Tooltip(config))\n})",
+    "lang": "javascript"
+   },
+   {
+    "code": "(function webpackUniversalModuleDefinition(root, factory) {\n    if(typeof exports === 'object' && typeof module === 'object')\n        module.exports = factory();\n    else if(typeof define === 'function' && define.amd)\n        define(\"core\", [], factory);\n    else if(typeof exports === 'object')\n        exports[\"core\"] = factory();\n    else\n        root[\"core\"] = factory();\n})(self, () => {\nreturn /******/ (() => { // webpackBootstrap\n/******/ \tvar __webpack_modules__ = ({\n\n/***/ \"?6190\"\n() {\n\n\n\n/***/ }\n\n/******/ \t});\n/************************************************************************/\n/******/ \t\n/******/ \t// startup\n/******/ \t// Load entry module and return exports\n/******/ \t// This entry module doesn't tell about it's top-level declarations so it can't be inlined\n/******/ \tlet __webpack_exports__ = {};\n/******/ \t__webpack_modules__[\"?6190\"]();\n/******/ \t\n/******/ \treturn __webpack_exports__;\n/******/ })()\n;\n});\n//# sourceMappingURL=tooltip.js.map",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplo de Tooltip",
+    "arquivo": "tooltip-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Exemplo de Tooltip Simples",
+    "arquivo": "tooltip-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ }
+}

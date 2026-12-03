@@ -1,0 +1,341 @@
+{
+ "id": "tag",
+ "tipo": "componente",
+ "titulo": "Tag (Etiqueta)",
+ "resumo": "Use tags para informar, rotular, chamar atenção ou categorizar itens usando palavras-chave, ícones ou cores.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/tag",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Tag</em> é qualquer tipo de sinalizador que pode indicar um <em>status</em>, uma quantidade ou uma informação de forma precisa e direta.</p>\n<hr />\n<h2>Uso</h2>\n<p>Use <em>tags</em> para informar, rotular, chamar atenção ou categorizar itens usando palavras-chave, ícones ou cores.</p>\n<hr />\n<h2>Tom e voz</h2>\n<p>Devem ter um relacionamento claro e útil com o conteúdo ou tarefa aos quais estão relacionados. Por serem elementos compactos é recomendado o uso de informações discretas e objetivas:</p>\n<ul>\n<li>\n<p>No caso de textos, utilize o mínimo de palavras possíveis (de preferência somente uma) e/ou um ícone apenas;</p>\n</li>\n<li>\n<p>Utilize apenas uma cor por <em>tag</em>.</p>\n</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Ícone</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td><em>Label</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Botão Terciário</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Superfície (Obrigatório)</h4>\n<p>Todos os elementos da <em>tag</em> estão contidos na superfície que pode ter o formato retangular ou circular, conforme o tipo.</p>\n<p>Cuidado com contraste de cores (<em>superfície</em> e o <em>texto/ícone</em>) nas <em>tag</em> que podem ser personalizadas.</p>\n<p><strong>Atenção:</strong> os únicos tipos de <em>tags</em> que podem conter bordas são as <em>tags</em> de <em>status</em> e as <em>tags</em> de contagem.</p>\n<h4>2. Ícone (Opcional)</h4>\n<p>Os ícones identificam entidades ou categorias. Funcionam como apoio aos <em>labels</em> ou podem ser o único conteúdo da <em>tag</em>. Nos casos em que o ícone seja o único elemento da <em>tag</em> o uso de <em>tooltip</em> é necessário.</p>\n<h4>3. <em>Label</em> (Opcional)</h4>\n<p><em>Labels</em> são conteúdos presentes nas <em>tags</em> com exceção da <em>tag</em> de ícone, o único tipo que não apresenta <em>label</em>. Na <em>tag</em> de <em>status</em> o uso de <em>label</em> é opcional.</p>\n<p><strong>Atenção:</strong> o <em>label</em> da <em>tag</em> deve ser um adjetivo ou substantivo, <em>não use verbos</em>.</p>\n<h4>4. Botão Terciário (Opcional)</h4>\n<p>A <em>tag</em> interativa é o único tipo em que é possível incluir um botão terciário para a sua remoção ou exclusão.</p>\n<p>Foi criada uma nova densidade para o botão terciário fechar especialmente para o componente <em>tag</em> denominada <em>extra-alta</em>.</p>\n<p>O botão terciário deve manter o seu comportamento dentro do componente e funciona da mesma maneira em todos os estados.</p>\n<hr />\n<h2>Tipos</h2>\n<p>Encontramos cinco tipos de componentes <em>tag</em>:</p>\n<ol>\n<li><em>Tag</em> de interação;</li>\n<li><em>Tag</em> de texto;</li>\n<li><em>Tag</em> de <em>status</em>;</li>\n<li><em>Tag</em> de contagem;</li>\n<li><em>Tag</em> de ícone.</li>\n</ol>\n<h3>1. <em>Tag</em> de Interação</h3>\n<p>As <em>tags</em> de interação, como o próprio nome sugere, são interativas, isto é, possuem uma ação ao serem clicadas/tocadas. De acordo com o tipo de interação podemos ter <em>tags</em> interativas dispensáveis e persistentes.</p>\n<h4>1.1. Dispensável</h4>\n<p>Uma <em>tag</em> é considerada dispensável quando apresenta o botão terciário que permite que o usuário possa excluir a <em>tag</em>.</p>\n<p>Uma <em>tag</em> interativa dispensável pode ser adicionada por meio de diversos componentes de entrada como: <em>input</em>, <em>select</em>, etc.</p>\n<h4>1.2. Persistente</h4>\n<p>Uma <em>tag</em> é considerada persistente quando permitir que possa ser selecionada/desselecionada.</p>\n<p>Essa funcionalidade é realizada interagindo em qualquer área do componente para selecionar uma <em>tag de interação persistente</em>. Ao se clicar/tocar novamente em uma <em>tag</em> já selecionada, ela é desselecionada retornando ao estado original.</p>\n<p>Quando se trabalha com grupos de <em>tags</em> é possível selecionar quantas <em>tags</em> desejar.</p>\n<p><strong>Atenção:</strong> as duas variações de <em>tags</em> de interação apresentadas (dispensáveis e persistentes) não podem ser utilizadas simultaneamente em um mesmo componente ou grupo de componentes.</p>\n<h3>2. <em>Tag</em> de Texto</h3>\n<p><em>Tags</em> de texto são utilizados quando é necessário identificar ou chamar a atenção de um elemento no <em>layout</em>, que de outra forma, poderia ser perdido. A <em>tag</em> de texto nunca é interativa.</p>\n<p>Muitas vezes, <em>tags</em> de texto podem utilizar um ícone para reforçar a sua mensagem. Quando isso ocorrer, o ícone deve vir à esquerda do <em>label</em>, como ilustra a figura abaixo:</p>\n<p>A imagem a seguir ilustra alguns dos mais frequentes usos da <em>tag</em> de texto:</p>\n<h3>3. <em>Tag</em> de <em>Status</em></h3>\n<p><em>Tags</em> de <em>status</em> basicamente informa o <em>status</em> de um elemento. É flexível podendo ser utilizado com <em>label</em> ou apenas a superfície circular. Neste caso, a informação é transmitida unicamente por meio de cores.</p>\n<p><strong>Atenção:</strong> lembre-se que ao optar pela <em>tag</em> de <em>status</em> sem <em>label</em> é recomendável utilizar <em>tooltip</em> para evitar ambiguidade.</p>\n<h3>4. <em>Tag</em> de Contagem</h3>\n<p><em>Tags</em> de contagem têm a função de contabilizar uma determinada informação e apresentar ao usuário. Por exemplo, a quantidade de mensagens não lidas na caixa de entrada.</p>\n<p>As <em>tags</em> de contagem podem conter no máximo três dígitos. Qualquer valor acima de 999 deve ser acrescido do sinal de \"+\" após o número 999.</p>\n<p><strong>Atenção:</strong> em caso de números com mais de três dígitos é recomendado o uso de <em>tooltip</em> para especificar a quantidade exata do valor.</p>\n<p>A imagem a seguir ilustra alguns dos mais frequentes usos da <em>tag</em> de contagem:</p>\n<h3>5. <em>Tag</em> de Ícone</h3>\n<p><em>Tags</em> de ícone funcionam exatamente da mesma forma que as <em>tags</em> de texto, porém utilizam ícones em vez de textos para transmitir a informação.</p>\n<p>Por ser visual, a <em>tag</em> de ícone é mais sintética e direta. Por isso, escolha ícones que sejam de fácil assimilação pelo usuário e de preferência aqueles que já sejam popularmente conhecidos pela audiência. Lembre-se que é recomendado a utilização de <em>tooltip</em> para evitar ambiguidade.</p>\n<p><strong>Atenção:</strong> somente as <em>tags</em> de <em>status</em>, de ícone e de contagem possuem bordas. Isso se deve ao fato de usualmente elas sobreporem outros elementos. Porém, por serem opcionais as bordas podem ser omitidas quando desnecessárias.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Classificação</h3>\n<p>Geralmente é utilizada a cor azul padrão para o <em>background</em> da superfície do componente <em>tag de interação</em> porque esta é a cor que indica que um elemento é interativo. Para os demais tipos de <em>tags</em> sugerimos utilizar a paleta de cores de apoio do <em>Design System</em>. Esteja sempre atento para garantir legibilidade e coerência semântica na escolha das cores.</p>\n<p><strong>Atenção:</strong> não exagere na variedade de cores pois isso pode desviar a atenção do usuário do foco principal da tela.</p>\n<h3>2. Estados</h3>\n<p>Somente a <em>tag</em> de interação possui estados que devem seguir o padrão dos demais componentes do DS, porém há algumas peculiaridades:</p>\n<ul>\n<li>\n<p>Quando houver botão terciário os estados de <em>hover</em>, pressionado e foco devem ocorrer no próprio botão;</p>\n</li>\n<li>\n<p>Os demais estados ocorrem na <em>tag</em> por completo.</p>\n</li>\n</ul>\n<p><strong>Atenção:</strong> quando <em>tag</em> é arrastada de uma posição para a outra, além de assumir o estado arrastado enquanto é realizada a ação, as demais <em>tags</em> à sua direita devem se deslocar para a esquerda e ao ser posicionado na nova posição os componentes a sua direita devem se deslocar para a direita.</p>\n<h3>3. Densidade</h3>\n<p>O ajuste da densidade consiste em aumentar ou reduzir os espaçamentos internos dos elementos com intuito de possibilitar <em>tags</em> mais compactas ou mais expandidas em seu formato. Este recurso permite uma maior flexibilidade de uso das <em>tags</em>.</p>\n<h3>4. Dimensões</h3>\n<p>O componente <em>tag</em> possui uma altura fixa e por isso não é permitida mais de uma linha de texto ou ícone no mesmo componente.</p>\n<p>Quanto à largura, a quantidade máxima permitida é de <em>cem caracteres</em>. Se um texto com mais de cem caracteres for inevitável deve-se truncar o conteúdo com o uso de reticências (...) a partir do centésimo caractere. Desta forma é indicado ao usuário que o texto tem continuidade.</p>\n<p><strong>Atenção:</strong> uma boa prática nesses casos é a utilização de <em>tooltip</em> para mostrar a informação completa.</p>\n<h3>5. Distribuição</h3>\n<p><em>Tags</em> podem estar agrupadas tanto horizontal quanto verticalmente mantendo a consistência nos espaços entre as <em>tags</em>.</p>\n<p><strong>Atenção:</strong> tenha em mente que <em>tags</em> também podem estar contidas em outros componentes como: modais, <em>cards</em>, <em>tables</em>, etc. e devem respeitar as orientações desses componentes.</p>\n<h3>6. Entrada de <em>tags</em></h3>\n<p>Quando for necessário o cadastro de <em>tags</em> pelo usuário sugerimos a utilização de componentes de entrada de dados, como: o <em>input</em> ou o <em>select</em>.</p>\n<p>O componente <em>input</em> é mais indicado para a entrada de <em>tags</em> criadas aleatoriamente pelo usuário por meio de digitação. Já o componente <em>select</em> funciona melhor para apresentar as <em>tags</em> sugeridas pelo sistema para que o usuário faça suas escolhas.</p>\n<h4>Entrada de <em>tags</em> com o componente <em>input</em></h4>\n<p><strong>Atenção:</strong> o recurso de <em>auto complete</em> pode ser interessante em determinados casos.</p>\n<h4>Entrada de <em>tags</em> com o componente <em>select</em></h4>\n<p><strong>Atenção:</strong> quando a entrada de <em>tags</em> for por meio de um componente de entrada como <em>input</em> ou <em>select</em> a <em>tag</em> deve ser do tipo <em>interação dispensável</em>.</p>\n<p>As <em>tags</em> adicionadas devem ser disponibilizadas lado a lado até preencher o espaço horizontal disponível. Caso seja necessário, outras linhas de <em>tags</em> poderão ser criadas.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p><em>Tags</em> são elementos de apoio e geralmente acompanham outros elementos. A exceção é a <em>tag</em> de interação, que pode funcionar como um componente isolado.</p>\n</li>\n<li>\n<p>Evite utilizar <em>tags</em> de interação próximas a botões, pois podem causar confusão. Na dúvida, conduza testes de usabilidade para certificar-se de que sua implementação não esteja causando frustração.</p>\n</li>\n<li>\n<p>Não misture <em>tags</em> de interação com <em>tags</em> estáticas. Depois de estabelecer um padrão de como as <em>tags</em> se comportam em seu <em>site</em>, os usuários sempre esperam esse comportamento.</p>\n</li>\n<li>\n<p>Não exagere. As <em>tags</em> são mais úteis quando utilizadas com cautela, caso contrário seu significado pode ser diminuído. Lembre-se: se tudo em uma página for considerado importante, nada atrairá atenção exclusiva.</p>\n</li>\n<li>\n<p>Mantenha a consistência dos <em>labels</em> ao realizar a entrada de <em>tags</em>.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Alinhamento [<em>tag</em> de Interação]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label/Icon/Terciary-button</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n<tr>\n<td>Icon</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-left</code></td>\n</tr>\n<tr>\n<td>Tertiary-button</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-right</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Alinhamento [<em>tag</em> de Texto]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label/Icon</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Icon</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-left</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Alinhamento [<em>tag</em> de Status]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Alinhamento [<em>tag</em> de Ícone]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Icon</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Icon</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Alinhamento [<em>tag</em> de Contagem]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento [<em>Tag</em> de Interação]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>margin-right/margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Icon</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Tertiary-button</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-default</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento [<em>Tag</em> de Texto]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>margin-right/margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Icon</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento [<em>Tag</em> de Status]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento [<em>Tag</em> de Entrada]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Tag de Entrada</td>\n<td>margin-right/margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia [<em>Tag</em> de Interação]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>family</td>\n<td style=\"text-align: center;\"><code>–-font-family-base</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-up-01</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia [<em>Tag</em> de Texto]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>family</td>\n<td style=\"text-align: center;\"><code>–-font-family-base</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia [<em>Tag</em> de Status]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>family</td>\n<td style=\"text-align: center;\"><code>–-font-family-base</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia [<em>Tag</em> de Contagem]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>family</td>\n<td style=\"text-align: center;\"><code>–-font-family-base</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>tag de interação</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--icon-size-base</code></td>\n</tr>\n<tr>\n<td>tag de texto</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--icon-size-base</code></td>\n</tr>\n<tr>\n<td>tag de ícone</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--icon-size-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores [<em>Tag</em> de Interação]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--blue-warm-vivid-70</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores [<em>Tag</em> de Texto]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--pure-0</code> ou <code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>Qualquer cor da paleta de apoio</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores [<em>Tag</em> de Status]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>Qualquer cor da paleta de apoio ou paleta de aviso</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores [<em>Tag</em> de Ícone]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--pure-0</code> ou <code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>Qualquer cor da paleta de apoio ou paleta de aviso</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores [<em>Tag</em> de Contagem]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--pure-0</code> ou <code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>Qualquer cor da paleta de apoio ou paleta de aviso</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Arredondamento [<em>Tag</em> de Interação]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-sm</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Arredondamento [<em>Tag</em> de Texto]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-sm</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Arredondamento [<em>Tag</em> de Ícone]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-pill</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Arredondamento [<em>Tag</em> de Contagem]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-pill</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tertiary Button [Tag de Interação]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Densidade extra-alta</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3xh</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Densidade</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Tag de interação (dens. alta)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Tag de interação (dens. media)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Tag de interação (dens. baixa)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5xh</code></td>\n</tr>\n<tr>\n<td>Tag de texto (dens. alta)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2xh</code></td>\n</tr>\n<tr>\n<td>Tag de texto (dens. media)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3xh</code></td>\n</tr>\n<tr>\n<td>Tag de texto (dens. baixa)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4xh</code></td>\n</tr>\n<tr>\n<td>Tag de status (dens. alta)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Tag de status (dens. media)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Tag de status (dens. baixa)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Tag de contagem (dens. alta)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2xh</code></td>\n</tr>\n<tr>\n<td>Tag de contagem (dens. media)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Tag de contagem (dens. baixa)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3xh</code></td>\n</tr>\n<tr>\n<td>Tag de ícone (dens. alta)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3xh</code></td>\n</tr>\n<tr>\n<td>Tag de ícone (dens. media)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Tag de ícone (dens. baixa)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5xh</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Border</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Surface Border Token</th>\n<th>Style</th>\n<th>Width</th>\n<th>Color</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Tag de status</td>\n<td><code>--surface-border-solid-sm</code></td>\n<td>solid</td>\n<td><code>--surface-width-sm</code></td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Tag de contagem</td>\n<td><code>--surface-border-solid-sm</code></td>\n<td>solid</td>\n<td><code>--surface-width-sm</code></td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade na Tag</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>É recomendável que os usuários possam acessar as <em>tags</em> usando o teclado como meio de navegação;</p>\n</li>\n<li>\n<p>Os usuários podem usar as teclas <code>Tab</code> e <code>Shift + Tab</code> para avançar ou retroceder na navegação;</p>\n</li>\n<li>\n<p>Quando houver controles interativos dentro das <em>tags</em>, o foco da tabulação deve passar por eles e os usuários devem conseguir acioná-los com as teclas <code>Enter</code> ou <code>Space</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>O objetivo da <em>tag</em> é informar, rotular, chamar atenção ou categorizar de forma precisa e direta, portanto, utilize textos claros e objetivos;</p>\n</li>\n<li>\n<p>O uso da cor é um ótimo recurso para personalizar as <em>tags</em> por situações ou categorias, porém não deve ser a única maneira de diferenciação. Utilize outras formas de categorização que podem ser identificadas por leitores de tela;</p>\n</li>\n<li>\n<p>Certifique-se de atender os requisitos mínimos de contraste para leitura ao utilizar cores personalizadas nas <em>tags</em>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/tag/accessibility/\">Carbon Design System</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-tag",
+      "container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "interaction",
+      "Tag de Interação Dispensável"
+     ],
+     [
+      "class",
+      "string",
+      "interaction-select",
+      "Tag de Interação Persistente"
+     ],
+     [
+      "class",
+      "string",
+      "status",
+      "Tag de status"
+     ],
+     [
+      "class",
+      "string",
+      "count",
+      "Tag de contagem"
+     ],
+     [
+      "class",
+      "string",
+      "icon",
+      "Tag de ícone"
+     ],
+     [
+      "class",
+      "string",
+      "small, medium ou large",
+      "Modifica a densidade"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const tagList = []\nfor (const brTag of window.document.querySelectorAll('.br-tag')) {\n  tagList.push(new core.BRTag('br-tag', brTag))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-tag {\n  --tag-size: var(--tag-medium);\n  --tag-small: var(--spacing-scale-2xh);\n  --tag-medium: var(--spacing-scale-3xh);\n  --tag-large: var(--spacing-scale-4xh);\n  align-items: center;\n  background: var(--background-dark);\n  border-radius: var(--surface-rounder-sm);\n  color: var(--color-dark);\n  display: inline-flex;\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-medium);\n  justify-content: center;\n  margin: 0;\n  min-height: var(--tag-size);\n  padding: 0 var(--spacing-scale-baseh);\n}\n.br-tag + .br-tag {\n  margin-left: var(--spacing-scale-half);\n}\n.br-tag > .svg-inline--fa:first-child,\n.br-tag > .fa:first-child,\n.br-tag > .fab:first-child,\n.br-tag > .fad:first-child,\n.br-tag > .fal:first-child,\n.br-tag > .far:first-child,\n.br-tag > .fas:first-child {\n  margin-right: var(--spacing-scale-baseh);\n}\n.br-tag.interaction, .br-tag.interaction-select {\n  --tag-small: var(--spacing-scale-4x);\n  --tag-medium: var(--spacing-scale-5x);\n  --tag-large: var(--spacing-scale-5xh);\n  font-size: var(--font-size-scale-up-01);\n}\n.br-tag.interaction {\n  background: var(--interactive);\n}\n.br-tag.interaction .br-button {\n  --button-size: var(--spacing-scale-3xh);\n  --focus: var(--focus-color-dark);\n  --hover: var(--hover-dark);\n  --interactive-rgb: var(--color-dark-rgb);\n  background-color: var(--interactive-light);\n  border-radius: 50%;\n  color: var(--color-dark);\n  margin-left: var(--spacing-scale-baseh);\n  padding: 0;\n  width: var(--button-size);\n}\n.br-tag.interaction:hover .br-button {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-tag.interaction:active .br-button {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n.br-tag.interaction-select {\n  background: transparent;\n  padding: 0;\n}\n.br-tag.interaction-select label {\n  --interactive-rgb: var(--color-dark-rgb);\n  --hover: var(--hover-dark);\n  align-items: center;\n  background: var(--background-dark);\n  border-radius: var(--surface-rounder-sm);\n  color: var(--color-dark);\n  display: inline-flex;\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-medium);\n  justify-content: center;\n  margin: 0;\n  min-height: var(--tag-size);\n  padding: 0 var(--spacing-scale-baseh);\n}\n.br-tag.interaction-select label + .br-tag.interaction-select label {\n  margin-left: var(--spacing-scale-half);\n}\n.br-tag.interaction-select label > .svg-inline--fa:first-child,\n.br-tag.interaction-select label > .fa:first-child,\n.br-tag.interaction-select label > .fab:first-child,\n.br-tag.interaction-select label > .fad:first-child,\n.br-tag.interaction-select label > .fal:first-child,\n.br-tag.interaction-select label > .far:first-child,\n.br-tag.interaction-select label > .fas:first-child {\n  margin-right: var(--spacing-scale-baseh);\n}\n.br-tag.interaction-select label {\n  background: var(--interactive);\n  cursor: pointer;\n  font-size: var(--font-size-scale-up-01);\n  margin: 0;\n  transition: padding 150ms ease;\n}\n.br-tag.interaction-select input {\n  height: 0;\n  opacity: 0;\n  position: relative;\n  width: 0;\n}\n.br-tag.interaction-select input:checked + label::after {\n  border: solid var(--color-dark);\n  border-width: 0 3px 3px 0;\n  content: \"\";\n  height: var(--icon-size-sm);\n  transform: rotate(45deg) translate(12px, -14px);\n  width: 8px;\n}\n.br-tag.interaction-select input:focus + label {\n  outline-color: var(--focus-color);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-tag.interaction-select input:hover + label {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-tag.interaction-select input:active + label {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n  color: var(--color-dark);\n}\n.br-tag.interaction-select.selected label {\n  background-color: var(--selected);\n  padding-right: var(--spacing-scale-4xh);\n}\n.br-tag.disabled input {\n  cursor: not-allowed;\n}\n.br-tag.status {\n  --tag-small: var(--spacing-scale-baseh);\n  --tag-medium: var(--spacing-scale-2x);\n  --tag-large: var(--spacing-scale-3x);\n  border: 1px solid var(--background-light);\n  border-radius: 50%;\n  min-width: var(--tag-size);\n  padding: 0;\n}\n.br-tag.count {\n  --tag-small: var(--spacing-scale-2xh);\n  --tag-medium: var(--spacing-scale-3x);\n  --tag-large: var(--spacing-scale-3xh);\n  border: 1px solid var(--background-light);\n  border-radius: 100em;\n  min-width: var(--tag-size);\n  padding-left: var(--spacing-scale-base);\n  padding-right: var(--spacing-scale-base);\n}\n.br-tag.icon {\n  --tag-small: var(--spacing-scale-3xh);\n  --tag-medium: var(--spacing-scale-4x);\n  --tag-large: var(--spacing-scale-5xh);\n  border-radius: 50%;\n  min-width: var(--tag-size);\n  padding: 0;\n}\n.br-tag.icon .svg-inline--fa,\n.br-tag.icon .fa,\n.br-tag.icon .fab,\n.br-tag.icon .fad,\n.br-tag.icon .fal,\n.br-tag.icon .far,\n.br-tag.icon .fas {\n  font-size: var(--icon-size-base);\n  margin: 0 !important;\n}\n.br-tag.small {\n  --tag-size: var(--tag-small);\n}\n.br-tag.medium {\n  --tag-size: var(--tag-medium);\n}\n.br-tag.large {\n  --tag-size: var(--tag-large);\n}\n.br-tag.interaction, .br-tag.interaction-select {\n  --tag-small: var(--spacing-scale-4x);\n  --tag-medium: var(--spacing-scale-5x);\n  --tag-large: var(--spacing-scale-5xh);\n  font-size: var(--font-size-scale-up-01);\n}\n.br-tag.interaction {\n  background: var(--interactive);\n}\n.br-tag.interaction .br-button {\n  --button-size: var(--spacing-scale-3xh);\n  --focus: var(--focus-color-dark);\n  --hover: var(--hover-dark);\n  --interactive-rgb: var(--color-dark-rgb);\n  background-color: var(--interactive-light);\n  border-radius: 50%;\n  color: var(--color-dark);\n  margin-left: var(--spacing-scale-baseh);\n  padding: 0;\n  width: var(--button-size);\n}\n.br-tag.interaction:hover .br-button {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-tag.interaction:active .br-button {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n.br-tag.interaction-select {\n  background: transparent;\n  padding: 0;\n}\n.br-tag.interaction-select label {\n  --interactive-rgb: var(--color-dark-rgb);\n  --hover: var(--hover-dark);\n  align-items: center;\n  background: var(--background-dark);\n  border-radius: var(--surface-rounder-sm);\n  color: var(--color-dark);\n  display: inline-flex;\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-medium);\n  justify-content: center;\n  margin: 0;\n  min-height: var(--tag-size);\n  padding: 0 var(--spacing-scale-baseh);\n}\n.br-tag.interaction-select label + .br-tag.interaction-select label {\n  margin-left: var(--spacing-scale-half);\n}\n.br-tag.interaction-select label > .svg-inline--fa:first-child,\n.br-tag.interaction-select label > .fa:first-child,\n.br-tag.interaction-select label > .fab:first-child,\n.br-tag.interaction-select label > .fad:first-child,\n.br-tag.interaction-select label > .fal:first-child,\n.br-tag.interaction-select label > .far:first-child,\n.br-tag.interaction-select label > .fas:first-child {\n  margin-right: var(--spacing-scale-baseh);\n}\n.br-tag.interaction-select label {\n  background: var(--interactive);\n  cursor: pointer;\n  font-size: var(--font-size-scale-up-01);\n  margin: 0;\n  transition: padding 150ms ease;\n}\n.br-tag.interaction-select input {\n  height: 0;\n  opacity: 0;\n  position: relative;\n  width: 0;\n}\n.br-tag.interaction-select input:checked + label::after {\n  border: solid var(--color-dark);\n  border-width: 0 3px 3px 0;\n  content: \"\";\n  height: var(--icon-size-sm);\n  transform: rotate(45deg) translate(12px, -14px);\n  width: 8px;\n}\n.br-tag.interaction-select input:focus + label {\n  outline-color: var(--focus-color);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-tag.interaction-select input:hover + label {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-tag.interaction-select input:active + label {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n  color: var(--color-dark);\n}\n.br-tag.interaction-select.selected label {\n  background-color: var(--selected);\n  padding-right: var(--spacing-scale-4xh);\n}\n.br-tag.disabled input {\n  cursor: not-allowed;\n}\n.br-tag.interaction, .br-tag.interaction-select {\n  --tag-small: var(--spacing-scale-4x);\n  --tag-medium: var(--spacing-scale-5x);\n  --tag-large: var(--spacing-scale-5xh);\n  font-size: var(--font-size-scale-up-01);\n}\n.br-tag.interaction {\n  background: var(--interactive);\n}\n.br-tag.interaction .br-button {\n  --button-size: var(--spacing-scale-3xh);\n  --focus: var(--focus-color-dark);\n  --hover: var(--hover-dark);\n  --interactive-rgb: var(--color-dark-rgb);\n  background-color: var(--interactive-light);\n  border-radius: 50%;\n  color: var(--color-dark);\n  margin-left: var(--spacing-scale-baseh);\n  padding: 0;\n  width: var(--button-size);\n}\n.br-tag.interaction:hover .br-button {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-tag.interaction:active .br-button {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n.br-tag.interaction-select {\n  background: transparent;\n  padding: 0;\n}\n.br-tag.interaction-select label {\n  --interactive-rgb: var(--color-dark-rgb);\n  --hover: var(--hover-dark);\n  align-items: center;\n  background: var(--background-dark);\n  border-radius: var(--surface-rounder-sm);\n  color: var(--color-dark);\n  display: inline-flex;\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-medium);\n  justify-content: center;\n  margin: 0;\n  min-height: var(--tag-size);\n  padding: 0 var(--spacing-scale-baseh);\n}\n.br-tag.interaction-select label + .br-tag.interaction-select label {\n  margin-left: var(--spacing-scale-half);\n}\n.br-tag.interaction-select label > .svg-inline--fa:first-child,\n.br-tag.interaction-select label > .fa:first-child,\n.br-tag.interaction-select label > .fab:first-child,\n.br-tag.interaction-select label > .fad:first-child,\n.br-tag.interaction-select label > .fal:first-child,\n.br-tag.interaction-select label > .far:first-child,\n.br-tag.interaction-select label > .fas:first-child {\n  margin-right: var(--spacing-scale-baseh);\n}\n.br-tag.interaction-select label {\n  background: var(--interactive);\n  cursor: pointer;\n  font-size: var(--font-size-scale-up-01);\n  margin: 0;\n  transition: padding 150ms ease;\n}\n.br-tag.interaction-select input {\n  height: 0;\n  opacity: 0;\n  position: relative;\n  width: 0;\n}\n.br-tag.interaction-select input:checked + label::after {\n  border: solid var(--color-dark);\n  border-width: 0 3px 3px 0;\n  content: \"\";\n  height: var(--icon-size-sm);\n  transform: rotate(45deg) translate(12px, -14px);\n  width: 8px;\n}\n.br-tag.interaction-select input:focus + label {\n  outline-color: var(--focus-color);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-tag.interaction-select input:hover + label {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-tag.interaction-select input:active + label {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n  color: var(--color-dark);\n}\n.br-tag.interaction-select.selected label {\n  background-color: var(--selected);\n  padding-right: var(--spacing-scale-4xh);\n}\n.br-tag.disabled input {\n  cursor: not-allowed;\n}\n.br-tag {\n  align-items: center;\n  background: var(--background-dark);\n  border-radius: var(--surface-rounder-sm);\n  color: var(--color-dark);\n  display: inline-flex;\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-medium);\n  justify-content: center;\n  margin: 0;\n  min-height: var(--tag-size);\n  padding: 0 var(--spacing-scale-baseh);\n}\n.br-tag + .br-tag {\n  margin-left: var(--spacing-scale-half);\n}\n.br-tag > .svg-inline--fa:first-child,\n.br-tag > .fa:first-child,\n.br-tag > .fab:first-child,\n.br-tag > .fad:first-child,\n.br-tag > .fal:first-child,\n.br-tag > .far:first-child,\n.br-tag > .fas:first-child {\n  margin-right: var(--spacing-scale-baseh);\n}\n.br-tag.small {\n  --tag-size: var(--tag-small);\n}\n.br-tag.medium {\n  --tag-size: var(--tag-medium);\n}\n.br-tag.large {\n  --tag-size: var(--tag-large);\n}\n.br-tag.support-01 {\n  --tag-background: var(--color-support-01);\n}\n.br-tag.support-02 {\n  --tag-background: var(--color-support-02);\n}\n.br-tag.support-03 {\n  --tag-background: var(--color-support-03);\n}\n.br-tag.support-04 {\n  --tag-background: var(--color-support-04);\n}\n.br-tag.support-05 {\n  --tag-background: var(--color-support-05);\n}\n.br-tag.support-06 {\n  --tag-background: var(--color-support-06);\n}\n.br-tag.support-07 {\n  --tag-background: var(--color-support-07);\n}\n.br-tag.support-08 {\n  --tag-background: var(--color-support-08);\n}\n.br-tag.support-09 {\n  --tag-background: var(--color-support-09);\n}\n.br-tag.support-10 {\n  --tag-background: var(--color-support-10);\n}\n.br-tag.support-11 {\n  --tag-background: var(--color-support-11);\n}\n.br-tag.is-primary-pastel-01, .br-tag.primary-pastel-01, .br-tag[primary-pastel-01] {\n  background-color: #c5d4eb;\n}\n.br-tag.is-primary-pastel-02, .br-tag.primary-pastel-02, .br-tag[primary-pastel-02] {\n  background-color: #dbe8fb;\n}\n.br-tag.is-primary-lighten-01, .br-tag.primary-lighten-01, .br-tag[primary-lighten-01] {\n  background-color: #2670e8;\n}\n.br-tag.is-primary-lighten-02, .br-tag.primary-lighten-02, .br-tag[primary-lighten-02] {\n  background-color: #5992ed;\n}\n.br-tag.is-primary-default, .br-tag.primary-default, .br-tag[primary-default] {\n  background-color: #1351b4;\n}\n.br-tag.is-primary-darken-01, .br-tag.primary-darken-01, .br-tag[primary-darken-01] {\n  background-color: #0c326f;\n}\n.br-tag.is-primary-darken-02, .br-tag.primary-darken-02, .br-tag[primary-darken-02] {\n  background-color: #071d41;\n}\n.br-tag.is-secondary-01, .br-tag.secondary-01, .br-tag[secondary-01] {\n  background-color: #fff;\n}\n.br-tag.is-secondary-02, .br-tag.secondary-02, .br-tag[secondary-02] {\n  background-color: #f8f8f8;\n}\n.br-tag.is-secondary-03, .br-tag.secondary-03, .br-tag[secondary-03] {\n  background-color: #ededed;\n}\n.br-tag.is-secondary-04, .br-tag.secondary-04, .br-tag[secondary-04] {\n  background-color: #ccc;\n}\n.br-tag.is-secondary-05, .br-tag.secondary-05, .br-tag[secondary-05] {\n  background-color: #9e9d9d;\n}\n.br-tag.is-secondary-06, .br-tag.secondary-06, .br-tag[secondary-06] {\n  background-color: #888;\n}\n.br-tag.is-secondary-07, .br-tag.secondary-07, .br-tag[secondary-07] {\n  background-color: #555;\n}\n.br-tag.is-secondary-08, .br-tag.secondary-08, .br-tag[secondary-08] {\n  background-color: #333;\n}\n.br-tag.is-secondary-09, .br-tag.secondary-09, .br-tag[secondary-09] {\n  background-color: #000;\n}\n.br-tag.is-highlight, .br-tag.highlight, .br-tag[highlight] {\n  background-color: #268744;\n}\n.br-tag.is-support-01, .br-tag.support-01, .br-tag[support-01] {\n  background-color: #36a191;\n}\n.br-tag.is-support-02, .br-tag.support-02, .br-tag[support-02] {\n  background-color: #f2e317;\n}\n.br-tag.is-support-03, .br-tag.support-03, .br-tag[support-03] {\n  background-color: #db4800;\n}\n.br-tag.is-support-04, .br-tag.support-04, .br-tag[support-04] {\n  background-color: #a26739;\n}\n.br-tag.is-support-05, .br-tag.support-05, .br-tag[support-05] {\n  background-color: #40e0d0;\n}\n.br-tag.is-support-06, .br-tag.support-06, .br-tag[support-06] {\n  background-color: #48cbeb;\n}\n.br-tag.is-support-07, .br-tag.support-07, .br-tag[support-07] {\n  background-color: #c72487;\n}\n.br-tag.is-support-08, .br-tag.support-08, .br-tag[support-08] {\n  background-color: #63007f;\n}\n.br-tag.is-support-09, .br-tag.support-09, .br-tag[support-09] {\n  background-color: #f08080;\n}\n.br-tag.is-support-10, .br-tag.support-10, .br-tag[support-10] {\n  background-color: #ff8c00;\n}\n.br-tag.is-support-11, .br-tag.support-11, .br-tag[support-11] {\n  background-color: #fdf5e6;\n}\n.br-tag.is-success, .br-tag.success, .br-tag[success] {\n  background-color: var(--success);\n}\n.br-tag.is-danger, .br-tag.danger, .br-tag[danger] {\n  background-color: var(--danger);\n}\n.br-tag.is-warning, .br-tag.warning, .br-tag[warning] {\n  background-color: var(--warning);\n}\n.br-tag.is-info, .br-tag.info, .br-tag[info] {\n  background-color: var(--info);\n}\n\n.br-tag-input {\n  --input-background: var(--bg-color);\n  --input-border-color: var(--color-secondary-06);\n  --input-border-width: 1px;\n  --input-border-style: solid;\n  --input-padding: 0 var(--spacing-scale-half);\n  --input-radius: var(--surface-rounder-sm);\n  background: var(--input-background);\n  border: var(--input-border-width) var(--input-border-style) var(--input-border-color);\n  border-radius: var(--input-radius);\n  color: var(--text-color);\n  display: block;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-medium);\n  height: var(--input-size);\n  padding: var(--input-padding);\n  width: 100%;\n}\n.br-tag-input:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.br-tag-input:focus, .br-tag-input:focus-visible, .br-tag-input.focus-visible {\n  border-color: var(--focus) !important;\n  box-shadow: 0 0 0 var(--surface-width-md) var(--focus);\n  outline: none;\n}\n.br-tag-input.has-icon {\n  padding-right: var(--spacing-scale-5x);\n}\n.br-tag-input[type=password]::-ms-reveal, .br-tag-input[type=password]::-ms-clear {\n  display: none;\n}\n.br-tag-input {\n  display: flex;\n  flex-wrap: wrap;\n}\n.br-tag-input input {\n  flex: 1;\n}\n\n.input-tag {\n  border: 0;\n  box-sizing: border-box;\n  color: inherit;\n  flex: 1;\n  font-family: inherit;\n  font-size: inherit;\n  outline: none;\n  padding: 0.9em 0.5em;\n}\n\n/*# sourceMappingURL=tag.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/** Classe para instanciar um objeto BRTag*/\nclass BRTag {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    if (this.component.classList.contains('interaction-select')) {\n      // Inicializa selecionado\n      if (this.component.querySelector('input').getAttribute('checked')) {\n        this.component.classList.add('selected')\n      }\n      this._setSelection()\n    }\n    this._closeTag()\n    this._dismissTag()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setSelection() {\n    const input = this.component.querySelector('input')\n    input.addEventListener('change', (event) => {\n      this._toggleSelection(input, event)\n    })\n  }\n\n  /**\n   * Muda estado do radio\n   * @private\n   * @param {object} input - referencia DOM ao input\n   */\n  _toggleRadio(input) {\n    if (this.component.querySelector('[type=\"radio\"')) {\n      const nameTag = input.getAttribute('name')\n      for (const tagRadio of window.document.querySelectorAll(`[name=${nameTag}]`)) {\n        this._removeCheck(tagRadio)\n      }\n    }\n  }\n\n  /**\n   * Muda estado do input\n   * @private\n   * @param {object} input - referencia DOM ao input\n   * @param {event} event - ação que disparou o evento\n   */\n  _toggleSelection(input, event) {\n    event.preventDefault()\n    this._toggleRadio(input)\n    if (input.getAttribute('checked')) {\n      this._removeCheck(input)\n      return\n    }\n\n    this._setCheck(input)\n  }\n\n  /**\n   * Define estado do input para selecionado\n   * @private\n   * @param {object} input - referencia DOM ao input\n   */\n  _setCheck(input) {\n    input.setAttribute('checked', 'checked')\n    input.parentElement.classList.add('selected')\n  }\n\n  /**\n   * Define estado do input para desselecionado\n   * @private\n   * @param {object} input - referencia DOM ao input\n   */\n  _removeCheck(input) {\n    input.removeAttribute('checked')\n    input.parentElement.classList.remove('selected')\n  }\n\n  /**\n   * Define comportamento do botão de fechar usando classe (compatibilidade)\n   * @private\n   */\n  _closeTag() {\n    const closeBtn = this.component.querySelector('.br-button.close')\n\n    if (closeBtn) {\n      const brTag = closeBtn.closest('.br-tag')\n\n      brTag.addEventListener('click', () => {\n        closeBtn.closest('.br-tag').remove()\n      })\n    }\n  }\n\n  /**\n   * Define comportamento do botão de fechar usando data-dismiss\n   * @private\n   */\n  _dismissTag() {\n    this.component.querySelectorAll('[data-dismiss]').forEach((closeBtn) => {\n      closeBtn.addEventListener('click', () => {\n        const target = document.querySelector(`#${closeBtn.getAttribute('data-dismiss')}`)\n        if (target) target.remove()\n      })\n    })\n  }\n}\n\nconst tagList = []\nfor (const brTag of window.document.querySelectorAll('.br-tag')) {\n  tagList.push(new BRTag('br-tab', brTag))\n}\n\nexport default BRTag",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Tag de Interação Dispensável",
+    "arquivo": "tag-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tag de Interação Persistente",
+    "arquivo": "tag-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tag de Texto",
+    "arquivo": "tag-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tag de Status",
+    "arquivo": "tag-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tag de Contagem",
+    "arquivo": "tag-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tag de Ícone",
+    "arquivo": "tag-06.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "tag-07.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrTag",
+  "api": null,
+  "exemplos": "import { StoryContainer } from \"@/helpers/storybook\";\nimport { Meta, Story } from \"@storybook/react\";\nimport { useState } from \"react\";\n\nimport BrTag, { BrTagProps } from \".\";\n\nexport default {\n  title: \"Feedback/Tag\",\n  component: BrTag,\n} as Meta<BrTagProps>;\n\nconst Template: Story<BrTagProps> = (args) => <BrTag {...args} />;\n\nexport const Default = Template.bind({});\nDefault.args = { value: \"Tag\" };\n\nconst Tag = Template.bind({});\nTag.argTypes = {\n  type: { table: { disable: true } },\n  color: { table: { disable: true } },\n};\n\nexport const Texto = Template.bind({});\nTexto.args = { color: \"support-01\", type: \"text\", value: \"Texto\", onClick: undefined };\nTexto.argTypes = {\n  type: { table: { disable: true } },\n};\n\nexport const Contagem = () => (\n  <StoryContainer>\n    <Tag value=\"0\" color=\"danger\" type=\"count\" />\n    <Tag value=\"10\" color=\"danger\" type=\"count\" />\n    <Tag value=\"150\" color=\"danger\" type=\"count\" />\n    <Tag value=\"1500\" color=\"danger\" type=\"count\" />\n  </StoryContainer>\n);\n\nexport const Status = () => (\n  <div>\n    <StoryContainer>\n      <Tag color=\"danger\" type=\"status\" size=\"small\" />\n      <Tag color=\"danger\" type=\"status\" size=\"medium\" />\n      <Tag color=\"danger\" type=\"status\" size=\"large\" />\n    </StoryContainer>\n    <StoryContainer>\n      <Tag color=\"warning\" type=\"status\" size=\"small\" />\n      <Tag color=\"warning\" type=\"status\" size=\"medium\" />\n      <Tag color=\"warning\" type=\"status\" size=\"large\" />\n    </StoryContainer>\n    <StoryContainer>\n      <Tag color=\"success\" type=\"status\" size=\"small\" />\n      <Tag color=\"success\" type=\"status\" size=\"medium\" />\n      <Tag color=\"success\" type=\"status\" size=\"large\" />\n    </StoryContainer>\n    <StoryContainer>\n      <Tag color=\"danger\" type=\"status\" size=\"large\" value=\"Offline\" />\n      <Tag color=\"warning\" type=\"status\" size=\"large\" value=\"Ausente\" />\n      <Tag color=\"success\" type=\"status\" size=\"large\" value=\"Online\" />\n    </StoryContainer>\n  </div>\n);\n\nexport const Ícone = () => (\n  <StoryContainer>\n    <Tag color=\"primary-default\" type=\"icon\" icon=\"car\" />\n    <Tag color=\"highlight\" type=\"icon\" icon=\"search\" />\n    <Tag color=\"support-07\" type=\"icon\" icon=\"user\" />\n  </StoryContainer>\n);\n\nexport const InterativaPersistente = () => {\n  const [checked, setChecked] = useState(false);\n  return (\n    <Tag\n      color=\"primary-default\"\n      type=\"interaction\"\n      value=\"Label\"\n      checked={checked}\n      onChange={() => setChecked(!checked)}\n      icon=\"car\"\n    />\n  );\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-tag",
+   "descricao": "O `br-tag` categoriza, rotula ou destaca informações curtas e metadados.\n\nSuporta modo estático informativo, modo interativo clicável com `action`, modo com botão de fechar (`closable`) e modo selecionável com `selectable`.\n\n```html\n<br-tag>Pendente</br-tag>\n<br-tag status=\"success\">Concluído</br-tag>\n<br-tag closable>Filtro: Brasília</br-tag>\n```\n\n### Quando usar\n\n- Rótulos de estado, tags de categorias ou palavras-chave.\n- Filtros aplicados que podem ser removidos individualmente.\n\n### Quando evitar\n\n- Ações primárias ou envio de formulário: use `br-button`.\n- Contagem numérica pura: use `br-avatar` ou texto de badge.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/tag?tab=designer).",
+   "atributos": [
+    {
+     "nome": "label",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "A propriedade 'label' é uma string que representa o texto a ser exibido no componente.\nEla é refletida no DOM, permitindo que alterações no valor sejam refletidas no elemento HTML correspondente."
+    },
+    {
+     "nome": "icon-name",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Identificador legado do ícone exibido ao lado do texto."
+    },
+    {
+     "nome": "name",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "A propriedade 'name' é uma string que representa o nome do grupo da tag para seleção.\nEla é refletida no DOM, permitindo que alterações no valor sejam refletidas no elemento HTML correspondente."
+    },
+    {
+     "nome": "value",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Valor submetido quando a tag selecionável está ativa."
+    },
+    {
+     "nome": "validator",
+     "tipo": "TagValidator",
+     "padrao": "",
+     "descricao": "Regra síncrona ou assíncrona aplicada ao estado, valor e rótulo da tag."
+    },
+    {
+     "nome": "multiple",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "A tag permite seleção múltipla."
+    },
+    {
+     "nome": "selected",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "A tag está selecionada."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "bg-color",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "A propriedade 'color' permite definir a cor do componente.\nAceita valores como 'red', 'blue', entre outros, e é refletida no DOM."
+    },
+    {
+     "nome": "density",
+     "tipo": "BrDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "shape",
+     "tipo": "TagShape",
+     "padrao": "SHAPE_DEFAULT",
+     "descricao": "A propriedade 'shape' define o formato do componente."
+    },
+    {
+     "nome": "size",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Define o tamanho personalizado do componente quando o formato for circular (`circle`), arredondado (`rounded`) ou status.\nAceita qualquer valor de tamanho CSS válido (ex: `16px`, `1.5rem`)."
+    },
+    {
+     "nome": "variant",
+     "tipo": "TagVariant",
+     "padrao": "",
+     "descricao": "Variante funcional padrão. Aceita `default`, `status`, `action` ou `selectable`.\nValores inválidos são ignorados; nesse caso, os aliases booleanos legados\ncontinuam disponíveis para manter a compatibilidade."
+    },
+    {
+     "nome": "status",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Transforma a tag em um indicador de status, com aparência circular.\nÉ flexível podendo ser utilizado com label ou apenas a superfície circular (informação é transmitida por meio de cores)."
+    },
+    {
+     "nome": "interaction",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Interação deve ser habilitada."
+    },
+    {
+     "nome": "interaction-select",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Interação de seleção deve ser habilitada."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita a interação com o componente."
+    },
+    {
+     "nome": "required",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Exige uma seleção no grupo quando `interaction-select` está ativo."
+    },
+    {
+     "nome": "min-selections",
+     "tipo": "",
+     "padrao": "0",
+     "descricao": "Quantidade mínima de tags selecionadas no mesmo grupo. Deve ser um inteiro não negativo; valores inválidos usam 0."
+    },
+    {
+     "nome": "max-selections",
+     "tipo": "",
+     "padrao": "0",
+     "descricao": "Quantidade máxima de tags selecionadas no mesmo grupo. Zero significa sem limite. Deve ser um inteiro não negativo; valores inválidos usam 0."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o rótulo acessível usado por tecnologias assistivas."
+    },
+    {
+     "nome": "aria-describedby",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "ID do elemento que fornece descrição adicional da tag.\nReferencia um elemento na página que contém informações complementares sobre a tag.\nA descrição é lida após o conteúdo principal, fornecendo contexto extra aos usuários de leitores de tela.\nExemplo: aria-describedby=\"help-status\" onde existe <div id=\"help-status\">Aguardando aprovação</div>"
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para inserir o conteúdo da tag, como rótulo ou ícone."
+    },
+    {
+     "nome": "label",
+     "descricao": "Rótulo customizado da tag. Quando utilizado, a prop `label` é ignorada."
+    },
+    {
+     "nome": "icon",
+     "descricao": "Ícone customizado da tag. Quando utilizado, a prop `icon` é ignorada."
+    },
+    {
+     "nome": "close-button",
+     "descricao": "Botão de fechar customizado. Quando utilizado, o botão padrão é substituído."
+    },
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de validação, normalmente um `br-message`."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "radioSelected",
+     "descricao": "Evento emitido quando a tag é selecionada."
+    },
+    {
+     "nome": "brTagValidationChange",
+     "descricao": "Emitido ao iniciar e concluir a validação customizada."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

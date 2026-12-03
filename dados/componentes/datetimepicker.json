@@ -1,0 +1,374 @@
+{
+ "id": "datetimepicker",
+ "tipo": "componente",
+ "titulo": "DateTimePicker (Calendário e Horas)",
+ "resumo": "Prefira sempre utilizar os nomes dos meses e dias no idioma português (pt-br).",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/datetimepicker",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>DateTimePicker</em> é um componente que auxilia o usuário na seleção de uma data a partir de um calendário e/ou uma hora a partir de um seletor de horas.</p>\n<hr />\n<h2>Uso</h2>\n<hr />\n<h2>Tom e Voz</h2>\n<p>O nome do mês deve ser escrito por inteiro e os dias da semana abreviados (com três dígitos).\nPor padrão defina domingo como primeiro dia da semana.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O componente <em>DateTimePicker</em> é dividido em duas partes: <em>datepicker</em> e <em>timepicker</em> e podem ser utilizados em conjunto ou de forma independente.</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Campo de entrada (<em>Input</em>)</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/input?tab=designer\">Componente Input</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Mês e ano atuais e ícones de navegação entre os meses</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Dias da semana</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Dia atual em destaque</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Dia selecionado</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/estados\">Fundamento Estados</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>6</td>\n<td><em>Hover</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/estados\">Fundamento Estados</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>7</td>\n<td><em>Card</em> que contém o componente</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/card?tab=designer\">Componente Card</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Seletor de horas</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Dias (mês anterior/posterior)</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Datas inicial e final selecionadas</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Intervalo de dias em destaque</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Dias desabilitados</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Tipos</h2>\n<p>Basicamente existem três variações do componente: <em>DateTimePicker</em> (padrão), <em>Datepicker</em> e <em>Timepicker</em>:</p>\n<h3>1. <em>DateTimePicker</em></h3>\n<p>O <em>DateTimePicker</em> é o componente padrão para escolha conjunta de data e horário.</p>\n<h3>2. <em>Datepicker</em></h3>\n<p>O componente <em>datepicker</em> está disponível de maneira independente, isto é, um componente apenas para o calendário. O funcionamento é o mesmo já descrito anteriormente porém, ao usuário é permitido selecionar somente datas.</p>\n<h3>3. <em>Timepicker</em></h3>\n<p>O componente <em>timepicker</em> também está disponível de maneira independente, isto é, um componente apenas para o seletor de horas e minutos. O funcionamento é o mesmo já descrito anteriormente porém, ao usuário é permitido selecionar somente horários.</p>\n<p><strong>Atenção:</strong> O horário <em>default</em> indicado nos campos deve ser: 00:00. Por enquanto, o componente oferece apenas o formato 24 horas como opção de uso.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Como funciona</h3>\n<p>O componente <em>DateTimePicker</em> funciona basicamente como seletores de datas e horas. De uma forma geral, o usuário pode selecionar datas e horas por meio do calendário e seletores disponibilizados ou simplesmente digitando diretamente no campo de entrada (<em>Input</em>) conforme a máscara sugere. O calendário e o seletor de horas podem ocorrer juntos, ou seja, em um mesmo componente ou em componentes independentes.</p>\n<p>O componente <em>DateTimePicker</em> (e suas variações independentes) funcionam sempre da mesma maneira.</p>\n<p>Ao clicar no campo <em>Input</em>, um calendário e/ou seletor de horas são apresentados. Uma vez selecionadas data e/ou a hora, o campo <em>input</em> é preenchido e o <em>card</em> ocultado. Para acessar novamente o calendário, basta clicar no campo <em>Input</em>.\nA qualquer momento em que o usuário clicar em qualquer área da tela fora do <em>card</em>, o mesmo será ocultado.\nO <em>DateTimePicker</em> poderá exibir a data atual em destaque para facilitar a identificação das datas no calendário.</p>\n<h3>2. Navegação entre as datas</h3>\n<p>O usuário pode navegar linearmente pelo calendário por meio das setas de navegação. Também é possível selecionar o mês desejado por meio de um seletor nativo do componente ( <em>select</em> ) e o ano por meio de digitação no campo <em>input</em> apropriado.</p>\n<ol>\n<li>Setas de navegação linear;</li>\n<li>Combo <em>select</em> para escolha do mês;</li>\n<li>Combo <em>input</em> para escolha do ano.</li>\n</ol>\n<h3>3. Intervalo de datas</h3>\n<p>É possível utilizar o <em>datepicker</em>, para criar uma entrada conjunta de data inicial e data final. Uma vez selecionadas as datas inicial e final, o intervalo de dias entre as datas selecionadas ficará em destaque. No exemplo abaixo, o intervalo entre os dias 8 e 12 de fevereiro está destacado.</p>\n<ol>\n<li>Data inicial selecionada;</li>\n<li>Data final selecionada e destacado todos os dias compreendidos neste intervalo.</li>\n</ol>\n<p><strong>Atenção:</strong> Os dias anteriores à data inicial escolhida devem ficar desabilitados, não permitindo que o usuário selecione por descuido uma data inválida.</p>\n<h3>4. Estados</h3>\n<p>Alguns estados podem ser encontrados nos elementos do datepicker e do <em>timepicker</em>. A seguir, é ilustrado cada um deles.</p>\n<p><strong>Atenção:</strong> A fim de facilitar o entendimento, os componentes estão ilustrados de forma independente porém todos os estados apresentados ocorrem também no componente padrão <em>DateTimePicker</em>.</p>\n<h4>1. <em>Hover</em></h4>\n<p>O estado <em>hover</em> ocorre nos campos <em>input</em> e nos dias do calendário.</p>\n<ol>\n<li>Estado <em>hover</em>.</li>\n</ol>\n<h4>2. Selecionado</h4>\n<p>O estado selecionado ocorre basicamente nos dias selecionados pelo usuário, tanto em um calendário simples quanto em um calendário de intervalo de datas.</p>\n<ol>\n<li>Estado selecionado.</li>\n</ol>\n<h4>3. Foco</h4>\n<p>O estado foco ocorre somente nos campos <em>input</em>.</p>\n<ol>\n<li>Estado foco.</li>\n</ol>\n<h4>4. Destacado</h4>\n<p>O estado destacado ocorre unicamente para marcar o dia atual e independe de qualquer ação do usuário.</p>\n<ol>\n<li>Estado destacado.</li>\n</ol>\n<h4>5. Desabilitado</h4>\n<p>O estado desabilitado ocorre nas datas que por qualquer motivo não podem ser selecionadas. Geralmente é utilizado para desabilitar as datas anteriores à data inicialmente escolhida.</p>\n<ol>\n<li>Estado desabilitado.</li>\n</ol>\n<h3>5. Intervalo</h3>\n<p>O estado intervalo ocorre apenas nos calendários em que a seleção de duas datas (data inicial e final) é permitida e tem por finalidade destacar os dias compreendidos nesse intervalo.</p>\n<ol>\n<li>Data inicial e final selecionada;</li>\n<li>Intervalo de dias entre a data inicial e final.</li>\n</ol>\n<h3>6. Responsividade</h3>\n<p>O componente <em>DateTimePicker</em> for projetado para ser utilizado em qualquer resolução de tela até 4 colunas de acordo com a imagem a seguir:</p>\n<h3>7. Utilização em fundo escuro</h3>\n<hr />\n<h2>Especificações</h2>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Token Size</th>\n<th>Token Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Mês/Ano</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Dias da Semana</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Dias</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Dia Atual</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Dia Mês anterior/posterior</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Dia Desabilitados</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Intervalo Dias (Selected)</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Seletor (Data/Hora)</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Seletor (Data/Hora Selected)</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token Color</th>\n<th>Opacity</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Texto Mês/Ano</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Texto Dias da Semana</td>\n<td>color</td>\n<td><code>--gray-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Texto Dias</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Texto Dias Mês anterior/posterior</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>60%</td>\n</tr>\n<tr>\n<td>Texto Dias Desabilitados</td>\n<td>color</td>\n<td><code>--gray-20</code></td>\n<td>45%</td>\n</tr>\n<tr>\n<td>Intervalo (dias selecionados)</td>\n<td>color</td>\n<td><code>--pure-100</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Seletor (Data/Hora)</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Seletor (Data/Hora Selected)</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Ícone \"Selecionar Data\"</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Ícone \"Marcar Hora\"</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Botão terciário \"Voltar\"</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Botão terciário \"Avançar\"</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Botão terciário \"Retrair\"</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Botão terciário \"Expandir\"</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td>-</td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Ícone</th>\n<th>Token Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Selecionar Data</td>\n<td><i class=\"fas fa-calendar\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td>fa-calendar-alt</td>\n</tr>\n<tr>\n<td>Marcar Hora</td>\n<td><i class=\"fas fa-clock\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td>fa-clock</td>\n</tr>\n</tbody>\n</table>\n<h3>Botões Terciários</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Ícone</th>\n<th>Token Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Voltar</td>\n<td><i class=\"fas fa-angle-left\"></i></td>\n<td><code>--icon-size-lg</code></td>\n<td>fa-angle-left</td>\n</tr>\n<tr>\n<td>Avançar</td>\n<td><i class=\"fas fa-angle-right\"></i></td>\n<td><code>---icon-size-lg</code></td>\n<td>fa-angle-right</td>\n</tr>\n<tr>\n<td>Retrair</td>\n<td><i class=\"fas fa-angle-up\"></i></td>\n<td><code>---icon-size-lg</code></td>\n<td>fa-angle-up</td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensão</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Dimension</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>Card</em> (<em>DateTimePicker</em>)</td>\n<td>width</td>\n<td><code>304px</code></td>\n</tr>\n<tr>\n<td><em>Card</em> (<em>DateTimePicker</em>)</td>\n<td>height</td>\n<td><code>auto</code></td>\n</tr>\n<tr>\n<td><em>Card</em> (<em>Datepicker</em>)</td>\n<td>width</td>\n<td><code>304px</code></td>\n</tr>\n<tr>\n<td><em>Card</em> (<em>Datepicker</em>)</td>\n<td>height</td>\n<td><code>auto</code></td>\n</tr>\n<tr>\n<td><em>Card</em> (<em>Timepicker</em>)</td>\n<td>width</td>\n<td><code>144px</code></td>\n</tr>\n<tr>\n<td><em>Card</em> (<em>Timepicker</em>)</td>\n<td>height</td>\n<td><code>116px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token Spacing</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Calendário (<em>DateTimePicker</em>)</td>\n<td>width</td>\n<td><code>--spacing-scale-2xh</code></td>\n</tr>\n<tr>\n<td>Calendário (<em>DateTimePicker</em>)</td>\n<td>height</td>\n<td><code>--spacing-scale-2xh</code></td>\n</tr>\n<tr>\n<td>Seletor (<em>DateTimePicker</em>)</td>\n<td>width</td>\n<td><code>--spacing-horizontal-center</code></td>\n</tr>\n<tr>\n<td>Seletor (<em>DateTimePicker</em>)</td>\n<td>height</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Calendário (<em>Datepicker</em>)</td>\n<td>width</td>\n<td><code>--spacing-scale-2xh</code></td>\n</tr>\n<tr>\n<td>Calendário (<em>Datepicker</em>)</td>\n<td>height</td>\n<td><code>--spacing-scale-2xh</code></td>\n</tr>\n<tr>\n<td>Seletor (<em>TimePicker</em>)</td>\n<td>width</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Seletor (<em>TimePicker</em>)</td>\n<td>height</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Campo de Entrada (<em>Input</em>)</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Shadow</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Superfície</td>\n<td style=\"text-align: center;\"><code>--surface-shadow-md</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no DateTimePicker</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>O <em>dateTimePicker</em> deve ser operável com teclado, permitindo que os usuários selecionem uma data sem precisar usar o <em>mouse</em>;</p>\n</li>\n<li>\n<p>A navegação por teclado deve ser fácil e intuitiva, se possível utilize atalhos para selecionar uma data específica ou avançar e retroceder pelos meses e anos;</p>\n</li>\n<li>\n<p>A caixa seletora de data deve ser acionada por meio da tecla <code>Enter</code> e recolhida por meio da tecla <code>Esc</code>;</p>\n</li>\n<li>\n<p>Os elementos interativos devem ser acessados por meio da tecla <code>Tab</code>, seguindo uma ordem de tabulação que faça sentido para o usuário;</p>\n</li>\n<li>\n<p>Forneça <em>feedback</em> aos usuários que navegam pelo teclado de forma que saibam o que está acontecendo.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Disponibilize um rótulo claro e descritivo para o <em>dateTimePicker</em>, permitindo que os usuários entendam o propósito do controle;</p>\n</li>\n<li>\n<p>Certifique-se de seguir as recomendações de cores na diretriz do componente, garantindo a qualidade de contraste e legibilidade para usuários com baixa visão;</p>\n</li>\n<li>\n<p>Em dispositivos móveis, certifique-se de usar uma área mínima de toque de <code>44px</code> para os elementos interativos.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Recomenda-se utilizar a <em>tag</em> semântica <code>&lt;input type=\"date\"&gt;</code> ou <code>&lt;input type=\"text\"&gt;</code> como alternativa;</p>\n</li>\n<li>\n<p>A rotulagem no código deve oferecer uma verbalização completa da data para os usuários que utilizam leitores de tela. Por exemplo: <code>Sábado, 5 de agosto de 2023</code>, ao invés de apenas <code>5</code>;</p>\n</li>\n<li>\n<p>É importante configurar corretamente o <em>dateTimePicker</em> com o formato padrão de data coerente à localidade dos usuários, oferecendo um contexto claro e evitando confusões.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://m3.material.io/components/date-pickers/accessibility\">Material Design</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/date-picker/accessibility\">Carbon Design System</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-datetimepicker",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "data-mode",
+      "string",
+      "single ou range",
+      "Modo do data única ou intervalo de data"
+     ],
+     [
+      "data-type",
+      "string",
+      "text, time ou datetime-local",
+      "Tipo datetimepicker, timepicker ou datetimepicker + timepicker"
+     ],
+     [
+      "data-input",
+      "boolean",
+      "true",
+      "Indica que o input irá receber o valor selecionado no datetimepicker"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const datetimepickerList = []\nfor (const brDateTimePicker of window.document.querySelectorAll(\n  '.br-datetimepicker'\n)) {\n  datetimepickerList.push(\n    new core.BRDateTimePicker('br-datetimepicker', brDateTimePicker,{minDate: '15/04/2022',maxDate: '20/04/2022'}\n  )\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": "const datetimepickerList = []\nfor (const brDateTimePicker of window.document.querySelectorAll('.br-datetimepicker')) {\n  const Spain = require('flatpickr/dist/l10n/es').default.es\n  datetimepickerList.push(new BRDateTimePicker('br-datetimepicker', brDateTimePicker, {}, Spain))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".flatpickr-calendar {\n  --flatpicker-padding: var(--spacing-scale-2x);\n  --datetimepicker-day-size: 24px;\n  --datetimepicker-arrows: 32px;\n  box-shadow: var(--surface-shadow-md);\n}\n.flatpickr-calendar.arrowTop::before, .flatpickr-calendar.arrowTop::after {\n  border-color: transparent;\n}\n.flatpickr-calendar.open {\n  z-index: var(--z-index-layer-2);\n}\n.flatpickr-calendar .flatpickr-months {\n  align-items: center;\n  display: flex;\n  padding: var(--flatpicker-padding) var(--flatpicker-padding) 0;\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-prev-month,\n.flatpickr-calendar .flatpickr-months .flatpickr-next-month {\n  height: auto;\n  padding: 0;\n  position: static;\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-prev-month.flatpickr-disabled,\n.flatpickr-calendar .flatpickr-months .flatpickr-next-month.flatpickr-disabled {\n  cursor: not-allowed;\n  opacity: var(--disabled);\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-prev-month.flatpickr-disabled *,\n.flatpickr-calendar .flatpickr-months .flatpickr-next-month.flatpickr-disabled * {\n  pointer-events: none;\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-prev-month.flatpickr-disabled,\n.flatpickr-calendar .flatpickr-months .flatpickr-next-month.flatpickr-disabled {\n  display: block;\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-month {\n  flex: 1;\n  height: auto;\n  overflow: visible;\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-current-month {\n  display: flex;\n  height: auto;\n  padding: 0 var(--flatpicker-padding);\n  position: static;\n  width: 100%;\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-monthDropdown-months {\n  border-radius: var(--surface-rounder-sm);\n  color: var(--interactive);\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-semi-bold);\n  margin: 0;\n  padding: 0;\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-monthDropdown-months .flatpickr-monthDropdown-month {\n  color: var(--color);\n}\n.flatpickr-calendar .flatpickr-months .flatpickr-monthDropdown-months:hover {\n  background: transparent;\n}\n.flatpickr-calendar .flatpickr-months .numInputWrapper {\n  flex: 1;\n  margin-left: var(--flatpicker-padding);\n  width: auto;\n}\n.flatpickr-calendar .flatpickr-months .numInputWrapper input.cur-year {\n  border: var(--surface-width-sm) solid var(--border-color);\n  border-radius: var(--surface-rounder-sm);\n  color: var(--color);\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-semi-bold);\n  padding: 0 var(--spacing-scale-base);\n}\n.flatpickr-calendar .flatpickr-months .numInputWrapper span.arrowUp,\n.flatpickr-calendar .flatpickr-months .numInputWrapper span.arrowDown {\n  display: none;\n}\n.flatpickr-calendar .flatpickr-weekdaycontainer {\n  display: grid;\n  grid-template-columns: repeat(7, 1fr);\n  padding: 0 var(--flatpicker-padding);\n}\n.flatpickr-calendar span.flatpickr-weekday {\n  color: var(--color);\n  font-size: var(--font-size);\n  font-weight: var(--font-weight-medium);\n}\n.flatpickr-calendar .dayContainer {\n  display: grid;\n  grid-template-columns: repeat(7, 1fr);\n  padding: 0 var(--flatpicker-padding) var(--flatpicker-padding);\n}\n.flatpickr-calendar .flatpickr-day {\n  color: var(--interactive);\n  font-weight: var(--font-weight-semi-bold);\n  height: var(--datetimepicker-day-size);\n  line-height: var(--font-line-height-medium);\n  margin: calc(var(--flatpicker-padding) * 0.25) auto;\n  max-width: var(--datetimepicker-day-size);\n  width: var(--datetimepicker-day-size);\n}\n.flatpickr-calendar .flatpickr-day:focus {\n  outline: none;\n}\n.flatpickr-calendar .flatpickr-day.focus-visible, .flatpickr-calendar .flatpickr-day:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.flatpickr-calendar .flatpickr-day.focus-visible {\n  --focus-offset: 0;\n  background: transparent;\n  border-color: transparent;\n}\n.flatpickr-calendar .flatpickr-day:hover {\n  background: var(--hover-effect);\n}\n.flatpickr-calendar .flatpickr-day.prevMonthDay, .flatpickr-calendar .flatpickr-day.nextMonthDay {\n  font-weight: var(--font-weight-medium);\n  opacity: 0.6;\n}\n.flatpickr-calendar .flatpickr-day.today {\n  background: var(--orange-vivid-5);\n  border-color: transparent;\n  color: var(--red-warm-vivid-50);\n}\n.flatpickr-calendar .flatpickr-day.flatpickr-disabled {\n  cursor: not-allowed;\n  opacity: var(--disabled);\n}\n.flatpickr-calendar .flatpickr-day.flatpickr-disabled * {\n  pointer-events: none;\n}\n.flatpickr-calendar .flatpickr-day.flatpickr-disabled {\n  color: var(--color);\n}\n.flatpickr-calendar .flatpickr-day.flatpickr-disabled:hover {\n  background: transparent;\n}\n.flatpickr-calendar .flatpickr-day.inRange {\n  --interactive-rgb: var(--blue-warm-vivid-50-rgb);\n  --hover: var(--hover-dark);\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n  border-color: transparent;\n  box-shadow: none;\n  color: var(--color-dark);\n  opacity: 1;\n}\n.flatpickr-calendar .flatpickr-day.selected, .flatpickr-calendar .flatpickr-day.startRange, .flatpickr-calendar .flatpickr-day.endRange {\n  background: var(--selected);\n  border-color: transparent;\n  color: var(--color-dark);\n  opacity: 1;\n}\n.flatpickr-calendar .flatpickr-time {\n  display: flex;\n  justify-content: center;\n  margin: 0 var(--flatpicker-padding);\n  max-height: none;\n}\n.flatpickr-calendar .flatpickr-time input {\n  --input-background: var(--bg-color);\n  --input-border-color: var(--color-secondary-06);\n  --input-border-width: 1px;\n  --input-border-style: solid;\n  --input-padding: 0 var(--spacing-scale-half);\n  --input-radius: var(--surface-rounder-sm);\n  background: var(--input-background);\n  border: var(--input-border-width) var(--input-border-style) var(--input-border-color);\n  border-radius: var(--input-radius);\n  color: var(--text-color);\n  display: block;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-medium);\n  height: var(--input-size);\n  padding: var(--input-padding);\n  width: 100%;\n}\n.flatpickr-calendar .flatpickr-time input:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.flatpickr-calendar .flatpickr-time input:focus, .flatpickr-calendar .flatpickr-time input:focus-visible, .flatpickr-calendar .flatpickr-time input.focus-visible {\n  border-color: var(--focus) !important;\n  box-shadow: 0 0 0 var(--surface-width-md) var(--focus);\n  outline: none;\n}\n.flatpickr-calendar .flatpickr-time input.has-icon {\n  padding-right: var(--spacing-scale-5x);\n}\n.flatpickr-calendar .flatpickr-time input[type=password]::-ms-reveal, .flatpickr-calendar .flatpickr-time input[type=password]::-ms-clear {\n  display: none;\n}\n.flatpickr-calendar .flatpickr-time input {\n  margin: calc(var(--flatpicker-padding) * 0.25) 0;\n}\n.flatpickr-calendar .flatpickr-time .numInputWrapper {\n  align-items: center;\n  display: flex;\n  flex: 0 1 90px;\n  flex-flow: column;\n  height: auto;\n  padding: calc(var(--flatpicker-padding) * 0.5) var(--flatpicker-padding);\n}\n.flatpickr-calendar .flatpickr-time .numInputWrapper:hover {\n  background: transparent;\n}\n.flatpickr-calendar .flatpickr-time .numInputWrapper span:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.flatpickr-calendar .flatpickr-time .numInputWrapper span {\n  align-items: center;\n  border: 0;\n  border-radius: 50px;\n  color: var(--interactive);\n  display: flex;\n  height: var(--datetimepicker-arrows);\n  justify-content: center;\n  opacity: 1;\n  padding: 0;\n  position: static;\n  width: var(--datetimepicker-arrows);\n}\n.flatpickr-calendar .flatpickr-time .numInputWrapper span::after {\n  border: none;\n  position: static;\n}\n.flatpickr-calendar .flatpickr-time .numInputWrapper span.arrowUp {\n  order: -1;\n}\n.flatpickr-calendar .flatpickr-time .numInputWrapper span.arrowUp::after {\n  transform: rotate(225deg) translate(-1px, -1px);\n}\n.flatpickr-calendar.hasTime .flatpickr-time {\n  border-color: var(--border-color);\n  height: auto;\n}\n.flatpickr-calendar.hasTime.noCalendar .flatpickr-time {\n  border-color: transparent;\n}\n\n.br-datetimepicker.inverted .br-input,\n.br-datetimepicker.inverted .br-input label, .br-datetimepicker.dark-mode .br-input,\n.br-datetimepicker.dark-mode .br-input label {\n  --color: var(--color-dark);\n  --focus-color: var(--focus-color-dark);\n}\n.br-datetimepicker input[disabled] {\n  cursor: not-allowed;\n}\n\n/*# sourceMappingURL=datetimepicker.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import flatpickr from 'flatpickr'\nconst Brazilian = require('flatpickr/dist/l10n/pt').default.pt\n\n/** Classe para instanciar um objeto BRDateTimePicker*/\nclass BRDateTimePicker {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   * @param {string} config - atributo de configuração do componente\n   * @param {object} language arquivo de linguagem do flatpick por padrão nesse componente vem portugues\n   */\n  constructor(name, component, config, language = Brazilian) {\n    this.name = name\n    this.component = component\n    this.language = language\n\n    this.component.querySelectorAll('.br-button').forEach((elem) => {\n      elem.setAttribute('aria-hidden', 'true')\n      elem.setAttribute('tab-index', '-1')\n    })\n\n    this.component.addEventListener('blur', () => {\n      if (!isNaN(new Date(this.component.value))) {\n        fp.setDate(this.component.value)\n      }\n    })\n\n    this.component.addEventListener('keyup', () => {\n      if (!isNaN(new Date(this.component.value))) {\n        // if the cursor is at the end of the edit and we have a full sized date, allow the date to immediately change, otherwise just move to the correct month without actually changing it\n        if (this.component.selectionStart >= 10) fp.setDate(this.component.value)\n        else fp.jumpToDate(this.component.value)\n      }\n    })\n    // localization global\n    flatpickr.localize(language)\n\n    this.configAttribute = this.component.getAttribute('datetimepicker-config')\n\n    if (this.configAttribute) {\n      // Transforma o atributo em um objeto\n      const properties = this.configAttribute.split(',')\n      this.obj = []\n      properties.forEach((element) => {\n        const tup = element.split(':')\n        this.obj[tup[0]] = tup[1].replaceAll(\"'\", '').trim() // eslint-disable-line\n\n        this.saida = this.obj\n      }, this)\n\n      this.config = this.obj\n    } else {\n      this.config = config\n    }\n\n    this._buildDateTimePicker()\n  }\n  /**\n   * Adiciona máscara de data no input\n   * @param {*} elm\n   */\n  _dateInputMask(elm) {\n    elm.setAttribute('maxlength', 10)\n    elm.addEventListener('keypress', (e) => {\n      if (e.keyCode < 47 || e.keyCode > 57) {\n        e.preventDefault()\n      }\n\n      const len = elm.value.length\n\n      if (len !== 1 || len !== 3) {\n        if (e.keyCode === 47) {\n          e.preventDefault()\n        }\n      }\n\n      if (len === 2) {\n        elm.value += '/'\n      }\n\n      if (len === 5) {\n        elm.value += '/'\n      }\n    })\n  }\n  /**\n   *  Adiciona máscara de hora no input\n   * @param {*} elm * Dom do elemento input\n   */\n  _dateTimeInputMask(elm) {\n    elm.setAttribute('maxlength', 16)\n    elm.addEventListener('keypress', (e) => {\n      if (e.keyCode < 47 || e.keyCode > 57) {\n        e.preventDefault()\n      }\n\n      const len = elm.value.length\n\n      if (len !== 1 || len !== 3) {\n        if (e.keyCode === 47) {\n          e.preventDefault()\n        }\n      }\n      switch (len) {\n        case 2:\n          elm.value += '/'\n          break\n        case 5:\n          elm.value += '/'\n          break\n        case 10:\n          elm.value += ' '\n          break\n        case 13:\n          elm.value += ':'\n          break\n\n        default:\n          break\n      }\n    })\n  }\n  /**\n   * Coloca máscara com range de data no input\n   * @param {*} elm * Dom do elemento input\n   */\n  _dateRangeInputMask(elm) {\n    elm.setAttribute('maxlength', 25)\n    elm.addEventListener('keypress', (e) => {\n      if (e.keyCode < 47 || e.keyCode > 57) {\n        e.preventDefault()\n      }\n\n      const len = elm.value.length\n\n      if (len !== 1 || len !== 3) {\n        if (e.keyCode === 47) {\n          e.preventDefault()\n        }\n      }\n      this._positionRangeMask(elm, len)\n    })\n  }\n  /**\n   * Insere a máscara na Dom\n   * @param {*} elm Dom do elemento input\n   * @param {*} len Tamanho do elemento inserido\n   */\n  _positionRangeMask(elm, len) {\n    const tamSeparator = this.language.rangeSeparator.length\n    const daySeparator = 10 + tamSeparator + 2\n    const monthSeparator = 10 + tamSeparator + 5\n    elm.setAttribute('maxlength', 20 + tamSeparator)\n\n    switch (len) {\n      case 2:\n        elm.value += '/'\n        break\n      case 5:\n        elm.value += '/'\n        break\n      case 10:\n        elm.value += this.language.rangeSeparator\n        break\n      case daySeparator:\n        elm.value += '/'\n        break\n      case monthSeparator:\n        elm.value += '/'\n        break\n\n      default:\n        break\n    }\n  }\n  /**\n   * Insere máscara de hora\n   *\n   * @param {*} elm dom do elemento input\n   */\n  _timeInputMask(elm) {\n    elm.setAttribute('maxlength', 5)\n    elm.addEventListener('keypress', (e) => {\n      if (e.keyCode < 47 || e.keyCode > 57) {\n        e.preventDefault()\n      }\n\n      const len = elm.value.length\n\n      if (len !== 1 || len !== 3) {\n        if (e.keyCode === 47) {\n          e.preventDefault()\n        }\n      }\n\n      if (len === 2) {\n        elm.value += ':'\n      }\n    })\n  }\n\n  /**\n   * Formata o componente e monta instância flatpickr\n   * @private\n   */\n  _buildDateTimePicker() {\n    let format = 'd/m/Y'\n    let time = false\n    let noCalendar = false\n\n    switch (this.component.getAttribute('data-type')) {\n      case 'date':\n        format = 'd/m/Y'\n        time = false\n        noCalendar = false\n        this._dateInputMask(this.component.querySelectorAll('input')[0])\n        break\n\n      case 'time':\n        format = 'H:i'\n        time = true\n        noCalendar = true\n        this._timeInputMask(this.component.querySelectorAll('input')[0])\n        break\n      case 'datetime-local':\n        format = 'd/m/Y H:i'\n        time = true\n        noCalendar = false\n        this._dateTimeInputMask(this.component.querySelectorAll('input')[0])\n        break\n      case 'datetime-range':\n        format = 'd/m/Y'\n        time = false\n        noCalendar = false\n        this._dateRangeInputMask(this.component.querySelectorAll('input')[0])\n        break\n      default:\n        format = 'd/m/Y'\n        time = false\n        noCalendar = false\n        if (this.component.getAttribute('data-mode') === 'range') {\n          this._dateRangeInputMask(this.component.querySelectorAll('input')[0])\n        } else {\n          this._dateInputMask(this.component.querySelectorAll('input')[0])\n        }\n        break\n    }\n\n    this.config_native = {\n      allowInput: true,\n      dateFormat: format,\n      enableTime: time,\n      minuteIncrement: 1,\n      wrap: true,\n    }\n    /**\n     * Sobreescreve com os atributos visuais necessarios\n     */\n\n    this.config_min_flat = {\n      clickOpens: false,\n      disableMobile: 'true',\n      mode: this.component.getAttribute('data-mode'),\n      nextArrow: '<button class=\"br-button circle small\" type=\"button\"><i class=\"fas fa-chevron-right\"></i></button>',\n      noCalendar: noCalendar,\n      prevArrow:\n        '<button class=\"br-button circle small\" type=\"button\"><i class=\"fas fas fa-chevron-left\"></i></button>',\n\n      wrap: true,\n    }\n\n    this.config_flatpick = Object.assign(this.config_native, this.config)\n    this.config_flatpick = Object.assign(this.config_flatpick, this.config_min_flat)\n\n    this.calendar = flatpickr(this.component, Object.assign(this.config_native, this.config))\n\n    this.calendar.config.onOpen.push(() => {\n      if (this.config_flatpick.allowInput) {\n        this.component.querySelectorAll('.br-button').forEach((elem) => {\n          elem.setAttribute('aria-hidden', 'true')\n          elem.setAttribute('tab-index', '-1')\n        })\n      } else {\n        this.component.querySelectorAll('.flatpickr-calendar').forEach((elem) => {\n          console.log(elem)\n\n          elem.setAttribute('tab-index', '-1')\n        })\n      }\n      document.querySelectorAll('.flatpickr-day').forEach((element) => {\n        element.setAttribute('tabindex', '1')\n      })\n      document.querySelectorAll('.arrowUp').forEach((element) => {\n        element.classList.add('fas', 'fa-chevron-up')\n      })\n      document.querySelectorAll('.arrowDown').forEach((element) => {\n        element.classList.add('fas', 'fa-chevron-down')\n      })\n    })\n  }\n}\n\nexport default BRDateTimePicker",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Simples",
+    "arquivo": "datetimepicker-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Com intervalo de datas",
+    "arquivo": "datetimepicker-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Timepicker",
+    "arquivo": "datetimepicker-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "DatePicker + Timepicker",
+    "arquivo": "datetimepicker-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrDateTimePicker",
+  "api": {
+   "interface": "BrDateTimePickerProps",
+   "props": [
+    {
+     "nome": "dataType",
+     "tipo": "\"date\" | \"time\" | \"date-time\" | \"month\"",
+     "padrao": "\"date\"",
+     "descricao": "Tipo do DateTimePicker: - date: seleciona data (padrão). - time: seleciona apenas hora. - date-time: seleciona data e hora. - month: seleciona mês e ano."
+    },
+    {
+     "nome": "dataMode",
+     "tipo": "\"single\" | \"range\"",
+     "padrao": "\"single\"",
+     "descricao": "Modo do Datetime. - single: um valor apenas a escolher (padrão). - range: um intervalo de valores a escolher."
+    },
+    {
+     "nome": "allowInput",
+     "tipo": "boolean",
+     "padrao": "true",
+     "descricao": "Se o campo de texto está habilitado para digitação da data."
+    },
+    {
+     "nome": "keepCalendarOnFocus",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se o calendário deve ficar aberto durante o foco no input."
+    },
+    {
+     "nome": "label",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Label do DatetimePicker."
+    },
+    {
+     "nome": "minDate",
+     "tipo": "string | Date",
+     "padrao": "",
+     "descricao": "Data mínima selecionável."
+    },
+    {
+     "nome": "maxDate",
+     "tipo": "string | Date",
+     "padrao": "",
+     "descricao": "Data máxima selecionável."
+    },
+    {
+     "nome": "minuteIncrement",
+     "tipo": "number",
+     "padrao": "1",
+     "descricao": "Incremento dos minutos."
+    },
+    {
+     "nome": "defaultHour",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Hora padrão no DateTimePicker."
+    },
+    {
+     "nome": "defaultMinute",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Minuto padrão no DateTimePicker."
+    },
+    {
+     "nome": "value",
+     "tipo": "HTMLInputElement[\"value\"] | Date | Date[]",
+     "padrao": "",
+     "descricao": "Valor do DateTimePicker."
+    },
+    {
+     "nome": "defaultValue",
+     "tipo": "BrDateTimePickerProps[\"value\"]",
+     "padrao": "",
+     "descricao": "Valor padrão do DateTimePicker."
+    },
+    {
+     "nome": "status",
+     "tipo": "BrInputStatus",
+     "padrao": "",
+     "descricao": "Status do campo de texto.  - success: verde - danger: vermelho - info: azul - warning: amarelo"
+    },
+    {
+     "nome": "feedbackText",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto de feedback que aparece embaixo do item, com a cor de fundo de acordo com o status escolhido."
+    },
+    {
+     "nome": "onChange",
+     "tipo": "(selectedDate: string) => void",
+     "padrao": "",
+     "descricao": "Evento que emite o valor selecionado no DateTimePicker no tipo string.  @param selectedDate valor selecionado no DateTimePicker."
+    },
+    {
+     "nome": "onDateChange",
+     "tipo": "(selectedDate?: Date) => void",
+     "padrao": "",
+     "descricao": "Evento que emite o valor selecionado no DateTimePicker no tipo Date.  @param selectedDate valor selecionado no DateTimePicker."
+    },
+    {
+     "nome": "onRangeChange",
+     "tipo": "(selectedDates: Array<Date>) => void",
+     "padrao": "",
+     "descricao": "Evento que emite o(s) valor(es) selecionado(s) no DateTimePicker no tipo Array de Date. Útil quando o `dataMode` for \"range\".  @param selectedDates valores selecionados no DateTimePicker."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport { Col } from \"@/common/Grid\";\n\nimport BrDateTimePicker, { BrDateTimePickerProps } from \".\";\n\nexport default {\n  title: \"Formulários/DateTimePicker\",\n  component: BrDateTimePicker,\n} as Meta;\n\nconst Template: Story<BrDateTimePickerProps> = (args) => {\n  return (\n    <Col sm={6} md={4} lg={3}>\n      <BrDateTimePicker {...args} />\n    </Col>\n  );\n};\n\nexport const DatePicker = Template.bind({});\nDatePicker.args = {\n  dataType: \"date\",\n  dataMode: \"single\",\n  onChange: (value) => console.log(\"onChange\", value),\n  onDateChange: (value) => console.log(\"onDateChange\", value),\n  onRangeChange: (value) => console.log(\"onRangeChange\", value),\n};\n\nexport const DatePickerRange = Template.bind({});\nDatePickerRange.args = {\n  ...DatePicker.args,\n  dataType: \"date\",\n  dataMode: \"range\",\n};\n\nconst today = new Date();\ntoday.setHours(0, 0, 0, 0);\n\nconst todayPlus15 = new Date();\ntodayPlus15.setDate(todayPlus15.getDate() + 15);\ntodayPlus15.setHours(23, 59, 59, 999);\n\nexport const DatePickerRangeMinMax = Template.bind({});\nDatePickerRangeMinMax.storyName = \"Date Picker Range com datas mínima e máxima\";\nDatePickerRangeMinMax.args = {\n  ...DatePicker.args,\n  dataType: \"date\",\n  dataMode: \"range\",\n  minDate: today,\n  maxDate: todayPlus15,\n};\n\nexport const TimePicker = Template.bind({});\nTimePicker.args = {\n  ...DatePicker.args,\n  dataType: \"time\",\n  dataMode: \"single\",\n};\n\nexport const DateTimePicker = Template.bind({});\nDateTimePicker.args = {\n  ...DatePicker.args,\n  dataType: \"date-time\",\n  dataMode: \"single\",\n};\n\nexport const MonthPicker = Template.bind({});\nMonthPicker.args = {\n  ...DatePicker.args,\n  dataType: \"month\",\n  dataMode: \"single\",\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-datetime-picker",
+   "descricao": "O `br-datetime-picker` é um campo para informar data, hora ou data e hora. A pessoa pode digitar ou escolher no calendário e nos controles de horário.\n\nEscolha o tipo em `mode`: `date`, `time` ou `datetime`. Para início e fim, use `selection-mode=\"range\"`.\n\n```html\n<br-datetime-picker mode=\"date\" name=\"nascimento\" required></br-datetime-picker>\n\n<br-datetime-picker mode=\"date\" selection-mode=\"range\" name=\"periodo\"></br-datetime-picker>\n```\n\n### Ler o valor\n\n| Onde | Formato |\n| --- | --- |\n| `value` | `Date` (ou `null`) |\n| `rangeValue` | `{ start, end }` com `Date` |\n| `serialized-value` e envio do formulário | `2026-05-20` (data), `14:30` (hora), `2026-05-20T14:30:00-03:00` (data e hora), `início/fim` (intervalo) |\n\nAtribua valores do tipo `Date` pelo JavaScript (`picker.value = new Date()`), não por atributo. Para restringir datas, use `min`, `max` e `disabled-dates`.\n\n### Quando usar\n\n- Formulários que pedem uma data, um horário ou um período.\n\n### Quando evitar\n\n- Para só exibir uma data: use texto formatado.\n- Para escolher várias datas soltas: o componente aceita uma data ou um intervalo.\n\nO calendário (`br-date-picker`), os controles de horário (`br-time-picker`) e o campo de texto (`br-datetime-input`) são criados pelo próprio componente; não é preciso declará-los.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/datetimepicker?tab=designer).",
+   "atributos": [
+    {
+     "nome": "mode",
+     "tipo": "DatetimePickerMode",
+     "padrao": "'datetime'",
+     "descricao": "Modo exibido pelo componente.\n\nValores: `date` | `time` | `datetime`.\nValores inválidos são normalizados para o padrão."
+    },
+    {
+     "nome": "locale",
+     "tipo": "DatetimePickerLocale",
+     "padrao": "'pt-BR'",
+     "descricao": "Locale usado para formatação e rótulos."
+    },
+    {
+     "nome": "placeholder",
+     "tipo": "string",
+     "padrao": "''",
+     "descricao": "Texto placeholder exibido no input."
+    },
+    {
+     "nome": "name",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Nome do campo para submissão em formulários nativos."
+    },
+    {
+     "nome": "required",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Indica se o campo é requerido para submissão do formulário."
+    },
+    {
+     "nome": "min",
+     "tipo": "Date | string | null",
+     "padrao": "null",
+     "descricao": "Menor data/hora aceito (Date | string | null)."
+    },
+    {
+     "nome": "max",
+     "tipo": "Date | string | null",
+     "padrao": "null",
+     "descricao": "Maior data/hora aceito (Date | string | null)."
+    },
+    {
+     "nome": "validator",
+     "tipo": "DatetimePickerValidator",
+     "padrao": "undefined",
+     "descricao": "Validador customizado (síncrono ou assíncrono) para a seleção.\n\nRecebe `Date | DatetimePickerDateRange | null` como valor."
+    },
+    {
+     "nome": "selection-mode",
+     "tipo": "DatetimePickerSelectionMode",
+     "padrao": "'single'",
+     "descricao": "Tipo de seleção: `single` ou `range`."
+    },
+    {
+     "nome": "week-starts-on",
+     "tipo": "DatetimePickerWeekDayIndex",
+     "padrao": "0",
+     "descricao": "Dia inicial da semana exibido no calendário (0 = Dom, 6 = Sáb)."
+    },
+    {
+     "nome": "initial-moment",
+     "tipo": "DatetimePickerInitialMoment",
+     "padrao": "null",
+     "descricao": "Valor inicial da seleção: `'now' | Date | string | null`."
+    },
+    {
+     "nome": "value",
+     "tipo": "Date | null",
+     "padrao": "null",
+     "descricao": "Valor selecionado pelo usuário (Date | null).\n\nPode ser controlado externamente e é refletido internamente."
+    },
+    {
+     "nome": "serialized-value",
+     "tipo": "string",
+     "padrao": "undefined",
+     "descricao": "Representação serializada compatível com controles HTML.\n\nFormatos variam conforme `mode`. Em intervalos, usa `início/fim`."
+    },
+    {
+     "nome": "value-as-date",
+     "tipo": "Date | null",
+     "padrao": "",
+     "descricao": ""
+    },
+    {
+     "nome": "range-value",
+     "tipo": "DatetimePickerDateRange",
+     "padrao": "undefined",
+     "descricao": "Intervalo controlado quando `selectionMode=\"range\"`.\n\nEm `datetime`, preserva as datas e horários informados; término anterior ao\ninício torna o controle inválido, sem reordenar ou avançar datas."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita toda a interação do componente."
+    },
+    {
+     "nome": "disabled-dates",
+     "tipo": "DatetimePickerDisabledDates",
+     "padrao": "null",
+     "descricao": "Datas indisponíveis para seleção. Aceita `Date[]`, `string` ou `null`.\n\nDatas inválidas são ignoradas. A comparação considera apenas o dia."
+    },
+    {
+     "nome": "fixed-row-count",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Mantém número fixo de linhas no calendário (6 semanas) quando `true`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de validação, normalmente um `br-message`."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "dateStateChange",
+     "descricao": "Evento público emitido quando a data de referência ou a seleção mudam.\n\nPayload (`DatetimePickerDateState`):\n- `referenceDate`: Date — data usada para navegação visual (mês/semana exibidos).\n- `value`: Date | null — valor selecionado atualmente."
+    },
+    {
+     "nome": "brDatetimePickerChange",
+     "descricao": "Evento emitido quando a seleção muda.\n\nPayload (`DatetimePickerChangeDetail`):\n- `mode`: DatetimePickerMode — modo atual do componente (`date` | `time` | `datetime`).\n- `selectionMode`: DatetimePickerSelectionMode — `single` ou `range`.\n- `value`: Date | null | DatetimePickerDateRange — seleção atual (tipo depende de `selectionMode`).\n- `serializedValue`: string | undefined — representação serializada para integração com formulários."
+    },
+    {
+     "nome": "valueChange",
+     "descricao": "Evento emitido quando o valor selecionado muda."
+    },
+    {
+     "nome": "brDatetimePickerValidationChange",
+     "descricao": "Emitido ao iniciar e concluir a validação customizada.\n\nPayload (`FormValidationChangeDetail`):\n- `validating`: boolean — indica se a validação está em execução.\n- `valid`: boolean | null — resultado da validação (`null` enquanto valida).\n- `message`: string | null — mensagem de validação associada."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

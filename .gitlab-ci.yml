@@ -1,0 +1,16 @@
+# Publica esta documentação no GitLab Pages.
+# O site é estático: o trabalho é só copiar os arquivos para a pasta public/.
+pages:
+  stage: deploy
+  image: alpine:3.20
+  script:
+    - 'mkdir -p .saida'
+    - 'cp -r ./* .saida/'
+    - 'rm -rf .saida/.saida'
+    - 'rm -rf public && mv .saida public'
+    - 'find public -type f | wc -l'
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'

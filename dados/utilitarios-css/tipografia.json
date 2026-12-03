@@ -1,0 +1,18 @@
+{
+ "id": "tipografia",
+ "tipo": "utilitario-css",
+ "titulo": "tipografia",
+ "resumo": "As classes foram criadas baseadas no [Fundamento Tipografia](fundamentos-visuais/tipografia).",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/css/tipografia",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>Elas aplicam os estilos independente da tag html.</p>\n<table>\n<thead>\n<tr>\n<th>Classe</th>\n<th>Exemplo</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>h1</code></td>\n<td><span class=\"h1\">Título 1</span></td>\n</tr>\n<tr>\n<td><code>h2</code></td>\n<td><span class=\"h2\">Título 2</span></td>\n</tr>\n<tr>\n<td><code>h3</code></td>\n<td><span class=\"h3\">Título 3</span></td>\n</tr>\n<tr>\n<td><code>h4</code></td>\n<td><span class=\"h4\">Título 4</span></td>\n</tr>\n<tr>\n<td><code>h5</code></td>\n<td><span class=\"h5\">Título 5</span></td>\n</tr>\n<tr>\n<td><code>h6</code></td>\n<td><span class=\"h6\">Título 6</span></td>\n</tr>\n<tr>\n<td><code>label</code></td>\n<td><span class=\"label\">Label</span></td>\n</tr>\n<tr>\n<td><code>legend</code></td>\n<td><span class=\"legend\">Legend</span></td>\n</tr>\n<tr>\n<td><code>placeholder</code></td>\n<td><span class=\"placeholder\">Placeholder</span></td>\n</tr>\n<tr>\n<td><code>input</code></td>\n<td><span class=\"input\">Input</span></td>\n</tr>\n<tr>\n<td><code>mark</code></td>\n<td><span class=\"mark\">Mark</span></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [],
+  "exemplos": []
+ }
+}

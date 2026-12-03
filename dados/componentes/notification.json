@@ -1,0 +1,373 @@
+{
+ "id": "notification",
+ "tipo": "componente",
+ "titulo": "Notification (Notificação)",
+ "resumo": "Utilize notification para agrupar e informar o usuário sobre eventos e informações relevantes no seu sistema, site ou em aplicativos mobile.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/notification",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Notification</em> (notificação) são mensagens enviadas por aplicativos ou <em>sites</em> que fornecem informações curtas, oportunas e relevantes ao usuário.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize <em>notification</em> para agrupar e informar o usuário sobre eventos e informações relevantes no seu sistema, site ou em aplicativos mobile.</p>\n<hr />\n<h2>Tom e voz</h2>\n<p><em>Notification</em> devem ser organizado e apresentado de forma clara e consistente dentro de uma <em>interface</em>. O agrupamento deve ser classificado de forma cronológica para que o usuário tenha uma melhor organização temporal do conteúdo de maneira a facilitar sua identificação.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O componente <em>notification</em> é composto pelos seguintes elementos:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Área do Usuário</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Botão Fechar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Componente <em>Tab</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/tab?tab=designer\">Componente Tab</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Componente Item</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Componente Item</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Componente Divider</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Componente Divider</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Área do Usuário (Opcional)</h3>\n<p>Esta área é formada por informações pessoais, tais como do nome e o e-mail do usuário. A apresentação dessas informações são importantes principalmente quando forem acessadas por meio do componente avatar.</p>\n<p>De acordo com a necessidade do portal ou sistema implementado, outras informações também podem ser acrescentadas. Essas devem respeitar uma hierarquia informacional, tipográfica e de margens já proposta na definição do <em>layout</em>.</p>\n<p>É na área do usuário que deve se encontrar o Botão Fechar.</p>\n<h3>2. Botão Fechar (Opcional)</h3>\n<p>É o componente <em>Button</em> utilizado na densidade alta. Com exceção da <em>grid</em> de 4 colunas, seu uso é opcional. Veja Responsividade mais adiante.</p>\n<p>A função do componente <em>button</em> é fechar/esconder o <em>notification</em> após ser acionado.</p>\n<p><em>Observação</em>: o <em>notification</em> também pode ser fechado/escondido ao clicar fora da superfície do componente ou acionando novamente o mesmo elemento que o solicitou.</p>\n<h3>3. Componente <em>Tab</em> (Opcional)</h3>\n<p>É o componente usado para navegação dentro do <em>notification</em>.</p>\n<p>O <em>item</em> da <em>tab</em> pode ser utilizado em qualquer formatação possível, porém, sempre deverá ser utilizado o comportamento de densidade alta.</p>\n<p>Para mais informações veja o Componente <em>Tab</em>.</p>\n<h3>4. Componente <em>Item</em> do <em>notification</em> (Obrigatório)</h3>\n<p>O componente <em>Item</em> é a base onde será criada a formatação do conteúdo relacionada às notificações. Possui todas as características e comportamentos desse componente.\nAs informações apresentadas podem variar de acordo com a necessidade de cada projeto. Para exemplificar, apresentamos uma diagramação onde o componente <em>item</em> apresenta as seguintes informações:</p>\n<ul>\n<li><strong>Componente Tag de Status</strong>: Pode-se utilizar o componente <em>tag</em> para marcar visualmente qual <em>item</em> da notificação é novo ou que ainda não foi lido.</li>\n<li><strong>Título da Notificação</strong>: Principal identificação para a chamada do <em>item</em> do <em>notification</em>.</li>\n<li><strong>Informação Cronológica</strong>: Serve para localizar as informações da notificação cronologicamente.</li>\n<li><strong>Conteúdo</strong>: Esse bloco serve para informar o conteúdo total ou parcial de uma determinada informação.</li>\n</ul>\n<p>Para mais informações veja o Componente Item.</p>\n<h3>5. Componente <em>Divider</em> (Obrigatório)</h3>\n<p>Componente <em>Divider</em> é utilizado para organizar e destacar visualmente todos os elementos listados anteriormente.</p>\n<p>Para mais informações veja o Componente <em>Divider</em>.</p>\n<h3>6. Superfície (Obrigatório)</h3>\n<p>A superfície do <em>notification</em> é um elemento <em>Dropdown</em> (Elemento Flutuante) onde estará agrupado todos os itens listados na anatomia.\nPor ser um elemento <em>Dropdown</em>, é importante adicionar uma sombra para representar visualmente a diferença de camada entre o componente <em>notification</em> e o restante do conteúdo. Esta sombra, por sua vez, utiliza o padrão de <em>Elevação</em> na Camada 2.</p>\n<p>Consulte detalhes em <em>Fundamentos &gt; Elevação</em>.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Acionamento do <em>Notification</em></h3>\n<p>Tendo em vista que o <em>Notification</em> é um elemento <em>Dropdown</em> (Elemento Flutuante), este deverá ser exibido em tela através da interação do usuário com um acionador. Este acionador poderá ser qualquer elemento interativo que indique ao usuário a existência de notificação.</p>\n<p>Consulte mais detalhes em <a href=\"https://www.gov.br/ds/padroes/design/dropdown\">Padrões Dropdown</a>.</p>\n<h3>2. Responsividade</h3>\n<p>O <em>notification</em> é constituído por elementos e <em>containers</em> que podem se adaptar a diferentes dimensões e larguras.</p>\n<p>Por ser um elemento flutuante, não sofre alteração na mudança de resoluções, porém, existem boas práticas e ele pode sofrer mudanças nos <em>breakpoints</em>.</p>\n<p>Seguem as recomendações de uso para cada categoria de <em>Grid</em>.</p>\n<h4><em>Grid</em> de 12 e 8 Colunas</h4>\n<p>É importante que o <em>notification</em> ocupe, no máximo, a largura de 50% da área disponível para conteúdo, enquanto a altura nunca deverá ultrapassar a área visível disponível.</p>\n<p><em>Importante</em>: Utilize o comportamento <em>Rolagem Interna</em> (veja adiante) para contornar conteúdos extensos de forma vertical.</p>\n<h4>Grid de 4 Colunas</h4>\n<p>O componente ocupará toda disponível da tela. A altura terá o tamanho total do conteúdo disponível no <em>notification</em>.</p>\n<p>Como o <em>notification</em> ficará sobre todo o conteúdo, é importante utilizar o <em>Botão fechar</em> para permitir que o conteúdo seja fechado/escondido.</p>\n<p><strong>Importante</strong>: Evite o uso do comportamento <em>Rolagem Interna</em> nas <em>grids</em> de 4 colunas! Utilize apenas a barra de rolagem nativa do dispositivo.</p>\n<h3>3. Rolagem Interna</h3>\n<p>A estrutura e a organização dos Itens do <em>notification</em> seguem o padrão de uma \"<em>timeline</em> infinita\", onde as notificações mais recentes são empilhadas sobre as mais antigas ordenando-os cronologicamente.</p>\n<p>A altura máxima do componente deve-se manter inalterada. Para visualizar as notificações mais antigas, deve-se utilizar uma barra de rolagem interna.</p>\n<p><em>Importante</em>:A rolagem deve afetar somente os itens do notification, mantendo estáticos a área do usuário e o componente tab.</p>\n<h3>4. Estados</h3>\n<p>Os estados dos itens do <em>notification</em> seguem as mesmas regras para o componente <em>Item</em>.</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Área do Usuário</td>\n<td>espaçamento interno</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Item do <em>notification</em></td>\n<td>espaçamento interno</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>alinhamento vertical</td>\n<td><code>top</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>alinhamento horizontal</td>\n<td><code>right</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Superfície</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>shadow</td>\n<td><code>--surface-shadow-md</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Notification</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Certifique-se de que as notificações possam ser acessadas usando um teclado, sem depender apenas do mouse;</p>\n</li>\n<li>\n<p>Os usuários devem conseguir acessar o painel de notificações usando a tecla <code>Tab</code> e <code>Shift + Tab</code> para avançar e retroceder na navegação;</p>\n</li>\n<li>\n<p>Os controles interativos no painel de notificações podem ser acionados com as teclas <code>Enter</code> ou <code>Space</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Garanta que as notificações sejam opcionais: os usuários podem configurar se desejam recebê-las ou não;</p>\n</li>\n<li>\n<p>Use uma descrição significativa e clara para as mensagens de notificação;</p>\n</li>\n<li>\n<p>Certifique-se de seguir as orientações para contraste de cores, recomendadas na diretriz do componente. As notificações devem ser legíveis com contraste suficiente para usuários com visão reduzida;</p>\n</li>\n<li>\n<p>Embora as notificações possam ser úteis, evite sobrecarregar os usuários com o excesso de notificações.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-notification",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "notification-header",
+      "Cabeçalho da notificação"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const notificationList = []\nfor (const govbr-dsNotification of window.document.querySelectorAll(\n  '.br-notification'\n)) {\n  notificationList.push(new core.BRNotification('br-notification', brNotification))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-notification {\n  --notification-padding: var(--spacing-scale-2x) var(--spacing-scale-4x);\n  --notification-width: 50vw;\n  --notification-height: calc(100vh - 86px);\n  background: var(--background);\n  box-shadow: var(--surface-shadow-md);\n  max-height: var(--notification-height);\n  max-width: var(--notification-width);\n  overflow: auto;\n  z-index: 1;\n}\n@media (max-width: 576px) {\n  .br-notification {\n    --item-padding-x: var(--spacing-scale-2x);\n    --item-padding-y: var(--spacing-scale-base);\n    --item-padding: var(--item-padding-y) var(--item-padding-x);\n    --notification-padding: var(--item-padding);\n    --notification-width: 100vw;\n    min-height: var(--notification-height);\n    overflow: hidden;\n  }\n  .br-notification .br-tab {\n    --tab-size: var(--tab-small);\n  }\n  .br-notification .br-tab .tab-content {\n    --notification-height: calc(100vh - 86px);\n    height: var(--notification-height);\n    overflow-x: auto;\n  }\n  .br-notification .status {\n    left: var(--spacing-scale-half) !important;\n    top: var(--spacing-scale-2x) !important;\n  }\n  .br-notification.close {\n    display: none;\n  }\n}\n@media (max-width: 992px) {\n  .br-notification.close {\n    display: none;\n  }\n}\n@media (min-width: 992px) {\n  .br-notification div.close {\n    display: none;\n  }\n}\n.br-notification .notification-header {\n  border-bottom: 1px solid var(--border-color);\n  padding: var(--notification-padding);\n}\n.br-notification .notification-header *:last-child {\n  margin-bottom: 0;\n}\n.br-notification .notification-body .br-tab .tab-item {\n  padding: 0;\n}\n.br-notification .notification-body .br-tab .tab-content {\n  overflow-y: auto;\n}\n.br-notification .notification-body .br-tab .tab-content .br-item {\n  --interactive-rgb: var(--rgb-secondary-08);\n  --item-color: var(--text-color);\n  padding: var(--notification-padding);\n  position: relative;\n  white-space: normal;\n}\n.br-notification .notification-body .br-tab .tab-content .br-item .status {\n  left: var(--spacing-scale-base);\n  position: absolute;\n  top: var(--spacing-scale-3x);\n}\n.br-notification .notification-body .br-tab .tab-content .br-item span {\n  display: block;\n}\n\n/*# sourceMappingURL=notification.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Tooltip from '../../partial/js/behavior/tooltip'\n// import Tooltip from '../../partial/js/behavior/tooltip'\n/** Classe para instanciar um objeto BRNotification*/\nclass BRNotification {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this.menuBtns = component.querySelectorAll('.contextual-btn')\n    this.hideEvents = ['mouseleave', 'blur']\n    this._setBehavior()\n  }\n\n  /**\n   * Esconde a notificação relativa a referência\n   * @private\n   * @property {object} action - Referência ao Objeto que dispara a ação\n   */\n  _hideNotification(action) {\n    const notification = action.parentNode.parentNode\n    notification.setAttribute('hidden', '')\n  }\n\n  /**\n   * Esconde todas as notificações relativa a referência\n   * @private\n   * @property {object} action - Referência ao Objeto que dispara a ação\n   */\n  _hideAllNotifications(action) {\n    const notifications = action.parentNode.parentNode.parentNode.querySelectorAll('.br-item')\n    notifications.forEach((notification) => {\n      notification.setAttribute('hidden', '')\n    })\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    for (const button of this.component.querySelectorAll('.br-notification .close')) {\n      button.addEventListener('click', () => {\n        this._dismiss(this.component)\n      })\n    }\n    this._notificationTooltip()\n  }\n\n  /**\n   * Define tooltip para a notificação\n   * @private\n   */\n  _notificationTooltip() {\n    const TooltipExampleList = []\n\n    window.document.querySelectorAll(':not(.br-header) .notification-tooltip').forEach((TooltipNotification) => {\n      const elementTooltip = TooltipNotification.querySelector('[data-tooltip-text]')\n\n      let texttooltip = ''\n      // Verifica se existe atributo data-tooltip-text\n      if (elementTooltip) {\n        texttooltip = elementTooltip.getAttribute('data-tooltip-text')\n\n        if (texttooltip === null) {\n          return\n        }\n\n        if (typeof texttooltip === 'undefined') {\n          return\n        }\n\n        if (texttooltip.trim() === '') {\n          return\n        }\n      } else {\n        return\n      }\n\n      const config = {\n        activator: TooltipNotification,\n        placement: 'top',\n        textTooltip: texttooltip,\n      }\n      for (parent = TooltipNotification.parentNode; parent; parent = parent.parentNode) {\n        if (parent.classList)\n          if (parent.classList.contains('header-avatar')) {\n            return\n          }\n      }\n      TooltipExampleList.push(new Tooltip(config))\n      return\n    })\n  }\n\n  /**\n   * Adiciona classe para refletir comportamento de fechar\n   * @private\n   * @property {object} componente - Referência ao Objeto\n   */\n  _dismiss(component) {\n    component.classList.add('close')\n  }\n}\n\nexport default BRNotification",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplo",
+    "arquivo": "notification-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrNotification",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\nimport BrNotification, { BrNotificationProps } from \".\";\n\nconst notificationItemsTab1 = [\n  { content: \"Conteúdo 1\", onClick: () => alert(\"Cliquei em Conteúdo 1\") },\n  { content: \"Conteúdo 2\", onClick: () => alert(\"Cliquei em Conteúdo 2\") },\n  {\n    content: \"Sair\",\n    isDanger: true,\n    icon: \"sign-out-alt\",\n    isCenter: true,\n    onClick: () => alert(\"Cliquei em Sair e as notificações vão ser fechadas\"),\n    closeOnClick: true,\n  },\n];\n\nconst notificationItemsTab2 = [\n  { content: \"Conteúdo 3\", onClick: () => alert(\"Cliquei em Conteúdo 3\") },\n  { content: \"Conteúdo 4\", onClick: () => alert(\"Cliquei em Conteúdo 4\") },\n];\n\nexport default {\n  title: \"Feedback/Notification\",\n  component: BrNotification,\n} as Meta<BrNotificationProps>;\n\nconst Template: Story<BrNotificationProps> = (args) => <BrNotification {...args} />;\n\nexport const WithTitleOnly = Template.bind({});\nWithTitleOnly.storyName = \"Apenas título\";\nWithTitleOnly.args = {\n  title: \"Fulano da Silva\",\n  items: notificationItemsTab1,\n};\n\nexport const WithSubtitle = Template.bind({});\nWithSubtitle.storyName = \"Com subtítulo\";\nWithSubtitle.args = {\n  ...WithTitleOnly.args,\n  subtitle: \"nome.sobrenome@dominio.gov\",\n};\n\nexport const Closable = Template.bind({});\nClosable.storyName = \"Com botão de fechar\";\nClosable.args = {\n  ...WithSubtitle.args,\n  closable: true,\n};\n\nexport const ComAbas = Template.bind({});\nComAbas.storyName = \"Com abas\";\nComAbas.args = {\n  ...Closable.args,\n  items: undefined,\n  tabs: [\n    { title: \"Aba 1\", items: notificationItemsTab1 },\n    { title: \"Aba 2\", icon: \"bell\", items: notificationItemsTab2 },\n  ],\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-notification",
+   "descricao": "O `br-notification` organiza a central de mensagens, comunicados e avisos do usuário em um painel retrátil.\n\nUse os métodos `open()`, `close()` ou a propriedade `isOpen` para controlar o painel. Estruture o conteúdo com `br-notification-header`, `br-notification-body` e `br-notification-item`.\n\n```html\n<br-notification>\n  <div slot=\"header\">\n    <br-notification-header title-text=\"Notificações\"></br-notification-header>\n  </div>\n  <br-notification-body>\n    <br-notification-item title-text=\"Seu processo foi atualizado\" date=\"10/10/2026\"></br-notification-item>\n  </br-notification-body>\n</br-notification>\n```\n\n### Quando usar\n\n- Central de avisos acumulados da aplicação, normalmente acionada por um botão no cabeçalho.\n\n### Quando evitar\n\n- Mensagens em linha como resposta direta a uma ação na tela: use `br-message`.\n- Confirmação de ação crítica: use `br-modal`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/notification?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome acessível do painel de notificações. Exposto via `aria-label`."
+    },
+    {
+     "nome": "open",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Controla se o painel de notificações está aberto."
+    },
+    {
+     "nome": "close-on-outside-click",
+     "tipo": "boolean",
+     "padrao": "true",
+     "descricao": "Fecha o painel ao clicar fora da superfície."
+    },
+    {
+     "nome": "close-on-trigger-click",
+     "tipo": "boolean",
+     "padrao": "true",
+     "descricao": "Fecha o painel ao clicar novamente no acionador."
+    },
+    {
+     "nome": "mobile-fullscreen",
+     "tipo": "boolean",
+     "padrao": "true",
+     "descricao": "Faz o painel ocupar toda a largura disponível em viewports pequenas."
+    },
+    {
+     "nome": "internal-scroll",
+     "tipo": "boolean",
+     "padrao": "true",
+     "descricao": "Habilita rolagem apenas na região de itens, preservando cabeçalho e abas fixos."
+    },
+    {
+     "nome": "placement",
+     "tipo": "NotificationPlacement",
+     "padrao": "'bottom-end'",
+     "descricao": "Define o posicionamento do painel em relação ao acionador. Valores inválidos usam `bottom-end`."
+    },
+    {
+     "nome": "width",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Largura explícita do painel. Quando não definida, o painel dimensiona conforme o conteúdo,\nrespeitando o `max-width` definido por spec ou pelo prop `maxWidth`."
+    },
+    {
+     "nome": "max-width",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Sobrescreve o `max-width` do painel. Por padrão, o CSS aplica `max-width: 50vw` em viewports ≥576px\nconforme a especificação do Design System."
+    },
+    {
+     "nome": "max-height",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Sobrescreve a altura máxima do painel.\nPor padrão, o CSS aplica `calc(100vh - 86px)` via token `--notification-height`."
+    },
+    {
+     "nome": "is-static",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define se o painel de notificações deve ser renderizado de forma estática (inline).\nQuando verdadeiro, o posicionamento absoluto é desativado. Ideal para centrais de notificações fixas ou documentação."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "trigger",
+     "descricao": "Elemento acionador externo responsável por abrir e fechar o painel."
+    },
+    {
+     "nome": "header",
+     "descricao": "Região superior do componente, para uso com subcomponentes de cabeçalho ou conteúdo customizado."
+    },
+    {
+     "nome": "tabs",
+     "descricao": "Região opcional para navegação por abas."
+    },
+    {
+     "nome": "default",
+     "descricao": "Região principal da lista de notificações."
+    },
+    {
+     "nome": "footer",
+     "descricao": "Região opcional para ações complementares, como \"ver todas\"."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brOpenChange",
+     "descricao": "Informa a mudança de estado aberto/fechado do painel."
+    },
+    {
+     "nome": "brNotificationOpen",
+     "descricao": "Informa que o painel foi aberto."
+    },
+    {
+     "nome": "brNotificationClose",
+     "descricao": "Informa que o painel foi fechado."
+    },
+    {
+     "nome": "brNotificationItemClick",
+     "descricao": "Expõe a interação com um item da lista."
+    },
+    {
+     "nome": "brNotificationTabChange",
+     "descricao": "Informa troca de aba quando o componente possuir navegação por tabs."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-notification-body",
+    "descricao": "Corpo do painel de notificações com rolagem independente. Use dentro do `br-notification`.\n\nInsira os itens `br-notification-item` no slot padrão.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "internal-scroll",
+      "tipo": "boolean",
+      "padrao": "true",
+      "descricao": "Controla se a rolagem ocorre apenas na lista de itens."
+     },
+     {
+      "nome": "empty",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Indica que não há notificações para exibir."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "tabs",
+      "descricao": "Navegação por abas quando presente."
+     },
+     {
+      "nome": "default",
+      "descricao": "Lista principal de notificações."
+     },
+     {
+      "nome": "empty",
+      "descricao": "Conteúdo para estado vazio."
+     }
+    ],
+    "eventos": []
+   },
+   {
+    "tag": "br-notification-header",
+    "descricao": "Cabeçalho da central de notificações com título e botão de fechar. Use no slot `header` do `br-notification`.\n\nDefina o título em `title-text`. O botão de fechar emite o fechamento para o painel pai.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Título textual do cabeçalho."
+     },
+     {
+      "nome": "subtitle",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto complementar, como e-mail ou identificação adicional do usuário."
+     },
+     {
+      "nome": "show-close-button",
+      "tipo": "boolean",
+      "padrao": "true",
+      "descricao": "Exibe botão de fechar dentro do cabeçalho."
+     },
+     {
+      "nome": "close-label",
+      "tipo": "string",
+      "padrao": "'Fechar notificações'",
+      "descricao": "Texto acessível do botão de fechar. Permite internacionalização."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "title",
+      "descricao": "Conteúdo customizado do título."
+     },
+     {
+      "nome": "subtitle",
+      "descricao": "Conteúdo customizado do subtítulo."
+     },
+     {
+      "nome": "actions",
+      "descricao": "Região para botão de fechar ou outras ações contextuais."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brNotificationHeaderClose",
+      "descricao": "Solicita o fechamento do painel a partir do cabeçalho."
+     }
+    ]
+   },
+   {
+    "tag": "br-notification-item",
+    "descricao": "Item individual de notificação com título, data e status de leitura. Use dentro do `br-notification-body`.\n\nDefina o título em `title-text` e a data em `date`. Use `read` para indicar se o item já foi lido.",
+    "atributos": [
+     {
+      "nome": "item-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do item.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Título principal da notificação."
+     },
+     {
+      "nome": "description",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Conteúdo resumido ou complementar da notificação."
+     },
+     {
+      "nome": "datetime",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Informação cronológica associada à notificação."
+     },
+     {
+      "nome": "unread",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Indica se a notificação ainda não foi lida."
+     },
+     {
+      "nome": "clickable",
+      "tipo": "boolean",
+      "padrao": "true",
+      "descricao": "Define se o item é interativo."
+     },
+     {
+      "nome": "state",
+      "tipo": "NotificationItemState",
+      "padrao": "",
+      "descricao": "Define o estado visual da notificação.\nAceita `success`, `danger`, `warning` ou `info`.\nValores inválidos são ignorados."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Conteúdo principal da notificação."
+     },
+     {
+      "nome": "actions",
+      "descricao": "Ações contextuais do item."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brNotificationItemSelect",
+      "descricao": "Informa seleção ou acionamento do item."
+     },
+     {
+      "nome": "brNotificationItemRead",
+      "descricao": "Informa mudança de estado para lido."
+     }
+    ]
+   }
+  ]
+ }
+}

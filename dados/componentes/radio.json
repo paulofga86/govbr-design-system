@@ -1,0 +1,362 @@
+{
+ "id": "radio",
+ "tipo": "componente",
+ "titulo": "Radio (Caixa de Opção)",
+ "resumo": "O componente Radio permite selecionar apenas uma opção em uma lista de opções.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/radio",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>O componente Radio deve ser utilizado para permitir que o usuário selecione uma ou mais opções em uma lista de opções.</p>\n<p>Quando a lista de opções exigir a seleção de apenas um item deve-se utilizar o componente radiobutton.</p>\n<p>Quando a lista de opções for muito extensa, deve ser avaliada a possibilidade de uso do componente select.</p>\n<p>Cada opção pode ser acompanhada de um texto que a descreva.</p>\n<p>O componente pode ser utilizado sem o texto descritivo, como em uma tabela, por exemplo; e deverá continuar mantendo suas diretrizes de alinhamento e espaçamento.</p>\n<p>É fundamental que antes de uma lista de opções múltiplas apareça um rótulo e uma breve descrição, orientando ao usuário sobre o que se trata as opções e que podem ser selecionadas mais de uma opção.</p>\n<hr />\n<h2>Tom e voz</h2>\n<p>Deve-se utilizar o componente para opções em que a resposta seja sim ou não (Ex.: Lembrar senha?), quando a resposta for ligado ou desligado (Ex.: Componente habilitado.) pode-se utilizar o componente switch como alternativa.</p>\n<p>Recomenda-se, que o texto do rótulo e o texto descritivo sejam breves, claros e diretos. Utilizar os verbos sempre na terceira pessoa do imperativo afirmativo. Ex.: Selecione os estados contidos no projeto.</p>\n<p>Dar preferência ao uso do componente em uma coluna, porém pode-se dispor de mais de uma coluna se houver extrema necessidade. Nesse caso, é recomendado manter a mesma largura em todos os itens da mesma coluna e a mesma altura dos itens da mesma linha da lista.</p>\n<p>Deve-se manter uma coerência entre as larguras dos itens evitando uma largura de linha com mais de 10 palavras ou 56 caracteres em média.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>Radio</em> é constituído por:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Caixa de opção</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Item de opção</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Item</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Cabeçalho de opções</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Lista de opções</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/list?tab=designer\">List</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Mensagem de <em>feedback</em> contextual</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/message?tab=designer\">Message</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Caixa de Opção (Obrigatório)</h3>\n<p>A caixa de opção é composta pelo container (A) e pelo ícone de suporte visual interativo (B) que indicará o estado do componente como selecionado ou válido. Pode ser utilizado de forma independente como em células de tabelas, por exemplo.</p>\n<h4>A. Container</h4>\n<p>O container do <em>Radio</em> parte de um círculo opaco que deverá conter o ícone de suporte interativo.</p>\n<h4>B. Ícone de suporte visual interativo</h4>\n<ul>\n<li>O Ícone de suporte visual é um elemento que ficará dentro da área do container e deve ser utilizado para identificar o estado do item radio como selecionado ou não selecionado a depender do seu estado.</li>\n<li>Deve estar dentro da área do container</li>\n</ul>\n<h3>2. Item de opção (Obrigatório)</h3>\n<p>É composto pela caixa de opção (A) à esquerda e o texto descritivo (B) sempre à sua direita. Este item deve ter uma largura mínima e máxima (ver design tokens).</p>\n<h4>A. Caixa de opção</h4>\n<p>O container do <em>Radio</em> no estado selecionado.</p>\n<h4>B. Texto descritivo</h4>\n<ul>\n<li>Para proporcionar um maior conforto visual ao usuário, o texto descritivo deve se posicionar sempre à direita do container respeitando o espaçamento lateral da caixa de opção.</li>\n<li>Texto que descreve a opção a ser selecionada. Pode ser suprimido dependendo da aplicação, como por exemplo em tabelas.</li>\n<li>Deve-se manter uma coerência entre as larguras dos itens evitando um texto descritivo com mais de sete palavras.</li>\n<li>Os textos descritivos deverão ser escritos com sua primeira letra em maiúsculo e o restante em minúsculo. Ex.: Selecione a opção 01.</li>\n<li>Evitar escrever com todas as letras em maiúsculo (ALL CAPS) ou com todas as primeiras letras das palavras em maiúsculo (Camel Case).</li>\n</ul>\n<h3>3. Cabeçalho de opções (Opcional)</h3>\n<p>O cabeçalho de opções é composto pelo rótulo (A) e caso necessário, texto auxiliar (B). Deve ser o item mais ao topo da lista de opções. Não há restrição de largura ou altura para este item.</p>\n<h4>A. Rótulo</h4>\n<ul>\n<li>Quando o componente é apresentado em uma lista e opções devem ser precedidos de um rótulo que descreva a informação que o usuário deve selecionar.</li>\n<li>O rótulo deve se posicionar no topo do componente alinhado à esquerda.</li>\n<li>Deverá ser escrito com sua primeira letra em maiúsculo e o restante em minúsculo. Ex.: Selecione a opção 01.</li>\n<li>Evitar escrever com todas as letras em maiúsculo (ALL CAPS) ou com todas as primeiras letras das palavras em maiúsculo (Camel Case).</li>\n</ul>\n<h4>B. Informações Adicionais</h4>\n<ul>\n<li>É possível adicionar um texto auxiliar ao rótulo para facilitar o seu entendimento.</li>\n<li>Este texto deve se posicionar logo abaixo do componente rótulo, sem espaçamentos e alinhado à esquerda.</li>\n<li>Deverá ser escrito com sua primeira letra em maiúsculo e o restante em minúsculo. Ex.: Selecione a opção 01.</li>\n<li>Evitar escrever com todas as letras em maiúsculo (ALL CAPS) ou com todas as primeiras letras das palavras em maiúsculo (Camel Case).</li>\n</ul>\n<h3>4. Lista de opções (Obrigatório)</h3>\n<p>A lista de opções é o conjunto formado por itens de opções (A).\nQuando esta lista possuir mais de um item é recomendado que seja precedida de um cabeçalho de opções.</p>\n<h3>5. Mensagens de feedback contextual (Opcional)</h3>\n<p>O componente mensagem pode ser utilizado para enviar mensagens informativas, de alerta, de erro (A) ou validação (feedback contextual) devem ser o mais sucintas possível, de preferência não ultrapassando uma linha da mesma largura do campo de texto além de seguir suas diretrizes de componente.\nDeve se posicionar abaixo do último item da lista de opções, alinhado à esquerda e respeitando uma margem superior de acordo com suas diretrizes.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Estados</h3>\n<h4>Não selecionado (Estado padrão)</h4>\n<p>Estado padrão do componente. Indica que o usuário não respondeu ou não optou pela opção da lista.</p>\n<h4>Hover</h4>\n<p>Estado que indica quando o usuário posiciona o ponteiro do mouse sobre a área do componente (1). Pode não fazer sentido em dispositivos em que não se utiliza o mouse como recurso.</p>\n<h4>Selected</h4>\n<p>Estado que indica que o usuário selecionou um item. Pode ser acionado pressionando a tecla espaço quando o foco está no componente, pelo clique do mouse ou toque na tela na região do componente (incluindo seu texto descritivo, quando houver), ou outra ação que corresponda ao item desejado pelo usuário com a fala, por exemplo.</p>\n<h4>Focused</h4>\n<p>Estado que indica que o item da lista de opções está destacado, usando um método de entrada como a tecla \"Tab\" do teclado, por exemplo. Este estado é de extrema importância para garantir a acessibilidade do componente na interface.</p>\n<h4>Invalid</h4>\n<p>Estado indicativo de que a opção não é válida. Pode ser aplicado quando a opção selecionada em um questionário está incorreta, ou o preenchimento de ao menos uma opção é obrigatório.</p>\n<h4>Valid</h4>\n<p>Estado indicativo de que a opção é válida. Pode ser aplicado quando a opção selecionada em um questionário está correta, por exemplo.</p>\n<h4>Disabled</h4>\n<p>Estado que indica que a opção não está disponível para ser selecionada.</p>\n<h3>2. Espaçamento e Alinhamento</h3>\n<h4>Caixa de opção</h4>\n<p>A caixa de opção do item do Radio deve manter uma distância superior e inferior (1) e um espaçamento lateral direito (2) de qualquer outro elemento.</p>\n<h4>Texto descritivo</h4>\n<p>O texto descritivo deve se posicionar sempre à direita a (2) da caixa de opção como indicado acima. Deve manter um espaçamento inferior dos elementos abaixo (3).</p>\n<h4>Item de opção</h4>\n<p>Cada item do Radio, composto pela caixa de opção à esquerda e seu texto descritivo à direita, deve manter uma distância à direita (4), abaixo (3) e acima (1) entre este e o próximo componente.</p>\n<h4>Cabeçalho de opções</h4>\n<p>O Rótulo e o texto auxiliar devem estar ao topo do agrupamento, devem se posicionar um logo abaixo do outro não havendo espaçamento além do já previsto em suas diretrizes e um espaçamento inferior a partir do último dos dois elementos (Rótulo ou texto auxiliar).</p>\n<h4>Mensagens de feedback contextual</h4>\n<ul>\n<li>Deve ser o elemento mais abaixo na lista de opções do componente.</li>\n<li>Deve manter o espaçamento superior do último item da lista de opções (2).</li>\n<li>Deverá haver apenas uma mensagem para todo o conjunto da lista de opções.</li>\n</ul>\n<h4>Disposição vertical</h4>\n<ul>\n<li>\n<p>No caso de listas verticais com textos descritivos de alturas diferentes ou que ultrapassem um linha de conteúdo deve-se manter o espaçamento inferior (3) para garantir a distinção dos itens pelo usuário.</p>\n</li>\n<li>\n<p>Não há limite de altura ou linhas de texto para os itens de opção.</p>\n</li>\n<li>\n<p>Para itens de opção com larguras diferentes a lista de opções deve seguir as dimensões do maior item.</p>\n</li>\n</ul>\n<h4>Disposição horizontal</h4>\n<ul>\n<li>\n<p>Para listas horizontais com mais de um item, deve-se manter a largura máxima (1) e mínima (2) (ver design tokens).</p>\n</li>\n<li>\n<p>No caso de listas horizontais com itens de opção com larguras diferentes, deve-se manter o espaçamento lateral direito de segurança entre os itens (2).</p>\n</li>\n<li>\n<p>No caso de o item de opção ultrapassar o limite de largura (1), o texto descritivo deverá continuar em uma outra linha mantendo o alinhamento ao texto.</p>\n</li>\n<li>\n<p>Não há limite de linhas de texto ou altura de linha para os itens do componente.</p>\n</li>\n<li>\n<p>Para itens de opção com alturas diferentes a lista de opções deve seguir as dimensões do maior item.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Nome</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Caixa de opção</td>\n<td>width</td>\n<td>24px</td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>height</td>\n<td>24px</td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>border-radius</td>\n<td>12px</td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>border-width</td>\n<td>1px</td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Caixa de opção</td>\n<td>padding-right</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>padding-left</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>padding-top</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>padding-bottom</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>padding-right</td>\n<td><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>padding-left</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>padding-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>padding-top</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>padding</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Texto auxiliar</td>\n<td>padding</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Cabeçalho de opções</td>\n<td>padding</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Cabeçalho de opções</td>\n<td>padding-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Lista de opções</td>\n<td>padding-top</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Lista de opções</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Lista de opções</td>\n<td>padding-left</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Lista de opções</td>\n<td>padding-right</td>\n<td><code>--spacing-scale-5x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>family-type</th>\n<th>font-size</th>\n<th>font-weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo</td>\n<td><code>–-font-family-base</code></td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Texto auxiliar</td>\n<td><code>-–font-family-base</code></td>\n<td><code>--font-size-scale-down-01</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td><code>-–font-family-base</code></td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Caixa de opção</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>border</td>\n<td><code>--gray-20</code></td>\n</tr>\n<tr>\n<td>Ícone de suporte visual interativo</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-50</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Informações adicionais</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Estado</th>\n<th>Ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone interativo</td>\n<td>--</td>\n<td><i class=\"fas fa-circle\"></i></td>\n<td><code>.icon.size--sm</code></td>\n<td><code>.fa-circle</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Radio</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li><em>Radio buttons</em> devem ser navegáveis pelo teclado por meio da tecla <code>Tab</code> e acionados com a tecla <code>Space</code>.</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p><em>Radio button</em> devem ter rótulos associados que expliquem seu objetivo e esteja claramente vinculado a eles;</p>\n</li>\n<li>\n<p>Quando houver mudança de estado, ofereça <strong>sempre</strong> <em>feedback</em> de <em>status</em> claro e audível para o usuário;</p>\n</li>\n<li>\n<p>Esteja atendo às recomendações na diretriz de design quanto ao uso das cores para este elemento, garantindo um contraste de cor suficiente para serem facilmente lidos por pessoas com baixa visão;</p>\n</li>\n<li>\n<p>Em caso de agrupamento de <em>radio buttons</em> utilize um rótulo para o grupo, tornado claro o propósito do agrupamento e para identificação pelo leitor de tela.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Sempre que possível, é recomendável utilizar o elemento <code>&lt;input&gt;</code> com o atributo <code>type=\"radio\"</code>, para garantir uma boa semântica;</p>\n</li>\n<li>\n<p>Em caso de <em>radio button</em> selecionado por padrão, utilize o atributo <code>checked</code>;</p>\n</li>\n<li>\n<p>Para <em>radio buttons</em> com opção de seleção obrigatória, utilize o atributo <code>required</code>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/radio-button/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio\">MDN Web Docs</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-radio",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Desativado",
+      "class",
+      "disabled"
+     ],
+     [
+      "Inválido",
+      "class",
+      "invalid"
+     ],
+     [
+      "Válido",
+      "class",
+      "valid"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-radio {\n  --radio-size: 24px;\n  --radio-bullet-size: 16px;\n  --radio-bullet-position: calc((var(--radio-size) - var(--radio-bullet-size)) * 0.5);\n  display: block;\n}\n.br-radio + .br-radio {\n  margin-top: var(--spacing-scale-base);\n}\n.br-radio input {\n  opacity: 0;\n  position: absolute;\n}\n.br-radio input + label {\n  cursor: pointer;\n  display: inline-block;\n  margin-bottom: 0;\n  min-height: var(--radio-size);\n  min-width: var(--radio-size);\n  padding-left: calc(var(--spacing-scale-base) + var(--radio-size));\n  position: relative;\n}\n.br-radio input + label::before {\n  background: var(--background);\n  border: 1px solid var(--border-color);\n  border-radius: 50%;\n  content: \"\";\n  height: var(--radio-size);\n  left: 0;\n  position: absolute;\n  top: -1px;\n  width: var(--radio-size);\n}\n.br-radio input + label:empty {\n  padding: 0;\n}\n.br-radio input + label:empty::before {\n  top: 0;\n}\n.br-radio label {\n  font-weight: var(--font-weight-medium);\n}\n.br-radio input:checked + label::after {\n  background: var(--selected);\n  border: 7px solid var(--selected);\n  border-radius: 50%;\n  content: \"\";\n  height: var(--radio-bullet-size);\n  left: var(--radio-bullet-position);\n  position: absolute;\n  right: 0;\n  top: calc(var(--radio-bullet-position) - 1px);\n  width: var(--radio-bullet-size);\n}\n.br-radio input:checked + label:empty::after {\n  top: var(--radio-bullet-position);\n}\n.br-radio.is-valid input + label::before, .br-radio.valid input + label::before, .br-radio[valid] input + label::before {\n  border-color: var(--success);\n}\n.br-radio.is-invalid input + label::before, .br-radio.invalid input + label::before, .br-radio[invalid] input + label::before {\n  border-color: var(--danger);\n}\n.br-radio.is-small input + label, .br-radio.small input + label, .br-radio[small] input + label {\n  line-height: var(--spacing-scale-2xh);\n  min-height: var(--spacing-scale-2xh);\n}\n.br-radio.is-small input + label::before, .br-radio.small input + label::before, .br-radio[small] input + label::before {\n  height: var(--spacing-scale-2xh);\n  width: var(--spacing-scale-2xh);\n}\n.br-radio.is-small input:checked + label::after, .br-radio.small input:checked + label::after, .br-radio[small] input:checked + label::after {\n  border-width: 4px;\n  height: 10px;\n  width: 10px;\n}\n.br-radio input:invalid + label::before {\n  border-color: var(--danger);\n}\n.br-radio input:focus-visible:checked + label::before,\n.br-radio input:focus-visible + label::before, .br-radio input.focus-visible:checked + label::before,\n.br-radio input.focus-visible + label::before {\n  border-color: var(--focus) !important;\n  box-shadow: 0 0 0 var(--surface-width-md) var(--focus);\n  outline: none;\n}\n.br-radio input:hover:not(:disabled) + label::before {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-radio.inverted,\n.br-radio.inverted label, .br-radio.dark-mode,\n.br-radio.dark-mode label {\n  color: var(--color-dark);\n}\n\n/*# sourceMappingURL=radio.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplo completo",
+    "arquivo": "radio-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Listagem horizontal",
+    "arquivo": "radio-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Estados",
+    "arquivo": "radio-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrRadio",
+  "api": {
+   "interface": "BrRadioProps",
+   "props": [
+    {
+     "nome": "label",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Label do radio."
+    },
+    {
+     "nome": "value",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Valor do radio."
+    },
+    {
+     "nome": "name",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Grupo do radio."
+    },
+    {
+     "nome": "checked",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se está checado ou não. Obs.: para valor inicial, usar defaultChecked."
+    },
+    {
+     "nome": "state",
+     "tipo": "\"invalid\" | \"valid\"",
+     "padrao": "",
+     "descricao": "Estado.  - invalid: fica vermelho. - valid: fica verde."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se está desabilitado."
+    },
+    {
+     "nome": "inline",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se for inline, para fazer listagem horizontal."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrRadio, { BrRadioProps } from \".\";\n\nexport default {\n  title: \"Formulários/Radio\",\n  component: BrRadio as BrRadioProps,\n  args: {\n    label: \"Rótulo\",\n  },\n} as Meta<BrRadioProps>;\n\nconst Template: Story<BrRadioProps> = (args) => <BrRadio {...args} />;\n\nexport const Simples = Template.bind({});"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-radio",
+   "descricao": "O `br-radio` representa uma opção individual dentro de um conjunto de escolha única.\n\nDefina `name` para associar as opções do mesmo grupo, `value` para o valor enviado no formulário e `label` para o texto exibido.\n\n```html\n<br-radio name=\"preferencia\" value=\"email\" label=\"Receber por e-mail\" checked></br-radio>\n<br-radio name=\"preferencia\" value=\"sms\" label=\"Receber por SMS\"></br-radio>\n```\n\nEm formulários HTML, integra-se nativamente via `ElementInternals` com suporte a `required`.\n\n### Quando usar\n\n- Opção única em grupos pequenos de 2 a 5 alternativas.\n\n### Quando evitar\n\n- Mais de 5 opções: use `br-select`.\n- Seleção múltipla: use `br-checkbox`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/radio?tab=designer).",
+   "atributos": [
+    {
+     "nome": "checked",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define o estado de seleção do radio.\nSe definido como verdadeiro, o radio estará marcado. Caso contrário, estará desmarcado."
+    },
+    {
+     "nome": "uncheck-on-click",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Permite desmarcar o radio ao clicar novamente sobre ele quando já estiver selecionado.\nPor padrão, um radio selecionado permanece marcado ao receber um novo clique.\nQuando usada junto com `uncheckOnDoubleClick`, esta opção tem precedência."
+    },
+    {
+     "nome": "uncheck-on-double-click",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Permite desmarcar o radio ao clicar duas vezes sobre ele.\nPor padrão, um radio selecionado permanece marcado ao receber um segundo clique."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Desativa o radio, tornando-o não interativo."
+    },
+    {
+     "nome": "required",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o radio é obrigatório e uma opção deve ser selecionada antes que o formulário possa ser enviado."
+    },
+    {
+     "nome": "validator",
+     "tipo": "RadioValidator",
+     "padrao": "",
+     "descricao": "Regra síncrona ou assíncrona aplicada ao estado booleano do radio.\nRetorne uma mensagem para invalidar ou `null` para aceitar o valor."
+    },
+    {
+     "nome": "state",
+     "tipo": "'valid' | 'invalid'",
+     "padrao": "",
+     "descricao": "Indica a validade do radio.\nSe não for especificado, o valor padrão é `null`, indicando que a validade não foi definida."
+    },
+    {
+     "nome": "feedback-state",
+     "tipo": "'valid' | 'invalid'",
+     "padrao": "",
+     "descricao": "Estado de feedback. Quando informado, tem precedência sobre `state`."
+    },
+    {
+     "nome": "has-hidden-label",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define se o label associado ao radio deve ser oculto.\nSe definido como verdadeiro, o texto do label será oculto, mas o radio ainda estará visível e funcional."
+    },
+    {
+     "nome": "label-hidden",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Oculta visualmente o rótulo. Quando informada, tem precedência sobre `hasHiddenLabel`."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único; gerado automaticamente quando omitido."
+    },
+    {
+     "nome": "name",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o nome do radio, que é utilizado para agrupar radios em formulários e identificar o campo.\nO valor é obrigatório e deve ser fornecido para garantir o correto funcionamento em formulários."
+    },
+    {
+     "nome": "label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto descritivo exibido à direita do radio.\nCaso um slot seja utilizado para fornecer um texto alternativo, o valor desta propriedade será ignorado."
+    },
+    {
+     "nome": "value",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o valor associado ao radio quando ele faz parte de um formulário nativo (`<form>`).\nEsse valor é enviado com o formulário quando o radio está selecionado.\n**Nota:** Esta propriedade não deve ser utilizada para determinar se o radio está selecionado; para verificar o estado de seleção, use a propriedade `checked`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para o rótulo do rádio, como alternativa à propriedade label."
+    },
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de validação, normalmente um `br-message`."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "checkedChange",
+     "descricao": "Disparado depois que o valor do `checked` foi alterado."
+    },
+    {
+     "nome": "brRadioValidationChange",
+     "descricao": "Emitido ao iniciar e concluir a validação customizada."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-radio-group",
+    "descricao": "O `br-radio-group` agrupa opções de múltipla escolha onde apenas uma pode ser selecionada.\n\nAdicione os elementos `br-radio` no slot padrão. Defina o rótulo do grupo em `label` e o valor selecionado em `value`.\n\n```html\n<br-radio-group label=\"Turno de atendimento\" name=\"turno\">\n  <br-radio value=\"manha\" label=\"Manhã\"></br-radio>\n  <br-radio value=\"tarde\" label=\"Tarde\"></br-radio>\n  <br-radio value=\"noite\" label=\"Noite\"></br-radio>\n</br-radio-group>\n```\n\nEm formulários HTML, o grupo integra-se via `ElementInternals`, controlando validação nativa com `required`.\n\n### Quando usar\n\n- Entre 2 e 5 opções mutuamente exclusivas que devem permanecer visíveis.\n\n### Quando evitar\n\n- Mais de 6 opções: use `br-select` para economizar espaço de tela.\n- Seleção de múltiplas opções ao mesmo tempo: use `br-checkbox-group`.\n- Liga/desliga imediato: use `br-switch`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/radio-group?tab=designer).",
+    "atributos": [
+     {
+      "nome": "name",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Nome do campo enviado pelo formulário."
+     },
+     {
+      "nome": "value",
+      "tipo": "string | null",
+      "padrao": "null",
+      "descricao": "Valor atualmente selecionado; `null` representa nenhuma seleção."
+     },
+     {
+      "nome": "default-value",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Valor restaurado por `form.reset()` e usado como seleção inicial."
+     },
+     {
+      "nome": "required",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Exige uma opção habilitada selecionada."
+     },
+     {
+      "nome": "disabled",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Desabilita o grupo e seus radios."
+     },
+     {
+      "nome": "orientation",
+      "tipo": "RadioGroupOrientation",
+      "padrao": "'vertical'",
+      "descricao": "Orientação visual das opções. Valores inválidos usam `vertical`."
+     },
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto visível usado como legenda do grupo."
+     },
+     {
+      "nome": "aria-label",
+      "tipo": "string | null",
+      "padrao": "null",
+      "descricao": "Nome acessível usado quando não há uma legenda visível."
+     },
+     {
+      "nome": "feedback-state",
+      "tipo": "'valid' | 'invalid'",
+      "padrao": "",
+      "descricao": "Estado visual opcional do feedback. Valores inválidos não aplicam estado. A validade real vem de ElementInternals."
+     },
+     {
+      "nome": "validator",
+      "tipo": "RadioGroupValidator",
+      "padrao": "",
+      "descricao": "Regra síncrona ou assíncrona aplicada ao valor do grupo.\nRecebe a string selecionada ou `null` quando nenhuma opção está marcada."
+     },
+     {
+      "nome": "custom-id",
+      "tipo": "",
+      "padrao": "",
+      "descricao": "Identificador usado nas relações acessíveis internas."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Radios pertencentes ao grupo."
+     },
+     {
+      "nome": "label",
+      "descricao": "Legenda do grupo, como alternativa à propriedade `label`."
+     },
+     {
+      "nome": "description",
+      "descricao": "Texto auxiliar do grupo."
+     },
+     {
+      "nome": "feedback",
+      "descricao": "Mensagem de validação do grupo."
+     },
+     {
+      "nome": "validation-loading",
+      "descricao": "Indicador exibido durante validação assíncrona."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brRadioGroupValidationChange",
+      "descricao": "Emitido ao iniciar e concluir uma validação customizada."
+     }
+    ]
+   }
+  ]
+ }
+}

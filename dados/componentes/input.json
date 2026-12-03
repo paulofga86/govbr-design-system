@@ -1,0 +1,527 @@
+{
+ "id": "input",
+ "tipo": "componente",
+ "titulo": "Input (Campo de Entrada de Texto)",
+ "resumo": "Componente que permite a entrada de dados textuais por parte do usuário.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/input",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>Utilize o componente <em>input</em> quando:</p>\n<ul>\n<li>houver a necessidade de inserir ou enviar dados de forma textual por meio de um sistema ou aplicação;</li>\n<li>houver a necessidade de realizar uma requisição de busca ou pesquisa por meio de um sistema ou aplicação com o uso de palavra-chave;</li>\n<li>a informação textual requerida for relativamente curta e objetiva.</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>Input</em> é constituído por:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Rótulo/Label</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Campo de Entrada de Texto</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Ícone Ilustrativo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Ação interna</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Placeholder</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Mensagem</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/message?tab=designer\">Message</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Texto Auxiliar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos itens</h2>\n<p>Abaixo seguem os detalhamentos dos itens do componente <em>input</em>. Para maiores informações consulte também a documentação <a href=\"https://www.gov.br/ds/padroes/design/formulario\">Padrão de Formulário</a>, onde são abordados mais detalhes com relação ao uso do componente <em>input</em> em páginas de formulários.</p>\n<h3>1. Rótulo/Label (Opcional)</h3>\n<p>Auxilia o usuário, indicando o tipo de informação que deve ser digitado no Campo de Texto. O texto do Rótulo deve ser curto e objetivo possível.</p>\n<p>Além disso, o Rótulo também tem a função de indicar ao usuário se o <em>Campo de Texto é obrigatório ou não</em>. Veja detalhes sobre a indicação de <em>Campos Obrigatórios/Opcionais</em> no documento <a href=\"https://www.gov.br/ds/padroes/design/formulario\">Padrão de Formulário</a>.</p>\n<h4>Posicionamento do rótulo</h4>\n<p>Por padrão o rotulo é posicionado no tipo do campo de texto, mas caso haja necessidade, pode ser utilizado à esquerda-centralizado do campo de texto.</p>\n<p><strong>Atenção:</strong> ao optar por um tipo de posicionamento, recomenda-se que todos os campos na página sigam o mesmo posicionamento, seja no topo ou na lateral do campo.</p>\n<h3>2. Campo de entrada de texto (Obrigatório)</h3>\n<p>Este é o elemento essencial e obrigatório do componente. Por meio dele o usuário deve inserir a informação que foi requerida pelo sistema.</p>\n<p>É recomendado que os campos de texto tenham um tamanho aproximado do texto de entrada esperado, ou seja, recomenda-se prever o tamanho aproximado, pois é extremamente suscetível a erros quando os usuários não conseguem visualizar a entrada completa. Observe o exemplo abaixo:</p>\n<h3>3. Ícone Ilustrativo (Opcional)</h3>\n<p>O componente <em>input</em> também prevê o uso de ícone, de forma opcional, como maneira de reforçar a comunicação semântica a respeito do dado de entrada solicitado. Este ícone é apenas representativo e não possui qualquer tipo de interação. Quando utilizado, deve estar posicionado à esquerda dentro do campo de <em>input</em>, antes do <em>placeholder</em> ou do texto digitado pelo usuário. Observe os exemplos abaixo:</p>\n<p><strong>OBS:</strong> Consulte as características de cores e espaçamentos em <em>Especificações</em>.</p>\n<h3>4. Ação interna (Opcional)</h3>\n<p>Este elemento é opcional e visa auxiliar o usuário sobre ações referentes ao campo de entrada de texto. Por padrão é utilizado um <em>Button</em> de enfase terciária do tipo circular sempre com densidade alta, e o ícone deve representar a ação a ser realizada na interação.</p>\n<p>Caso o ícone não seja suficiente para o entendimento da ação, pode-se utilizar o <em>Button</em> tipo Padrão, mas neste caso, recomendamos <em>somente o uso do elemento textual</em> (evitando o auxílio de ícones).</p>\n<h3>5. <em>Placeholder</em> (Opcional)</h3>\n<p>O <em>placeholder</em> tem a função de auxiliar o usuário a preencher os dados solicitados.</p>\n<p>Deve trazer informações mais completas que a contida no Rótulo/Label, e desaparece quando o usuário iniciar o preenchimento do campo. No caso de exclusão da do texto digitado, o <em>placeholder</em> deve reaparecer.</p>\n<p>Use o <em>placeholder</em> quando o usuário não estiver familiarizado com a entrada solicitada ou com a formatação em questão (por exemplo, DD-MM-AAAA).</p>\n<h3>6. Mensagem (Opcional)</h3>\n<p>O componente <em>Message</em> é opcional e é utilizado quando há uma necessidade de dar uma mensagem de <em>feedback</em> ao usuário. A mensagem pode ter até quatro objetivos diferentes: <em>Erro</em>, <em>Sucesso</em>, <em>Alerta</em> e <em>Informativo</em>.</p>\n<h3>7. Texto auxiliar (Opcional)</h3>\n<p>O texto auxiliar tem a função de ajudar o usuário com uma informação mais completa e detalhada para o preenchimento do campo de texto. É necessário quando as informações trazidas no <em>label</em> e no <em>placeholder</em> não foram suficientes. Por exemplo:</p>\n<hr />\n<h2>Tipos</h2>\n<h3>1. <em>Input</em> padrão</h3>\n<p>Geralmente utilizado em páginas de formulários, campos de autenticação, ou qualquer outra finalidade que permita entrada de dados de forma padrão.</p>\n<h3>2. <em>Input</em> destaque</h3>\n<p>Esse tipo permite um destaque maior na interface, geralmente ocupando um grande espaço. É utilizado em situações onde há necessidade de chamar atenção do usuário, como campos de busca.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<h4><em>Grid</em> de 12 e 8 colunas</h4>\n<p>Nas <em>grids</em> de 12 e 8 colunas o <em>input</em> pode ser organizado conforme a necessidade de diagramação definida no <em>layout</em> do projeto.</p>\n<p>É recomendado que os campos de texto tenham tamanhos fixos, e o comportamento adequado ao reduzir a resolução da tela e o espaço horizontal, é posicionar os campos de texto nas linhas abaixo, caso não haja espaço. Desta forma os campos de texto ocuparão mais espaço vertical na tela. Observe o exemplo abaixo:</p>\n<p>Neste exemplo, os <em>Campos Telefone</em>, <em>UF</em> e <em>Senha</em>, foram posicionados nas linhas abaixo, pois não couberam mais na largura da tela.</p>\n<h4><em>Grid</em> de 4 colunas</h4>\n<p>Na <em>grid</em> de 4 colunas, recomenda-se que o <em>Input</em> se estenda por toda largura a da tela, proporcionando mais espaço para o usuário digitar o texto solicitado. Também deverá ser utilizado o <em>input</em> com a densidade baixa, com a finalidade de aumentar a área de <em>touch</em>. Consulte Comportamento <a href=\"https://www.gov.br/ds/padroes/design/densidade\">Densidade</a> para maiores detalhes.</p>\n<h3>2. Densidade</h3>\n<p>O <em>input</em> pode ser utilizado com diferentes densidades. A densidade tem relação direta com as dimensões de altura do campo de entrada de texto. Consulte as dimensões utilizadas em <em>Design</em> &gt; <em>Tokens</em>.</p>\n<h4>A. Densidade baixa</h4>\n<p>É bastante útil quando for necessária uma área de <em>touch</em> mais expressiva ou para conferir maior destaque ao campo de entrada de texto.</p>\n<h4>B. Densidade média</h4>\n<p>É a densidade padrão utilizada nos campos de entrada de texto. É utilizada na maioria dos casos, em resoluções para <em>tablet</em> e <em>desktop</em>.</p>\n<h4>C. Densidade alta</h4>\n<p>É a situação em que a altura do campo é reduzida. É bastante útil quando for necessário utilizar o campo de entrada de texto dentro de outros componentes ou em espaços menores. Por exemplo, dentro de uma tabela, dentro do cabeçalho do sistema, etc.</p>\n<h3>3. Estados</h3>\n<p>O <em>input</em> pode ser apresentado nos seguintes estados:</p>\n<h4>Estado padrão</h4>\n<p>É o estado comum no qual o componente <em>input</em> se encontra.</p>\n<h4>Estado aviso - Sucesso</h4>\n<p>Nesse caso, o estado informa ao usuário se uma tarefa foi concluída conforme o esperado.</p>\n<h4>Estado aviso - Erro</h4>\n<p>Neste caso, é informado se houve um erro ou falha por parte do usuário. Por exemplo, um campo com texto inválido.</p>\n<h4>Estado aviso - Informativo</h4>\n<p>Esse estado ocorre quando há a necessidade de passar informação neutra ao usuário. Nessa situação, pode-se utilizar tanto o texto auxiliar como a mensagem informativa. Porém, se houver a necessidade de mais ênfase ou destaque na informação, deve-se optar pela mensagem informativa. Observe abaixo:</p>\n<h4>Estado aviso - Alerta</h4>\n<p>Esse estado ocorre quando há a necessidade de alertar o usuário a respeito de aspectos que envolvam o <em>input</em>.</p>\n<h4>Estado desabilitado</h4>\n<p>Ocorre quando o <em>input</em> está desabilitado temporariamente para o preenchimento. Nesse caso, é apresentado com opacidade reduzida, o cursor do <em>mouse</em> muda de forma e não há ação sobre o campo.</p>\n<h4>Estado <em>Hover</em></h4>\n<p>Este estado ocorre quando o usuário posiciona o <em>mouse</em> sobre o campo de texto. O cursor deve mudar para o formato <code>Text</code>.</p>\n<h4>Estado foco</h4>\n<p>É o estado no qual o <em>input</em> recebe o foco sobre ele, seja por meio da navegação por teclado ou alguma outra ação que dispare o foco sobre o campo de texto. Nesse estado a borda do campo assume cor e espessura diferenciadas indicando que o campo está \"editável\".</p>\n<p>Umas das interações para receber foco é por meio de clique/toque. Por tanto, o estado \"pressionado padrão\" não existe neste componente. Além disso, <em>quando está \"focado\"</em>, o estado hover não precisa ser aplicado na superfície do componente, porém, o cursor do mouse ainda deve sofrer as alterações referentes.</p>\n<p>Veja abaixo um exemplo de interações no componente:</p>\n<hr />\n<h2>Melhores práticas</h2>\n<h3>Uso de máscaras</h3>\n<p>Sempre que o dado de entrada requerido possuir um padrão de escrita, recomenda-se utilizar máscaras de formatação para o texto digitado. Geralmente estes tipos de dados, são números, códigos, protocolos ou textos com tamanho padronizado e podem vir acompanhados de caracteres específicos, como pontos, parênteses ou caracteres especiais. Sendo assim, a utilização de máscaras auxilia o usuário na digitação e padronização do texto inserido.</p>\n<ul>\n<li>É recomendável que a máscara funcione dinamicamente no momento da digitação e também ao \"colar\" o texto no campo <em>input</em>;</li>\n<li>Evite dividir o <em>input</em> em campos separados sem necessidade, isso aumenta o custo de interação do usuário, além de causar problemas para usuários internacionais, visto que utilizam padrões diferenciados. Por exemplo, o formato do telefone nos EUA é bem diferente do brasileiro: +1 (xxx) xxx-xx-xx.</li>\n</ul>\n<p>A máscara deve oferecer espaçamentos e separadores específicos para cada trecho do número, código ou protocolo digitado. Esta prática oferece ao usuário uma melhor visualização do texto, além de prevenir possíveis erros de digitação.</p>\n<p>Veja mais detalhes sobre máscaras no documento <a href=\"https://www.gov.br/ds/padroes/design/formulario\">Padrão de Formulário</a>.</p>\n<h3><em>Autocomplete</em></h3>\n<p>O <em>autocomplete</em> é um recurso bastante útil durante o processo de pesquisa de dados pelo usuário, pois oferece um atalho de sugestões de resultados com base nos caracteres digitados no campo <em>input</em>.</p>\n<p>Por padrão, as sugestões são carregadas dinamicamente em uma lista <em>dropdown</em> no momento da digitação.</p>\n<p>Abaixo pode-se observar algumas boas práticas a esse respeito:</p>\n<ul>\n<li>\n<p>Recomenda-se que os resultados exibidos dinamicamente no momento da digitação sejam atualizados de forma automática o mais rápido possível ou instantaneamente, de preferência. Quando utilizar o <em>autocomplete</em>, deve-se evitar fazer o usuário esperar, mas caso isso ocorra, pode-se utilizar o recurso de <em>loading</em> durante o carregamento dos dados;</p>\n</li>\n<li>\n<p>utilize ordem alfabética ao carregar a lista de sugestões;</p>\n</li>\n<li>\n<p>Quando não houver dados de sugestões referentes ao texto digitado, sinalize ao usuário com <em>feedback</em> no lugar da lista de sugestões;</p>\n</li>\n<li>\n<p>Sempre que possível, associe assuntos relacionados aos termos digitados no campo de pesquisa, isso trará uma experiência mais rica ao usuário durante o processo de pesquisa. É interessante também associar assuntos relacionados nos casos em que não são encontrados termos de sugestões.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo/Label</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Rótulo/Label fundo escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Placeholder</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Texto auxiliar</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Texto auxiliar fundo escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Campo de texto</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Campo de texto - Input Destaque</td>\n<td>background</td>\n<td><code>--gray-2</code></td>\n</tr>\n<tr>\n<td>Borda campo de texto</td>\n<td>background</td>\n<td><code>--gray-40</code></td>\n</tr>\n<tr>\n<td>Ícone Ilustrativo</td>\n<td>color</td>\n<td><code>--gray-40</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Token Size</th>\n<th style=\"text-align: center;\">Token Weight</th>\n<th style=\"text-align: center;\">Tabela de Estilo</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo/Label</td>\n<td style=\"text-align: center;\">-</td>\n<td style=\"text-align: center;\">-</td>\n<td style=\"text-align: center;\"><code>Label</code></td>\n</tr>\n<tr>\n<td>Placeholder</td>\n<td style=\"text-align: center;\">-</td>\n<td style=\"text-align: center;\">-</td>\n<td style=\"text-align: center;\"><code>Placeholder</code></td>\n</tr>\n<tr>\n<td>Campo de texto</td>\n<td style=\"text-align: center;\">-</td>\n<td style=\"text-align: center;\">-</td>\n<td style=\"text-align: center;\"><code>Input</code></td>\n</tr>\n<tr>\n<td>Texto auxiliar</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Campo de texto - Input Destaque</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-7x</code></td>\n</tr>\n<tr>\n<td>Campo de texto - Densidade Baixa</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Campo de texto - Densidade Média</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Campo de texto - Densidade Alta</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Campo de texto</td>\n<td>border-radius</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-sm</code></td>\n</tr>\n<tr>\n<td>Campo de texto - Input Destaque</td>\n<td>border-radius</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-md</code></td>\n</tr>\n<tr>\n<td>Ação interna</td>\n<td>densidade</td>\n<td style=\"text-align: center;\"><code>alta</code></td>\n</tr>\n<tr>\n<td>Ação interna - Input Destaque</td>\n<td>densidade</td>\n<td style=\"text-align: center;\"><code>normal</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo/Label topo</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Rótulo/Label lateral</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Placeholder</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Placeholder</td>\n<td>margin-top/bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Placeholder (ícone)</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Texto auxiliar</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Ação interna</td>\n<td>margin-top/bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Ação interna</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Campo de entrada de texto</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Campo de entrada de texto</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Campo de entrada de texto</td>\n<td>padding-top/padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Campo de entrada de texto</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Campo de entrada de texto</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Campo de entrada de texto - Input Destaque</td>\n<td>padding-top/padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Campo de entrada de texto - Input Destaque</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Campo de entrada de texto - Input Destaque</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Ícone ilustrativo</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Ícone ilustrativo</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Input</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Os <em>inputs</em> ou <em>input Text</em> devem ser acessíveis por meio de navegação via teclado, por meio da tecla <code>Tab</code>, onde cada <em>input</em> deve ser um ponto de foco na ordem da tabulação;</p>\n</li>\n<li>\n<p>Utilize a marcação correta para o estado de foco, previsto na diretriz de estados, quando o foco estiver ativo no <em>input</em>;</p>\n</li>\n<li>\n<p>Após o <em>input</em> receber o foco, permita que o usuário possa digitar o texto na sequência, sem necessidade de qualquer outro passo anterior;</p>\n</li>\n<li>\n<p>Permita que os controles internos ao <em>input</em> também possam ser acessados por teclado, via tecla <code>Tab</code> e acionados via tecla <code>Space</code>. Por exemplo: botões de busca, botões para visualização de senha, etc;</p>\n</li>\n<li>\n<p>Siga uma ordem lógica para tabulação, focando primeiramente o rótulo associado ao <em>input</em>. Depois, ícones/botões de informação associados ao rótulo. Por fim, <em>input</em> e seus controles internos;</p>\n</li>\n<li>\n<p>Por padrão, o usuário deve conseguir navegar entre as palavras do texto digitado, com o uso das teclas <code>Ctrl + left/right</code> no Windows ou <code>Option + left/right</code> no Mac.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Utilize rótulos (<em>labels</em>) claros e descritivos para que o usuário compreenda o propósito do campo de texto;</p>\n</li>\n<li>\n<p>Adicione ajuda contextual, fornecendo informações adicionais ou instruções para os usuários entenderem detalhes a respeito do preenchimento do <em>input</em>. Pode-se utilizar um texto auxiliar logo abaixo do <em>input</em> ou um ícone de informação ao lado do rótulo para exibir a ajuda;</p>\n</li>\n<li>\n<p>Para validação em campos de texto, é importante fornecer <em>feedback</em> visual imediato quando o usuário preencher o <em>input</em>. Marque o <em>input</em> com a cor correspondente ao estado de sucesso, se o usuário preencher corretamente, ou cor correspondente ao estado de erro, se houver algum problema no preenchimento do campo.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Utilize a marcação semântica correta no código HTML, com a tag <code>&lt;input&gt;</code> e o valor do atributo <code>type</code> correspondente a sua função. Por exemplo: <code>type = \"text\"</code>, <code>type = \"date\"</code>, <code>type = \"email\"</code>, <code>type = \"password\"</code>, etc; Veja mais detalhes em <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input\">MDN Web Docs - Input Element</a>;</p>\n</li>\n<li>\n<p>Associe o <em>input</em> ao rótulo usando o atributo <code>for</code> na tag <code>&lt;label&gt;</code> e um <code>id</code> com mesmo valor na tag <code>&lt;input&gt;</code>;</p>\n</li>\n<li>\n<p>Caso seja necessário, use o atributo <code>aria-describedby</code> para vincular a um elemento de ajuda ou instrução e fornecer informações adicionais aos usuários que podem precisar de mais contexto.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/text-input/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/input\">MDN Web Docs</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-input",
+      "Container do componente."
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "input-button",
+      "Ajusta espaçamento interno do input"
+     ],
+     [
+      "class",
+      "string",
+      "input-inline",
+      "Usado na versão com rótulo lateral"
+     ],
+     [
+      "class",
+      "string",
+      "input-highlight",
+      "Aplica versão em destaque"
+     ],
+     [
+      "class",
+      "string",
+      "small ou large",
+      "Modifica a densidade"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Sucesso",
+      "success",
+      "Entrada de dados com sucesso"
+     ],
+     [
+      "Erro",
+      "danger",
+      "Entrada de dados com erros"
+     ],
+     [
+      "Alerta",
+      "warning",
+      "Entrada de dados com alerta"
+     ],
+     [
+      "Aviso",
+      "info",
+      "Entrada de dados com informação"
+     ],
+     [
+      "Desativado",
+      "disabled",
+      "Desativa o componente (usar no input interno)"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const inputList = []\nfor (const brInput of window.document.querySelectorAll('.br-input')) {\n  inputList.push(new core.BRInput('br-input', brInput))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-input {\n  --input-button-margin: var(--spacing-scale-half);\n  --input-padding: 0 var(--spacing-scale-2x);\n  --input-padding-button: var(--spacing-scale-5x);\n  --input-padding-icon: var(--spacing-scale-5x);\n  --input-size: var(--input-medium);\n  --input-small: 32px;\n  --input-medium: 40px;\n  --input-large: 48px;\n  --input-highlight: 56px;\n  --color: var(--color-light);\n  --color-rgb: var(--color-light-rgb);\n  --text-color: var(--color-light);\n  --interactive: var(--interactive-light);\n  --interactive-rgb: var(--interactive-light-rgb);\n  --visited: var(--visited-light);\n  --hover: var(--hover-light);\n  --pressed: var(--pressed-light);\n  --focus-color: var(--focus-color-light);\n  --focus: var(--focus-color-light);\n  color: var(--color);\n  position: relative;\n}\n.br-input input {\n  background-color: var(--background-light);\n  border-color: var(--border-color-alternative);\n  border-radius: var(--surface-rounder-sm);\n  border-style: var(--border-style);\n  border-width: var(--border-width);\n  color: var(--color-light);\n  display: block;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-medium);\n  height: var(--input-size);\n  margin-top: var(--spacing-scale-half);\n  padding-bottom: 0;\n  padding-left: var(--spacing-scale-2x);\n  padding-right: var(--spacing-scale-2x);\n  padding-top: 0;\n  width: 100%;\n}\n.br-input input::-ms-reveal, .br-input input::-ms-clear, .br-input input::-webkit-calendar-picker-indicator {\n  display: none;\n}\n.br-input input[type=search]::-webkit-search-decoration, .br-input input[type=search]::-webkit-search-cancel-button, .br-input input[type=search]::-webkit-search-results-button, .br-input input[type=search]::-webkit-search-results-decoration {\n  appearance: none;\n}\n.br-input.input-inline {\n  display: flex;\n}\n.br-input.input-inline .input-label {\n  margin-right: var(--spacing-scale-baseh);\n  margin-top: calc(var(--input-size) * 0.5 - var(--spacing-scale-half));\n}\n.br-input.input-inline .input-content {\n  flex: 1;\n}\n.br-input .input-group {\n  position: relative;\n}\n.br-input .input-icon {\n  align-items: center;\n  color: var(--border-color-alternative);\n  display: flex;\n  height: var(--input-size);\n  margin-left: var(--spacing-scale-baseh);\n  position: absolute;\n}\n.br-input .input-icon + input {\n  padding-left: var(--input-padding-icon);\n}\n.br-input .br-button {\n  --button-size: var(--button-small);\n  --color: var(--color-light);\n  --color-rgb: var(--color-light-rgb);\n  --text-color: var(--color-light);\n  --interactive: var(--interactive-light);\n  --interactive-rgb: var(--interactive-light-rgb);\n  --visited: var(--visited-light);\n  --hover: var(--hover-light);\n  --pressed: var(--pressed-light);\n  --focus-color: var(--focus-color-light);\n  --focus: var(--focus-color-light);\n  border-radius: 50%;\n  float: right;\n  margin-right: var(--input-button-margin);\n  margin-top: calc((var(--input-size) + var(--spacing-scale-half)) * -1);\n  padding: 0;\n  position: relative;\n  transform: translateY(calc((var(--input-size) - var(--button-size)) * 0.5));\n  width: var(--button-size);\n}\n.br-input.input-button input {\n  padding-right: var(--input-padding-button);\n}\n.br-input.has-icon input {\n  padding-right: var(--input-padding-icon);\n}\n.br-input.has-icon .br-button.circle {\n  float: right;\n  margin-right: var(--spacing-scale-half);\n  margin-top: calc((var(--button-size) + var(--spacing-scale-half) + var(--spacing-scale-half)) * -1);\n  transform: translateY(0);\n}\n.br-input.has-icon.small .br-button.circle {\n  margin-top: calc((var(--button-size) + var(--spacing-scale-base)) * -1);\n}\n.br-input.has-icon.large .br-button.circle {\n  margin-top: calc(var(--button-size) * -1);\n}\n.br-input.input-highlight {\n  --input-button-margin: var(--spacing-scale-2x);\n  --input-padding: 0 var(--spacing-scale-3x);\n  --input-padding-button: var(--spacing-scale-7x);\n  --input-padding-icon: var(--spacing-scale-7x);\n  --input-size: var(--input-highlight);\n}\n.br-input.input-highlight input {\n  background-color: var(--gray-2);\n  border-color: transparent;\n  padding-left: var(--spacing-scale-3x);\n  padding-right: var(--spacing-scale-3x);\n}\n.br-input.input-highlight .input-icon {\n  margin-left: var(--spacing-scale-3x);\n}\n.br-input.input-highlight .input-icon + input {\n  padding-left: var(--spacing-scale-7x);\n}\n.br-input .br-list {\n  box-shadow: var(--surface-shadow-md);\n  max-height: 530px;\n  overflow: auto;\n  position: absolute;\n  width: 100%;\n  z-index: var(--z-index-layer-2);\n}\n.br-input .br-list::-webkit-scrollbar {\n  height: var(--spacing-scale-base);\n  width: var(--spacing-scale-base);\n}\n.br-input .br-list::-webkit-scrollbar-track {\n  background: var(--gray-10);\n}\n.br-input .br-list::-webkit-scrollbar-thumb {\n  background: var(--gray-30);\n}\n.br-input .br-list:hover::-webkit-scrollbar-thumb {\n  background: var(--gray-40);\n}\n.br-input .br-list .br-item {\n  --item-padding-y: var(--spacing-scale-2x);\n}\n.br-input .br-list .br-item:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.br-input .br-list .br-item:not(:first-child) {\n  border-top: var(--surface-width-sm) solid var(--border-color);\n}\n.br-input.success input, .br-input[data-success] input {\n  border-color: var(--success);\n  border-width: 2px;\n}\n.br-input.danger input, .br-input[data-danger] input {\n  border-color: var(--danger);\n  border-width: 2px;\n}\n.br-input.warning input, .br-input[data-warning] input {\n  border-color: var(--warning);\n  border-width: 2px;\n}\n.br-input.info input, .br-input[data-info] input {\n  border-color: var(--info);\n  border-width: 2px;\n}\n.br-input input:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.br-input input:focus, .br-input input:focus-visible, .br-input input.focus-visible {\n  border-color: var(--focus) !important;\n  box-shadow: 0 0 0 var(--surface-width-md) var(--focus);\n  outline: none;\n}\n.br-input .feedback {\n  margin-bottom: var(--spacing-scale-half);\n}\n.br-input.small, .br-input[data-small] {\n  --input-size: var(--input-small);\n}\n.br-input.medium, .br-input[data-medium] {\n  --input-size: var(--input-medium);\n}\n.br-input.large, .br-input[data-large] {\n  --input-size: var(--input-large);\n}\n.br-input.inverted,\n.br-input.inverted label, .br-input.dark-mode,\n.br-input.dark-mode label {\n  --color: var(--color-dark);\n  --focus-color: var(--focus-color-dark);\n}\n\n/*# sourceMappingURL=input.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/** Classe para instanciar um objeto BRInput*/\nclass BRInput {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._currentFocus = -1\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setPasswordViewBehavior()\n    this._setAutocompleteBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setPasswordViewBehavior() {\n    for (const inputPassword of this.component.querySelectorAll('input[type=\"password\"]')) {\n      if (!inputPassword.disabled) {\n        for (const buttonIcon of inputPassword.parentNode.querySelectorAll('.br-button')) {\n          buttonIcon.addEventListener(\n            'click',\n            (event) => {\n              this._toggleShowPassword(event)\n            },\n            false\n          )\n        }\n      }\n    }\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   * @param {event} event - referência ao elemento que dispara a ação\n   */\n  _toggleShowPassword(event) {\n    for (const icon of event.currentTarget.querySelectorAll('.fas')) {\n      if (icon.classList.contains('fa-eye')) {\n        icon.classList.remove('fa-eye')\n        icon.classList.add('fa-eye-slash')\n        for (const input of this.component.querySelectorAll('input[type=\"password\"]')) {\n          input.setAttribute('type', 'text')\n        }\n        for (const button of this.component.querySelectorAll('button[aria-label=\"Exibir senha\"]')) {\n          button.setAttribute('aria-checked', 'true')\n        }\n      } else if (icon.classList.contains('fa-eye-slash')) {\n        icon.classList.remove('fa-eye-slash')\n        icon.classList.add('fa-eye')\n        for (const input of this.component.querySelectorAll('input[type=\"text\"]')) {\n          input.setAttribute('type', 'password')\n        }\n        for (const button of this.component.querySelectorAll('button[aria-label=\"Exibir senha\"]')) {\n          button.setAttribute('aria-checked', 'false')\n        }\n      }\n    }\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setAutocompleteBehavior() {\n    for (const inputAutocomplete of this.component.querySelectorAll('input.search-autocomplete')) {\n      inputAutocomplete.addEventListener(\n        'input',\n        (event) => {\n          this._clearSearchItems()\n          this._buildSearchItems(event.currentTarget)\n        },\n        false\n      )\n      inputAutocomplete.addEventListener(\n        'keydown',\n        (event) => {\n          this._handleArrowKeys(event)\n        },\n        false\n      )\n    }\n  }\n\n  /**\n   * Monta os items de busca para o elemento input\n   * @private\n   * @param {object} element - referencia ao elemento input\n   */\n  _buildSearchItems(element) {\n    const searchList = window.document.createElement('div')\n    searchList.setAttribute('class', 'search-items')\n    this.component.appendChild(searchList)\n    if (element.value !== '') {\n      for (const data of this.dataList) {\n        if (data.substr(0, element.value.length).toUpperCase() === element.value.toUpperCase()) {\n          const item = window.document.createElement('div')\n          item.innerHTML = `<strong>${data.substr(0, element.value.length)}</strong>`\n          item.innerHTML += data.substr(element.value.length)\n          item.innerHTML += `<input type=\"hidden\" value=\"${data}\">`\n          item.addEventListener(\n            'click',\n            (event) => {\n              for (const input of event.currentTarget.querySelectorAll('input[type=\"hidden\"]')) {\n                element.value = input.value\n              }\n              this._clearSearchItems()\n            },\n            false\n          )\n          searchList.appendChild(item)\n        }\n      }\n    } else {\n      this._clearSearchItems()\n    }\n  }\n\n  /**\n   * Limpa elementos da busca\n   * @private\n   */\n  _clearSearchItems() {\n    for (const searchItems of this.component.querySelectorAll('.search-items')) {\n      for (const item of searchItems.querySelectorAll('div')) {\n        searchItems.removeChild(item)\n      }\n      this.component.removeChild(searchItems)\n    }\n  }\n\n  /**\n   * Define comportamentos do teclado\n   * @private\n   * @param {event} event - referência ao elemento que dispara a ação do teclado\n   */\n  _handleArrowKeys(event) {\n    switch (event.keyCode) {\n      case 13:\n        if (this._currentFocus > -1) {\n          event.preventDefault()\n          for (const searchItems of this.component.querySelectorAll('.search-items')) {\n            for (const itemActive of searchItems.querySelectorAll('div.is-active')) {\n              itemActive.click()\n            }\n          }\n          this._currentFocus = -1\n        }\n        break\n      case 38:\n        if (this._currentFocus > 0) {\n          this._currentFocus -= 1\n        }\n        this._switchFocus()\n        break\n      case 40:\n        for (const searchItems of this.component.querySelectorAll('.search-items')) {\n          if (this._currentFocus < searchItems.querySelectorAll('div').length - 1) {\n            this._currentFocus += 1\n          }\n        }\n        this._switchFocus()\n        break\n      default:\n        break\n    }\n  }\n\n  /**\n   * Muda o foco do item de busca\n   * @private\n   */\n  _switchFocus() {\n    for (const searchItems of this.component.querySelectorAll('.search-items')) {\n      for (const [index, item] of searchItems.querySelectorAll('div').entries()) {\n        if (index === this._currentFocus) {\n          item.classList.add('is-active')\n        }\n        if (index !== this._currentFocus) {\n          item.classList.remove('is-active')\n        }\n      }\n    }\n  }\n\n  /**\n   * Preenche lista de dados\n   * @private\n   * @param {string[]} dataList - Lista de dados\n   */\n  setAutocompleteData(dataList) {\n    this.dataList = dataList\n  }\n}\n\nexport default BRInput",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Input padrão",
+    "arquivo": "input-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "input-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Input com ícones",
+    "arquivo": "input-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Input com botões",
+    "arquivo": "input-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Input com Destaque",
+    "arquivo": "input-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Input com rótulo lateral",
+    "arquivo": "input-06.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Input com validações e estados",
+    "arquivo": "input-07.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrInput",
+  "api": {
+   "interface": "BrInputProps",
+   "props": [
+    {
+     "nome": "label",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Label do input."
+    },
+    {
+     "nome": "density",
+     "tipo": "\"small\" | \"medium\" | \"large\"",
+     "padrao": "",
+     "descricao": "Tamanho do input.  - small: pequeno - medium: médio (padrão) - large: grande"
+    },
+    {
+     "nome": "icon",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do ícone Font Awesome do input."
+    },
+    {
+     "nome": "button",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Botão no canto direito do input."
+    },
+    {
+     "nome": "highlight",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se é do tipo \"highlight\"."
+    },
+    {
+     "nome": "inline",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se a label fica na lateral."
+    },
+    {
+     "nome": "numeric",
+     "tipo": "boolean | BrInputNumericConfig",
+     "padrao": "",
+     "descricao": "Input útil para valores numéricos formatados (ex: moeda), bem como para valores sem formatação específica, mas que só aceitam números (ex: números de documentos que não possuem uma formatação definida).  O valor da prop `numeric` pode ser um objeto ou um boolean. Quando é um objeto, aplica propriedades específicas para formatação de valores numéricos. Quando é boolean `true` ou um objeto vazio `{}`, aplica as propriedades padrão (ver referência abaixo).  Propriedades do objeto `numeric`: <https://s-yadav.github.io/react-number-format/docs/numeric_format/>  Alguns valores padrão foram modificados para atender a uma maior quantidade de casos de uso da realidade brasileira:  - `allowNegative`: `false` - `allowLeadingZeros`: `true` - `decimalScale`: `0` - `fixedDecimalScale`: `true` - `decimalSeparator`: `,`"
+    },
+    {
+     "nome": "status",
+     "tipo": "BrInputStatus",
+     "padrao": "",
+     "descricao": "Status do input muda a sua cor. - success: verde - danger: vermelho - info: azul - warning: amarelo"
+    },
+    {
+     "nome": "feedbackText",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto de feedback que aparece embaixo do item, com a cor de fundo de acordo com o status escolhido."
+    },
+    {
+     "nome": "mask",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Máscara para o input."
+    },
+    {
+     "nome": "maskPlaceholder",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Placeholder para a máscara. Padrão: \"_\""
+    },
+    {
+     "nome": "showMaskPlaceholder",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se deve mostrar o placeholder da máscara. Padrão: true"
+    },
+    {
+     "nome": "onChange",
+     "tipo": "React.InputHTMLAttributes<HTMLInputElement>[\"onChange\"]",
+     "padrao": "",
+     "descricao": "Função de callback executada quando o valor do input é modificado."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrInput, { BrInputProps } from \".\";\n\nimport { Col, Row } from \"@/common/Grid\";\n\nexport default {\n  title: \"Formulários/Input\",\n  component: BrInput,\n  args: {\n    value: undefined,\n  },\n} as Meta<BrInputProps>;\n\nconst Template: Story<BrInputProps> = (args) => (\n  <Row>\n    <Col sm={6} md={4}>\n      <BrInput {...args} />\n    </Col>\n  </Row>\n);\n\nexport const Simples = Template.bind({});\nSimples.args = {\n  label: \"Label\",\n  placeholder: \"Placeholder customizado\",\n};\n\nexport const Desabilitado = Template.bind({});\nDesabilitado.args = {\n  label: \"Input desabilitado\",\n  placeholder: \"Placeholder customizado\",\n  disabled: true,\n};\n\nexport const Numerico = Template.bind({});\nNumerico.storyName = \"Numérico\";\nNumerico.args = {\n  placeholder: \"Digite apenas os números do seu RG\",\n  label: \"RG\",\n  numeric: true,\n  maxLength: 20,\n};\n\nexport const Formatado = Template.bind({});\nFormatado.storyName = \"Numérico formatado\";\nFormatado.args = {\n  label: \"Input de número\",\n  placeholder: \"Digite um valor em reais\",\n  maxLength: 20,\n  numeric: {\n    decimalScale: 2,\n    prefix: \"R$ \",\n  },\n};\n\nexport const Mask = Template.bind({});\nMask.storyName = \"Com máscara\";\nMask.args = {\n  label: \"Digite o seu CPF\",\n  mask: \"###.###.###-##\",\n};\n\nexport const ComFeedback = Template.bind({});\nComFeedback.args = {\n  label: \"Label Customizado\",\n  placeholder: \"Placeholder customizado\",\n  status: \"danger\",\n  feedbackText: \"Campo obrigatório\",\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-input",
+   "descricao": "O `br-input` captura dados de texto em linha única, como nomes, e-mails, números ou senhas.\n\nConfigure `label`, `placeholder` e o tipo em `type` (como `text`, `email`, `password`, `number`). Use `state` (`success`, `danger`, `info`, `warning`) para indicar validação.\n\n```html\n<br-input label=\"E-mail\" type=\"email\" placeholder=\"nome@exemplo.com\"></br-input>\n<br-input label=\"Senha\" type=\"password\"></br-input>\n```\n\nEm formulários HTML, o componente integra-se nativamente via `ElementInternals`, participando do submit e da validação nativa com `required`.\n\n### Quando usar\n\n- Entrada de texto curto que cabe em uma única linha (nome, CPF, e-mail, telefone).\n- Campo de busca ou senha com alternância de visualização.\n\n### Quando evitar\n\n- Textos longos ou com quebra de linha: use `br-textarea`.\n- Escolha entre opções pré-definidas: use `br-select` ou `br-radio`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/input?tab=designer).",
+   "atributos": [
+    {
+     "nome": "type",
+     "tipo": "InputType",
+     "padrao": "'text'",
+     "descricao": "Especifica o tipo de entrada do campo."
+    },
+    {
+     "nome": "autocomplete",
+     "tipo": "InputToggle",
+     "padrao": "",
+     "descricao": "Controla o comportamento de preenchimento automático do navegador para o input."
+    },
+    {
+     "nome": "density",
+     "tipo": "InputDensity",
+     "padrao": "'medium'",
+     "descricao": "Ajusta a densidade, alterando o espaçamento interno para um visual mais compacto ou mais expandido.\nAceita `small`, `medium` ou `large`. Valores inválidos usam `medium`."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Desativa o input, tornando-o não interativo."
+    },
+    {
+     "nome": "is-inline",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o rótulo e o input estarão na mesma linha (layout inline)."
+    },
+    {
+     "nome": "inline",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Exibe rótulo e controle em linha. Quando informada, tem precedência sobre `isInline`."
+    },
+    {
+     "nome": "is-highlight",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o input terá destaque visual."
+    },
+    {
+     "nome": "highlight",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Habilita destaque visual. Quando informada, tem precedência sobre `isHighlight`."
+    },
+    {
+     "nome": "state",
+     "tipo": "InputState",
+     "padrao": "",
+     "descricao": "Define o estado do input"
+    },
+    {
+     "nome": "feedback-state",
+     "tipo": "InputState",
+     "padrao": "",
+     "descricao": "Estado de feedback. Quando informado, tem precedência sobre `state`."
+    },
+    {
+     "nome": "label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto exibido como rótulo do input."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Nome acessível usado quando não há um rótulo visual."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único.\nCaso não seja fornecido, um ID gerado automaticamente será usado."
+    },
+    {
+     "nome": "name",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do input, utilizado para identificação em formulários."
+    },
+    {
+     "nome": "placeholder",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto exibido dentro do input quando está vazio, fornecendo uma dica ou sugestão ao usuário."
+    },
+    {
+     "nome": "readonly",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o valor do input é exibido, mas não pode ser editado pelo usuário."
+    },
+    {
+     "nome": "required",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o input é obrigatório e deve ser preenchido antes que o formulário possa ser enviado."
+    },
+    {
+     "nome": "value",
+     "tipo": "string",
+     "padrao": "''",
+     "descricao": "Valor exibido no input.\nPode ser alterado pelo usuário se a propriedade `readonly` não estiver ativa."
+    },
+    {
+     "nome": "control-width",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Largura do campo de entrada (por exemplo, '88px').\nQuando definido, sobrescreve a largura padrão de 100%."
+    },
+    {
+     "nome": "borderless",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Remove a borda do input quando não está em foco.\nÚtil para composições contextuais (ex.: paginação)."
+    },
+    {
+     "nome": "help-text",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto adicional que fornece ajuda ou informações sobre o input."
+    },
+    {
+     "nome": "autocorrect",
+     "tipo": "string",
+     "padrao": "'off'",
+     "descricao": "Controla a correção automática do texto."
+    },
+    {
+     "nome": "min",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Define o valor mínimo para campos de entrada numéricos. Deve ser um número finito;\nvalores inválidos são ignorados."
+    },
+    {
+     "nome": "max",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Define o valor máximo para campos de entrada numéricos. Deve ser um número finito;\nvalores inválidos são ignorados."
+    },
+    {
+     "nome": "minlength",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Define o comprimento mínimo do valor do campo de entrada. Deve ser um inteiro não negativo;\nvalores inválidos são ignorados."
+    },
+    {
+     "nome": "maxlength",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Define o comprimento máximo do valor do campo de entrada. Deve ser um inteiro não negativo;\nvalores inválidos são ignorados."
+    },
+    {
+     "nome": "multiple",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, permite a entrada de múltiplos e-mails (quando type=\"email\")."
+    },
+    {
+     "nome": "pattern",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Expressão regular usada para validar o valor final, sem alterar o texto digitado.\nDiferentemente de `mask`, esta prop valida, mas não formata a entrada."
+    },
+    {
+     "nome": "mask",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Formata o valor durante a digitação; use `#` para marcar posições numéricas.\nDiferentemente de `pattern`, esta prop não substitui uma regra de validação."
+    },
+    {
+     "nome": "validator",
+     "tipo": "InputValidator | string",
+     "padrao": "",
+     "descricao": "Função ou regra de validação customizada para o campo.\n\nA função pode ser síncrona ou assíncrona. Retorne uma mensagem para invalidar o\ncampo e `null` ou `''` para validá-lo. A regra é executada no `change` ou pelo\nmétodo `validate()`, nunca a cada tecla.\n\nEm frameworks, passe a função como property binding, por exemplo:\n`validator={validate}` no React, `[validator]=\"validate\"` no Angular ou\n`:validator=\"validate\"` no Vue.\n\nComo alternativa para HTML sem binding de propriedades, uma string pode\nreferenciar uma função global em `window`. A forma inline legada aceita apenas\ncomparação simples; JavaScript arbitrário é rejeitado para manter CSP segura.\nPrefira sempre a função por binding.\n\nDurante validações assíncronas, o campo sinaliza `aria-busy=\"true\"`, exibe o\nindicador de carregamento e emite `brInputValidationChange`."
+    },
+    {
+     "nome": "step",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Define o valor do passo para campos de entrada numéricos. Deve ser um número finito maior que 0;\nvalores inválidos são ignorados."
+    },
+    {
+     "nome": "action-label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto exibido no botão de ação à direita do input."
+    },
+    {
+     "nome": "action-tab-index",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Define o tabindex do botão de ação.\nÚtil para remover o botão da sequência de tabulação quando o foco é gerenciado externamente (ex.: br-select).\nAceita inteiros maiores ou iguais a -1; valores inválidos são ignorados."
+    },
+    {
+     "nome": "clearable",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Exibe um botão para limpar o texto enquanto o campo tem valor e aceita edição.\nO botão fica à esquerda do botão de ação, quando houver. Ao ser acionado,\nlimpa o valor, emite `input` uma única vez e `brClear`, e devolve o foco ao campo.\nNão é exibido com `disabled` ou `readonly`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "action",
+     "descricao": "Botão à direita do input."
+    },
+    {
+     "nome": "icon",
+     "descricao": "Ícone à esquerda do input."
+    },
+    {
+     "nome": "help-text",
+     "descricao": "Personalização do texto de ajuda."
+    },
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de feedback como resposta específica a uma interação do usuário com o input. Pode ser feedback de erro, aviso, sucesso ou informação."
+    },
+    {
+     "nome": "validation-loading",
+     "descricao": "Indicador exibido enquanto o validator assíncrono está pendente."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "valueChange",
+     "descricao": "Valor atualizado do input"
+    },
+    {
+     "nome": "brClear",
+     "descricao": "Emitido quando o usuário aciona o botão de limpar (`clearable`), depois que o\nvalor foi limpo e o evento `input` foi disparado."
+    },
+    {
+     "nome": "brInputActionClick",
+     "descricao": "Notifica a ativação do botão do slot `action` por clique ou teclado.\nEmitido no host com `detail.originalEvent` contendo o clique original.\nPropaga e atravessa Shadow DOM; não é cancelável nem altera o clique nativo.\nNão emite para o campo textual, botão de senha, inicialização ou controle desabilitado."
+    },
+    {
+     "nome": "brInputValidationChange",
+     "descricao": "Informa o início e o resultado do validator, inclusive quando ele consulta\num serviço remoto. O `detail` contém `validating`, `valid` e `message`;\nescrita programática e reset não representam interação do usuário."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

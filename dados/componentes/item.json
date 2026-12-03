@@ -1,0 +1,327 @@
+{
+ "id": "item",
+ "tipo": "componente",
+ "titulo": "Item",
+ "resumo": "Itens são blocos compactos e altamente flexível diagramados para exibir uma ampla variedade de conteúdo de forma repetida.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/item",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>Os itens são componentes projetados para servirem de apoio a outros componentes como <em>lists</em>, menus, etc, servindo de matéria prima para a montagem desses componentes mais complexos. Devem ser utilizados quando se pretende apresentar conteúdos que devem ser visualizados de forma repetida e ordenada, facilitando desta forma a leitura.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>Para construir um item é necessário uma superfície, uma área com no mínimo um conteúdo contido e opcionalmente um separador na extremidade inferior da superfície.</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Área de conteúdo</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Divider</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Componente Divider</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Superfície (Obrigatório)</h4>\n<p>A superfície de um item é a área onde são colocados os componentes. A diagramação dos componentes dentro dessa área é livre porém deve-se levar em conta as características de cada componente.</p>\n<ol>\n<li>Superfície;</li>\n<li>Área de conteúdo: qualquer componente é aceitável, exceto botões primários e componentes relacionados à navegação, como: carrossel, <em>pagination</em>, <em>tab</em>, menu, etc.</li>\n</ol>\n<p>A seguir, alguns exemplos de possíveis combinações de componentes dentro da área de conteúdo:</p>\n<hr />\n<h2>Regras para criação de itens</h2>\n<p>Como já dito anteriormente, itens são componentes básicos para a utilização em outros componentes mais complexos. Um item isolado não faz muito sentido mas quando é utilizado em conjunto repetido com outros itens pode ser muito útil e flexível.\nA seguir, apresentamos algumas características do componente item.</p>\n<h3>1. Largura</h3>\n<p>Os itens são flexíveis e por isso não possuem dimensões fixas. No entanto, é recomendável que todos os itens de um mesmo agrupamento devam possuir a mesma largura.</p>\n<p>As alturas dos itens podem ser variáveis entre si porém, isso acarreta uma perda da leitura \"escaneada\". Portanto, use este recurso com cautela.</p>\n<p><strong>Atenção:</strong> as larguras mínima e máxima dos itens são flexíveis de acordo com o conteúdo e a largura da tela.</p>\n<h3>2. Alinhamento e Espaçamento</h3>\n<p>Os itens podem ser alinhados tanto horizontalmente quanto verticalmente e podem apresentar diferentes espaçamentos externos de acordo com a escala de espaçamentos de <em>layout</em> prevista no documento de Fundamentos.</p>\n<p><strong>Atenção:</strong> evite o uso de itens agrupados com espaçamentos variados dentro do mesmo agrupamento.</p>\n<h3>3. Margens Internas</h3>\n<p>Os componentes dentro dos itens devem respeitar as margens internas (<em>padding</em>) entre cada um dos lados da superfície, conforme definido no documento de Fundamentos. Somente elementos de mídias (como fotos e ilustrações) podem quando necessário \"sangrar\".</p>\n<p><strong>Atenção:</strong> para saber mais sobre \"sangria\" consultar o documento Fundamentos/Espaçamento.</p>\n<hr />\n<h2>Comportamentos</h2>\n<p>Itens possuem diversos comportamentos próprios. A seguir, listamos os mais usuais:</p>\n<h3>1. <em>Hover</em></h3>\n<p>Um item pode ser interativo. Neste caso, toda a superfície do item é interativa e assume o estado <em>hover</em>.</p>\n<h3>2. Elemento Interativo</h3>\n<p>Um item pode pode conter elementos interativos. Neste caso, apenas estes elementos possuem ação e estado <em>hover</em>.</p>\n<h3>3. Seleção</h3>\n<p>Um item pode ser selecionável. Quando o usuário clicar em em um item selecionável ele assume o estado selecionado.</p>\n<h3>4. Expansão</h3>\n<p>Um item pode ser expansível. Quando o usuário clicar no botão de expansão outros elementos serão apresentados. A qualquer momento o usuário poderá fechar a expansão.</p>\n<h3>5. Rotulagem</h3>\n<p>Um item pode ser rotulado com cores. Quando o usuário clicar no botão de rotulagem as opções de cores serão apresentadas ao usuário.</p>\n<p><strong>Atenção:</strong> todos os comportamentos apresentados acima são opcionais e podem ser utilizados de forma conjunta, de acordo com a regra de negócio.</p>\n<h3>6. Estados Aplicados ao Item</h3>\n<p>Os itens podem apresentar todos os estados listados abaixo. Para maiores detalhes consultar o documento de Fundamentos.</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Item</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>É recomendado que o componente <em>item</em> possa ser acessado via navegação por teclado, através das teclas <code>Tab</code> ou <code>Shift + Tab</code>. Como alternativa também pode-se fazer uso das teclas direcionais <code>arrowUp</code> e <code>arrowDown</code> para navegar entre os <em>itens</em> dentro de uma lista;</p>\n</li>\n<li>\n<p>Os <em>itens</em> interativos ou que possuam elementos interativos em seu interior, podem ser acionados por meio das teclas <code>Space</code> ou <code>Enter</code>;</p>\n</li>\n<li>\n<p>Forneça uma navegação clara e consistente entre os <em>itens</em>, permitindo que usuários com deficiência física ou de mobilidade naveguem facilmente por todo o conteúdo.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Verifique o uso das cores em <code>cor de superfície</code> e <code>cor de leitura</code> no <em>item</em> se correspondem às recomendadas na diretriz de design, garantindo um contraste de cores adequado para uma boa acessibilidade;</p>\n</li>\n<li>\n<p>Em dispositivos <em>mobile</em> certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de <code>44px</code>;</p>\n</li>\n<li>\n<p>Deixe claro para o usuário quais são os elementos interativos que o <em>item</em> contém ou se o próprio <em>item</em> é interativo. Aplique os estados corretamente para fornecer <em>feedback</em>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-item",
+      "Container do componente."
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "divider",
+      "Aplica separador na borda inferior do Item"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "propriedade",
+      "Valores"
+     ],
+     [
+      "Ativo",
+      "active",
+      "Aplica estilo ativo"
+     ],
+     [
+      "Selecionado",
+      "selected",
+      "Aplica estilo selecionado"
+     ],
+     [
+      "Desativado",
+      "disabled",
+      "Aplica estilo desativado"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const itemList = []\nfor (const brItem of window.document.querySelectorAll('.br-item')) {\n  itemList.push(new core.BRItem('br-item', brItem))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-item {\n  background: var(--background);\n  --item-padding-x: var(--spacing-scale-2x);\n  --item-padding-y: var(--spacing-scale-base);\n  --item-padding: var(--item-padding-y) var(--item-padding-x);\n  --focus-offset: calc(var(--focus-width) * -1);\n  border: 0;\n  color: var(--color);\n  display: block;\n  font-weight: var(--font-weight);\n  padding: var(--item-padding);\n  text-align: left;\n  width: 100%;\n}\n.br-item .row {\n  margin-left: calc(-1 * var(--spacing-scale-base));\n  margin-right: calc(-1 * var(--spacing-scale-base));\n}\n.br-item .row .col,\n.br-item .row [class*=col-] {\n  padding-left: var(--spacing-scale-base);\n  padding-right: var(--spacing-scale-base);\n}\n.br-item::after {\n  clear: both;\n  content: \"\";\n  display: block;\n}\n.br-item[data-toggle] {\n  cursor: pointer;\n}\n.br-item[data-toggle=selection]:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.br-item > .br-checkbox:not(.hidden-label), .br-item > .br-radio:not(.hidden-label) {\n  margin-bottom: calc(var(--item-padding-y) * -1);\n  margin-left: calc(var(--item-padding-x) * -1);\n  margin-right: calc(var(--item-padding-x) * -1);\n  margin-top: calc(var(--item-padding-y) * -1);\n}\n.br-item > .br-checkbox:not(.hidden-label) input + label, .br-item > .br-radio:not(.hidden-label) input + label {\n  padding-bottom: var(--item-padding-y);\n  padding-top: var(--item-padding-y);\n  top: 1px;\n  width: 100%;\n}\n.br-item > .br-checkbox:not(.hidden-label) input + label::before, .br-item > .br-radio:not(.hidden-label) input + label::before {\n  left: var(--item-padding-x);\n  top: calc(var(--item-padding-y) - 1px);\n}\n.br-item > .br-checkbox:not(.hidden-label) input + label:empty, .br-item > .br-radio:not(.hidden-label) input + label:empty {\n  left: 0;\n  top: 1px;\n}\n.br-item > .br-checkbox:not(.hidden-label) input:hover:not(:disabled) + label::before, .br-item > .br-radio:not(.hidden-label) input:hover:not(:disabled) + label::before {\n  background-image: none;\n}\n.br-item > .br-checkbox input:not(:indeterminate) + label {\n  min-height: calc(var(--checkbox-size) + var(--item-padding-y) * 2);\n}\n.br-item > .br-checkbox input:not(:indeterminate) + label:not(:empty) {\n  padding-left: calc(var(--checkbox-padding) + var(--checkbox-size) + var(--item-padding-x));\n}\n.br-item > .br-checkbox input:not(:indeterminate) + label::after {\n  left: calc(var(--item-padding-x) + 8px);\n  top: calc(var(--item-padding-y) + 4px);\n}\n.br-item > .br-checkbox input:not(:indeterminate) + label:empty {\n  min-height: var(--checkbox-size);\n}\n.br-item > .br-checkbox input:not(:indeterminate) + label:empty::after {\n  left: 8px;\n  top: 4px;\n}\n.br-item .br-radio input + label {\n  min-height: calc(var(--radio-size) + var(--item-padding-y) * 2);\n  padding-left: calc(var(--spacing-scale-base) + var(--radio-size) + var(--item-padding-x));\n}\n.br-item .br-radio input + label::after {\n  left: calc(var(--item-padding-x) + var(--radio-bullet-position));\n  top: calc(var(--item-padding-y) + var(--radio-bullet-position) - 1px);\n}\n.br-item .br-radio input + label:empty {\n  min-height: var(--radio-size);\n}\n.br-item .br-radio input + label:empty::after {\n  left: var(--radio-bullet-position);\n  top: var(--radio-bullet-position);\n}\n.br-item.primary-lighten-01 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.primary-lighten-02 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.primary-default {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.primary-darken-01 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.primary-darken-02 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.secondary-06 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.secondary-07 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.secondary-08 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.secondary-09 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.highlight {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.support-01 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.support-03 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.support-04 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.support-07 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.support-08 {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.selected {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n  background-color: var(--selected);\n}\n.br-item.active {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n  background-color: var(--active);\n  color: var(--color);\n}\n.br-item.inverted, .br-item.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-item.inverted.active, .br-item.dark-mode.active {\n  --color: var(--color-light);\n  --color-rgb: var(--color-light-rgb);\n  --text-color: var(--color-light);\n  --interactive: var(--interactive-light);\n  --interactive-rgb: var(--active-rgb);\n  --visited: var(--visited-light);\n  --hover: var(--hover-light);\n  --pressed: var(--pressed-light);\n  --focus-color: var(--focus-color-light);\n  --focus: var(--focus-color-light);\n  background-color: var(--background-light);\n  color: var(--active);\n}\n.br-item[data-toggle]:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.br-item[data-toggle] .content i {\n  color: var(--interactive);\n}\n.br-item .content {\n  align-items: center;\n  display: flex;\n}\n.br-item [class*=fa-] {\n  height: 16px;\n  width: 14px !important;\n}\n.br-item .toogle-icon-interactive {\n  color: var(--interactive);\n}\n\na.br-item {\n  color: var(--interactive);\n}\na.br-item:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\na.br-item:not(:disabled):active {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n\nbutton.br-item {\n  background-color: transparent;\n  color: var(--color);\n}\nbutton.br-item:focus {\n  outline: none;\n}\nbutton.br-item.focus-visible, button.br-item:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\nbutton.br-item:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\nbutton.br-item:not(:disabled):active {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--pressed)), rgba(var(--color-rgb), var(--pressed)));\n}\n\n/*# sourceMappingURL=item.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/** Classe para instanciar um objeto BRItem*/\n\nclass BRItem {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setCheckboxSelection()\n    this._setRadioSelection()\n  }\n\n  /**\n   * Define comportamentos do checkbox\n   * @private\n   */\n  _setCheckboxSelection() {\n    for (const checkbox of this.component.querySelectorAll('.br-checkbox input[type=\"checkbox\"]')) {\n      if (checkbox.checked) {\n        this.component.classList.add('selected')\n      }\n      checkbox.addEventListener('click', (event) => {\n        if (event.currentTarget.checked) {\n          this.component.classList.add('selected')\n        } else {\n          this.component.classList.remove('selected')\n        }\n      })\n    }\n  }\n\n  /**\n   * Define comportamentos do radio\n   * @private\n   */\n  _setRadioSelection() {\n    for (const radio of this.component.querySelectorAll('.br-radio input[type=\"radio\"]')) {\n      if (radio.checked) {\n        radio.setAttribute('checked', '')\n        this.component.classList.add('selected')\n      }\n      radio.addEventListener('click', (event) => {\n        for (const item of this.component.parentElement.querySelectorAll('.br-item')) {\n          for (const radioItem of item.querySelectorAll('.br-radio input[type=\"radio\"]')) {\n            if (radioItem === event.currentTarget) {\n              radioItem.setAttribute('checked', '')\n              item.classList.add('selected')\n            } else {\n              radioItem.removeAttribute('checked')\n              item.classList.remove('selected')\n            }\n          }\n        }\n      })\n    }\n  }\n}\n\nexport default BRItem",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplos de itens",
+    "arquivo": "item-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Itens de seleção",
+    "arquivo": "item-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Item desativado",
+    "arquivo": "item-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrItem",
+  "api": {
+   "interface": "BrItemProps",
+   "props": [
+    {
+     "nome": "highlighted",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se o item tem um highlight ao passar o mouse em cima."
+    },
+    {
+     "nome": "divider",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se o item tem um divider"
+    },
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se o item está desabilitado."
+    },
+    {
+     "nome": "target",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Target do item, referenciando o ID de uma lista, caso este item sirva para abrir/fechar a lista."
+    },
+    {
+     "nome": "collapsable",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se abre/fecha."
+    },
+    {
+     "nome": "link",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Link do item"
+    },
+    {
+     "nome": "subItems",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Sub-lista de itens associados a este item."
+    },
+    {
+     "nome": "initiallyExpanded",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se é inicialmente expandido."
+    },
+    {
+     "nome": "isButton",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se o item é um botão."
+    }
+   ]
+  },
+  "exemplos": "import BrCheckbox from \"@/components/BrCheckbox\";\nimport { Meta, Story } from \"@storybook/react\";\n\nimport BrItem, { BrItemProps } from \".\";\n\nexport default {\n  title: \"Superfícies/Item\",\n  component: BrItem,\n  args: {\n    divider: false,\n    children: \"item x\",\n  },\n} as Meta<BrItemProps>;\n\nconst Template: Story<BrItemProps> = (args) => {\n  return <BrItem {...args} />;\n};\n\nexport const Simples = Template.bind({});\n\nexport const ComCheck = Template.bind({});\nComCheck.args = {\n  divider: true,\n  children: <BrCheckbox label=\"item x\" />,\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-item",
+   "descricao": "O `br-item` padroniza uma linha de conteúdo, ação ou link dentro de listas, menus ou agrupamentos verticais.\n\nColoque o texto ou elementos no slot padrão. Use `interactive` para habilitar efeito de clique e foco, ou `href` para transformá-lo em link navegável. Para destacar um item escolhido, use `selected`.\n\n```html\n<br-item interactive>Item de ação</br-item>\n<br-item href=\"/perfil\">Meu Perfil</br-item>\n```\n\n### Quando usar\n\n- Linhas de dados em listas (`br-list`) ou painéis verticais.\n- Linhas com foco, hover e seleção consistentes com o design system.\n\n### Quando evitar\n\n- Itens específicos de navegação estruturada: use `br-breadcrumb-item`, `br-tab-item` ou `br-step-item`.\n- Opções de seleção em formulário: use `br-select-option`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/item?tab=designer).",
+   "atributos": [
+    {
+     "nome": "disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita a interação com o componente."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "is-active",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Indica se o item está no estado ativo.\nSe definido como verdadeiro, o item será exibido como ativo."
+    },
+    {
+     "nome": "active",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Estado ativo atual. Quando informado, tem precedência sobre `isActive`."
+    },
+    {
+     "nome": "is-selected",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Indica se o item está no estado selecionado.\nSe definido como verdadeiro, o item será exibido como selecionado."
+    },
+    {
+     "nome": "selected",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Estado selecionado. Em itens interativos, também é atualizado pelo acionamento."
+    },
+    {
+     "nome": "is-interactive",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Marca o item como interativo, permitindo que toda a superfície do item seja clicável."
+    },
+    {
+     "nome": "interactive",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Torna toda a superfície interativa. Quando informado, tem precedência sobre `isInteractive`."
+    },
+    {
+     "nome": "href",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "URL ou caminho para o qual o usuário será direcionado ao clicar no item. Quando definido, o item será renderizado como um link."
+    },
+    {
+     "nome": "target",
+     "tipo": "BrLinkTarget",
+     "padrao": "",
+     "descricao": "Define o alvo do link quando `href` está presente. Pode ser:\n- `_blank` para abrir em uma nova aba,\n- `_self` para abrir na mesma aba,\n- `_parent` para abrir na aba pai,\n- `_top` para abrir na aba superior."
+    },
+    {
+     "nome": "navigation-mode",
+     "tipo": "BrNavigationMode",
+     "padrao": "'native'",
+     "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+    },
+    {
+     "nome": "is-button",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Quando definido como `true`, o item será tratado como um botão."
+    },
+    {
+     "nome": "button",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Renderiza o item como botão de alternância: o acionamento alterna `selected`, emite\n`brItemSelect` e expõe o estado em `aria-pressed`. Para uma ação sem estado (ex.: \"Sair\"),\nuse `href` com `navigation-mode=\"event\"` ou um `br-button`.\nQuando informado, tem precedência sobre `isButton`."
+    },
+    {
+     "nome": "type",
+     "tipo": "BrButtonType",
+     "padrao": "",
+     "descricao": "Tipo do botão, aplicável apenas se `isButton` for `true`. Pode ser:\n- `'submit'` para enviar um formulário,\n- `'reset'` para redefinir um formulário,\n- `'button'` para um botão padrão."
+    },
+    {
+     "nome": "value",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define um valor associado ao br-item quando renderizado como um botão, utilizado em contextos de formulário."
+    },
+    {
+     "nome": "density",
+     "tipo": "BrDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Área de conteúdo, podendo conter qualquer componente, exceto botões primários e componentes relacionados à navegação (como carrosséis, paginações, abas, menus, etc.)."
+    },
+    {
+     "nome": "start",
+     "descricao": "Área de recursos visuais, podendo conter elementos como ícones, avatares e mídias."
+    },
+    {
+     "nome": "end",
+     "descricao": "Área de recursos complementares, podendo conter componentes interativos, metadados e informações adicionais."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brDidClick",
+     "descricao": "Evento customizado emitido quando o item é clicado, aplicável apenas se o item for um botão (`<button>`).\nPode ser utilizado para ações personalizadas, exceto quando o item está desativado."
+    },
+    {
+     "nome": "brItemClick",
+     "descricao": "Evento emitido quando o item com comportamento de botão é acionado."
+    },
+    {
+     "nome": "brDidSelect",
+     "descricao": "Evento customizado aplicável para todos os tipos de elementos (`div`, `button`, `a`), emitido quando a seleção do item interativo ou botão muda.\nO `detail` expõe `{ selected: boolean }` indicando o novo estado.\nNão é emitido quando `disabled` está ativo."
+    },
+    {
+     "nome": "brItemSelect",
+     "descricao": "Evento emitido quando a seleção muda."
+    },
+    {
+     "nome": "brNavigate",
+     "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

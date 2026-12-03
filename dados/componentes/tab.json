@@ -1,0 +1,320 @@
+{
+ "id": "tab",
+ "tipo": "componente",
+ "titulo": "Tab (Abas)",
+ "resumo": "As Tabs (Abas) são Componentes de Navegação em Interface que tem a função de organizar o conteúdo da página em categorias ou seções, oferecendo maior usabilidade ao usuário.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/tab",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>As <em>Tabs</em> (Abas) são Componentes de Navegação em Interface que tem a função de organizar o conteúdo da página em categorias ou seções, oferecendo maior usabilidade ao usuário.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize as <em>Tabs</em> quando:</p>\n<ul>\n<li>Existir informação disponível em excesso, por página, e houver a necessidade de organizá-la em partes menores, ou seja, Categorias ou Seções;</li>\n<li>For necessário melhorar a usabilidade e organização de conteúdos em tela.</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<p>As <em>Tabs</em> são compostas pelos seguintes elementos:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Item da <em>Tab</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Item</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Rótulo da <em>Tab</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Superfície da <em>Tab</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Rótulo Contador</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Ícone</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Componente <em>Divider</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Divider</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Item da <em>Tab</em> (Obrigatório)</h4>\n<p>O Item da <em>Tab</em> é o elemento obrigatório que poderá conter ícone e informação textual correspondente à categoria ou seção. Seu número é variado dentro do Componente <em>Tab</em> e dependerá da quantidade de seções ou categorias existentes.</p>\n<p>É importante ressaltar que este elemento possui dois estados obrigatórios, o ativo e o interativo.</p>\n<p>A - O Item da <em>Tab</em> Ativo tem a finalidade de mostrar ao usuário em qual aba ele se encontra.</p>\n<p>B - O Item da <em>Tab</em> Interativo é o estado padrão da <em>Tab</em> e representa as seções ou categorias não ativas.</p>\n<p>O tamanho do Item da <em>Tab</em> deverá sempre acompanhar a largura do Rótulo, respeitando os espaçamentos internos. Observe abaixo:</p>\n<h4>2. Rótulo da <em>Tab</em> (Opcional)</h4>\n<p>O Rótulo da <em>Tab</em> é a informação textual que representa a categoria ou seção da <em>Tab</em>. O Tom e Voz deste elemento deve ser uma informação curta, direta e objetiva. Não é recomendado utilizar textos longos. Deve-se prezar, ao máximo, pelo uso de uma a três palavras.</p>\n<h4>3. Superfície da <em>Tab</em> (Obrigatório)</h4>\n<p>A Superfície da <em>Tab</em> é um elemento obrigatório e conterá todos os Itens da <em>Tab</em>. Em sua base ele contém o Componente Divider, que tem a função de dividir as <em>Tabs</em> e o seu conteúdo. Observe abaixo:</p>\n<p><strong>Atenção:</strong> É importante observar, que mesmo se o número de Itens de <em>Tabs</em> somar uma largura menor que a largura da tela, a Superfície da <em>Tab</em> se estenderá até o limite da tela, como visto no exemplo acima.</p>\n<h4>4. Rótulo Contador (Opcional)</h4>\n<p>O Rótulo Contador é um elemento opcional que tem como função exibir a quantidade de referências encontradas em uma <em>Tab</em>, como resultado de uma ação de uma pesquisa realizada pelo usuário.</p>\n<p>No exemplo acima, o usuário realizou uma busca por palavra-chave e o Componente <em>Tabs</em> exibe o Rótulo Contador em cada Item de <em>Tab</em>. Cada Rótulo Contador exibiu a quantidade de palavras-chave encontradas dentro de cada categoria ou seção.</p>\n<h4>5. Ícone (Opcional)</h4>\n<p>O uso do elemento ícone no item da <em>tab</em> é opcional, tendo como função ser uma representação visual da funcionalidade do item ao qual ele representa, ilustrando e reforçando a compreensão da sua função pelo usuário.</p>\n<p>Na <em>web</em>, o item da <em>tab</em> quando apresentado sem os seus respectivos rótulos, ou seja, somente com os ícones, deverá este utilizar o recurso de <em>tooltip</em> para que o usuário tenha acesso ao nome do rótulo.</p>\n<p>Consulte especificações em <a href=\"https://www.gov.br/ds/components/tooltip?tab=designer\">Tooltip</a>.</p>\n<h4>6. Componente <em>Divider</em> (Obrigatório)</h4>\n<p>Componente padrão. Ver especificações em <a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Componente Divider</a>.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<p>O Componente <em>Tab</em> deve se adequar à largura da página, estendendo a Superfície da <em>Tab</em> até o limite na extremidade direita. Observe abaixo:</p>\n<p>Quando o espaçamento lateral for muito reduzido, deverão ficar visíveis apenas o Item da <em>Tab</em> Ativo e os que estiverem próximos a este. Neste caso, haverá navegação através do acesso por <em>swipe</em> dos Itens de <em>Tab</em> ocultos.</p>\n<p>É importante observar que este comportamento também ocorre quando o número de Itens de <em>Tab</em> for maior que a largura da tela.</p>\n<h4>Responsividade Interna (Ícone e <em>Label</em>)</h4>\n<p>O componente item, quando apresentado com ícone e label, mudará sua disposição de diagramação, de horizontal para vertical, quando estiver na proporção do grid de 4 colunas, alinhando-os de forma responsiva com a mudança na dimensão e disposição da tela.</p>\n<h3>2. Navegação por <em>Swipe</em></h3>\n<p>A navegação por <em>swipe</em> é uma funcionalidade muito utilizada em dispositivos móveis e é destinado a solucionar problemas de dimensão e responsividade.</p>\n<p>É recomendável utilizar essa forma de navegação quando a quantidade de abas exceder a largura da tela ou dispositivo. Nesse caso, ao clicar e arrastar as abas para a direita, todas as <em>tabs</em> se deslocarão para esquerda, exibindo as que estiverem ocultas. O mesmo poderá ser feito em sentido contrário. Observe abaixo:</p>\n<p>A - O Componente <em>Tabs</em> se adéqua perfeitamente à tela com espaço excedente;</p>\n<p>B - O Componente de <em>Tabs</em> é visualizado numa largura reduzida, alinhado à esquerda. Ao arrastar para a direita, os Itens de <em>Tab</em> ocultos deverão ser exibidos;</p>\n<p>C - Quando o usuário fizer o movimento de <em>swipe</em> ou arrasto no sentido contrário (da esquerda para a direita), deverá ser mostrado novamente as <em>Tabs</em> antes ocultas à esquerda;</p>\n<p>Optou-se pelo uso de \"sombras\" nas laterais onde as <em>tabs</em> estiverem ocultas, facilitando ao usuário, o entendimento da necessidade de se utilizar o recuso de navegação por <em>swipe</em> para exibir o conteúdo parcialmente oculto.</p>\n<h4>Controle <em>Swipe</em> via Teclado</h4>\n<p>O Componente <em>Tabs</em> poderá ter sua função de <em>swipe</em> controlada por teclado, utilizando as Teclas de Navegação, Seta Esquerda e Seta Direita. A cada clique nas Teclas de Navegação, os Itens da <em>Tab</em> se deslocam para esquerda ou direita na distância de sua própria largura.</p>\n<p>Para mais informações acessar <a href=\"https://www.w3.org/TR/wai-aria-practices-1.1/examples/tabs/tabs-2/tabs.html\">Example of Tabs with Manual Activation</a>.</p>\n<h3>3. Alinhamento</h3>\n<p>Os Itens de <em>Tabs</em> devem, por padrão, manter o alinhamento à esquerda na Superfície da <em>Tab</em>.</p>\n<p>A - Rótulo centralizado no Item de <em>Tab</em>;\nB - Itens de <em>Tab</em> alinhados à esquerda na Superfície de <em>Tab</em>.</p>\n<h3>4. Densidade</h3>\n<p>O Componente <em>Tab</em> possui três categorias de densidade:</p>\n<h4>A. Baixa Densidade</h4>\n<p>Utilize Baixa Densidade quando o projeto de layout permitir mais espaço ou quando houver a necessidade de dar mais destaque ao Componente <em>Tab</em>.</p>\n<h4>B. Densidade Padrão</h4>\n<p>É a forma comum do Componente <em>Tab</em>. Oferece um espaçamento interno adequado e equilibrado para várias categorias de projeto.</p>\n<h4>C. Alta Densidade</h4>\n<p>Utilize Alta Densidade quando for necessário utiliza-lo em espaços mais restritos, ou dentro de outros elementos.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<h3><em>Tabs</em> dentro de <em>Tabs</em></h3>\n<p>Seguindo os Princípios Gerais e Boas Práticas de <em>Design</em> e Usabilidade, é recomendado que <em>não</em> se utilize o Componente <em>Tabs</em> dentro de outro Componente <em>Tabs</em>. Isto deve-se ao fato de que, quando isto ocorre, o usuário poderá ter sua experiência de navegação confundida, além de aumentar sua sobrecarga cognitiva.</p>\n<p>Logo, quando for necessário definir uma nova divisão de categorias em um dos Itens de <em>Tab</em>, deve-se recorrer a outro Componente que propicie esta sub-divisão, como, por exemplo, o Componente <em>List</em>. Veja os exemplos abaixo:</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo da <em>Tab</em></td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Rótulo da <em>Tab</em> Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Rótulo Contador</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Rótulo Contador Ativo</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-80</code></td>\n</tr>\n<tr>\n<td>Rótulo Contador Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em></td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Superfície da <em>Tab</em></td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Superfície da <em>Tab</em> Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Ícone</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Ícone Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo da <em>Tab</em></td>\n<td><code>--font-size-scale-up-02</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Rótulo Contador</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Rótulo Contador Ativo</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Borda</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Style</th>\n<th>Width</th>\n<th>Color</th>\n<th>Size</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>item do <em>Tab</em></td>\n<td><code>solid</code></td>\n<td><code>--surface-width-lg</code></td>\n<td><code>--blue-warm-vivid-90</code></td>\n<td><code>bottom</code></td>\n</tr>\n<tr>\n<td>item do <em>Tab</em> Fundo Escuro</td>\n<td><code>solid</code></td>\n<td><code>--surface-width-lg</code></td>\n<td><code>--pure-0</code></td>\n<td><code>bottom</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Item da <em>Tab</em> Densidade Padrão</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Densidade Padrão</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Densidade Padrão</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Densidade Padrão</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Baixa Densidade</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Baixa Densidade</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Baixa Densidade</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Baixa Densidade</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Alta Densidade</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Alta Densidade</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Alta Densidade</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Item da <em>Tab</em> Alta Densidade</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Superfície da <em>Tab</em></td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Rótulo Contador</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Ícone (Disposição Horizontal)</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Ícone (Disposição Vertical)</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-default</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Tab</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Certifique-se de que as <em>tabs</em> possam ser acessadas e navegadas pelo teclado, sem a ajuda do <em>mouse</em>. Isto visa auxiliar usuários de leitores de tela;</p>\n</li>\n<li>\n<p>Os usuários devem conseguir navegar pelas abas através do teclado por meio das teclas <code>Tab</code> e setas direcionais <code>left</code> e <code>right</code>;</p>\n</li>\n<li>\n<p>Ao acessar o componente <em>tabs</em>, o foco inicial deve cair sobre a primeira aba interativa;</p>\n</li>\n<li>\n<p>Os itens do componente <em>tabs</em> podem ser acionadas por meio das teclas <code>Enter</code> ou <code>Space</code>;</p>\n</li>\n<li>\n<p>Como recursos <strong>opcionais</strong> de navegação por teclado, pode-se utilizar as teclas <code>Home</code> e <code>End</code> para mover o foco para a primeira e para a última aba respectivamente.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Certifique-se de que cada aba contenha um rótulo claro e útil, de modo que seja fácil para o usuário entender o conteúdo que se encontra dentro da aba;</p>\n</li>\n<li>\n<p>Quando o usuário navegar pelas abas com a tecla <code>Tab</code>, o foco do teclado deve ser visível para que fique claro qual aba está selecionada. Por isso, é importante observar as informações sobre os estados das abas na diretriz do componente;</p>\n</li>\n<li>\n<p>Forneça um <em>feedback</em> visual claro e distinguível para a aba ativa, seguindo as recomendações de estados na diretriz do componente. Se possível, forneça <em>feedback</em> sonoro para usuários que usam tecnologias assistivas;</p>\n</li>\n<li>\n<p>É importante oferecer aos usuários de dispositivos móveis uma área mínima de toque de <code>44px</code>;</p>\n</li>\n<li>\n<p>Caso o número de abas não caibam na largura da tela - recorrente em dispositivos móveis - ofereça o recurso de rolagem horizontal. Isto permite que o usuário acesse todo conteúdo disponível.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Use marcação semântica adequada, como a propriedade <code>role = tablist</code> para a <em>tag</em> <code>&lt;ul&gt;</code> na raiz do componente;</p>\n</li>\n<li>\n<p>Para as seções de conteúdo, podem ser usadas as <em>tags</em> <code>&lt;section&gt;</code> ou <code>&lt;div&gt;</code>, recebendo a propriedade <code>role = tabpanel</code>;</p>\n</li>\n<li>\n<p>Ao usar a <em>tag</em> <code>&lt;section&gt;</code> é uma boa prática fazer uso de um título com a <em>tag</em> correspondente <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, etc. Uma alternativa é usar a <em>tag</em> <code>&lt;div&gt;</code> caso isso não seja possível;</p>\n</li>\n<li>\n<p>Relacione semanticamente o item de aba à seção de conteúdo correspondente: utilize a propriedade <code>role = tab</code> nos <em>links</em> das abas e um <code>id</code> próprio, atribuindo o valor deste <code>id</code> à propriedade <code>aria-labelledby</code> na seção de conteúdo correspondente;</p>\n</li>\n<li>\n<p>Utilize o atributo <code>aria-selected</code>com valor <code>true</code> para aba ativa e <code>aria-selected</code>com valor <code>false</code> para abas não ativas;</p>\n</li>\n<li>\n<p>Recomenda-se organizar o componente <em>tab</em> em uma estrutura de código semântica, contendo <em>tags</em> como <code>&lt;nav&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;li&gt;</code>, <code>&lt;a&gt;</code> ou <code>&lt;button&gt;</code>.</p>\n</li>\n</ul>\n<p>Observe o exemplo abaixo:</p>\n<pre><code class=\"language-html\">&lt;nav&gt;\n  &lt;ul role=&quot;tablist&quot;&gt;\n    &lt;li&gt;\n      &lt;a role=&quot;tab&quot; href=&quot;#sessao1&quot; id=&quot;aba1&quot; aria-selected=&quot;true&quot;&gt;Aba 1&lt;/a&gt;\n    &lt;/li&gt;\n    &lt;li&gt;\n      &lt;a role=&quot;tab&quot; href=&quot;#sessao2&quot; id=&quot;aba2&quot; aria-selected=&quot;false&quot;&gt;Aba 2&lt;/a&gt;\n    &lt;/li&gt;\n  &lt;/ul&gt;\n&lt;/nav&gt;\n&lt;section role=&quot;tabpanel&quot; id=&quot;sessao1&quot; aria-labelledby=&quot;aba1&quot;&gt;\n  &lt;h2&gt;Sessão de Conteúdo 1&lt;/h2&gt;\n  ...\n&lt;/section&gt;\n&lt;section role=&quot;tabpanel&quot; id=&quot;sessao2&quot; aria-labelledby=&quot;aba2&quot; hidden&gt;\n  &lt;h2&gt;Sessão de Conteúdo 2&lt;/h2&gt;\n  ...\n&lt;/section&gt;\n</code></pre>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/tabs/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://m3.material.io/components/tabs/accessibility\">Material Design System</a></li>\n<li><a href=\"https://www.ufrgs.br/acessibilidadedigital/abas-tabs-acessiveis/\">Acessibilidade Digital - UFRGS</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/tabs/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-tab",
+      "Container do componente"
+     ],
+     [
+      "class",
+      "string",
+      "tab-nav",
+      "Container das abas"
+     ],
+     [
+      "class",
+      "string",
+      "tab-item",
+      "Rótulo de cada aba"
+     ],
+     [
+      "class",
+      "string",
+      "tab-content",
+      "Container dos conteúdos"
+     ],
+     [
+      "class",
+      "string",
+      "tab-panel",
+      "Conteúdo de cada aba"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "data-counter",
+      "boolean",
+      "true",
+      "Versão com contadores"
+     ],
+     [
+      "class",
+      "string",
+      "small ou large",
+      "Modifica a densidade"
+     ],
+     [
+      "class",
+      "string",
+      "dark-mode",
+      "Aplica cores para fundos escuros"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const abasList = []\nfor (const brTab of window.document.querySelectorAll('.br-tab')) {\n  abasList.push(new core.BRTab('br-tab', brTab))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-tab {\n  --tab-padding: var(--spacing-scale-3x);\n  --tab-size: var(--tab-medium);\n  --tab-large: var(--spacing-scale-3x);\n  --tab-medium: var(--spacing-scale-2x);\n  --tab-small: var(--spacing-scale-base);\n}\n.br-tab .tab-nav::-webkit-scrollbar {\n  height: var(--spacing-scale-base);\n  width: var(--spacing-scale-base);\n}\n.br-tab .tab-nav::-webkit-scrollbar-track {\n  background: var(--gray-10);\n}\n.br-tab .tab-nav::-webkit-scrollbar-thumb {\n  background: var(--gray-30);\n}\n.br-tab .tab-nav:hover::-webkit-scrollbar-thumb {\n  background: var(--gray-40);\n}\n.br-tab .tab-nav {\n  overflow-x: auto;\n  width: 100%;\n}\n@media (max-width: 991px) {\n  .br-tab .tab-nav::-webkit-scrollbar {\n    height: var(--spacing-scale-base);\n    width: var(--spacing-scale-base);\n  }\n  .br-tab .tab-nav::-webkit-scrollbar-track {\n    background: var(--gray-10);\n  }\n  .br-tab .tab-nav::-webkit-scrollbar-thumb {\n    background: var(--gray-30);\n  }\n  .br-tab .tab-nav:hover::-webkit-scrollbar-thumb {\n    background: var(--gray-40);\n  }\n  .br-tab .tab-nav {\n    display: flex;\n    overflow-x: auto;\n    width: 100%;\n  }\n}\n.br-tab .tab-nav ul {\n  border-bottom: 1px solid var(--border-color);\n  display: flex;\n  margin-bottom: 0;\n  margin-top: 0;\n  padding: 0;\n  width: 100%;\n}\n.br-tab .tab-item {\n  align-items: center;\n  display: flex;\n  justify-content: center;\n  position: relative;\n  white-space: nowrap;\n}\n.br-tab .tab-item button,\n.br-tab .tab-item a {\n  --focus-offset: calc(var(--spacing-scale-half) * -1);\n}\n.br-tab .tab-item button:focus,\n.br-tab .tab-item a:focus {\n  outline: none;\n}\n.br-tab .tab-item button.focus-visible, .br-tab .tab-item button:focus-visible,\n.br-tab .tab-item a.focus-visible,\n.br-tab .tab-item a:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-tab .tab-item button:not(:disabled):hover,\n.br-tab .tab-item a:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.br-tab .tab-item button,\n.br-tab .tab-item a {\n  background-color: transparent;\n  border: 0;\n  border-bottom: 4px solid transparent;\n  color: var(--color);\n  display: inline-block;\n  font-size: var(--font-size-scale-up-02);\n  font-weight: var(--font-weight-medium);\n  line-height: 1;\n  padding: var(--tab-size) var(--tab-padding);\n  text-align: center;\n  white-space: nowrap;\n}\n.br-tab .tab-item:first-child {\n  padding-left: 0;\n}\n.br-tab .tab-item:last-child {\n  padding-right: 0;\n}\n.br-tab .tab-item.is-active button, .br-tab .tab-item.active button {\n  border-bottom: 4px solid var(--active);\n  color: var(--active);\n}\n.br-tab .tab-item.is-active .results, .br-tab .tab-item.active .results {\n  --font-weight: var(--font-weight-semi-bold);\n  color: var(--active);\n}\n.br-tab .results {\n  display: flex;\n  font-weight: var(--font-weight);\n  justify-content: center;\n  margin-top: var(--spacing-scale-2x);\n  position: absolute;\n  top: 100%;\n}\n.br-tab[data-counter=true] .tab-nav ul {\n  margin-bottom: calc(var(--spacing-scale-2x) + var(--font-size-scale-up-02) + var(--spacing-scale-base));\n}\n.br-tab .tab-content .tab-panel {\n  color: var(--text-color);\n  display: none;\n}\n.br-tab .tab-content .tab-panel.is-active, .br-tab .tab-content .tab-panel.active {\n  display: block;\n}\n.br-tab.small, .br-tab[small], .br-tab.is-small {\n  --tab-size: var(--tab-small);\n}\n.br-tab.medium, .br-tab[medium], .br-tab.is-medium {\n  --tab-size: var(--tab-medium);\n}\n.br-tab.large, .br-tab[large], .br-tab.is-large {\n  --tab-size: var(--tab-large);\n}\n.br-tab.inverted, .br-tab.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-tab.inverted .tab-item.active button, .br-tab.dark-mode .tab-item.active button {\n  border-bottom-color: var(--background-light);\n  color: var(--color);\n}\n\n/*# sourceMappingURL=tab.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/** Classe para instanciar um objeto BRTab*/\n\nclass BRTab {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    for (const ancor of this.component.querySelectorAll('.tab-nav')) {\n      this.height = ancor.clientHeight\n      this.scollsizes = ancor.scrollHeight - ancor.clientHeight\n\n      this.scrollHeight = Math.max(\n        this.component.scrollWidth,\n        document.documentElement.scrollWidth,\n        this.component.offsetWidth,\n        document.documentElement.offsetWidth,\n        this.component.clientWidth,\n        document.documentElement.clientWidth\n      )\n      this.leftPosition = this.component.offsetWidth - 1\n      // debugger\n      ancor.style.setProperty('--height-nav', `${this.height}px`)\n      ancor.style.setProperty('--right-gradient-nav', `${this.leftPosition}px`)\n\n      this.positionScroll(ancor)\n\n      this.navigationRight = this.navigationRight + 4\n\n      if (this.navigationRight <= this.lastItempos - 5) {\n        ancor.classList.add('tab-nav-right')\n      }\n\n      ancor.onscroll = () => {\n        this.positionScroll(ancor)\n\n        if (this.navigationLeft <= 0) {\n          ancor.classList.add('tab-nav-left')\n        } else {\n          ancor.classList.remove('tab-nav-left')\n        }\n\n        if (this.navigationRight <= this.lastItempos - 5) {\n          ancor.classList.add('tab-nav-right')\n        } else {\n          ancor.classList.remove('tab-nav-right')\n        }\n      }\n    }\n\n    for (const ancor of this.component.querySelectorAll('.tab-nav .tab-item:not([not-tab=\"true\"]) button')) {\n      ancor.addEventListener(\n        'click',\n        (event) => {\n          event.currentTarget.setAttribute('aria-selected', 'false')\n          this._switchTab(event.currentTarget.parentElement)\n          this._switchContent(event.currentTarget.parentElement)\n        },\n        false\n      )\n      ancor.addEventListener('keyup', (e) => {\n        e.preventDefault()\n        this.positionKeyboard(e)\n      })\n\n      ancor.addEventListener('blur', () => {\n        this.hiddenTooltips()\n      })\n    }\n    this.tabitems = this.component.querySelectorAll('tab-item')\n  }\n\n  /**\n   * Mapeia as teclas pressionadas\n   * @param {event} event - evento que disparou a ação\n   */\n  positionKeyboard(event) {\n    const keys = {\n      end: 35,\n      home: 36,\n      left: 37,\n      right: 39,\n      space: 32,\n      tab: 9,\n    }\n    const key = event.keyCode\n    this.tabitems = this.component.querySelectorAll('.tab-item')\n    this.buttons = this.component.querySelectorAll('button')\n\n    switch (key) {\n      case keys.end:\n        event.preventDefault()\n        this.clean()\n        this._switchTab(this.tabitems[this.tabitems.length - 1])\n        this._switchContent(this.tabitems[this.tabitems.length - 1])\n        this.tabitems[this.tabitems.length - 1].focus()\n        break\n      case keys.home:\n        event.preventDefault()\n        this.clean()\n        this._switchTab(this.tabitems[0])\n        this._switchContent(this.tabitems[0])\n        this.tabitems[0].focus()\n        event.stopPropagation()\n        break\n      case keys.left:\n        event.preventDefault()\n        this.position(event.target, -1)\n        event.stopPropagation()\n        break\n      case keys.right:\n        event.preventDefault()\n        this.position(event.target, 1)\n        event.stopPropagation()\n        break\n      case keys.tab:\n        event.preventDefault()\n        this.position(event.target, 0)\n        event.stopPropagation()\n        break\n      case 32:\n        event.preventDefault()\n        this.hiddenTooltips()\n        event.target.click()\n\n        event.stopPropagation()\n        break\n      default:\n        break\n    }\n  }\n\n  /**\n   *  Esconde todos tooltip\n   *\n   */\n  hiddenTooltips() {\n    const tooltips = document.querySelectorAll('.br-tooltip')\n\n    tooltips.forEach((element) => {\n      element.hidden = true\n      element.style.visbility = 'hidden'\n      element.removeAttribute('data-show')\n    })\n  }\n\n  /**\n   * Define o deslocamento da posição ativa\n   * @property {object} target - referencia ao objeto DOM\n   * @property {number} direction - incremento à posição\n   */\n  positionActive(target, direction) {\n    let contComponent = 0\n    let contComponentActive = 0\n\n    const tabItems2 = target.parentElement.parentElement.querySelectorAll('.tab-item')\n    for (const component of tabItems2) {\n      if (component.classList.contains('is-active') || component.classList.contains('active')) {\n        contComponentActive = contComponent\n      }\n      contComponent += 1\n    }\n    if (tabItems2.length > contComponentActive + direction && contComponentActive + direction >= 0) {\n      this._switchTab(tabItems2[contComponentActive + direction])\n      tabItems2[contComponentActive + direction].focus()\n      let x = ''\n      if (tabItems2[contComponentActive + direction].querySelector('button')) {\n        x = tabItems2[contComponentActive + direction].querySelector('button')\n        x.focus()\n      }\n    }\n  }\n\n  /**\n   * Define o deslocamento da posição ativa do tab-item interno\n   * @property {object} target - referencia ao objeto DOM\n   * @property {number} direction - incremento à posição\n   */\n  position(target, direction) {\n    this.positionQuery(target, direction, '.tab-item')\n  }\n\n  /**\n   * Define o deslocamento da posição ativa do elemento referenciado\n   * @property {object} target - referencia ao objeto DOM\n   * @property {number} direction - incremento à posição\n   * @property {string} query - string de referencia\n   */\n  positionQuery(target, direction, query) {\n    let contComponent = 0\n    // const contComponentActive = 0\n    let contComponentFocus = 0\n    const tabItems2 = target.parentElement.parentElement.querySelectorAll(query)\n    for (const component of tabItems2) {\n      if (component.querySelector('.focus-visible')) {\n        contComponentFocus = contComponent\n      }\n      contComponent += 1\n    }\n    tabItems2[contComponentFocus + direction].querySelector('button').focus()\n    if (tabItems2.length > contComponentFocus + direction && contComponentFocus + direction >= 0) {\n      if (tabItems2[contComponentFocus + direction].querySelector('button')) {\n        tabItems2[contComponentFocus + direction].querySelector('button').focus()\n      }\n    }\n  }\n\n  /**\n   * Define a posição ativa do elemento referenciado\n   * @property {object} target - referencia ao objeto DOM\n   */\n  setPosition(target) {\n    let contComponent = 0\n    let contComponentActive = 0\n\n    const tabItems2 = target.parentElement.parentElement.querySelectorAll('.tab-item')\n    for (const component of tabItems2) {\n      if (component.classList.contains('is-active') || component.classList.contains('active')) {\n        contComponentActive = contComponent\n      }\n      contComponent += 1\n    }\n    if (tabItems2.length > contComponentActive && contComponentActive >= 0) {\n      this.clean()\n      this._switchContent(tabItems2[contComponentActive])\n    }\n  }\n\n  /**\n   * Reinicia estados\n   */\n  clean() {\n    for (const ancor of event.currentTarget.parentElement.querySelectorAll('button')) {\n      ancor.classList.remove('focus-visible')\n      ancor.classList.remove('is-active')\n      ancor.classList.remove('active')\n    }\n    for (const ancor of event.currentTarget.parentElement.querySelectorAll('tab-item')) {\n      ancor.classList.remove('is-active')\n      ancor.classList.remove('active')\n    }\n  }\n\n  /**\n   * Realiza rolagem até a âncora\n   * @property {object} ancor - referencia ao objeto DOM\n   */\n  positionScroll(ancor) {\n    this.navItems = ancor.querySelectorAll('.tab-item')\n    this.lastItempos = Math.ceil(this.navItems[this.navItems.length - 1].getBoundingClientRect().right)\n    this.navigationLeft = Math.floor(this.navItems[0].getBoundingClientRect().left)\n    this.navigationRight = Math.floor(ancor.getBoundingClientRect().right)\n  }\n\n  /**\n   * Muda para a aba referenciada\n   * @property {object} currentTab - referencia ao objeto DOM\n   */\n  _switchTab(currentTab) {\n    for (const tabItem of this.component.querySelectorAll('.tab-nav .tab-item:not([not-tab=\"true\"])')) {\n      if (tabItem === currentTab) {\n        tabItem.classList.add('active')\n        this._selectTab(tabItem, true)\n      } else {\n        tabItem.classList.remove('is-active')\n        tabItem.classList.remove('active')\n        this._selectTab(tabItem, false)\n      }\n    }\n  }\n\n  /**\n   * Muda para o conteudo da aba referenciada\n   * @property {object} currentTab - referencia ao objeto DOM\n   * @property {boolean} value - valor a ser aplicado no aria selected\n   */\n  _selectTab(tabItem, value) {\n    tabItem.querySelector('button').setAttribute('aria-selected', value)\n  }\n\n  /**\n   * Muda para o conteudo da aba referenciada\n   * @property {object} currentTab - referencia ao objeto DOM\n   */\n  _switchContent(currentTab) {\n    for (const button of currentTab.querySelectorAll('button')) {\n      for (const tabPanel of this.component.querySelectorAll('.tab-content .tab-panel')) {\n        if (\n          button.getAttribute('data-panel') === tabPanel.getAttribute('id') ||\n          button.getAttribute('data-target') === tabPanel.getAttribute('id')\n        ) {\n          tabPanel.classList.add('active')\n        } else {\n          tabPanel.classList.remove('is-active')\n          tabPanel.classList.remove('active')\n        }\n      }\n    }\n  }\n}\n\nexport default BRTab",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Tab simples",
+    "arquivo": "tab-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tab com Contadores",
+    "arquivo": "tab-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Somente Icones",
+    "arquivo": "tab-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "tab-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tab em fundo escuro",
+    "arquivo": "tab-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrTab",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\nimport { useState } from \"react\";\n\nimport BrTab, { BrTabProps } from \".\";\nimport BrTabPanel from \"./TabPanel\";\n\nconst items = [\"Panel 1\", \"Panel 2\", \"Panel 3\"];\n\nexport default {\n  title: \"Navegação/Tab\",\n  component: BrTab,\n  args: { items },\n} as Meta<BrTabProps>;\n\nexport const Simples: Story<BrTabProps> = (args) => {\n  const [activeTab, setActiveTab] = useState(0);\n\n  return (\n    <BrTab {...args} activeIndex={activeTab} onChange={setActiveTab}>\n      <BrTabPanel activeIndex={activeTab} index={0}>\n        Painel 1\n      </BrTabPanel>\n      <BrTabPanel activeIndex={activeTab} index={1}>\n        Painel 2\n      </BrTabPanel>\n      <BrTabPanel activeIndex={activeTab} index={2}>\n        Painel 3\n      </BrTabPanel>\n    </BrTab>\n  );\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-tab",
+   "descricao": "O `br-tab` organiza diferentes visões ou painéis de conteúdo na mesma página através de abas navegáveis.\n\nDeclare os itens usando `br-tab-item` no slot padrão. O componente gera automaticamente os botões da barra de navegação e controla a exibição do painel correspondente.\n\n```html\n<br-tab>\n  <br-tab-item label=\"Dados Cadastrais\">\n    <p>Conteúdo da primeira aba.</p>\n  </br-tab-item>\n  <br-tab-item label=\"Documentos\">\n    <p>Conteúdo da segunda aba.</p>\n  </br-tab-item>\n</br-tab>\n```\n\n### Quando usar\n\n- Alternar entre conjuntos equivalentes de informação sem sair da página e sem ordem fixa de leitura.\n\n### Quando evitar\n\n- Processos com etapas sequenciais que dependem de preenchimento prévio: use `br-wizard` ou `br-step`.\n- Links para páginas ou rotas distintas: use `br-link` ou `br-header`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/tab?tab=designer).",
+   "atributos": [
+    {
+     "nome": "active-tab-id",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "ID do tab atualmente ativo"
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "density",
+     "tipo": "TabDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "color-mode",
+     "tipo": "TabColorMode",
+     "padrao": "",
+     "descricao": "Define se o Tab usará um esquema de cores escuro. Valores inválidos são ignorados."
+    },
+    {
+     "nome": "label",
+     "tipo": "",
+     "padrao": "'Abas de Navegação'",
+     "descricao": "Label de acessibilidade para a navegação das tabs"
+    },
+    {
+     "nome": "align-items-tab",
+     "tipo": "TabAlignItems",
+     "padrao": "'start'",
+     "descricao": "Define o alinhamento horizontal dos itens da tab na barra de navegação."
+    },
+    {
+     "nome": "alignment",
+     "tipo": "TabAlignItems",
+     "padrao": "",
+     "descricao": "Alinhamento horizontal. Quando informado, tem precedência sobre `alignItemsTab`; valores inválidos usam `start`."
+    },
+    {
+     "nome": "scroll-disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita o scroll automático da área de conteúdo.\nPor padrão, o scroll vertical fica apenas na região de conteúdo."
+    },
+    {
+     "nome": "scrollable",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Controla o scroll interno. Quando informado, tem precedência sobre `scrollDisabled`."
+    },
+    {
+     "nome": "height",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define a altura máxima da área de conteúdo, ativando o scroll interno quando o conteúdo ultrapassa essa altura."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para inserir os itens das abas (br-tab-item)"
+    },
+    {
+     "nome": "icon-{id}",
+     "descricao": "Ícone da aba cujo `br-tab-item` tem o `id` informado (ex.: `<i slot=\"icon-avisos\" class=\"fas fa-bell\" aria-hidden=\"true\"></i>`). Forma preferida para ícones por classe CSS, como Font Awesome: o elemento fica em light DOM e recebe os estilos globais da página. Tem precedência sobre a prop `icon` do item."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brTabChange",
+     "descricao": "Evento disparado quando um tab é ativado."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-tab-item",
+    "descricao": "Define uma aba e seu respectivo painel de conteúdo dentro do `br-tab`.\n\nDefina o título da aba em `label` ou no slot `label`, e insira o conteúdo do painel no slot padrão. Use `active` para iniciar a aba selecionada e `disabled` para desabilitá-la.",
+    "atributos": [
+     {
+      "nome": "tab-item-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do item da tab.\nCaso não seja fornecido, um ID gerado automaticamente será usado."
+     },
+     {
+      "nome": "tab-item-title",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Define o título do item de tab que aparece no botão de navegação"
+     },
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto do item. Quando informado, tem precedência sobre `tabItemTitle`."
+     },
+     {
+      "nome": "icon",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Ícone da aba como identificador Font Awesome 5 Free presente no cache local (ex.: `fa-solid:bell`), renderizado pelo `br-icon`.\nPara ícones por classe CSS (ex.: Font Awesome), use o slot `icon-{id}` do `br-tab`, a forma\npreferida: `<i slot=\"icon-avisos\" class=\"fas fa-bell\" aria-hidden=\"true\"></i>`.\nO slot tem precedência sobre esta prop.\nUso descontinuado: classes CSS nesta prop (ex.: `fas fa-bell`) não são exibidas no Shadow DOM,\ngeram aviso e devem migrar para o slot `icon-{id}`. Nomes fora do cache local não são carregados remotamente."
+     },
+     {
+      "nome": "only-icon",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Define se exibe apenas o ícone, sem texto"
+     },
+     {
+      "nome": "icon-only",
+      "tipo": "boolean",
+      "padrao": "",
+      "descricao": "Exibe apenas o ícone. Quando informado, tem precedência sobre `onlyIcon`."
+     },
+     {
+      "nome": "is-active",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Define se o item de tab está ativo/visível"
+     },
+     {
+      "nome": "active",
+      "tipo": "boolean",
+      "padrao": "",
+      "descricao": "Estado ativo atual. Quando informado, tem precedência sobre `isActive`."
+     },
+     {
+      "nome": "counter",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Define contador do item de tab (exibido abaixo do botão)"
+     },
+     {
+      "nome": "color-mode",
+      "tipo": "'dark'",
+      "padrao": "",
+      "descricao": "Define se o Tab usará um esquema de cores escuro"
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para o conteúdo do item da aba."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brTabItemPropsChange",
+      "descricao": "Evento disparado quando as propriedades do tab-item mudam.\nO componente pai (br-tab) escuta este evento para atualizar a navegação."
+     }
+    ]
+   }
+  ]
+ }
+}

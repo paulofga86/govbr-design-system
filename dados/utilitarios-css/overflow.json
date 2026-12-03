@@ -1,0 +1,18 @@
+{
+ "id": "overflow",
+ "tipo": "utilitario-css",
+ "titulo": "overflow",
+ "resumo": "Use o utilitário de overflow para definir como o conteúdo que ultrapassa a área do elemento atual seja tratado.",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/css/overflow",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>É possível modificar o comportamento de acordo com o breakpoint.</p>\n<ul>\n<li><code>overflow[-breakpoint]-auto</code>: cria barra de rolagemm</li>\n<li><code>overflow[-breakpoint]-hidden</code>: esconde conteúdo excedente</li>\n</ul>\n<p>Exemplo de uso:</p>\n<pre><code class=\"language-html\">&lt;!-- Irá criar barra de rolagem --&gt;\n&lt;p class=&quot;overflow-auto&quot; style=&quot;width: 300px&quot;&gt;\n  Texto com conteúdo muito grande. Texto com conteúdo muito grande. Texto com conteúdo muito grande\n&lt;/p&gt;\n\n&lt;!-- Irá criar barra de rolagem em desktop --&gt;\n&lt;p class=&quot;overflow-lg-auto&quot; style=&quot;width: 300px&quot;&gt;\n  Texto com conteúdo muito grande. Texto com conteúdo muito grande. Texto com conteúdo muito grande\n&lt;/p&gt;\n\n&lt;!-- Irá esconder o conteúdo em excesso --&gt;\n&lt;p class=&quot;overflow-hidden&quot; style=&quot;width: 300px&quot;&gt;\n  Texto com conteúdo muito grande. Texto com conteúdo muito grande. Texto com conteúdo muito grande\n&lt;/p&gt;\n\n&lt;!-- Irá esconder o conteúdo em excesso no celular e mostrar barra de rolagem em desktop --&gt;\n&lt;p class=&quot;overflow-hidden overflow-lg-auto&quot; style=&quot;width: 300px&quot;&gt;\n  Texto com conteúdo muito grande. Texto com conteúdo muito grande. Texto com conteúdo muito grande\n&lt;/p&gt;\n</code></pre>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [],
+  "exemplos": []
+ }
+}

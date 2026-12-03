@@ -1,0 +1,18 @@
+{
+ "id": "display",
+ "tipo": "utilitario-css",
+ "titulo": "display",
+ "resumo": "Modifique o tipo de display usando as classes:",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/css/display",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<ul>\n<li><code>d-none</code></li>\n<li><code>d-block</code></li>\n<li><code>d-flex</code></li>\n<li><code>d-inline</code></li>\n<li><code>d-inline-block</code></li>\n<li><code>d-inline-flex</code></li>\n</ul>\n<h2>Breakpoints</h2>\n<p>Informe o breakpoint de aplicação do display usando o formato <code>d-breakpoint-display</code>.</p>\n<pre><code class=\"language-html\">&lt;!-- display inline para qualquer breakpoint --&gt;\n&lt;div class=&quot;p-inline&quot;&gt;Conteúdo&lt;/div&gt;\n&lt;!-- display muda conforme breakpoint --&gt;\n&lt;div class=&quot;d-none d-sm-block d-lg-flex&quot;&gt;Conteúdo&lt;/div&gt;\n</code></pre>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [],
+  "exemplos": []
+ }
+}

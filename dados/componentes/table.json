@@ -1,0 +1,925 @@
+{
+ "id": "table",
+ "tipo": "componente",
+ "titulo": "Table (Tabela)",
+ "resumo": "A Table (Tabela) é um conjunto de dados organizados em linhas e colunas.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/table",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>A <em>Table</em> (Tabela) é um conjunto de dados organizados em linhas e colunas.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize a <em>Table</em> quando houver necessidade de organizar as informações de uma maneira intuitiva, com uma estrutura lógica que facilite a compreensão do conteúdo, utilizando o uso de hierarquia ou alfabetização.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>A <em>Table</em> é estruturada em:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Barra de Título</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Item</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Barra Contextual</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Item</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td><em>Header</em> da Tabela</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/header?tab=designer\">Header</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Linhas</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Divider</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Barra de Paginação</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/footer?tab=designer\">Footer</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Colunas</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Divider</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Barra de Título (Opcional)</h4>\n<p>A - A barra de título tem a função de exibir o título da tabela, texto usado para descrever o assunto da tabela. Caso seja necessário utilizá-lo, deve-se prezar por um tom e voz curto e objetivo. Não é recomendado utilizar um texto com mais de uma linha.</p>\n<p>B - A barra de título também tem a função de abrigar ícones de ações utilitárias.</p>\n<h5>Quantidade de ícones de ação</h5>\n<p>Tendo em vista a otimização do conteúdo na barra de título, recomendamos a utilização de até 4 ícones dispostos lado a lado na barra de título. Caso seja necessário utilizar uma quantidade maior, deve-se optar pelo uso do <em>menu</em> flutuante, que será acessado pelo botão <code>Ellipsis-v</code>. Veja o exemplo a seguir.</p>\n<p>A - Recomendamos utilizar até 4 ícones dispostos lado a lado;</p>\n<p>B - Com mais de 4 ícones de ação, utilize o botão de acesso ao <em>menu</em> flutuante;</p>\n<h4>2. Barra Contextual (Opcional)</h4>\n<p>A barra contextual tem a função de exibir informações, ou ações contextuais referentes a uma, ou várias linhas selecionadas. Ao realizar a seleção de alguma linha, a barra contextual deverá aparecer logo abaixo da barra de títulos, deslocando as linhas da tabela para baixo e exibindo as ações ou informações relacionadas. Observe abaixo:</p>\n<p>A barra contextual pode conter:</p>\n<ol>\n<li><em>Texto Contextual</em></li>\n<li><em>Itens de Ação Contextual</em></li>\n</ol>\n<h4>3. <em>Header</em> da Tabela (Obrigatório)</h4>\n<p>O <em>header</em> da tabela é um elemento obrigatório, pois descreve o tipo de conteúdo exibido em cada coluna.</p>\n<h5>Nome da coluna</h5>\n<h6>Tom e Voz</h6>\n<p>O nome da coluna, texto que descreve o tipo de conteúdo exibido, deve ser conciso de modo a comunicar a sua mensagem de maneira mais eficiente possível. Estes textos não devem ser extensos (preferencialmente com quantidade de caracteres menor que os dados referentes).</p>\n<blockquote>\n<p><em>Dica</em>: faça uma lista de palavras-chave e depois escolha as mais relevantes para sua necessidade.</p>\n</blockquote>\n<p><em>Exemplo</em>: nomes como \"Data Inicial\" e \"Data Final\" podem ser utilizados como \"Inicial\" e \"final\" respectivamente.</p>\n<h4>4. Linhas (Obrigatório)</h4>\n<p>As linhas são elementos obrigatórios e apresentam os dados ou informações organizadas por colunas. Podem também conter funcionalidades para manipulação destes dados. Observe abaixo:</p>\n<ol>\n<li><em>Dados ou Elementos Interativos</em></li>\n<li><em>Ação Expandir/Retrair</em></li>\n<li><em>Seleção de Linhas</em></li>\n</ol>\n<h5>Dados ou elementos interativos</h5>\n<p>Os dados de uma linha podem conter:</p>\n<ul>\n<li>Ícones</li>\n<li><em>Links</em></li>\n<li>Textos</li>\n<li>Componentes de formulários (<em>checkbox</em>, <em>text</em>, <em>radio</em>, <em>select</em>...)</li>\n</ul>\n<h4>Estado <em>Hover</em> em tabelas sem interatividade (opcional)</h4>\n<p>Em tabelas muito extensas, sem interatividade, recomendamos a utilização do Estado <em>Hover</em> visando auxiliar o usuário durante a leitura dos dados na localização e acompanhamento das informações através do <em>mouse</em>, desta forma, \"marcando\" a linha com o ponteiro do <em>mouse</em> enquanto ocorre a leitura dos dados, desta forma a seta do cursor deverá ser apresentado no seu formato padrão. Ver exemplo abaixo:</p>\n<h4>5. Barra de Paginação (Opcional)</h4>\n<p>A paginação é exibida na parte inferior de uma tabela. Os controles de paginação fornecem acesso rápido a todas as páginas, enquanto indicam e permitem a configuração da quantidade de linhas de uma tabela. Consulte mais detalhes a respeito da paginação na documentação específica do componente <em>Pagination</em>.</p>\n<h4>6. Colunas (Obrigatório)</h4>\n<p>A coluna é um elemento obrigatório e essencial da tabela, pois para constituir uma tabela é necessário pelo menos uma coluna. Esta faz intersecção com o <em>Header</em> da tabela e a linha da tabela e abrigam os dados tanto do <em>Header</em> como da linha. O número de colunas em uma tabela é ilimitado e sua largura depende do tamanho do conteúdo interno.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<h4><em>Grid</em> de 12 e 8 colunas</h4>\n<p>Nas <em>grids</em> de 12 e 8 colunas o comportamento responsivo padrão funciona com a quebra de linha do conteúdo interno das células da tabela. Esse é o comportamento padrão oferecido pela estrutura <em>HTML</em>. É importante observar, que este comportamento padrão ocorre não apenas com textos, mas em todos os tipos de conteúdo interno às células da tabela, como, por exemplo: ícones, botões ou imagens em sequência.</p>\n<p>Veja abaixo:</p>\n<h5>Truncamento</h5>\n<p>Pode-se utilizar um recurso para limitar o número de caracteres nas células e exibir apenas o início de cada texto. Os textos devem ser truncados exibindo as reticências no final. Ao passar o <em>mouse</em> sobre o texto truncado é revelado o texto completo pelo uso de <em>tooltip</em>. Veja o exemplo abaixo.</p>\n<h4><em>Grid</em> de 4 colunas</h4>\n<p>Na <em>Grid</em> de 4 colunas, tendo em vista a característica bastante horizontal da tabela, é recomendável utilizar o recurso de rolagem, caso seja necessário exibir muitas colunas na tabela. Consulte detalhes em <em>Comportamento &gt; Rolagem</em>.</p>\n<h5>Sugestão de usabilidade em <em>grids</em> de 4 Colunas</h5>\n<p>Sempre que possível, opte pela utilização dos recursos de busca e paginação, visando garantir uma melhor usabilidade, principalmente em <em>layouts</em> reduzidos.</p>\n<h5><em>Grid</em> de 4 colunas - Responsividade da barra contextual e da barra de título</h5>\n<p>Na barra contextual e barra de títulos o conjunto de ícones de ação podem ser agrupados em um único ícone. E as ações acessadas a partir do <em>menu</em> flutuante. Observe o exemplo abaixo:</p>\n<p>A - Os ícones de ação são dispostos lado a lado nas barra de título e contextual;</p>\n<p>B - Os ícones de ação são agrupados em um único ícone de <em>menu</em> flutuante.</p>\n<p><strong>Atenção:</strong> É importante lembrar que quando houver mais de quatro ícones de ação na barra de título, é recomendável a utilização do ícone <code>Ellipsis-V</code> para o <em>menu</em> flutuante. Observe o exemplo acima.</p>\n<h3>2. Rolagem</h3>\n<p>O comportamento de rolagem visa solucionar problemas de exibição de conteúdos muito extensos na tabela ou exibir conteúdo em espaços restritos.</p>\n<h4>Rolagem vertical</h4>\n<p>Na rolagem vertical, a barra de título, o <em>Header da Table</em> e a barra de paginação permanecem fixas enquanto a rolagem ocorrerá apenas nas linhas da tabela. A barra de rolagem deverá ser posicionado na extrema direita da tabela entre o <em>Header da Table</em> e a barra de paginação.</p>\n<h4>Rolagem horizontal</h4>\n<p>A rolagem horizontal visa solucionar a exibição de uma tabela com muitas colunas em um espaço restrito. Neste caso, a barra de paginação e a barra de título permanecem fixas enquanto todo conteúdo da tabela deverá ser deslocado horizontalmente durante a rolagem. A barra de rolagem fica posicionada logo acima da barra de paginação.</p>\n<p>Em <em>layouts</em> muito pequenos como em dispositivos móveis (<em>Grid</em> de 4 colunas), o uso de barras de rolagem simples, também deverão ser utilizados considerando todo o conteúdo da tabela.</p>\n<h3>3. Expandir e <em>collapse</em></h3>\n<p>Este comportamento visa expandir a visualização de uma linha da tabela e exibir um conteúdo oculto, seja um painel, seja uma imagem ou qualquer outro conteúdo.</p>\n<p>A expansão da linha ocorre quando o usuário clicar sobre o botão <code>Chevron-Down</code> que se localiza no início de cada linha. Após a expansão ocorrer, o botão muda seu ícone para <code>Chevron-Up</code> e o usuário poderá recolher a visualização do conteúdo. Observe abaixo.</p>\n<p>Observe que o conteúdo exibido após a expansão da linha é marcado com uma sombra, fazendo diferenciação de hierarquia.</p>\n<p><strong>Atenção:</strong> O conteúdo que será expandido internamente em cada linha, deve ser diagramado com cautela. O excesso de informação e elementos interativos podem confundir o usuário, atrapalhando a leitura e o entendimento dos dados encontrados na tabela. Evite componentes como: tabela, <em>card</em>, ou qualquer outro componente complexo responsável por organizar, ordenar informações em excesso. O uso mais comum de apresentar estes dados adicionais seria por uso de listas.</p>\n<h3>4. Seleção de linhas</h3>\n<p>O comportamento de seleção de linhas é necessário quando o usuário deseja realizar uma ação posterior referente ao conteúdo desta linha. A seleção da linha ocorre quando o usuário marca o <em>checkbox</em> localizado no início de cada linha. Neste caso, toda linha assume o estado selecionado.</p>\n<p>Após selecionada a linha, poderá ser utilizada a <em>Barra Contextual</em> que conterá informações e ações referentes à linha selecionada. Esta surgirá logo abaixo da barra de título. Quando forem selecionadas uma ou mais linhas da tabela, mas não todas, o <em>checkbox</em> do <em>header</em> da tabela assumirá o estado intermediário, indicando que uma ou algumas linhas estão selecionadas. Observe abaixo:</p>\n<p>O usuário também poderá selecionar todas as linhas simultaneamente, clicando no <em>checkbox</em> localizado no <em>header</em> da tabela. Neste caso, o <em>checkbox</em> no <em>header</em> da tabela assumirá o estado selecionado.</p>\n<h3>5. Densidade</h3>\n<p>O componente <em>table</em> possui três categorias de densidade.</p>\n<h4>Baixa densidade</h4>\n<p>Utilize baixa densidade quando o projeto de <em>layout</em> permitir mais espaço ou quando houver necessidade de dar mais destaque ao componente <em>Table</em>.</p>\n<h4>Densidade padrão</h4>\n<p>É a forma comum do componente <em>Table</em>. Oferece um espaçamento interno adequado e equilibrado para vários tipos de projetos.</p>\n<h4>Alta densidade</h4>\n<p>Utilize alta densidade quando for necessário usar o componente <em>Table</em> em espaços mais restritos ou otimizar o conteúdo em tela.</p>\n<p>Consulte especificações de Densidade em <em>Design Tokens</em>.</p>\n<p><strong>OBS:</strong> Atentar-se para a correta utilização das densidades, onde a densidade escolhida afetará toda a estrutura da tabela (linhas e colunas).</p>\n<h3>6. Busca</h3>\n<p>Este comportamento tem a função de auxiliar o usuário na procura por algum conteúdo específico na tabela. O usuário poderá fazer a busca por palavra-chave acionando o botão <code>Search</code> na barra de título da tabela. Observe abaixo:</p>\n<p>A - O usuário aciona o botão <code>Search</code> na barra de título para abrir a opção de busca;</p>\n<p>B - Após acionar o botão <code>Search</code>, o campo de busca aparece por cima da barra de título cobrindo os demais elementos e, ao lado dele, será exibido o botão fechar;</p>\n<p>C - Enquanto o usuário digitar a palavra-chave no campo de busca, as palavras correspondentes à pesquisa serão destacadas automaticamente no conteúdo da tabela, e só serão exibidas as linhas contendo a palavra-chave digitada;</p>\n<p>D - O usuário poderá ocultar o campo de busca clicando no botão fechar.</p>\n<h3>7. Estados</h3>\n<p>O componente <em>Table</em> possui os seguintes estados:</p>\n<h4>Estado <em>hover</em></h4>\n<p>O estado <em>hover</em> ocorre quando o usuário passa o <em>mouse</em> sobre a linha da tabela.</p>\n<h4>Estado selecionado</h4>\n<p>O estado selecionado ocorre quando o usuário seleciona uma ou todas as linhas da tabela através do <em>checkbox</em>.</p>\n<h3>8. Agrupamento de colunas e linhas</h3>\n<p>Sempre que possível opte pela utilização de tabelas simples, pois, múltiplos níveis de cabeçalhos para colunas podem confundir usuários que se utilizam de leitores de tela, contudo, em alguns casos, existe a necessidade da utilização de tabelas complexas que requerem mais do que um nível de cabeçalhos de linhas e/ou colunas. Essa organização visa garantir uma maior liberdade e flexibilidade na organização das informações apresentadas.</p>\n<h4>Agrupamento por colunas</h4>\n<h4>Agrupamento por linhas</h4>\n<p><strong>OBS:</strong> Para mais informações consultar \"Tables with irregular headers\", da W3C na área de referências.</p>\n<h3>9. Ordenação</h3>\n<p>O comportamento de ordenação tem a utilidade de organizar o conteúdo das colunas exibidas na tabela à partir de uma lógica de visualização, ou seja: ordem crescente ou decrescente. Para ordenar a visualização da tabela, o usuário poderá clicar em qualquer área da célula do <em>header</em> que esteja com o texto no seu estado interativo. A cada novo <em>click</em> o ícone e a cor do estado mudará, garantindo um <em>feedback</em> visual e indicando o tipo de ordenação utilizado na coluna.</p>\n<p>Após clicar no <em>header</em> de uma coluna que esteja no estado interativo, sua celular mudará para o estado ordenado, indicando que houve uma mudança na ordenação da coluna. Ver sequência e estados de acionamentos abaixo:</p>\n<p><strong>Atenção:</strong> Na ordenação, o usuário só poderá selecionar um parâmetro por vez (Sem ordenação, Crescente ou Decrescente).</p>\n<h4>Possibilidade de ordenação de tabelas</h4>\n<p>O header da tabela poderá ser apresentado, de forma opcional, de duas maneiras distintas. Ver exemplo abaixo:</p>\n<p>Desta maneira, o usuário poderá ser apresentando a funcionalidade de ordenação, através de uma representação interativa ou <em>feedback</em> visual (B) ou sem o estado interativo, onde não será possível ordenar o conteúdo da coluna da tabela (A).</p>\n<h4>Ordenação em tabelas complexas</h4>\n<p>O comportamento de ordenação em tabelas complexas poderá ser utilizado apenas nas colunas mais próxima às linhas, não podendo ser aplicado em colunas que agrupem outras colunas. Ver exemplos abaixo:</p>\n<h4>Ícones de ordenação</h4>\n<p>Para indicar qual coluna está ordenada, será exibido um ícone com seta para baixo (decrescente) ou para cima (crescente) ao lado do nome da coluna. A ausência de setas ou uso de seta dupla (com estado <em>hover</em>) significa que a coluna está com ordenação padrão. Observe a seguir:</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<p>Para que as tabelas atendam aos padrões do Design System de forma satisfatória é necessário atentar-se a algumas recomendações:</p>\n<ul>\n<li>Antes de optar pelo agrupamento de linhas ou colunas nas tabelas, é necessário atentar-se para a possibilidade de simplificação das informações, evitando ao máximo problemas de entendimento devido ao excesso de informações apresentadas.</li>\n<li>Para uma melhor organização, deve-se optar por fazer separações visuais nítidas com o uso de recursos com bordas destacadas entre os agrupamentos.</li>\n<li>Evite o uso de colunas com células vazias.</li>\n<li>Sempre que uma ordenação estiver sendo feita, a coluna estiver selecionada deverá ser apresentada com o estado ativo e com ícone visível.</li>\n<li>Quando o cabeçalho da tabela não disponibilizar a funcionalidade de ordenação, o rótulo utilizado não deverá ser apresentado na cor do seu estado interativo.</li>\n</ul>\n<p><strong>OBS:</strong> Essas recomendações visam beneficiar não somente as pessoas que possuem necessidades especiais, como também busca facilitar o entendimento para os demais usuários.</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Barra de Título</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Barra de Título</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Fundo Escuro)</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Fundo Escuro)</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Header da Tabela</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Header da Tabela</td>\n<td>background</td>\n<td><code>--gray-5</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Fundo Escuro)</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Fundo Escuro)</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Linhas</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Linhas</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Linhas (Fundo Escuro)</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Linhas (Fundo Escuro)</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Fundo Escuro)</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Fundo Escuro)</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Estado Ordenação</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n<th style=\"text-align: center;\">Opacity</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Header da Tabela</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-80</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Header da Tabela</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-80</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-xs</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Fundo Escuro)</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Header da Tabela (Fundo Escuro)</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-xs</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Barra de Título</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Header da Tabela</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Linhas</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Barra de Título (Densidade Padrão)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Densidade Padrão)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Densidade Padrão)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Densidade Padrão)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Densidade Padrão)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Densidade Padrão)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Densidade Padrão)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Densidade Padrão)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Linhas (Densidade Padrão)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Linhas (Densidade Padrão)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Linhas (Densidade Padrão)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Linhas (Densidade Padrão)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Densidade Padrão)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Densidade Padrão)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Densidade Padrão)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Densidade Padrão)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Baixa Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Baixa Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Baixa Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Baixa Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Baixa Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Baixa Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Baixa Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Baixa Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Linhas (Baixa Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Linhas (Baixa Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Linhas (Baixa Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Linhas (Baixa Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Baixa Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Baixa Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Baixa Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Baixa Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Alta Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Alta Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Alta Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Título (Alta Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Alta Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Alta Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Alta Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Header da Tabela (Alta Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Linhas (Alta Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Linhas (Alta Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Linhas (Alta Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Linhas (Alta Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Alta Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Alta Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Alta Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Paginação (Alta Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra (Collapse e Scroll)</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Offset (px)</th>\n<th style=\"text-align: center;\">Offset Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Header</td>\n<td style=\"text-align: center;\">1</td>\n<td style=\"text-align: center;\"><code>--surface-offset-sm</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">Linha</td>\n<td style=\"text-align: center;\">1 ou -1</td>\n<td style=\"text-align: center;\"><code>--surface-offset-sm</code> ou <code>--surface-offset-sm-n</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">Footer</td>\n<td style=\"text-align: center;\">-1</td>\n<td style=\"text-align: center;\"><code>--surface-offset-sm-n</code></td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Blur (px)</th>\n<th style=\"text-align: center;\">Blur Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Header e Linha</td>\n<td style=\"text-align: center;\">6</td>\n<td style=\"text-align: center;\"><code>--surface-blur-lg</code></td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Camada</th>\n<th style=\"text-align: center;\">Layer Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Header e Linha</td>\n<td style=\"text-align: center;\">1</td>\n<td style=\"text-align: center;\"><code>--z-index-layer-1</code></td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/WAI/tutorials/tables/irregular/\">Tables with irregular headers</a></li>\n</ul>",
+  "acessibilidade": "<h1>Acessibilidade no Table</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>A navegação deve seguir de célula em célula do componente <em>table</em>, começando pela primeira célula na coluna à esquerda e na linha do topo, e seguindo para a próxima célula à direita até alcançar a última célula na coluna à direita. Em seguida, deve passar para a próxima linha e repetir o mesmo processo;</p>\n</li>\n<li>\n<p>Quando houver controles interativos dentro das células do <em>table</em>, garanta que entrem no fluxo de navegação seguindo a ordem da tabulação;</p>\n</li>\n<li>\n<p>Para percorrer a navegação no <em>table</em> via teclado, utilize a tecla <code>Tab</code>;</p>\n</li>\n<li>\n<p>Quando houver caixas de seleção com foco dentro das células do <em>table</em>, a navegação pode ser feita por meio das teclas direcionais no teclado <code>arrow keys</code> (para cima ou para baixo);</p>\n</li>\n<li>\n<p>Os controles interativos devem ser acionados a partir das teclas <code>Enter</code> ou <code>Space</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>É importante que os <em>tables</em> sejam projetados de forma acessível, o que significa que devem possuir cabeçalho de linha e colunas claramente identificáveis, rótulos de célula claros e navegação por teclado consistente;</p>\n</li>\n<li>\n<p>Evite o uso de colunas com células vazias;</p>\n</li>\n<li>\n<p>Utilize o ícone com a indicação <code>sort</code> nas colunas que tenham controle de ordenação. Se a coluna já foi ordenada, utilize os ícones com as indicações correspondentes à ordem em que ela se encontra (<code>sort-up</code> ou <code>sort-down</code>);</p>\n</li>\n<li>\n<p>Sempre que uma ordenação for realizada, apresente a coluna selecionada com o estado ativo e com ícone visível.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p><strong>Sempre</strong> utilize a estrutura de <em>tags</em> semânticas para o <em>table</em> (<code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;td&gt;</code>). Isso auxilia na identificação das informações pelos leitores de tela;</p>\n</li>\n<li>\n<p>Forneça informações suficientes sobre os controles interativos, por meio dos atributos <code>title</code> ou <code>aria-label</code>, para que os usuários de leitores de tela possam entender e interagir com eles;</p>\n</li>\n<li>\n<p>Utilize o atributo <code>aria-sort</code> nos controles de ordenação de colunas.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/data-table/accessibility\">Carbon Design System</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-table",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "small, medium ou large",
+      "Modifica a densidade"
+     ],
+     [
+      "data-search",
+      "boolean",
+      "",
+      "Necessário para busca"
+     ],
+     [
+      "data-selection",
+      "boolean",
+      "",
+      "Necessário para seleção de linhas"
+     ],
+     [
+      "data-toogle",
+      "boolean",
+      "",
+      "Necessário para expansão de linha"
+     ],
+     [
+      "class",
+      "string",
+      "no-hover",
+      "Desativa no hover de linha"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const tableList = []\nfor (const [index, brTable] of window.document.querySelectorAll('.br-table').entries()) {\n  tableList.push(new core.BRTable('br-table', brTable, index))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-table {\n  --table-padding: var(--spacing-scale-3x);\n  --table-row-size: var(--table-row-medium);\n  --table-row-small: var(--spacing-scale-base);\n  --table-row-medium: var(--spacing-scale-2x);\n  --table-row-large: var(--spacing-scale-3x);\n}\n.br-table caption {\n  opacity: 0;\n  position: absolute;\n  z-index: -1;\n}\n.br-table .responsive {\n  overflow: auto;\n}\n.br-table tr:hover td.column-collapse {\n  background-color: var(--background-alternative);\n  background-image: none;\n}\n.br-table .column-collapse {\n  background-color: var(--background-alternative);\n  width: 40px;\n}\n.br-table .column-checkbox {\n  width: 24px;\n}\n.br-table .table-header {\n  position: relative;\n}\n.br-table .table-header.show .top-bar {\n  opacity: 0;\n  pointer-events: none;\n}\n.br-table .top-bar {\n  align-items: center;\n  display: flex;\n  padding: var(--spacing-scale-base) var(--spacing-scale-2x) var(--spacing-scale-base) var(--table-padding);\n}\n.br-table .top-bar .title,\n.br-table .top-bar .table-title {\n  color: var(--color);\n  flex-grow: 1;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-table .top-bar .actions-trigger {\n  margin-right: var(--spacing-scale-base);\n}\n.br-table .top-bar .dropdown [data-toggle=dropdown] + *,\n.br-table .top-bar .dropdown [data-toggle=dropdown-legacy] + * {\n  left: auto;\n  right: 0;\n}\n@media (min-width: 576px) {\n  .br-table .top-bar title {\n    font-size: var(--font-size-scale-up-03);\n    line-height: var(--font-line-height-medium);\n  }\n}\n.br-table .search-bar {\n  align-items: center;\n  bottom: 0;\n  display: none;\n  height: 56px;\n  left: 0;\n  padding-left: var(--table-padding);\n  padding-right: var(--spacing-scale-2x);\n  position: absolute;\n  right: 0;\n  top: 0;\n}\n.br-table .search-bar.show {\n  display: flex;\n}\n.br-table .search-bar .br-input {\n  flex: 1;\n}\n.br-table .search-bar .br-input label {\n  display: none;\n}\n.br-table .search-bar .br-input input {\n  margin-bottom: 0;\n  margin-top: 0;\n}\n.br-table .search-bar .br-input input + .br-button {\n  --button-size: var(--button-small);\n  margin-top: 0;\n  position: absolute;\n  right: var(--spacing-scale-half);\n  top: 0;\n}\n.br-table .search-bar .br-input + .br-button {\n  margin-left: var(--table-row-medium);\n}\n.br-table .selected-bar,\n.br-table .selection-bar {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n  --table-padding: var(--spacing-scale-base) var(--spacing-scale-2x);\n  align-items: center;\n  background-color: var(--interactive-light);\n  bottom: 0;\n  color: var(--color);\n  display: none;\n  left: 0;\n  padding: var(--table-padding);\n  right: 0;\n  top: 0;\n}\n.br-table .selected-bar.show,\n.br-table .selection-bar.show {\n  display: flex;\n}\n.br-table .selected-bar .info,\n.br-table .selection-bar .info {\n  align-items: center;\n  display: flex;\n  flex-grow: 1;\n  white-space: nowrap;\n}\n.br-table .selected-bar .info [data-toggle=check-all],\n.br-table .selected-bar .info .select-all,\n.br-table .selection-bar .info [data-toggle=check-all],\n.br-table .selection-bar .info .select-all {\n  font-size: var(--font-size-scale-up-03);\n  margin-right: var(--spacing-scale-half);\n  padding: 0;\n}\n.br-table .selected-bar .text,\n.br-table .selected-bar .count,\n.br-table .selection-bar .text,\n.br-table .selection-bar .count {\n  line-height: var(--font-line-height-low);\n  padding-right: var(--spacing-scale-half);\n}\n.br-table .selected-bar.is-active, .br-table .selected-bar.active,\n.br-table .selection-bar.is-active,\n.br-table .selection-bar.active {\n  opacity: 1;\n  top: 0;\n}\n.br-table .footer,\n.br-table .table-footer {\n  padding: var(--spacing-scale-base) var(--spacing-scale-2x) var(--spacing-scale-base) var(--table-padding);\n}\n.br-table .footer .br-input .br-button,\n.br-table .table-footer .br-input .br-button {\n  transform: rotate(180deg);\n}\n.br-table .footer .br-list,\n.br-table .table-footer .br-list {\n  bottom: 100%;\n}\n.br-table.small table,\n.br-table.small .headers,\n.br-table.small .clone-headers .item {\n  --table-row-size: var(--table-row-small);\n}\n.br-table.medium table,\n.br-table.medium .headers,\n.br-table.medium .clone-headers .item {\n  --table-row-size: var(--table-row-medium);\n}\n.br-table.large table,\n.br-table.large .headers,\n.br-table.large .clone-headers .item {\n  --table-row-size: var(--table-row-large);\n}\n.br-table.inverted, .br-table.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-table.inverted.inverted, .br-table.inverted.dark-mode, .br-table.dark-mode.inverted, .br-table.dark-mode.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-table.inverted.inverted.inverted .br-input,\n.br-table.inverted.inverted.inverted .br-input label, .br-table.inverted.inverted.dark-mode .br-input,\n.br-table.inverted.inverted.dark-mode .br-input label, .br-table.inverted.dark-mode.inverted .br-input,\n.br-table.inverted.dark-mode.inverted .br-input label, .br-table.inverted.dark-mode.dark-mode .br-input,\n.br-table.inverted.dark-mode.dark-mode .br-input label, .br-table.dark-mode.inverted.inverted .br-input,\n.br-table.dark-mode.inverted.inverted .br-input label, .br-table.dark-mode.inverted.dark-mode .br-input,\n.br-table.dark-mode.inverted.dark-mode .br-input label, .br-table.dark-mode.dark-mode.inverted .br-input,\n.br-table.dark-mode.dark-mode.inverted .br-input label, .br-table.dark-mode.dark-mode.dark-mode .br-input,\n.br-table.dark-mode.dark-mode.dark-mode .br-input label {\n  --color: var(--color-dark);\n  --focus-color: var(--focus-color-dark);\n}\n.br-table.inverted.inverted .page.active, .br-table.inverted.dark-mode .page.active, .br-table.dark-mode.inverted .page.active, .br-table.dark-mode.dark-mode .page.active {\n  --interactive-rgb: var(--active-rgb);\n  background-color: var(--background-light);\n  color: var(--active);\n}\n.br-table.inverted th,\n.br-table.inverted td.column-collapse,\n.br-table.inverted tr:hover td.column-collapse, .br-table.dark-mode th,\n.br-table.dark-mode td.column-collapse,\n.br-table.dark-mode tr:hover td.column-collapse {\n  background-color: var(--background-dark);\n}\n.br-table.no-hover td:not(.column-collapse):hover td {\n  background: none;\n}\n\n/*# sourceMappingURL=table.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Collapse from '../../partial/js/behavior/collapse'\nimport Dropdown from '../../partial/js/behavior/dropdown'\n\n/** Classe para instanciar um objeto BRTable*/\n/* eslint-disable complexity */\nclass BRTable {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   * @param {number} sequence - 'índice do componente para sobreposição'\n   */\n  constructor(name, component, sequence) {\n    this.name = name\n    this.component = component\n    this._header = this.component.querySelector('.header, .table-header')\n    this._table = this.component.querySelector('table')\n    this._sequence = sequence\n    this._setBehaviors()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehaviors() {\n    this._makeResponsiveTable()\n    this._setHeaderWidth()\n    this._searchBehavior()\n    this._dropdownBehavior()\n    this._collpaseBehavior()\n    this._densityBehavior()\n    this._setClickActions()\n  }\n\n  /**\n   * Configura reponsividade da tabela\n   * @private\n   */\n  _makeResponsiveTable() {\n    const responsiveClass = 'responsive'\n    if (!this.component.querySelector(`.${responsiveClass}`)) {\n      const responsiveElement = document.createElement('div')\n      responsiveElement.classList.add(responsiveClass)\n      responsiveElement.appendChild(this._table)\n      this._header.after(responsiveElement)\n    }\n  }\n\n  /**\n   * Configura rolagem\n   * @private\n   */\n  _makeScroller() {\n    const scrollerTag = document.createElement('div')\n    scrollerTag.classList.add('scroller')\n    for (const header of this._table.querySelectorAll('thead tr th')) {\n      const clonedHeader = document.createElement('div')\n      clonedHeader.classList.add('item')\n      clonedHeader.innerHTML = header.innerHTML\n      if (header.offsetWidth) {\n        clonedHeader.style.flex = `1 0 ${header.offsetWidth}px`\n      }\n      scrollerTag.appendChild(clonedHeader)\n      const checkbox = clonedHeader.querySelector('.br-checkbox')\n      if (checkbox) {\n        const input = checkbox.querySelector('input')\n        const label = checkbox.querySelector('label')\n        input.id = `${input.id}-clone`\n        label.setAttribute('for', input.id)\n      }\n    }\n    return scrollerTag\n  }\n\n  /**\n   * Configura largura do cabeçalho\n   * @private\n   */\n  _setHeaderWidth() {\n    for (const clonedHeader of this.component.querySelectorAll('.headers > div')) {\n      for (const [index, header] of this.component.querySelectorAll('table thead tr th').entries()) {\n        clonedHeader.children[index].style.flex = `1 0 ${header.offsetWidth}px`\n      }\n    }\n  }\n\n  /**\n   * Configura coportamento do dropdown\n   * @private\n   */\n  _dropdownBehavior() {\n    this.component.querySelectorAll('[data-toggle=\"dropdown\"]').forEach((trigger) => {\n      const config = {\n        iconToHide: 'fa-chevron-up',\n        iconToShow: 'fa-chevron-down',\n        trigger,\n        useIcons: true,\n      }\n      this.dropdown = new Dropdown(config)\n      this.dropdown.setBehavior()\n    })\n  }\n\n  /**\n   * Configura comportamento de colapsar\n   * @private\n   */\n  _collpaseBehavior() {\n    this.component.querySelectorAll('[data-toggle=\"collapse\"]').forEach((trigger) => {\n      const config = {\n        iconToHide: 'fa-chevron-up',\n        iconToShow: 'fa-chevron-down',\n        trigger,\n        useIcons: true,\n      }\n      const collapse = new Collapse(config)\n      collapse.setBehavior()\n    })\n  }\n\n  /**\n   * Configura comportamento da busca\n   * @private\n   */\n  _searchBehavior() {\n    if (this.component.dataset.search) {\n      const trigger = this.component.querySelector('[data-toggle=\"search\"]')\n      const target = this.component.querySelector('.search-bar')\n      const dismiss = this.component.querySelector('[data-dismiss=\"search\"]')\n      const inputField = target ? target.querySelector('input') : null\n\n      // Verifica se os elementos existem antes de continuar\n      if (trigger && target && dismiss && inputField) {\n        // Inicializar\n        this._searchInit(trigger)\n\n        // Abre busca\n        trigger.addEventListener('click', () => {\n          return this._searchOpen(trigger, target)\n        })\n\n        // Fecha busca\n        dismiss.addEventListener('click', () => {\n          return this._searchClose(trigger, target)\n        })\n\n        // Fecha busca ao pressionar \"Esc\"\n        inputField.addEventListener('keydown', (event) => {\n          if (event.key === 'Escape') {\n            this._searchClose(trigger, target)\n          }\n        })\n      } else {\n        console.error('Um ou mais elementos necessários para a busca não foram encontrados.')\n      }\n    }\n  }\n\n  /**\n   * Inicializa a busca\n   * @private\n   * @param {object} trigger - Objeto referente ao elemento que dispara a ação\n   */\n  _searchInit(trigger) {\n    trigger.setAttribute('aria-expanded', 'false')\n  }\n\n  /**\n   * Abre a busca\n   * @private\n   * @param {object} trigger - Objeto referente ao elemento que dispara a ação\n   * @param {object} target - Objeto referente ao alvo da ação\n   */\n  _searchOpen(trigger, target) {\n    trigger.setAttribute('aria-expanded', 'true')\n    target.classList.add('show')\n    target.parentElement.classList.add('show')\n    target.querySelector('input').focus()\n  }\n\n  /**\n   * Fecha a busca\n   * @private\n   * @param {object} trigger - Objeto referente ao elemento que dispara a ação\n   * @param {object} target - Objeto referente ao alvo da ação\n   */\n  _searchClose(trigger, target) {\n    target.querySelector('input').value = ''\n    target.classList.remove('show')\n    target.parentElement.classList.remove('show')\n    trigger.focus()\n    trigger.setAttribute('aria-expanded', 'false')\n  }\n\n  /**\n   * Configura densidades\n   * @private\n   */\n  _densityBehavior() {\n    const desityTriggers = this.component.querySelectorAll('[data-density]')\n    for (const desityTrigger of desityTriggers) {\n      desityTrigger.addEventListener('click', (element) => {\n        this.component.classList.remove('small', 'medium', 'large')\n        this.component.classList.add(desityTrigger.dataset.density)\n        this._hideDensityDropdown()\n\n        // this.dropdown._setTriggerVisibilityStatus()\n      })\n    }\n  }\n  /**\n   * Esconde o dropdown de  densidades\n   * @private\n   */\n  _hideDensityDropdown(idTarget) {\n    var element = this.component.querySelector('.actions-trigger ')\n\n    // Verifica se o elemento existe e se possui a classe 'dropdown'\n    if (element && element.classList.contains('dropdown')) {\n      // Remove a classe 'dropdown'\n      element.classList.remove('dropdown')\n    }\n    var elementList = this.component.querySelector('.actions-trigger .br-list')\n    elementList.setAttribute('data-visible', false)\n    elementList.setAttribute('aria-expanded', false)\n    elementList.setAttribute('hidden', '')\n  }\n\n  /**\n   * Configura ações de clique\n   * @private\n   */\n  _setClickActions() {\n    const headerCheckbox = this.component.querySelector('.headers [type=\"checkbox\"]')\n    const tableCheckboxes = this.component.querySelectorAll('tbody [type=\"checkbox\"]')\n    const selectedBar = this.component.querySelector('.selected-bar')\n    const checkAlls = this.component.querySelectorAll('[data-toggle=\"check-all\"]')\n    for (const checkAll of checkAlls) {\n      checkAll.addEventListener('click', () => {\n        this._checkAllTable(selectedBar, tableCheckboxes, headerCheckbox)\n        if (checkAll.parentElement.classList.contains('br-list')) {\n        }\n      })\n    }\n    if (tableCheckboxes) {\n      for (const checkbox of tableCheckboxes) {\n        checkbox.addEventListener('change', () => {\n          this._checkRow(checkbox, selectedBar, tableCheckboxes, headerCheckbox)\n        })\n      }\n    }\n  }\n\n  /**\n   * Configura seleção da linha\n   * @private\n   * @param {object} checkbox - Objeto referente ao checkbox\n   * @param {boolean} check - define se a linha deve ser selecionada\n   */\n  _setRow(checkbox, check) {\n    const tr = checkbox.parentNode.parentNode.parentNode\n    if (check) {\n      tr.classList.add('is-selected')\n      checkbox.parentNode.classList.add('is-inverted')\n      checkbox.checked = true\n    } else {\n      tr.classList.remove('is-selected')\n      checkbox.parentNode.classList.remove('is-inverted')\n      checkbox.checked = false\n    }\n  }\n\n  /**\n   * Configura seleção da linha\n   * @private\n   * @param {object} checkbox - Objeto referente ao checkbox\n   * @param {object} selectedBar - Objeto referente a barra contextual\n   * @param {object} tableCheckboxes - Objeto referente a lista de checkboxes\n   * @param {object} headerCheckbox - Objeto referente ao checkbox do header\n   */\n  _checkRow(checkbox, selectedBar, tableCheckboxes, headerCheckbox) {\n    const check = checkbox.checked\n    this._setRow(checkbox, check)\n    this._setSelectedBar(check ? 1 : -1, selectedBar, tableCheckboxes, headerCheckbox)\n  }\n\n  /**\n   * Seleciona todas as linhas\n   * @private\n   * @param {object} tableCheckboxes - Objeto referente a lista de checkboxes\n   */\n  _checkAllRows(tableCheckboxes) {\n    for (const checkbox of tableCheckboxes) {\n      this._setRow(checkbox, true)\n    }\n  }\n\n  /**\n   * Desseleciona todas as linhas\n   * @private\n   * @param {object} tableCheckboxes - Objeto referente a lista de checkboxes\n   */\n  _uncheckAllRows(tableCheckboxes) {\n    for (const checkbox of tableCheckboxes) {\n      this._setRow(checkbox, false)\n    }\n  }\n\n  /**\n   * Seleciona toda a tabela\n   * @private\n   * @param {object} selectedBar - Objeto referente a barra contextual\n   * @param {object} tableCheckboxes - Objeto referente a lista de checkboxes\n   * @param {object} headerCheckbox - Objeto referente ao checkbox do header\n   */\n  _checkAllTable(selectedBar, tableCheckboxes, headerCheckbox) {\n    let count = tableCheckboxes.length\n    const infoCount = selectedBar.querySelector('.info .count')\n    const total = parseInt(infoCount.innerHTML, 10)\n    if (total === count) {\n      this._uncheckAllRows(tableCheckboxes)\n      count = -1 * count\n    } else {\n      this._checkAllRows(tableCheckboxes)\n    }\n    this._setSelectedBar(count, selectedBar, tableCheckboxes, headerCheckbox)\n  }\n\n  /**\n   * Define visualização dos itens selecionados na barra contextual\n   * @private\n   * @param {number} count - número de itens selecionados\n   * @param {object} selectedBar - Objeto referente a barra contextual\n   * @param {object} tableCheckboxes - Objeto referente a lista de checkboxes\n   * @param {object} headerCheckbox - Objeto referente ao checkbox do header\n   */\n  _setSelectedBar(count, selectedBar, tableCheckboxes, headerCheckbox) {\n    const infoCount = selectedBar.querySelector('.info .count')\n    const infoText = selectedBar.querySelector('.info .text')\n    const total = count < 2 ? parseInt(infoCount.innerHTML, 10) + count : count\n    if (total > 0) {\n      selectedBar.classList.add('show')\n      infoCount.innerHTML = total\n      infoText.innerHTML = total > 1 ? 'itens selecionados' : 'item selecionado'\n      if (headerCheckbox) headerCheckbox.parentNode.classList.add('is-checking')\n      if (total === tableCheckboxes.length) {\n        if (headerCheckbox) {\n          headerCheckbox.checked = true\n          headerCheckbox.parentNode.classList.remove('is-checking')\n        }\n      }\n    } else {\n      infoCount.innerHTML = 0\n      if (headerCheckbox) {\n        headerCheckbox.checked = false\n        headerCheckbox.parentNode.classList.remove('is-checking')\n      }\n      selectedBar.classList.remove('show')\n    }\n  }\n}\n\nexport default BRTable",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Tabela padrão",
+    "arquivo": "table-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tabelas irregulares",
+    "arquivo": "table-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tabelas irregulares · variação",
+    "arquivo": "table-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrTable",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\nimport BrTable, { BrTableProps } from \".\";\n\nconst SAMPLE_DATA = [\n  { id: 1, nome: \"Ana Oliveira\", email: \"ana@email.com\", status: \"Inativo\" },\n  { id: 2, nome: \"Camila Lima\", email: \"camila@email.com\", status: \"Ativo\" },\n  { id: 3, nome: \"Fernando Souza\", email: \"fernando@email.com\", status: \"Inativo\" },\n  { id: 4, nome: \"Gustavo Santos\", email: \"gustavo@email.com\", status: \"Inativo\" },\n  { id: 5, nome: \"João Silva\", email: \"joao@email.com\", status: \"Ativo\" },\n  { id: 6, nome: \"Juliana Almeida\", email: \"juliana@email.com\", status: \"Inativo\" },\n  { id: 7, nome: \"Lucas Pereira\", email: \"lucas@email.com\", status: \"Ativo\" },\n  { id: 8, nome: \"Maria Santos\", email: \"maria@email.com\", status: \"Inativo\" },\n  { id: 9, nome: \"Pedro Costa\", email: \"pedro@email.com\", status: \"Ativo\" },\n  { id: 10, nome: \"Rafaela Rodrigues\", email: \"rafaela@email.com\", status: \"Ativo\" },\n];\n\nconst SAMPLE_COLUMNS = [\n  { key: \"nome\" as const, title: \"Nome\" },\n  { key: \"email\" as const, title: \"E-mail\" },\n  { key: \"status\" as const, title: \"Status\" },\n];\n\nexport default {\n  title: \"Superfícies/Table\",\n  component: BrTable,\n  args: {\n    data: SAMPLE_DATA,\n    columns: SAMPLE_COLUMNS,\n    expandable: undefined,\n    searchable: undefined,\n    selectable: undefined,\n    density: undefined,\n    paginationProps: undefined,\n    isLoading: undefined,\n    loadingMode: undefined,\n    loadingSkeletonRows: undefined,\n    loadingSkeletonHeight: undefined,\n    loadingContent: undefined,\n    emptyContent: undefined,\n    tableActions: undefined,\n    selectedActions: undefined,\n  },\n} as Meta<BrTableProps>;\n\nconst Template: Story<BrTableProps<typeof SAMPLE_DATA[number]>> = (args) => <BrTable {...args} />;\n\nexport const Padrao = Template.bind({});\nPadrao.storyName = \"Padrão\";\nPadrao.args = {\n  title: \"Lista de Usuários\",\n};\n\nexport const ComSelecao = Template.bind({});\nComSelecao.storyName = \"Com Seleção\";\nComSelecao.args = {\n  title: \"Tabela com Seleção\",\n  selectable: true,\n};\n\nexport const ComExpansao = Template.bind({});\nComExpansao.storyName = \"Com Expansão\";\nComExpansao.args = {\n  title: \"Tabela com Expansão\",\n  expandable: true,\n  renderExpandedContent: (item) => (\n    <div>\n      Detalhes do usuário: {item.nome} - {item.email}\n    </div>\n  ),\n};\n\nexport const Completa = Template.bind({});\nCompleta.args = {\n  title: \"Tabela Completa\",\n  selectable: true,\n  expandable: true,\n  searchable: true,\n  renderExpandedContent: (item) => <div>Informações detalhadas sobre {item.nome}</div>,\n  paginationProps: {\n    page: 1,\n    perPage: 10,\n    total: SAMPLE_DATA.length,\n    perPageOptions: [10, 25, 50],\n    showTotalizers: true,\n    itemTitleSingular: \"registro\",\n    itemTitlePlural: \"registros\",\n    onPageChange: (page) => console.log(\"Mudou de página para:\", page),\n    onPerPageChange: (perPage) => console.log(\"Mudou itens por página para:\", perPage),\n  },\n  tableActions: [\n    { label: \"Ação 1\", onClick: () => console.log(\"Ação 1\") },\n    { label: \"Ação 2\", onClick: () => console.log(\"Ação 2\") },\n  ],\n  selectedActions: [\n    { label: \"Ação 3\", onClick: (selectedRows) => console.log(\"Ação 3:\", selectedRows) },\n  ],\n};\n\nexport const NumericPagination = Template.bind({});\nNumericPagination.storyName = \"Com paginação Numérica\";\nNumericPagination.args = {\n  ...Completa.args,\n  paginationProps: {\n    page: 1,\n    perPage: 1,\n    total: SAMPLE_DATA.length,\n    showPageNumberLinks: true,\n    maxPageNumberLinks: 5,\n    showGoToPage: false,\n    onPageChange: (page) => console.log(\"Mudou de página para:\", page),\n    onPerPageChange: (perPage) => console.log(\"Mudou itens por página para:\", perPage),\n  },\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-table",
+   "descricao": "## Design System\n\nPara a documentação completa de design, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nApresenta e permite interagir com dados tabulares; não deve ser usada para\norganizar layout ou conteúdo que não seja tabular. Recebe o cabeçalho e o corpo\npelos slots `header` e `body`, compostos por `br-table-header` e\n`br-table-header-cell`, e por `br-table-body`, `br-table-row` e `br-table-cell`.\nOrquestra a grade, a acessibilidade, a ordenação, a seleção e a expansão das\nlinhas. A barra de ações é gerenciada pela tabela; `br-table-footer` é\nrenderizado quando a paginação está habilitada. As propriedades de célula\nseguem, quando aplicável, a precedência: célula, linha, coluna, tabela e valor\npadrão. Cabeçalhos multinível usam várias linhas em `br-table-header` com\n`colSpan`/`rowSpan`. Linhas contíguas com `rowGroup` formam unidades de ordenação,\npaginação e virtualização; a seleção permanece individual. Células com `rowSpan`\nnão atravessam os limites do grupo. Prefira tabelas simples quando possível.",
+   "atributos": [
+    {
+     "nome": "column-width",
+     "tipo": "ColumnWidth",
+     "padrao": "fill",
+     "descricao": "Largura padrão utilizada pelas colunas sem configuração própria."
+    },
+    {
+     "nome": "fixed-columns-start",
+     "tipo": "",
+     "padrao": "0",
+     "descricao": "Quantidade de colunas visuais fixas à esquerda, incluindo seleção e expansão.\nInteiro entre 0 e 1000; frações são truncadas, valores inválidos usam 0.\nTem precedência sobre `fixedColumnsEnd` quando os intervalos se sobrepõem.\nSe a soma das larguras fixas ocupar a viewport, todas voltam a rolar.\nMesclas que atravessam o limite de fixação continuam rolando."
+    },
+    {
+     "nome": "fixed-columns-end",
+     "tipo": "",
+     "padrao": "0",
+     "descricao": "Quantidade de colunas visuais fixas à direita, incluindo seleção e expansão.\nInteiro entre 0 e 1000; frações são truncadas, valores inválidos usam 0.\nLimitada às colunas restantes após `fixedColumnsStart`, sem sobreposição.\nSegue as mesmas regras de viewport e mesclas de `fixedColumnsStart`."
+    },
+    {
+     "nome": "density",
+     "tipo": "TableDensity",
+     "padrao": "undefined",
+     "descricao": "Densidade visual aplicada aos espaçamentos da tabela."
+    },
+    {
+     "nome": "divider-style",
+     "tipo": "TableDividerStyle",
+     "padrao": "solid",
+     "descricao": "Estilo aplicado aos divisores habilitados."
+    },
+    {
+     "nome": "has-column-divider",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Habilita divisores entre colunas quando `columnDivider` não é informado."
+    },
+    {
+     "nome": "column-divider",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Habilita divisores entre colunas."
+    },
+    {
+     "nome": "has-row-divider",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Habilita divisores entre linhas quando `rowDivider` não é informado."
+    },
+    {
+     "nome": "row-divider",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Habilita divisores entre linhas."
+    },
+    {
+     "nome": "has-row-hover",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Habilita o realce visual das linhas ao passar o ponteiro."
+    },
+    {
+     "nome": "loading",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Indica que as linhas estão sendo atualizadas pelo consumidor."
+    },
+    {
+     "nome": "heading",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "Título apresentado na barra principal."
+    },
+    {
+     "nome": "show-contextual-bar",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Força a apresentação da barra contextual."
+    },
+    {
+     "nome": "heading-actions-limit",
+     "tipo": "number",
+     "padrao": "4",
+     "descricao": "Limite usado para decidir quando agrupar ações globais em um menu.\nQuando o número de ações excede esse valor, as ações são agrupadas no\ndropdown (atualmente todas são movidas para o menu colapsado)."
+    },
+    {
+     "nome": "contextual-actions-limit",
+     "tipo": "number",
+     "padrao": "4",
+     "descricao": "Limite usado para decidir quando agrupar ações contextuais em um menu.\nQuando o número de ações excede esse valor, as ações são agrupadas no\ndropdown (atualmente todas são movidas para o menu colapsado)."
+    },
+    {
+     "nome": "more-actions-heading-label",
+     "tipo": "string",
+     "padrao": "'Mais ações'",
+     "descricao": "Texto do tooltip do botão de ações agrupadas na barra de título.\nQuando vazio ou composto apenas por espaços, usa \"Mais ações\".\nNão altera o nome acessível do botão nem os rótulos do menu."
+    },
+    {
+     "nome": "more-actions-contextual-label",
+     "tipo": "string",
+     "padrao": "'Mais ações'",
+     "descricao": "Texto do tooltip do botão de ações agrupadas da barra contextual.\nQuando vazio ou composto apenas por espaços, usa \"Mais ações\".\nNão altera o nome acessível do botão nem os rótulos do menu."
+    },
+    {
+     "nome": "more-actions-label",
+     "tipo": "string",
+     "padrao": "undefined",
+     "descricao": "Texto completo do tooltip dos botões de ações agrupadas nas células.\nQuando informado, prevalece sobre `moreActionsLabel` de cada célula.\nQuando omitido, a célula usa seu valor local ou \"Mais ações\".\nValores vazios ou compostos apenas por espaços usam \"Mais ações\".\nAceita texto simples por atributo ou propriedade.\nReflete o valor no atributo `more-actions-label` para sincronizar as células."
+    },
+    {
+     "nome": "cell-actions-limit",
+     "tipo": "number",
+     "padrao": "4",
+     "descricao": "Limite padrão de ações exibidas em cada célula."
+    },
+    {
+     "nome": "has-row-selection",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Habilita a coluna de seleção de linhas."
+    },
+    {
+     "nome": "has-row-expansion",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Habilita a coluna de expansão de linhas."
+    },
+    {
+     "nome": "has-search",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Disponibiliza a interface de busca, sem filtrar ou destacar o conteúdo.\nA aplicação recebe `brTableSearch` e atualiza os dados local ou remotamente."
+    },
+    {
+     "nome": "has-pagination",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Habilita a paginação da tabela, renderizando `br-table-footer` internamente."
+    },
+    {
+     "nome": "current-page",
+     "tipo": "number",
+     "padrao": "1",
+     "descricao": "Página atual exibida pela paginação (1-indexada)."
+    },
+    {
+     "nome": "page-size",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Quantidade de itens pertencentes a cada página (linhas independentes ou grupos completos)."
+    },
+    {
+     "nome": "page-size-options",
+     "tipo": "number[]",
+     "padrao": "[10, 20, 30]",
+     "descricao": "Opções disponíveis de itens por página no seletor da paginação."
+    },
+    {
+     "nome": "total-items",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Quantidade total de itens do conjunto de dados."
+    },
+    {
+     "nome": "sort-mode",
+     "tipo": "TableSortMode",
+     "padrao": "single",
+     "descricao": "Define se a tabela aceita uma única coluna ordenada ou múltiplas colunas.\nNo modo `multi`, a prioridade é sempre a ordem visual da esquerda para a direita."
+    },
+    {
+     "nome": "sort-strategy",
+     "tipo": "TableSortStrategy",
+     "padrao": "local",
+     "descricao": "Define se a tabela ordena as linhas localmente ou deixa a aplicação aplicar\na ordenação solicitada. Em `manual`, a tabela mantém os indicadores e emite\n`brTableSortChange`, mas não reordena as linhas; use `setData()` para fornecer\nos resultados customizados ou remotos. Valores não reconhecidos usam a\nestratégia local."
+    },
+    {
+     "nome": "visible-rows",
+     "tipo": "number",
+     "padrao": "10",
+     "descricao": "Quantidade de linhas de dados visíveis simultaneamente na viewport."
+    },
+    {
+     "nome": "height-rows",
+     "tipo": "number",
+     "padrao": "visibleRows",
+     "descricao": "Quantidade de itens lógicos usada somente para calcular a altura da viewport.\nCada grupo contíguo conta como um item; a altura inclui todas as linhas\nfísicas que compõem os grupos reservados. Não altera paginação, rolagem ou\nvirtualização. Quando omitida, acompanha `visibleRows`."
+    },
+    {
+     "nome": "virtual-expanded-content-height",
+     "tipo": "number",
+     "padrao": "240",
+     "descricao": "Altura adicional estimada para conteúdo expandido ainda não medido."
+    },
+    {
+     "nome": "horizontal-alignment",
+     "tipo": "TableAlignment",
+     "padrao": "start",
+     "descricao": "Alinhamento horizontal padrão da tabela."
+    },
+    {
+     "nome": "vertical-alignment",
+     "tipo": "TableAlignment",
+     "padrao": "start",
+     "descricao": "Alinhamento vertical padrão da tabela."
+    },
+    {
+     "nome": "overflow",
+     "tipo": "TableOverflow",
+     "padrao": "wrap",
+     "descricao": "Estratégia padrão para conteúdos que excedem a célula."
+    },
+    {
+     "nome": "tooltip-state",
+     "tipo": "TableTooltipState",
+     "padrao": "info",
+     "descricao": "Estado visual padrão dos tooltips."
+    },
+    {
+     "nome": "tooltip-mode",
+     "tipo": "TableTooltipMode",
+     "padrao": "disabled (valor efetivo)",
+     "descricao": "Define o modo de resolução do tooltip nas células da tabela."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "header",
+     "descricao": "Componente `br-table-header` que define as colunas."
+    },
+    {
+     "nome": "body",
+     "descricao": "Componente `br-table-body` que contém as linhas de dados."
+    },
+    {
+     "nome": "global-actions",
+     "descricao": "Ações aplicadas ao conjunto completo de dados."
+    },
+    {
+     "nome": "contextual-actions",
+     "descricao": "Ações aplicadas às linhas selecionadas."
+    },
+    {
+     "nome": "loading",
+     "descricao": "Indicador exibido enquanto as linhas são atualizadas."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brTableActionClick",
+     "descricao": "Quando uma ação pública é acionada."
+    },
+    {
+     "nome": "brTableSelectionChange",
+     "descricao": "Quando o conjunto selecionado muda."
+    },
+    {
+     "nome": "brTableRowExpansionChange",
+     "descricao": "Quando uma linha expande ou recolhe."
+    },
+    {
+     "nome": "brTableSortRequest",
+     "descricao": "Antes de aplicar uma solicitação de ordenação."
+    },
+    {
+     "nome": "brTableSortChange",
+     "descricao": "Quando os critérios de ordenação mudam."
+    },
+    {
+     "nome": "brTablePageChange",
+     "descricao": "Quando o consumidor solicita outra página pela paginação do rodapé."
+    },
+    {
+     "nome": "brTablePageSizeChange",
+     "descricao": "Quando o consumidor solicita outra quantidade de itens por página."
+    },
+    {
+     "nome": "brTableSearch",
+     "descricao": "Quando a busca é enviada ou fechada."
+    },
+    {
+     "nome": "brTableActionClick",
+     "descricao": "Reemite ações globais, contextuais e de linha para o consumidor."
+    },
+    {
+     "nome": "brTableSelectionChange",
+     "descricao": "Emitido quando o conjunto de linhas selecionadas muda."
+    },
+    {
+     "nome": "brTableRowExpansionChange",
+     "descricao": "Emitido quando uma linha é expandida ou recolhida."
+    },
+    {
+     "nome": "brTableSortChange",
+     "descricao": "Emitido sempre que o conjunto de critérios de ordenação muda."
+    },
+    {
+     "nome": "brTableSortRequest",
+     "descricao": "Emitido antes de aplicar uma solicitação de ordenação; `preventDefault()` cancela a mudança local."
+    },
+    {
+     "nome": "brTablePageChange",
+     "descricao": "Emitido quando o consumidor solicita outra página pela paginação do rodapé."
+    },
+    {
+     "nome": "brTablePageSizeChange",
+     "descricao": "Emitido quando o consumidor solicita outra quantidade de itens por página; atualize `visibleRows` ao tratar."
+    },
+    {
+     "nome": "brTableSearch",
+     "descricao": "Evento customizado originado em `br-table-bar` e propagado pela tabela,\nsem reemissão. Envia `{ term }` por Enter ou botão e `{ term: '' }` ao fechar.\nDigitação, inicialização e alterações programáticas não emitem o evento.\nPropaga, atravessa Shadow DOM e é cancelável."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-table-action",
+    "descricao": "## Design System\n\nPara a documentação completa de design, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nRepresenta uma ação global, contextual ou associada a uma linha da tabela.\nUse declarativamente nas células ou nos slots de ações de `br-table`; o\norquestrador também cria esta peça internamente para expandir linhas.\nFora da composição da tabela, prefira `br-button`.\nO contexto é inferido pelo slot e pela posição do componente na árvore.\n\nPara executar funções a partir das ações, ouça o evento `brTableActionClick`:\n\n```html\n<!-- 1. Ouvindo diretamente na ação -->\n<br-table-action id=\"btn-filtro\" label=\"Filtros\" icon-name=\"fa-solid:filter\"></br-table-action>\n<script>\n  document.getElementById('btn-filtro').addEventListener('brTableActionClick', () => {\n    executarFiltros();\n  });\n</script>\n\n<!-- 2. Ouvindo na tabela (recomendado para ações diretas e colapsadas em menu) -->\n<script>\n  table.addEventListener('brTableActionClick', (event) => {\n    const { type, label, rowIndex } = event.detail;\n    if (type === 'row') executarAcaoLinha(label, rowIndex);\n    else if (type === 'global') executarAcaoGlobal(label);\n  });\n</script>\n```",
+    "atributos": [
+     {
+      "nome": "label",
+      "tipo": "string | null",
+      "padrao": "null",
+      "descricao": "Texto visível e identificação semântica da ação."
+     },
+     {
+      "nome": "icon-name",
+      "tipo": "string | null",
+      "padrao": "null",
+      "descricao": "Nome do ícone exibido pelo botão."
+     },
+     {
+      "nome": "aria-label",
+      "tipo": "string | null",
+      "padrao": "null",
+      "descricao": "Rótulo acessível. Quando omitido, utiliza `label`."
+     },
+     {
+      "nome": "density",
+      "tipo": "TableDensity",
+      "padrao": "",
+      "descricao": "Densidade visual aplicada ao botão interno da ação."
+     }
+    ],
+    "slots": [],
+    "eventos": [
+     {
+      "nome": "brTableActionClick",
+      "descricao": "Quando o usuário aciona o botão."
+     },
+     {
+      "nome": "brTableActionClick",
+      "descricao": "Emitido quando o usuário aciona o botão."
+     }
+    ]
+   },
+   {
+    "tag": "br-table-bar",
+    "descricao": "## Design System\n\nPara a documentação completa de design, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nExibe o título, as ações globais e as ações contextuais da tabela.\nAções excedentes são agrupadas automaticamente em um menu.\nCompõe `br-table`, que configura a barra automaticamente. Também pode ser usada\ndiretamente para compor uma barra de ações. Quando `hasSearch` está ativo,\nsolicita a busca à aplicação, sem filtrar ou destacar os dados.",
+    "atributos": [
+     {
+      "nome": "heading",
+      "tipo": "string",
+      "padrao": "''",
+      "descricao": "Título apresentado na barra principal."
+     },
+     {
+      "nome": "heading-actions-limit",
+      "tipo": "number",
+      "padrao": "4",
+      "descricao": "Limite usado para decidir quando agrupar ações em um menu. Quando o\nnúmero de ações excede esse valor, as ações são agrupadas no dropdown\n(atualmente todas são movidas para o menu colapsado)."
+     },
+     {
+      "nome": "contextual-actions-limit",
+      "tipo": "number",
+      "padrao": "4",
+      "descricao": "Limite usado para decidir quando agrupar ações contextuais em um menu.\nQuando o número de ações excede esse valor, as ações são agrupadas no\ndropdown (atualmente todas são movidas para o menu colapsado)."
+     },
+     {
+      "nome": "show-contextual-bar",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Força a apresentação da barra contextual mesmo sem seleção."
+     },
+     {
+      "nome": "selected-rows-count",
+      "tipo": "number",
+      "padrao": "0",
+      "descricao": "Número de linhas atualmente selecionadas."
+     },
+     {
+      "nome": "has-global-actions-content",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Indica se o slot de ações globais possui conteúdo."
+     },
+     {
+      "nome": "has-contextual-actions-content",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Indica se o slot de ações contextuais possui conteúdo."
+     },
+     {
+      "nome": "has-search",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Disponibiliza a interface de busca controlada pela aplicação."
+     },
+     {
+      "nome": "density",
+      "tipo": "TableDensity",
+      "padrao": "",
+      "descricao": "Densidade visual aplicada aos controles internos da barra."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "global-actions",
+      "descricao": "Ações relacionadas ao conjunto completo de dados."
+     },
+     {
+      "nome": "contextual-actions",
+      "descricao": "Ações aplicadas às linhas selecionadas."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brTableSearch",
+      "descricao": "Evento customizado emitido pela barra ao enviar a busca por Enter ou pelo\nbotão, com `{ term }`, e ao fechar, com `{ term: '' }`. Propaga até `br-table`\ne atravessa Shadow DOM; é cancelável. Digitação, inicialização e alterações\nprogramáticas não emitem o evento."
+     }
+    ]
+   },
+   {
+    "tag": "br-table-body",
+    "descricao": "## Design System\n\nPara a documentação completa de design, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nAgrupa semanticamente as linhas que compõem o corpo de `br-table`.\nÉ uma peça declarativa do slot `body`; recebe `br-table-row` e entrega ao\norquestrador a seleção, ordenação e materialização virtual. Os contêineres\nvisuais dos grupos são internos, montados pela tabela e não devem ser\ninstanciados pelo consumidor. Use o componente na composição de `br-table`.",
+    "atributos": [],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Linhas `br-table-row` pertencentes ao corpo."
+     }
+    ],
+    "eventos": []
+   },
+   {
+    "tag": "br-table-cell",
+    "descricao": "## Design System\n\nPara a documentação completa de design, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nRepresenta uma célula de dados, com suporte a alinhamento, overflow,\ntooltip e agrupamento automático de ações excedentes. Compõe `br-table-row`\ndentro do corpo de `br-table`, que coordena posição, interação e herança.\nUse `rowSpan` dentro de um grupo contíguo de linhas e `rowHeader` para seu\nrótulo compartilhado; evite uso avulso fora da composição da tabela.",
+    "atributos": [
+     {
+      "nome": "col-span",
+      "tipo": "number",
+      "padrao": "1",
+      "descricao": "Quantidade de colunas ocupadas. Inteiro entre 1 e 1000; valores inválidos usam 1."
+     },
+     {
+      "nome": "row-span",
+      "tipo": "number",
+      "padrao": "1",
+      "descricao": "Quantidade de linhas ocupadas no cabeçalho ou grupo. Limitada às linhas\ndisponíveis; aceita inteiros de 1 a 1000 e valores inválidos usam 1."
+     },
+     {
+      "nome": "row-header",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Identifica um cabeçalho de linha, inclusive rótulos compartilhados por um grupo."
+     },
+     {
+      "nome": "horizontal-alignment",
+      "tipo": "TableAlignment",
+      "padrao": "undefined",
+      "descricao": "Alinhamento horizontal específico da célula. Quando omitido, herda da\nlinha, coluna ou tabela, nessa ordem."
+     },
+     {
+      "nome": "vertical-alignment",
+      "tipo": "TableAlignment",
+      "padrao": "undefined",
+      "descricao": "Alinhamento vertical específico da célula. Quando omitido, herda da\nlinha, coluna ou tabela, nessa ordem."
+     },
+     {
+      "nome": "overflow",
+      "tipo": "TableOverflow",
+      "padrao": "undefined",
+      "descricao": "Estratégia de overflow específica da célula. Quando omitida, herda da\nlinha, coluna ou tabela, nessa ordem."
+     },
+     {
+      "nome": "cell-actions-limit",
+      "tipo": "number",
+      "padrao": "null",
+      "descricao": "Limite local de ações exibidas diretamente."
+     },
+     {
+      "nome": "more-actions-label",
+      "tipo": "string",
+      "padrao": "'Mais ações'",
+      "descricao": "Texto completo do tooltip do botão de ações agrupadas desta célula.\nA propriedade `moreActionsLabel` de `br-table` prevalece quando\ninformada. Valores vazios ou compostos apenas por espaços usam \"Mais ações\".\nNão altera o nome acessível do botão nem os rótulos das ações.\nAceita texto simples por atributo ou propriedade, sem reflexão."
+     },
+     {
+      "nome": "sort-value",
+      "tipo": "string | number",
+      "padrao": "null",
+      "descricao": "Valor utilizado pela ordenação da coluna. Quando omitido, a tabela usa o\ntexto renderizado da célula."
+     },
+     {
+      "nome": "tooltip-state",
+      "tipo": "TableTooltipState",
+      "padrao": "undefined",
+      "descricao": "Estado visual do tooltip da célula. Quando omitido, herda da linha,\ncoluna ou tabela, nessa ordem."
+     },
+     {
+      "nome": "tooltip-mode",
+      "tipo": "TableTooltipMode",
+      "padrao": "undefined",
+      "descricao": "Modo de exibição do tooltip da célula. Quando omitido, herda da linha,\ncoluna ou tabela, nessa ordem. No modo `enabled`, exibe o conteúdo\nsomente quando estiver truncado na largura disponível."
+     },
+     {
+      "nome": "action-density",
+      "tipo": "TableDensity",
+      "padrao": "",
+      "descricao": "Densidade visual aplicada ao trigger de ações agrupadas."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Conteúdo ou ações da célula."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brAlignmentChange",
+      "descricao": "Quando um alinhamento específico muda."
+     },
+     {
+      "nome": "brOverflowChange",
+      "descricao": "Quando a estratégia de overflow muda."
+     },
+     {
+      "nome": "brAlignmentChange",
+      "descricao": "Emitido quando um alinhamento específico da célula muda."
+     },
+     {
+      "nome": "brOverflowChange",
+      "descricao": "Emitido quando a estratégia de overflow da célula muda."
+     }
+    ]
+   },
+   {
+    "tag": "br-table-footer",
+    "descricao": "Para a documentação completa, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nRenderiza a paginação da tabela quando `hasPagination` está habilitado em `br-table`.\nOrquestrado internamente pela tabela; não deve ser inserido diretamente pelo consumidor.",
+    "atributos": [
+     {
+      "nome": "current-page",
+      "tipo": "number",
+      "padrao": "1",
+      "descricao": "Página atual exibida pela paginação (1-indexada)."
+     },
+     {
+      "nome": "page-size",
+      "tipo": "number",
+      "padrao": "10",
+      "descricao": "Quantidade de itens exibidos por página."
+     },
+     {
+      "nome": "page-size-options",
+      "tipo": "number[]",
+      "padrao": "[10, 20, 30]",
+      "descricao": "Opções disponíveis de itens por página."
+     },
+     {
+      "nome": "total-items",
+      "tipo": "number",
+      "padrao": "0",
+      "descricao": "Quantidade total de itens do conjunto de dados."
+     },
+     {
+      "nome": "density",
+      "tipo": "TableFooterDensity",
+      "padrao": "'medium'",
+      "descricao": "Densidade visual herdada da tabela."
+     },
+     {
+      "nome": "has-scroll",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Indica que a área de dados da tabela possui rolagem."
+     }
+    ],
+    "slots": [],
+    "eventos": []
+   },
+   {
+    "tag": "br-table-header",
+    "descricao": "## Design System\n\nPara a documentação completa de design, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nAgrupa as linhas de cabeçalho de `br-table`, que as posiciona em uma grade.\nUse uma linha para tabelas simples e múltiplas linhas com `colSpan`/`rowSpan`\nem `br-table-header-cell` para hierarquias de colunas. É uma peça declarativa\ndo slot `header`, usada com o orquestrador; não realiza ordenação avulsa.",
+    "atributos": [],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Linhas contendo células `br-table-header-cell`."
+     }
+    ],
+    "eventos": []
+   },
+   {
+    "tag": "br-table-header-cell",
+    "descricao": "## Design System\n\nPara a documentação completa de design, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nDefine o conteúdo e as propriedades herdáveis de uma coluna de `br-table`.\nCompõe as linhas de `br-table-header` no slot `header`; não deve ser usada\navulsa. `colSpan` e `rowSpan` representam grupos e níveis do cabeçalho.\nSomente folhas que ocupam uma coluna podem ordenar os dados.\nTambém exibe tooltip quando o conteúdo truncado requer informação adicional.",
+    "atributos": [
+     {
+      "nome": "col-span",
+      "tipo": "number",
+      "padrao": "1",
+      "descricao": "Quantidade de colunas ocupadas. Inteiro entre 1 e 1000; valores inválidos usam 1."
+     },
+     {
+      "nome": "row-span",
+      "tipo": "number",
+      "padrao": "1",
+      "descricao": "Quantidade de linhas ocupadas no cabeçalho ou grupo. Limitada às linhas\ndisponíveis; aceita inteiros de 1 a 1000 e valores inválidos usam 1."
+     },
+     {
+      "nome": "column-width",
+      "tipo": "ColumnWidth",
+      "padrao": "undefined",
+      "descricao": "Largura semântica ou CSS aplicada à coluna. Quando omitida, herda da tabela."
+     },
+     {
+      "nome": "horizontal-alignment",
+      "tipo": "TableAlignment",
+      "padrao": "undefined",
+      "descricao": "Alinhamento horizontal herdado pelas células da coluna. Quando omitido,\no cabeçalho herda da linha ou tabela, nessa ordem."
+     },
+     {
+      "nome": "vertical-alignment",
+      "tipo": "TableAlignment",
+      "padrao": "undefined",
+      "descricao": "Alinhamento vertical herdado pelas células da coluna. Quando omitido,\no cabeçalho herda da linha ou tabela, nessa ordem."
+     },
+     {
+      "nome": "overflow",
+      "tipo": "TableOverflow",
+      "padrao": "undefined",
+      "descricao": "Estratégia de overflow herdada pelas células da coluna. Quando omitida,\no cabeçalho herda da linha ou tabela, nessa ordem."
+     },
+     {
+      "nome": "tooltip-state",
+      "tipo": "TableTooltipState",
+      "padrao": "undefined",
+      "descricao": "Estado visual herdado pelos tooltips da coluna. Quando omitido,\no cabeçalho herda da linha ou tabela, nessa ordem."
+     },
+     {
+      "nome": "tooltip-mode",
+      "tipo": "TableTooltipMode",
+      "padrao": "undefined",
+      "descricao": "Modo de exibição herdado pelos tooltips da coluna. Quando omitido ou\ndefinido como inherit, o cabeçalho herda da linha ou tabela, nessa ordem."
+     },
+     {
+      "nome": "sortable",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Habilita a ordenação desta coluna."
+     },
+     {
+      "nome": "sort-direction",
+      "tipo": "TableSortDirection",
+      "padrao": "",
+      "descricao": "Estado atual de ordenação controlado por `br-table`."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Conteúdo do cabeçalho da coluna."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brColumnWidthChange",
+      "descricao": "Quando a largura declarada muda."
+     },
+     {
+      "nome": "brAlignmentChange",
+      "descricao": "Quando um alinhamento da coluna muda."
+     },
+     {
+      "nome": "brOverflowChange",
+      "descricao": "Quando a estratégia de overflow muda."
+     },
+     {
+      "nome": "brColumnWidthChange",
+      "descricao": "Emitido quando a largura declarada para a coluna muda."
+     },
+     {
+      "nome": "brAlignmentChange",
+      "descricao": "Emitido quando um alinhamento da coluna muda."
+     },
+     {
+      "nome": "brOverflowChange",
+      "descricao": "Emitido quando a estratégia de overflow muda."
+     }
+    ]
+   },
+   {
+    "tag": "br-table-row",
+    "descricao": "## Design System\n\nPara a documentação completa de design, incluindo diretrizes de uso, acessibilidade e exemplos visuais, consulte o [Design System do GovBR](https://www.gov.br/ds/components/table?tab=designer).\n\nRepresenta uma linha de dados e sua área opcional de conteúdo expandido.\nÉ uma peça declarativa de `br-table-body` ou `br-table-header`, coordenada por\n`br-table`. Recebe células de dados ou cabeçalho conforme o pai. `rowGroup`\nidentifica linhas contíguas que devem permanecer juntas; use-o apenas no corpo.\nEm grupos, os detalhes expandidos são apresentados após as linhas do grupo.",
+    "atributos": [
+     {
+      "nome": "row-group",
+      "tipo": "string",
+      "padrao": "undefined",
+      "descricao": "Identifica um grupo contíguo de linhas com chave exclusiva, preservado como unidade na ordenação,\npaginação e virtualização. Vazio ou omitido mantém a linha independente.\nA seleção continua sendo individual por linha."
+     },
+     {
+      "nome": "horizontal-alignment",
+      "tipo": "TableAlignment",
+      "padrao": "undefined",
+      "descricao": "Alinhamento horizontal herdado pelas células da linha."
+     },
+     {
+      "nome": "vertical-alignment",
+      "tipo": "TableAlignment",
+      "padrao": "undefined",
+      "descricao": "Alinhamento vertical herdado pelas células da linha."
+     },
+     {
+      "nome": "overflow",
+      "tipo": "TableOverflow",
+      "padrao": "undefined",
+      "descricao": "Estratégia de overflow herdada pelas células da linha."
+     },
+     {
+      "nome": "tooltip-state",
+      "tipo": "TableTooltipState",
+      "padrao": "undefined",
+      "descricao": "Estado visual herdado pelos tooltips da linha."
+     },
+     {
+      "nome": "tooltip-mode",
+      "tipo": "TableTooltipMode",
+      "padrao": "undefined",
+      "descricao": "Modo de exibição herdado pelos tooltips da linha."
+     },
+     {
+      "nome": "selected",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Indica se a linha está selecionada."
+     },
+     {
+      "nome": "row-expansion",
+      "tipo": "TableRowExpansion",
+      "padrao": "'inherit'",
+      "descricao": "Controla se a expansão é habilitada, desabilitada ou herdada da tabela."
+     },
+     {
+      "nome": "virtual-expanded-content-height",
+      "tipo": "number | null",
+      "padrao": "null",
+      "descricao": "Altura visível da área expandida desta linha, em pixels."
+     },
+     {
+      "nome": "expanded",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Indica se o conteúdo adicional da linha está visível."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Células de dados da linha."
+     },
+     {
+      "nome": "expanded-content",
+      "descricao": "Conteúdo arbitrário exibido abaixo da linha."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brAlignmentChange",
+      "descricao": "Quando um alinhamento herdável muda."
+     },
+     {
+      "nome": "brOverflowChange",
+      "descricao": "Quando a estratégia de overflow muda."
+     },
+     {
+      "nome": "brAlignmentChange",
+      "descricao": "Emitido quando uma propriedade de alinhamento da linha muda."
+     },
+     {
+      "nome": "brOverflowChange",
+      "descricao": "Emitido quando a estratégia de overflow da linha muda."
+     }
+    ]
+   }
+  ]
+ }
+}

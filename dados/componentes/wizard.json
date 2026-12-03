@@ -1,0 +1,322 @@
+{
+ "id": "wizard",
+ "tipo": "componente",
+ "titulo": "Wizard (Assistente)",
+ "resumo": "Use wizards como um padrão para entrada de informações que devam seguir uma ordem específica. Os assistentes funcionam bem para processos executados apenas ocasionalmente.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/wizard",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Wizard</em> é um processo passo a passo que permite ao usuário inserir informações em uma ordem prescrita e na qual as etapas subsequentes podem depender das informações inseridas nas etapas anteriores.</p>\n<hr />\n<h2>Uso</h2>\n<p>Use <em>wizards</em> como um padrão para entrada de informações que devam seguir uma ordem específica. Os assistentes funcionam bem para processos executados apenas ocasionalmente.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>Componente Wizard</em> é constituído pelos seguintes elementos.</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Painel de etapas</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Componente Step</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/step?tab=designer\">Componente Step</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Área de Conteúdo</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Barra de Navegação</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Painel de Etapas (Obrigatório)</h3>\n<p>Nesta área são exibidas as etapas do <em>wizard</em>. O painel de etapas se estende por toda largura da tela e as etapas devem seguir as orientações e recomendações de boas práticas do Componente <em>Step</em>.</p>\n<p>Consulte detalhes em <a href=\"https://www.gov.br/ds/components/step?tab=designer\">Componente Step</a>.</p>\n<h3>2. Componente <em>Steps</em> (Obrigatório)</h3>\n<p><em>Steps</em> são indicadores de etapas e progresso que auxiliam os usuários durante um fluxo de trabalho, seguindo uma sequência lógica linear, aleatória, numeradas ou não. Consulte detalhes sobre comportamentos e boas práticas dos <em>Steps</em> em <a href=\"https://www.gov.br/ds/components/step?tab=designer\">Componente Step</a>.</p>\n<h3>3. Área de Conteúdo (Obrigatório)</h3>\n<p>Esta área reserva o espaço para o conteúdo do <em>Wizard</em>. Geralmente são encontrados elementos de formulário, interativos ou informacionais que auxiliarão o usuário realizar sua jornada de tarefas.</p>\n<h3>4. Barra de Navegação (Obrigatório)</h3>\n<p>Na barra de navegação estão disponíveis os botões de <em>Cancelar</em>, <em>Avançar</em> e <em>Voltar</em>. Assim o usuário tem o total controle da navegação no <em>Wizard</em>.</p>\n<h4>A. Botão Cancelar</h4>\n<p>O <em>Botão Cancelar</em> deve ser sempre do tipo <em>terciário</em>. É utilizado para o usuário cancelar o processo assistente e retornar para a tela imediatamente anterior ao do <em>Wizard</em>. É uma boa prática fornecer um aviso que os dados inseridos até aquele ponto serão perdidos clicando no <em>Botão Cancelar</em>.</p>\n<h4>B. Botão Voltar</h4>\n<p>O <em>Botão Voltar</em> deve ser sempre do tipo <em>secundário</em> e serve para o usuário retroceder um passo na sequência de etapas. Na primeira etapa, o <em>Botão Voltar</em> não será exibido.</p>\n<p><em>A -</em> Primeira Etapa: O <em>Botão Voltar</em> não será exibido.\n<em>B -</em> Etapas Subsequentes: <em>Botão Voltar</em> é exibido no <em>Estado Interativo</em>.</p>\n<h4>C. Botão Avançar</h4>\n<p>O <em>Botão Avançar</em> deve ser sempre do tipo <em>primário</em> e serve para o usuário avançar um nível na sequência de etapas. Uma vez atingida a última etapa, o botão apresentado deve ser o de <em>Concluir</em> para sinalizar o fim das etapas.</p>\n<p><em>A -</em> Etapas iniciais e intermediárias: <em>Botão Avançar</em>;\n<em>B -</em> Na última etapa, o rótulo do botão <em>Avançar</em> deve ser alterado para <em>Concluir</em>.</p>\n<h4>Barra de Navegação Mobile (Grid de 4 Colunas)</h4>\n<p>Na versão mobile da Barra de Navegação o Botão Cancelar será substituído por um link e os botões Avançar e Voltar serão substituídos por botões do tipo circular. Além disso, a Barra de Navegação mobile deverá ter um posicionamento fixo na base da área visível da tela.</p>\n<p>A - Link Cancelar;\nB - Botão Voltar (Circular com Ênfase Secundária);\nC - Botão Avançar (Circular com Ênfase Primária);\nD - Botão Concluir (Circular com Ênfase Primária).</p>\n<hr />\n<h2>Tipos</h2>\n<p>O <em>Wizard</em> possui dois tipos, o horizontal e o vertical. Não existe uma obrigatoriedade ou restrição para o uso de cada tipo. Estes poderão ser utilizados de acordo com a preferência estética ou funcional, seguindo a necessidade de cada projeto.</p>\n<h3>1. Tipo Horizontal (Padrão)</h3>\n<p>O <em>Tipo Horizontal</em> é comumente o mais utilizado e por isso é considerado o padrão.</p>\n<h3>2. Tipo Vertical</h3>\n<p>O <em>Tipo Vertical</em>, geralmente menos utilizado, pode ser mais adequado em alguns contextos específicos, se adequando a composição estética ou diagramação do sistema.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<h4>Grid de 12 e 8 Colunas</h4>\n<p>Nas <em>Grids</em> de 12 e 8 colunas o Componente <em>Wizard</em> adequa-se ocupando todo o espaçamento horizontal permitido pela <em>Grid</em>. Observe abaixo:</p>\n<p><strong>Atenção:</strong> é importante lembrar que os espaçamentos entre as etapas permanecem equidistantes.</p>\n<h4>Grid de 4 Colunas</h4>\n<p>Na <em>Grid</em> de 4 colunas o <em>Componente Wizard</em> tem o seu formato modificado a fim de reduzir os espaços internos na <em>Barra de Etapas</em> e proporcionar maior espaço na <em>Área de Conteúdo</em>. A <em>Barra de Navegação</em> é exibida abaixo da <em>Área de Conteúdo</em>, apenas mudando sua cor de fundo e permanecendo com a mesma cor da <em>Área de Conteúdo</em>. Veja a seguir:</p>\n<p><strong>Atenção:</strong> Neste formato, tanto no <em>Tipo Horizontal</em> como no <em>Tipo Vertical</em>, o <em>Componente Wizard</em> se apresenta ocultando os <em>Rótulos</em>. Este exibirá inicialmente apenas os <em>Botões das Etapas</em>. Porém o usuário poderá expandir a <em>Barra de Etapas</em> e visualizar os <em>Rótulos</em>.</p>\n<h3>2. Slide</h3>\n<p>Este comportamento tem o objetivo de oferecer ao usuário a opção de exibir e ocultar os <em>Rótulos</em> do <em>Componente Wizard</em> no formato para <em>Grid de 4 Colunas</em>.</p>\n<h4>Slide Tipo Horizontal</h4>\n<p>No <em>Tipo Horizontal</em>, o usuário poderá realizar o <em>Touch</em> no ícone <code>grip-lines</code>, na parte inferior central do <em>Painel de Etapas</em> e deslizar o dedo para baixo, exibindo os <em>Rótulos</em> das <em>Etapas</em>. Poderá também realizar o movimento contrário para ocultá-los.</p>\n<p><em>A</em> - O usuário pode clicar no ícone <code>grip-lines</code>\n<em>B</em> - e deslizar o Painel de Etapas para baixo.</p>\n<p><strong>Atenção:</strong> O <em>Painel de Etapas</em> deslizará sobre a <em>Área de Conteúdo</em> exibindo uma sombra de elevação abaixo do painel.</p>\n<h4>Slide Tipo Vertical</h4>\n<p>No <em>Tipo Vertical</em>, o <em>Painel de Etapas</em> se posiciona na parte lateral esquerda da tela. Da mesma forma, o usuário realizará o <em>Touch</em> no ícone <code>grip-lines-vertical</code>, localizado centralizado verticalmente à direita do <em>Painel de Etapas</em>. O usuário deslizará o dedo horizontalmente para direita exibindo os <em>Rótulos</em> das <em>Etapas</em>. Poderá também realizar o movimento contrário para ocultá-los.</p>\n<p><em>A</em> - O usuário pode clicar no ícone <code>grip-lines-vertical</code>\n<em>B</em> - e deslizar o Painel de Etapas para o lado.</p>\n<p><strong>Atenção:</strong> Ao expandir o Painel de Etapas, este \"empurrará\" a Área de Conteúdo e a largura desta será ajustada dinamicamente, assim como a largura da Barra de Navegação.</p>\n<h3>3. Densidade</h3>\n<p>O comportamento de densidade no componente <em>Wizard</em> refere-se aos espaçamentos internos do Painel de Etapas,Área de Conteúdo e Barra de Navegação. Além destes, também recomenda-se utilizar as densidades dos componentes <em>Button</em> e <em>Steps</em> seguindo a mesma densidade do <em>Wizard</em>. Consulte os espaçamentos de densidades dos componentes <em>Button</em> e <em>Steps</em> nas documentações específicas de cada um deles.</p>\n<h4>Baixa Densidade</h4>\n<p>Utilize <em>Baixa Densidade</em> quando o projeto de <em>layout</em> permitir mais espaço ou quando quando houver necessidade de dar mais destaque ao <em>Componente Wizard</em>.</p>\n<h4>Densidade Padrão</h4>\n<p>É a forma comum do <em>Componente Wizard</em>. Oferece um espaçamento interno adequado e equilibrado para vários tipos de projetos.</p>\n<h4>Alta Densidade</h4>\n<p>Utilize <em>Alta Densidade</em> quando for necessário usar o <em>Componente Wizard</em> em espaços mais restritos ou otimizar o conteúdo em tela.</p>\n<p>Consulte especificações de <em>Densidade</em> em <em>Design Tokens</em>.</p>\n<h3>4. Scroll</h3>\n<p>O componente <em>Wizard</em> pode ser utilizado com duas formas de rolagem do conteúdo.</p>\n<h4>Rolagem Nativa do Navegador</h4>\n<p>Neste formato o conteúdo cresce naturalmente e o usuário poderá utilizar a barra de rolagem do navegador para acessar o conteúdo. Veja os exemplos na orientação vertical e horizontal.</p>\n<p>A - Barra de Rolagem nativa do navegador.</p>\n<h4>Rolagem Interna na Área de Conteúdo</h4>\n<p>Neste modelo, a Área de Conteúdo possui uma altura fixa e a rolagem ocorre dentro dela com uma barra de rolagem customizada. O Painel de Etapas e a Barra de Navegação permanecem com posicionamento fixo na tela.</p>\n<p>A - Barra de Rolagem customizada na Área de Conteúdo;\nB - Painel de Etapas com posicionamento fixo;\nC - Barra de Navegação com posicionamento fixo;</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p><em>Wizard</em> é uma ótima opção quando o usuário precisa executar uma tarefa complexa que consiste em várias sub tarefas.</p>\n</li>\n<li>\n<p>O <em>Wizard</em> deve ser utilizado sempre com o objetivo de seguir uma navegação linear. Caso seja permitido navegar livremente entre as etapas, utilize o <em>Componente Tab</em>.</p>\n</li>\n<li>\n<p><em>Wizard</em> também é eficiente quando o usuário precisa de orientação: o usuário deseja atingir uma meta geral, mas pode não estar familiarizado com as etapas necessárias para atingir a meta.</p>\n</li>\n<li>\n<p>Os <em>wizards</em> devem ser rápidos e fáceis. Por esse motivo, é uma boa ideia manter o conteúdo de uma tela, bem como sua navegação, dentro da área visível da tela, evitando assim barras de rolagens.</p>\n</li>\n<li>\n<p>Geralmente as etapas necessárias para atingir uma meta final podem variar devido a decisões tomadas em estágios anteriores. Se não for este o caso, prefira utilizar o componente <em>Tab</em>.</p>\n</li>\n<li>\n<p>Use linguagem simples. Os usuários de um <em>wizard</em> não são necessariamente especialistas, por isso deve ser evitado o uso de jargão técnico. A linguagem usada deve ser adaptada ao usuário e não o contrário.</p>\n</li>\n<li>\n<p>É uma boa prática apresentar para o usuário um resumo das opções feitas em todo o assistente na etapa final. Isso permitirá que o usuário revise e verifique os dados inseridos antes de clicar no Botão Concluir. No caso de o usuário desejar alterar os dados inseridos, ele deve ser capaz de navegar de volta para etapas anteriores. Se a quantidade de etapas for maior que seis, é uma boa ideia fornecer <em>links</em> diretamente para a tela de entrada do dado que deve ser alterado.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Painel de etapas</td>\n<td>background</td>\n<td><code>--gray-2</code></td>\n</tr>\n<tr>\n<td>Painel de etapas Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação</td>\n<td>background</td>\n<td><code>--gray-2</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Rótulos</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Rótulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulos</td>\n<td><code>-font-size-scale-up-01</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Rótulos Mobile</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Ícone</th>\n<th>Token Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícones dos Steps</td>\n<td>-</td>\n<td><code>--icone-size-base</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Ícone Slide Horizontal</td>\n<td><i class=\"grip-lines\"></i></td>\n<td><code>--icone-size-base</code></td>\n<td><code>grip-lines</code></td>\n</tr>\n<tr>\n<td>Ícone Slide Vertical</td>\n<td><i class=\"grip-lines-vertical\"></i></td>\n<td><code>--icone-size-base</code></td>\n<td><code>grip-lines-vertical</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Painel de etapas (Densidade Padrão)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Densidade Padrão)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Densidade Padrão)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Densidade Padrão)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Baixa Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Baixa Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Baixa Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Baixa Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Alta Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Alta Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Alta Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Painel de etapas (Alta Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Densidade Padrão)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Densidade Padrão)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Densidade Padrão)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Densidade Padrão)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Baixa Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Baixa Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Baixa Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Baixa Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Alta Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Alta Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Alta Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Área de Conteúdo (Alta Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Densidade Padrão)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Densidade Padrão)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Densidade Padrão)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Densidade Padrão)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Baixa Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Baixa Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Baixa Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Baixa Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Alta Densidade)</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Alta Densidade)</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Alta Densidade)</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Barra de Navegação (Alta Densidade)</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Wizard</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Torne o componente <em>wizard</em> acessível pelo teclado. Os usuários de tecnologias assistivas devem poder navegar por meio das teclas <code>Tab</code> e <code>Shift + Tab</code>, para avançar e retroceder na navegação;</p>\n</li>\n<li>\n<p>Os controles interativos, como <em>steps</em> ou botões de avançar, cancelar e voltar podem ser acionados a partir das teclas <code>Enter</code> ou <code>Space</code>;</p>\n</li>\n<li>\n<p>Forneça dicas de foco quando o usuário estiver interagindo com <em>wizard</em> pelo teclado, indicando qual etapa está sendo focada no momento. Isso auxiliará os usuários com deficiências visuais a compreender o fluxo de navegação pelas etapas.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Garanta que os formulários utilizados no <em>wizard</em> sejam acessíveis. Utilize rótulos claros e faça associação entre rótulos e campos de texto. Veja mais informações sobre boas práticas na <a href=\"https://www.gov.br/ds/padroes/design/formulario\">Diretriz de Formulários</a>;</p>\n</li>\n<li>\n<p>Forneça <em>feedback</em> sonoro e visual informando quando uma etapa for concluída com sucesso ou quando ocorrer um erro. Isso ajuda os usuários com baixa visão a entender o progresso da tarefa.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>Caso utilize imagens ou ícones no conteúdo do <em>wizard</em>, ofereça alternativas de textos de descrição com o atributo <code>alt</code>.</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-wizard",
+      "Container do componente"
+     ],
+     [
+      "class",
+      "string",
+      "wizard-progress",
+      "Container das etapas"
+     ],
+     [
+      "class",
+      "string",
+      "wizard-progress-btn",
+      "Cada etapa"
+     ],
+     [
+      "class",
+      "string",
+      "wizard-form",
+      "Container dos conteúdos/barra de navegação"
+     ],
+     [
+      "class",
+      "string",
+      "wizard-panel",
+      "Cada painel"
+     ],
+     [
+      "class",
+      "string",
+      "wizard-panel-content",
+      "Container do conteúdo"
+     ],
+     [
+      "class",
+      "string",
+      "wizard-panel-btn",
+      "Container da barra de navegação"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "scroll",
+      "boolean",
+      "",
+      "Habilita rolagem no painel de etapas"
+     ],
+     [
+      "class",
+      "string",
+      "vertical",
+      "Habilita versão vertical"
+     ],
+     [
+      "step",
+      "number",
+      "1",
+      "Determina qual será o passo inicial"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const wizardList = []\nfor (const brWizard of window.document.querySelectorAll('.br-wizard')) {\n  wizardList.push(new core.BRWizard('br-wizard', brWizard))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-wizard {\n  --wizard-min-height: 300px;\n  --wizard-max-height: 800px;\n  display: flex;\n  flex-direction: column;\n  height: 100%;\n  margin-bottom: var(--spacing-scale-4x);\n  max-height: var(--wizard-max-height);\n  max-width: none;\n  min-height: var(--wizard-min-height);\n}\n.br-wizard .wizard-progress {\n  background-color: var(--background-alternative);\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));\n  grid-template-rows: none;\n  min-height: 164px;\n  overflow-x: auto;\n  overflow-y: hidden;\n  padding-top: var(--spacing-scale-7x);\n  width: 100%;\n}\n@media (max-width: 991px) {\n  .br-wizard .wizard-progress {\n    max-height: 100px;\n    min-height: 100px;\n    overflow-y: hidden;\n    padding-top: var(--spacing-scale-3x);\n    position: relative;\n    transition-delay: 0s;\n    transition-duration: 0.25s;\n    transition-property: all;\n    transition-timing-function: linear;\n  }\n  .br-wizard .wizard-progress::after {\n    background-color: transparent;\n    bottom: 2px;\n    color: var(--interactive);\n    content: \"\\f7a4\";\n    display: block;\n    font-family: \"Font Awesome 5 Free\", sans-serif;\n    font-size: var(--switch-icon-size);\n    font-weight: var(--font-weight-black);\n    height: 1em;\n    left: 50%;\n    margin-left: -0.5em;\n    position: absolute;\n    top: unset;\n    transition-delay: 0s;\n    transition-duration: 0.25s;\n    transition-property: all;\n    transition-timing-function: linear;\n    width: auto;\n  }\n}\n.br-wizard .wizard-progress-btn {\n  background-color: transparent;\n  border: 0;\n  box-shadow: none !important;\n  color: var(--interactive);\n  font-size: var(--font-size-scale-up-01, 16.8px);\n  line-height: 19px;\n  max-height: 90px;\n  padding-bottom: 0;\n  padding-top: var(--spacing-scale-2x);\n  position: relative;\n  text-indent: 0;\n  transition-delay: 0s;\n  transition-duration: 0.15s;\n  transition-property: all;\n  transition-timing-function: linear;\n}\n.br-wizard .wizard-progress-btn[disabled] {\n  color: rgba(var(--interactive-rgb), var(--disabled));\n  opacity: 1;\n}\n.br-wizard .wizard-progress-btn[disabled]::before {\n  opacity: var(--disabled);\n}\n.br-wizard .wizard-progress-btn:focus {\n  outline: none;\n}\n.br-wizard .wizard-progress-btn.focus-visible:not([disabled]):not(.disabled)::before, .br-wizard .wizard-progress-btn:focus-visible:not([disabled]):not(.disabled)::before {\n  outline-color: var(--focus-color);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-wizard .wizard-progress-btn:hover:not([disabled])::before {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-wizard .wizard-progress-btn:active:not([disabled])::before {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n.br-wizard .wizard-progress-btn::before {\n  background-color: var(--background);\n  border: 2px solid var(--interactive);\n  border-radius: 50%;\n  box-sizing: border-box;\n  color: var(--interactive);\n  content: attr(step) !important;\n  display: block;\n  font-size: var(--font-size-scale-up-02, 20.16px);\n  font-weight: var(--font-weight-semi-bold, 600);\n  height: 36px;\n  left: 50%;\n  line-height: 29px;\n  margin-top: -13px;\n  position: absolute;\n  top: 0;\n  transform: translateX(-50%);\n  transition: all 0.15s linear 0s, transform 0.15s cubic-bezier(0.05, 1.09, 0.16, 1.4) 0s;\n  width: 36px;\n  z-index: 3;\n}\n.br-wizard .wizard-progress-btn::after {\n  background-color: var(--interactive) !important;\n  content: \"\";\n  display: block;\n  height: 1px;\n  left: calc(-50% + 17px);\n  position: absolute;\n  top: 5px;\n  transition-delay: 0s;\n  transition-duration: 0.15s;\n  transition-property: all;\n  transition-timing-function: linear;\n  width: calc(100% - 34px);\n  z-index: 1;\n}\n.br-wizard .wizard-progress-btn:first-child::after {\n  display: none;\n}\n.br-wizard .wizard-progress-btn[active] {\n  color: var(--active);\n  font-weight: var(--font-weight-semi-bold, 600);\n}\n.br-wizard .wizard-progress-btn[active]::after {\n  background-color: var(--active);\n}\n.br-wizard .wizard-progress-btn[active]::before {\n  background-color: var(--active);\n  border: 2px solid var(--background-light);\n  color: var(--background-light);\n  font-weight: var(--font-weight-bold, 700);\n}\n@media (max-width: 991px) {\n  .br-wizard .wizard-progress-btn .info {\n    font-size: var(--font-size-scale-down-02, 9.716px);\n    line-height: 1em;\n    text-align: center;\n  }\n}\n@media (max-width: 991px) {\n  .br-wizard[collapsed] .wizard-progress {\n    max-height: 64px;\n    min-height: 64px;\n    overflow-y: hidden;\n    padding-bottom: var(--spacing-scale-3x);\n    padding-top: var(--spacing-scale-3x);\n  }\n  .br-wizard[collapsed] .wizard-progress::after {\n    margin-top: var(--spacing-scale-4xh);\n  }\n  .br-wizard[collapsed] .wizard-progress-btn {\n    padding-bottom: var(--spacing-scale-base);\n  }\n  .br-wizard[collapsed] .wizard-progress-btn .info {\n    display: none;\n  }\n  .br-wizard[collapsed] .wizard-form {\n    height: auto;\n  }\n  .br-wizard[collapsed] .wizard-panel-content {\n    overflow-x: hidden;\n    overflow-y: auto;\n  }\n}\n.br-wizard .wizard-form {\n  display: flex;\n  flex: 1;\n  height: auto;\n  overflow: hidden;\n  position: relative;\n}\n.br-wizard .wizard-panel {\n  display: none;\n  flex-direction: column;\n  flex-wrap: nowrap;\n  height: auto;\n  left: 0;\n  margin-bottom: 0;\n  opacity: 0;\n  position: static;\n  top: 0;\n  visibility: hidden;\n  width: 100%;\n}\n.br-wizard .wizard-panel[active] {\n  display: flex;\n  height: auto;\n  left: 0 !important;\n  opacity: 1;\n  transition-delay: 0s;\n  transition-duration: 0.5s;\n  transition-property: all;\n  transition-timing-function: linear;\n  visibility: visible;\n}\n@keyframes slide-left {\n  0% {\n    opacity: 0;\n    transform: translateX(1%);\n  }\n  100% {\n    opacity: 1;\n    transform: translateX(0);\n  }\n}\n.br-wizard .wizard-panel-content {\n  border-top: 1px solid var(--border-color);\n  flex-grow: 1;\n  height: auto;\n  max-height: none;\n  overflow-x: auto;\n  overflow-y: auto;\n  padding: var(--spacing-scale-base) var(--spacing-scale-2x);\n}\n.br-wizard .wizard-panel-content::-webkit-scrollbar {\n  height: var(--spacing-scale-base);\n  width: var(--spacing-scale-base);\n}\n.br-wizard .wizard-panel-content::-webkit-scrollbar-track {\n  background: var(--gray-10);\n}\n.br-wizard .wizard-panel-content::-webkit-scrollbar-thumb {\n  background: var(--gray-30);\n}\n.br-wizard .wizard-panel-content:hover::-webkit-scrollbar-thumb {\n  background: var(--gray-40);\n}\n.br-wizard .wizard-panel-content:focus, .br-wizard .wizard-panel-content:focus-visible, .br-wizard .wizard-panel-content.focus-visible {\n  border-color: var(--focus) !important;\n  box-shadow: 0 0 0 var(--surface-width-md) var(--focus);\n  outline: none;\n}\n.br-wizard .wizard-panel-content > :last-child {\n  margin-bottom: 0;\n}\n.br-wizard .wizard-panel-btn {\n  align-self: flex-end;\n  background-color: var(--background-alternative);\n  border-top: 1px solid var(--border-color);\n  height: fit-content;\n  margin-top: 1px;\n  padding: var(--spacing-scale-2x) 1.5%;\n  width: 100%;\n}\n.br-wizard .wizard-btn-next,\n.br-wizard .wizard-btn,\n.br-wizard .wizard-btn-prev {\n  float: right;\n  margin-left: var(--spacing-scale-2x);\n}\n.br-wizard .wizard-btn-canc {\n  float: left;\n}\n@media (max-width: 991px) {\n  .br-wizard .wizard-form {\n    height: auto;\n  }\n  .br-wizard .wizard-panel {\n    border-top: 0;\n    display: none;\n    flex-wrap: nowrap;\n    margin-bottom: 0;\n    max-height: none;\n  }\n  .br-wizard .wizard-panel-content {\n    height: auto;\n    max-height: 100%;\n    overflow-x: hidden;\n    overflow-y: auto;\n    padding: var(--spacing-scale-half) var(--spacing-scale-base);\n    transition-delay: 0s;\n    transition-duration: 0.25s;\n    transition-property: all;\n    transition-timing-function: linear;\n  }\n  .br-wizard .wizard-panel-btn {\n    align-items: flex-end;\n    background-color: var(--background-alternative);\n    display: flex;\n    flex-wrap: wrap;\n    height: fit-content;\n    justify-content: center;\n    padding: 0 !important;\n    position: static;\n    width: 100%;\n  }\n  .br-wizard .wizard-btn-canc,\n  .br-wizard .wizard-btn-next,\n  .br-wizard .wizard-btn-prev,\n  .br-wizard .wizard-btn {\n    float: none;\n    margin: var(--spacing-scale-base) 5%;\n    width: 90%;\n  }\n  .br-wizard .wizard-btn-next,\n  .br-wizard .wizard-btn {\n    order: 1;\n  }\n}\n.br-wizard[vertical] {\n  flex-direction: row;\n}\n.br-wizard[vertical] .wizard-progress {\n  flex: 1;\n  float: none;\n  grid-template-columns: 1fr;\n  height: auto;\n  max-width: 260px;\n  overflow-x: hidden;\n  padding-top: 0;\n  position: relative;\n  text-align: right;\n}\n.br-wizard[vertical] .wizard-progress-btn {\n  height: 100%;\n  line-height: 100%;\n  max-height: 100%;\n  padding-bottom: 0;\n  padding-right: 70px;\n  padding-top: 0;\n  text-align: right;\n}\n.br-wizard[vertical] .wizard-progress-btn::before {\n  left: calc(100% - 32px);\n  line-height: 26px;\n  margin-top: calc(var(--spacing-scale-2x) * -1);\n  position: absolute;\n  text-align: center;\n  top: 50%;\n}\n.br-wizard[vertical] .wizard-progress-btn::after {\n  height: calc(100% - 34px);\n  left: calc(100% - 33px);\n  position: absolute;\n  top: calc(-50% + 18px);\n  width: 1px;\n}\n.br-wizard[vertical] .wizard-progress-btn[active]::after {\n  width: 1px;\n}\n.br-wizard[vertical][scroll] .wizard-progress {\n  overflow-y: auto;\n}\n.br-wizard[vertical][scroll] .wizard-progress::-webkit-scrollbar {\n  height: var(--spacing-scale-base);\n  width: var(--spacing-scale-base);\n}\n.br-wizard[vertical][scroll] .wizard-progress::-webkit-scrollbar-track {\n  background: var(--gray-10);\n}\n.br-wizard[vertical][scroll] .wizard-progress::-webkit-scrollbar-thumb {\n  background: var(--gray-30);\n}\n.br-wizard[vertical][scroll] .wizard-progress:hover::-webkit-scrollbar-thumb {\n  background: var(--gray-40);\n}\n.br-wizard[vertical][scroll] .wizard-progress .wizard-progress-btn {\n  min-height: 100px;\n}\n.br-wizard[vertical] .wizard-form {\n  float: none;\n  height: auto;\n  width: calc(100% - 260px);\n}\n.br-wizard[vertical] .wizard-form .wizard-panel .wizard-panel-content {\n  border-top: 0;\n}\n@media (max-width: 991px) {\n  .br-wizard[vertical] .wizard-progress {\n    max-height: 100%;\n    max-width: 110px;\n  }\n  .br-wizard[vertical] .wizard-progress::after {\n    height: 1em;\n    left: unset;\n    margin-top: -0.5em;\n    right: 2px;\n    top: 50%;\n    transform: rotate(-90deg);\n    width: 1em;\n  }\n  .br-wizard[vertical] .wizard-progress-btn {\n    line-height: 18px;\n    padding-right: var(--spacing-scale-7x);\n  }\n  .br-wizard[vertical] .wizard-progress-btn .info {\n    line-height: 1.6em;\n    margin-top: -0.5em;\n    position: absolute;\n    right: 54px;\n  }\n  .br-wizard[vertical] .wizard-form {\n    height: auto;\n    max-width: calc(100% - 110px);\n    min-width: calc(100% - 110px);\n    transition-delay: 0s;\n    transition-duration: 0.25s;\n    transition-property: all;\n    transition-timing-function: linear;\n  }\n  .br-wizard[vertical] .wizard-panel {\n    height: 100%;\n    max-height: 100%;\n  }\n  .br-wizard[vertical][collapsed] .wizard-progress {\n    max-width: 60px;\n    padding-bottom: 0;\n    padding-top: 0;\n  }\n  .br-wizard[vertical][collapsed] .wizard-progress-btn {\n    padding-right: 0;\n  }\n  .br-wizard[vertical][collapsed] .wizard-progress-btn .info {\n    display: none;\n  }\n  .br-wizard[vertical][collapsed] .wizard-form {\n    max-width: calc(100% - 60px);\n    min-width: calc(100% - 60px);\n  }\n}\n.br-wizard.inverted, .br-wizard.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-wizard.inverted .br-button.primary, .br-wizard.inverted .br-button[primary], .br-wizard.inverted .br-button.is-primary, .br-wizard.dark-mode .br-button.primary, .br-wizard.dark-mode .br-button[primary], .br-wizard.dark-mode .br-button.is-primary {\n  --color: var(--color-light);\n  --color-rgb: var(--color-light-rgb);\n  --text-color: var(--color-light);\n  --interactive: var(--interactive-light);\n  --interactive-rgb: var(--background-dark-rgb);\n  --visited: var(--visited-light);\n  --hover: var(--hover-light);\n  --pressed: var(--pressed-light);\n  --focus-color: var(--focus-color-light);\n  --focus: var(--focus-color-light);\n  background-color: var(--interactive-dark);\n  color: var(--background-dark);\n}\n.br-wizard.inverted .br-button.secondary, .br-wizard.inverted .br-button[secondary], .br-wizard.inverted .br-button.is-secondary, .br-wizard.dark-mode .br-button.secondary, .br-wizard.dark-mode .br-button[secondary], .br-wizard.dark-mode .br-button.is-secondary {\n  background-color: var(--background-dark);\n}\n.br-wizard.inverted .wizard-progress, .br-wizard.dark-mode .wizard-progress {\n  background-color: transparent;\n}\n.br-wizard.inverted .wizard-progress-btn[active], .br-wizard.dark-mode .wizard-progress-btn[active] {\n  color: var(--color);\n}\n.br-wizard.inverted .wizard-progress-btn[active]::before, .br-wizard.dark-mode .wizard-progress-btn[active]::before {\n  --interactive-rgb: var(--active-rgb);\n  background-color: var(--color);\n  color: var(--active);\n}\n.br-wizard.inverted .wizard-panel .wizard-panel-btn, .br-wizard.dark-mode .wizard-panel .wizard-panel-btn {\n  background-color: transparent;\n}\n\n/*# sourceMappingURL=wizard.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Swipe from '../../partial/js/behavior/swipe'\n\n/** Classe para instanciar um objeto BRWizard*/\nclass BRWizard {\n  /**\n   * Instância do componente\n   * @param {string} name - nome do componente\n   * @param {object} component - referencia ao objeto do DOM\n   **/\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this.DOMstrings = {\n      stepFormPanelClass: 'wizard-panel',\n      stepFormPanels: this.component.querySelectorAll('.wizard-panel'),\n      stepNextBtnClass: 'wizard-btn-next',\n      stepPrevBtnClass: 'wizard-btn-prev',\n      stepsBar: this.component.querySelector('.wizard-progress'),\n      stepsBarClass: 'wizard-progress',\n      stepsBtnClass: 'wizard-progress-btn',\n      stepsBtns: this.component.querySelectorAll('.wizard-progress-btn'),\n      stepsForm: this.component.querySelector('.wizard-form'),\n    }\n    /**\n     * Retira o atributo de uma lista de elementos\n     * @param {object[]} elementSet - Lista de objetos\n     * @param {string} attrName - Nome do atribbuto\n     */\n    this.removeAttributes = (elemSet, attrName) => {\n      elemSet.forEach((elem) => {\n        elem.removeAttribute(attrName)\n      })\n    }\n    /**\n     * Adiciona o atributo de uma lista de elementos\n     * @param {object[]} elementSet - Lista de objetos\n     * @param {string} attrName - Nome do atribbuto\n     * @param {string} value - Valor do atribbuto\n     */\n    this.setAttributes = (elemSet, attrName, value) => {\n      elemSet.forEach((elem) => {\n        elem.setAttribute(attrName, value)\n      })\n    }\n\n    /**\n     * Retorna o elemento pai do objeto com a classe de referência\n     * @param {object} elem - Lista de objetos\n     * @param {string} parentClass - nome da classe de referência\n     * @returns {object}\n     */\n    this.findParent = (elem, parentClass) => {\n      let currentNode = elem\n      while (!currentNode.classList.contains(parentClass)) {\n        currentNode = currentNode.parentNode\n      }\n      return currentNode\n    }\n\n    /**\n     * Retorna o índice do elemento botão de passo\n     * @param {object} elem - botão de passo\n     * @returns {number}\n     */\n    this.getActiveStep = (elem) => {\n      return Array.from(this.DOMstrings.stepsBtns).indexOf(elem)\n    }\n\n    /**\n     * Define o estado do botão ativo e limpa os demais estados dos botões\n     * @param {number} activeStepNum - número do botão ativo\n     */\n    this.setActiveStep = function (activeStepNum) {\n      this.removeAttributes(this.DOMstrings.stepsBtns, 'active')\n      this.setAttributes(this.DOMstrings.stepsBtns, 'aria-selected', 'false')\n      this.DOMstrings.stepsBtns.forEach((elem, index) => {\n        if (index === activeStepNum) {\n          elem.removeAttribute('disabled')\n          elem.setAttribute('active', '')\n          elem.setAttribute('aria-selected', 'true')\n        }\n      })\n    }\n\n    /**\n     * Move o focus para o primeiro elemento na área de conteúdo do wizard que tenha o tabindex igual ou maior que 0\n     * @param {number} actualNumber - número do passo ativo\n     */ this.setFocusOnFirstElementPanel = (actualNumber) => {\n      if (actualNumber) {\n        const panelToFind = this.DOMstrings.stepFormPanels[actualNumber]\n        panelToFind.querySelectorAll('.wizard-panel-content *').forEach((item) => {\n          if (item.tabIndex >= 0) item.focus()\n        })\n      }\n    }\n\n    /**\n     * Retorna o índice do painel ativo\n     * @returns {number}\n     */\n    this.getActivePanel = () => {\n      let activePanel\n      this.DOMstrings.stepFormPanels.forEach((elem) => {\n        if (elem.hasAttribute('active')) {\n          activePanel = elem\n        }\n      })\n      return activePanel\n    }\n\n    /**\n     * Abre o painel ativo e fecha paineis inativos\n     * @param {number} activePanelNum - numero do painel\n     */\n    this.setActivePanel = (activePanelNum) => {\n      // remove active class from all the panels\n      this.removeAttributes(this.DOMstrings.stepFormPanels, 'active')\n      // show active panel\n      this.DOMstrings.stepFormPanels.forEach((elem, index) => {\n        if (index === activePanelNum) {\n          elem.setAttribute('active', '')\n        }\n      })\n    }\n\n    /**\n     * Define números dos passos\n     */\n    this.setStepsNum = () => {\n      this.DOMstrings.stepsBtns.forEach((elem, index) => {\n        elem.setAttribute('step', index + 1)\n      })\n    }\n\n    /**\n     * Define passo e painel ativo\n     * @param {number} num - numero do passo\n     */\n    this.setStep = (num) => {\n      const activeStep = num <= this.DOMstrings.stepsBtns.length ? num - 1 : 0\n      this.setActivePanel(activeStep)\n      this.setFocusOnFirstElementPanel(activeStep)\n      this.setActiveStep(activeStep)\n    }\n\n    /**\n     * Retrai painel de passos\n     */\n    this.collapseSteps = () => {\n      this.component.setAttribute('collapsed', '')\n    }\n\n    /**\n     * Expande painel de passos\n     */\n    this.expandSteps = () => {\n      this.component.removeAttribute('collapsed')\n    }\n\n    this._setBehavior()\n  }\n\n  /**\n   * Define os comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    /**\n     * Mapeia clique na barra de passos\n     */\n    this.DOMstrings.stepsBar.addEventListener('click', (e) => {\n      const eventTarget = e.target\n      if (!eventTarget.classList.contains(`${this.DOMstrings.stepsBtnClass}`)) {\n        e.target.parentNode.click()\n        return\n      }\n      const activeStep = this.getActiveStep(eventTarget)\n      this.setActiveStep(activeStep)\n      this.setActivePanel(activeStep)\n      this.setFocusOnFirstElementPanel(activeStep)\n    })\n\n    /**\n     * Mapeia clique nos botões de navegação\n     */\n    this.DOMstrings.stepsForm.addEventListener('click', (e) => {\n      const eventTarget = e.target\n      if (\n        !(\n          eventTarget.classList.contains(`${this.DOMstrings.stepPrevBtnClass}`) ||\n          eventTarget.classList.contains(`${this.DOMstrings.stepNextBtnClass}`)\n        )\n      ) {\n        return\n      }\n      const activePanel = this.findParent(eventTarget, `${this.DOMstrings.stepFormPanelClass}`)\n      let activePanelNum = Array.from(this.DOMstrings.stepFormPanels).indexOf(activePanel)\n      if (eventTarget.classList.contains(`${this.DOMstrings.stepPrevBtnClass}`)) {\n        activePanelNum -= 1\n        activePanel.style.left = '1%'\n      } else {\n        activePanelNum += 1\n        activePanel.style.left = '-1%'\n      }\n      this.setActiveStep(activePanelNum)\n      this.setActivePanel(activePanelNum)\n      this.setFocusOnFirstElementPanel(activePanelNum)\n    })\n\n    this.setStepsNum()\n\n    if (this.component.hasAttribute('step')) {\n      this.setStep(this.component.getAttribute('step'))\n    }\n\n    if (this.component.hasAttribute('scroll') && !this.component.hasAttribute('vertical')) {\n      const stepsWidth = Math.round(100 / this.DOMstrings.stepsBtns.length) - 0.5\n      this.DOMstrings.stepsBar.style.gridTemplateColumns = `repeat(auto-fit, minmax(100px, ${stepsWidth}% ))`\n    }\n\n    /**\n     * Configura gestos (swipe)\n     */\n    const dispatcher = new Swipe(this.DOMstrings.stepsBar)\n    if (this.component.hasAttribute('vertical')) {\n      dispatcher.on('SWIPE_LEFT', () => {\n        this.collapseSteps()\n      })\n      dispatcher.on('SWIPE_RIGHT', () => {\n        this.expandSteps()\n      })\n      this.DOMstrings.stepsForm.ontouchstart = () => {\n        this.collapseSteps()\n      }\n    } else {\n      this.DOMstrings.stepsBar.ontouchstart = () => {\n        this.expandSteps()\n      }\n      this.DOMstrings.stepsForm.ontouchstart = () => {\n        this.collapseSteps()\n      }\n    }\n  }\n}\n\nexport default BRWizard",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Layout Vertical",
+    "arquivo": "wizard-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Layout Horizontal",
+    "arquivo": "wizard-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrWizard",
+  "api": {
+   "interface": "BrWizardProps",
+   "props": [
+    {
+     "nome": "height",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Altura do Wizard."
+    },
+    {
+     "nome": "vertical",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se é do tipo vertical. Do contrário, é horizontal."
+    },
+    {
+     "nome": "showCancelButton",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se mostra ou não o botão de cancelar"
+    },
+    {
+     "nome": "cancelButtonText",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto do botão de cancelar"
+    },
+    {
+     "nome": "prevButtonText",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto do botão para voltar ao passo anterior"
+    },
+    {
+     "nome": "nextButtonText",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto do botão de ir ao próximo passo."
+    },
+    {
+     "nome": "concludeButtonText",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto do botão de concluir."
+    },
+    {
+     "nome": "initialStep",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Número da aba inicial"
+    },
+    {
+     "nome": "onConclude",
+     "tipo": "(event: React.MouseEvent<HTMLButtonElement, MouseEvent>) => void",
+     "padrao": "",
+     "descricao": "Evento a ser disparado ao clicar no botão \"Concluir\""
+    },
+    {
+     "nome": "onCancel",
+     "tipo": "(event: React.MouseEvent<HTMLButtonElement, MouseEvent>) => void",
+     "padrao": "",
+     "descricao": "Evento a ser disparado ao clicar no botão \"Cancelar\""
+    },
+    {
+     "nome": "onChange",
+     "tipo": "(currentStep: number) => void",
+     "padrao": "",
+     "descricao": "Evento a ser disparado ao se trocar de step"
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrWizard, { BrWizardProps } from \".\";\nimport BrWizardPanel from \"./WizardPanel/WizardPanel\";\n\nexport default {\n  title: \"Navegação/Wizard\",\n  component: BrWizard,\n} as Meta;\n\nexport const Simples: Story<BrWizardProps> = (args) => (\n  <BrWizard {...args} onConclude={(event) => alert(\"Cliquei em Concluir\")}>\n    <BrWizardPanel title=\"Dados Pessoais\">\n      Conteúdo aqui - Lorem Ipsum is simply dummy text of the printing and typesetting industry.\n      Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown\n      printer took a galley of type and scrambled it to make a type specimen book. It has survived\n      not only five centuries, but also the leap into electronic typesetting, remaining essentially\n      unchanged.\n    </BrWizardPanel>\n    <BrWizardPanel title=\"Validar Dados\">\n      Conteúdo aqui - Lorem Ipsum is simply dummy text of the printing and typesetting industry.\n      Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown\n      printer took a galley of type and scrambled it to make a type specimen book. It has survived\n      not only five centuries, but also the leap into electronic typesetting, remaining essentially\n      unchanged.\n    </BrWizardPanel>\n    <BrWizardPanel title=\"Habilitar Cadastro\">\n      Conteúdo aqui - Lorem Ipsum is simply dummy text of the printing and typesetting industry.\n      Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown\n      printer took a galley of type and scrambled it to make a type specimen book. It has survived\n      not only five centuries, but also the leap into electronic typesetting, remaining essentially\n      unchanged.\n    </BrWizardPanel>\n    <BrWizardPanel title=\"Cadastrar Senha\">\n      Conteúdo aqui - Lorem Ipsum is simply dummy text of the printing and typesetting industry.\n      Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown\n      printer took a galley of type and scrambled it to make a type specimen book. It has survived\n      not only five centuries, but also the leap into electronic typesetting, remaining essentially\n      unchanged.\n    </BrWizardPanel>\n    <BrWizardPanel title=\"Finalizar\">\n      Conteúdo aqui - Lorem Ipsum is simply dummy text of the printing and typesetting industry.\n      Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown\n      printer took a galley of type and scrambled it to make a type specimen book. It has survived\n      not only five centuries, but also the leap into electronic typesetting, remaining essentially\n      unchanged.\n    </BrWizardPanel>\n  </BrWizard>\n);\nSimples.args = {\n  height: \"400px\",\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-wizard",
+   "descricao": "O `br-wizard` conduz fluxos passo a passo divididos em telas sequenciais com botões de navegação e barra de progresso.\n\nInsira cada tela com `br-wizard-panel` no slot padrão. Acompanhe a mudança de etapas pelo evento `brStepChange`.\n\n```html\n<br-wizard>\n  <br-wizard-panel title-text=\"Identificação\">\n    <p>Primeira etapa do cadastro.</p>\n  </br-wizard-panel>\n  <br-wizard-panel title-text=\"Endereço\">\n    <p>Segunda etapa do cadastro.</p>\n  </br-wizard-panel>\n  <br-wizard-panel title-text=\"Confirmação\">\n    <p>Revise os dados antes de enviar.</p>\n  </br-wizard-panel>\n</br-wizard>\n```\n\n### Quando usar\n\n- Formulários extensos com dependência lógica entre etapas.\n\n### Quando evitar\n\n- Apenas indicar o status de um pedido já realizado: use `br-step`.\n- Conteúdos independentes onde a ordem de preenchimento é livre: use `br-tab`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/wizard?tab=designer).",
+   "atributos": [
+    {
+     "nome": "step",
+     "tipo": "",
+     "padrao": "1",
+     "descricao": "Etapa atual (numeração 1-indexada). Reflete para atributo step."
+    },
+    {
+     "nome": "initial-step",
+     "tipo": "",
+     "padrao": "1",
+     "descricao": "Índice da etapa inicial do wizard.\nDefine qual etapa será exibida ao carregar o componente.\nA numeração começa em 1 (primeira etapa = 1, segunda = 2, etc).\nValores inválidos usam 1."
+    },
+    {
+     "nome": "initial-index",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Índice inicial zero-based. Quando informado, tem precedência sobre `initialStep`; valores inválidos usam 0."
+    },
+    {
+     "nome": "current-index",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Índice atual zero-based para controle externo opcional."
+    },
+    {
+     "nome": "orientation",
+     "tipo": "BrOrientation",
+     "padrao": "'horizontal'",
+     "descricao": "Orientação visual do wizard.\nDefine se os indicadores de progresso serão exibidos horizontalmente ou verticalmente."
+    },
+    {
+     "nome": "progression-type",
+     "tipo": "BrProgressionType",
+     "padrao": "'nonlinear'",
+     "descricao": "Tipo de progressão entre etapas.\n- `linear`: O usuário deve completar cada etapa sequencialmente. Não é possível pular etapas futuras.\n- `nonlinear`: O usuário pode navegar livremente entre qualquer etapa."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para os painéis de etapa (br-wizard-panel) do wizard."
+    },
+    {
+     "nome": "cancel-button",
+     "descricao": "Conteúdo customizado do botão de cancelar. Quando utilizado, o texto padrão \"Cancelar\" é substituído."
+    },
+    {
+     "nome": "next-button",
+     "descricao": "Conteúdo customizado do botão de avançar/concluir. Quando utilizado, os textos padrão \"Avançar\" e \"Concluir\" são substituídos."
+    },
+    {
+     "nome": "previous-button",
+     "descricao": "Conteúdo customizado do botão de voltar. Quando utilizado, o texto padrão \"Voltar\" é substituído."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brWizardStepChange",
+     "descricao": "Evento emitido APÓS mudar de etapa com sucesso.\n\nEste evento é disparado independente da origem da navegação:\n- Botões \"Avançar\" ou \"Voltar\"\n- Click direto em um step do indicador de progresso\n- Chamadas programáticas via métodos públicos (goToStep, nextStep, etc)"
+    },
+    {
+     "nome": "brWizardBeforeStepChange",
+     "descricao": "Evento emitido ANTES de mudar de etapa (permite validação e cancelamento).\n\nComportamento:\n- Disparado apenas ao AVANÇAR (targetStep > currentStep)\n- Não é disparado ao VOLTAR (targetStep < currentStep)\n- Funciona tanto para cliques nos botões quanto para cliques diretos nos steps\n- Pode ser cancelado com `event.preventDefault()` para bloquear a navegação"
+    },
+    {
+     "nome": "brWizardComplete",
+     "descricao": "Evento emitido ao concluir o wizard (última etapa)."
+    },
+    {
+     "nome": "brWizardCancel",
+     "descricao": "Evento emitido ao cancelar o wizard."
+    },
+    {
+     "nome": "brWizardNavigationBlocked",
+     "descricao": "Evento emitido quando uma ação é bloqueada (validação falha, progressão linear impedida).\nEmite uma string indicando o motivo: 'linear-progression' ou 'validation-failed'.\nUse getCurrentStepIndex() para obter o contexto da etapa atual."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-wizard-panel",
+    "descricao": "Painel de conteúdo de uma etapa individual do `br-wizard`.\n\nDefina o título da etapa em `title-text`. Insira os campos e conteúdos dessa fase no slot padrão.",
+    "atributos": [
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Label do painel (aparece no indicador de progresso)"
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para o conteúdo da etapa (formulários, campos ou informações da fase atual)."
+     }
+    ],
+    "eventos": []
+   }
+  ]
+ }
+}

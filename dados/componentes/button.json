@@ -1,0 +1,483 @@
+{
+ "id": "button",
+ "tipo": "componente",
+ "titulo": "Button (Botão)",
+ "resumo": "Os botões são elementos interativos da interface, que permitem que os usuários acessem funcionalidades, executem ações ou naveguem pela interface.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/button",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>Utilize botões quando for necessário realizar ações contendo as seguintes características:</p>\n<ul>\n<li>Reconhecimento imediato de uma ação interativa.</li>\n<li>Ações que precisam de ênfases diversificadas.</li>\n<li>Promover maior destaque das ações.</li>\n<li>Possibilidade de utilizar tanto elemento visuais como textuais de forma consistentes.</li>\n<li>Uso de <em>feedbacks</em> visuais variados e objetivos.</li>\n<li>Gerar uma ou mais opções de escolha.</li>\n</ul>\n<p><strong>Importante:</strong> Os botões devem ser usados conforme a necessidade de interação do usuário com a interface. Sendo assim, ao se projetar uma interface deve-se planejar o posicionamento dos botões de forma estratégica, prevendo a eficiência na comunicação e levando o olhar do usuário ao local desejado. Também é necessário definir o grau de importância e hierarquia das ações através do uso correto dos tipos de botões.</p>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Ícone</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Rótulo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Ícone (Opcional)</h4>\n<p>O ícone no botão do tipo padrão é um elemento opcional e deve ser usado quando houver uma necessidade de enfatizar visualmente a ideia da ação.</p>\n<p>Nos botões do tipo circular a utilização é obrigatória, visto que a mensagem da ação é transmitida apenas pelo ícone.</p>\n<h4>2. Rótulo (Obrigatório)</h4>\n<p>O rótulo é um elemento obrigatório. A exceção ocorre na versão tipo circular uma vez que não existe rótulo.</p>\n<h4>Tamanho dos Rótulos</h4>\n<p>Naturalmente as palavras usadas nos rótulos variam bastante de tamanho. O ideal é que seja utilizado apenas uma ou duas palavras no máximo. Deve-se evitar usar três ou mais palavras no rótulo. Nunca utilize quebra de linhas no rótulo_do botão.</p>\n<p><strong>Importante:</strong> o crescimento do botão deve acompanhar o tamanho do rótulo, porém as margens internas devem ser respeitadas.</p>\n<h5>Tom e Voz nos Rótulos</h5>\n<p>O tom e voz utilizado no rótulo é, essencialmente, como ele vai comunicar a sua ação. Deve estar alinhado com o tom de voz da sua marca, além de orientar de forma clara qual ação esperada.</p>\n<p>Quando houver a necessidade da criação de um botão, é esperado que este informe qual a sua ação, reduzindo ao máximo falsas expectativas e dúvidas aos usuários.</p>\n<p>Recomenda-se, sempre que possível, a utilização de verbos de <strong>ação no infinitivo</strong>.\nEx.: “Entrar” , Cancelar”, “Cadastrar”, “Anexar”, etc.</p>\n<h4>3. Superfície (Obrigatório)</h4>\n<p>A Superfície é um elemento obrigatório e tem aparência distinta dependendo do tipo utilizado.</p>\n<p>Em algumas situações, a superfície pode ter a opacidade de 0%, desta forma permite-se preservar a área de proteção do botão, assim como a área de <em>touch</em>.</p>\n<hr />\n<h2>Tipos</h2>\n<p>Existem 2 tipos de botões no Design System: <strong>Botão Padrão</strong> e o <strong>Botão Circular</strong>.</p>\n<h3>1. Botão Padrão</h3>\n<p>É o tipo mais comum de botão, onde a ação é comunicada ao usuário através do <strong>rótulo do botão</strong>. Neste tipo pode-se utilizar os ícones para dar maior clareza à ação transmitida ao usuário.</p>\n<h3>2. Botão Circular</h3>\n<p>Podem servir para pequenas ações auxiliares dentro da interface até ações de maior importância. O objetivo pode ser bem diverso. Geralmente este tipo de botão é muito usado dentro de outros componentes ou em situações onde a representação do ícone é suficiente para transmitir a mensagem ao usuário.</p>\n<hr />\n<h2>Ênfases</h2>\n<p>Tendo em vista que existem níveis de importância e destaque que devem ser atribuídos aos elementos de interface e ações na tela, as ênfases utilizadas nos botões existem com a finalidade de proporcionar hierarquia visual a esses elementos e ações. Desta forma, os botões mudam de aparência conforme a ênfase utilizada.</p>\n<p>Para cada tipo de botão, existem 3 opções de ênfase. Por ser uma característica visual, a hierarquia da ênfase pode alterar de acordo com aplicação do componente sobre um fundo claro ou escuro.</p>\n<h3>1. Ênfase Primária</h3>\n<p>É utilizada em botões que possuem maior importância ou prioridade. Utilizados com maior frequência, devem ser aplicados em ações cruciais da tela, informando ao usuário sua importância.</p>\n<p>Por exemplo, em um formulário quando houver a ação \"salvar\" e \"cancelar\", espera-se que após preencher os campos, o usuário deseje salvar suas alterações, sendo assim, a cor do botão salvar deve se destacar da cor do botão cancelar (que é a ação menos esperada).</p>\n<p>Utilize de forma limitada. Somente em ações estratégicas, voltadas para o objetivo principal de uma tela.</p>\n<h3>2. Ênfase Secundária</h3>\n<p>É utilizada nos botões com importância intermediária. É usada ​​para dar uma importância menor que os botões de ênfase primária. Aparecem muitas vezes ao lado dos botões de ênfase primária, porém as ações a que se destinam realizar são menos esperadas de serem acessadas pelo usuário do que as ações representadas pelos botões de ênfase primária.</p>\n<p>Utilize para ações que não sejam voltadas para o objetivo principal de uma página.</p>\n<h3>3. Ênfase Terciária</h3>\n<p>É usada em botões de baixa importância.</p>\n<p>Utilize para ações de múltiplas escolha, opcionais e de suporte.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Bloco</h3>\n<p>Os botões padrões podem utilizar o comportamento bloco para alterar sua largura, ocupando todo o espaço disponível na superfície (seja dentro de um outro componente ou de um determinado lugar da <em>grid</em>).</p>\n<p>Neste comportamento, o botão \"empurra\" qualquer outro elemento existente para outro espaço disponível.</p>\n<p><em>Exemplo 2: Com o comportamento Bloco</em></p>\n<p>Em dispositivos por toque, seu uso é altamente recomendado por facilitar o acesso aos botões importantes da interface.</p>\n<p><strong>Atenção:</strong></p>\n<ul>\n<li>Somente os botões tipo padrão possuem esse comportamento,</li>\n<li>Pode ser utilizado em outros tipos de <em>grid</em>, porém, de forma cautelosa.</li>\n<li>Pode ser utilizado em conjunto com qualquer tipo de densidade ou ênfase.</li>\n<li>Pode existir, na mesma tela, botões sem ou com o comportamento bloco.</li>\n</ul>\n<p>Abaixo, exemplos de possibilidades de uso desse comportamento (mas não necessariamente boas práticas de uso).</p>\n<p><em>Exemplo 2: botões organizados por colunas;</em>\n<em>Exemplo 3: comportamentos variados em uma mesma tela.</em></p>\n<h3>2. Densidade</h3>\n<p>Para dar maior flexibilidade em composição de tela ou até mesmo refinar o \"peso\" visual dos botões na tela, é utilizado o recurso da densidade nos botões. O ajuste da densidade consiste em aumentar ou reduzir os espaçamentos internos do botão de forma a deixá-los mais compactos ou mais expandidos em seu formato.</p>\n<p>Para isto, o Design System utiliza três níveis de densidade:</p>\n<ul>\n<li><strong>Densidade baixa:</strong> O botão tem sua altura aumentada.</li>\n<li><strong>Densidade padrão:</strong> É a forma padrão do componente button.</li>\n<li><strong>Densidade alta:</strong> O botão tem sua altura reduzida.</li>\n</ul>\n<p><strong>Importante:</strong> é importante observar que o rótulo do botão e o ícone permanecem sempre centralizados tanto na largura quanto na altura, e seus tamanhos inalterados. Também permanece inalterado o espaçamento entre o rótulo e o ícone.</p>\n<p>Nos botões de tipo circular ocorre o incremento na altura e largura do botão de densidade baixa e redução na altura e largura do botão de densidade alta.</p>\n<p>Consulte as informações dos valores dos espaçamentos e alturas na seção <em>Design Tokens</em>.</p>\n<h3>3. Posicionamento</h3>\n<p>Tendo em vista a utilização das diferentes ênfases nos botões com o intuito de manter uma hierarquia visual na interface, é necessário posicioná-los de forma coerente em relação ao grau de importância de cada um dessas ênfases.</p>\n<p>Deve-se seguir o seguinte princípio: a <strong>ênfase de maior relevância</strong> deverá vir sempre à <strong>direita</strong>.</p>\n<p>Quando a disposição da tela permitir que os botões apareçam posicionados verticalmente, o botão mais relevante virá posicionado mais abaixo.</p>\n<h3>4. Comportamento Toggle</h3>\n<p>O comportamento <em>toggle</em> permite a alternância dos rótulos e/ou ícones internos ao botão, de forma a transmitir ações opostas ou vinculadas entre si.</p>\n<p>Neste comportamento, após o clique do usuário no botão, o rótulo ou ícone alterna para a ação oposta. Ao ser efetuado um novo clique no mesmo botão, o rótulo ou ícone alterna para ação inicial, e assim por diante.</p>\n<h3>5. <em>Loading</em></h3>\n<p>É um comportamento opcional. O componente <em>loading</em> aparece apenas quando o botão se encontra no estado <em>progress</em>. Esta situação ocorre quando existe a necessidade de mostrar ao usuário o progresso da requisição dentro do próprio botão após a interação.</p>\n<h3>6. Área de Proteção</h3>\n<p>Quando o botão estiver próximo a algum outro componente, mantenha um espaçamento mínimo para que a o botão seja notado na tela e que sua área de interação não se confunda com as de outros componentes.</p>\n<p>Utilize algum espaçamento da escala de <strong>layout</strong>, listado no Fundamento Espaçamento, de forma consistente ao longo de sua interface.</p>\n<h3>7. Estados</h3>\n<p>Os estados dos botões são úteis para dar <em>feedback</em> ao usuário sobre as ações que ocorrem quando houver uma interação com o botão. Abaixo listamos os estados do componente <em>button</em> e suas características em fundo claro e escuro:</p>\n<h4>Interativo</h4>\n<h4>Hover</h4>\n<h4>Pressionado</h4>\n<h4>Desabilitado</h4>\n<h4>Ativado</h4>\n<h4>Progresso</h4>\n<hr />\n<h2>Especificações</h2>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n<th style=\"text-align: center;\">Text-transform</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo (Padrão)</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n<td style=\"text-align: center;\"><code>none</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone (Padrão)</td>\n<td><code>--icon-size-base</code></td>\n</tr>\n<tr>\n<td>Ícone (Circular)</td>\n<td><code>--icon-size-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Property</th>\n<th>Color Token</th>\n<th style=\"text-align: center;\">Opacidade</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone, Rótulo (Primária)</td>\n<td style=\"text-align: center;\">text color</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Ícone, Rótulo (Primária - Fundo Escuro)</td>\n<td style=\"text-align: center;\">text color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Ícone, Rótulo (Secundária)</td>\n<td style=\"text-align: center;\">text color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Ícone, Rótulo (Secundária - Fundo Escuro)</td>\n<td style=\"text-align: center;\">text color</td>\n<td><code>--blue-warm-vivid-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Ícone, Rótulo (Terciária)</td>\n<td style=\"text-align: center;\">text color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Ícone, Rótulo (Terciária - Fundo Escuro)</td>\n<td style=\"text-align: center;\">text color</td>\n<td><code>--blue-warm-vivid-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Superfície (Primária)</td>\n<td style=\"text-align: center;\">background color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Superfície (Primária - Fundo Escuro)</td>\n<td style=\"text-align: center;\">background color</td>\n<td><code>--blue-warm-vivid-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Superfície (Secundária)</td>\n<td style=\"text-align: center;\">background color</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Superfície (Secundária - Fundo Escuro)</td>\n<td style=\"text-align: center;\">background color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Superfície (Terciária)</td>\n<td style=\"text-align: center;\">-</td>\n<td>-</td>\n<td style=\"text-align: center;\"><code>0%</code></td>\n</tr>\n<tr>\n<td>Superfície (Secundária)</td>\n<td style=\"text-align: center;\">border color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Superfície (Secundária- Fundo Escuro)</td>\n<td style=\"text-align: center;\">border color</td>\n<td><code>--blue-warm-vivid-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Height</th>\n<th style=\"text-align: center;\">Width</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície (Padrão - Densidade Baixa)</td>\n<td style=\"text-align: center;\"><code>48px</code></td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Superfície (Padrão - Densidade Padrão)</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Superfície (Padrão - Densidade Alta)</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Superfície (Circular - Densidade Baixa)</td>\n<td style=\"text-align: center;\"><code>48px</code></td>\n<td style=\"text-align: center;\"><code>48px</code></td>\n</tr>\n<tr>\n<td>Superfície (Circular - Densidade Padrão)</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td>Superfície (Circular - Densidade Alta)</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Property</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone</td>\n<td style=\"text-align: center;\">margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td style=\"text-align: center;\">padding-right, padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Arredondamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície (Padrão)</td>\n<td>border-radius</td>\n<td><code>--surface-rounder-pill</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Button</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>É recomendado que os botões possam ser acessados via navegação por teclado através da tecla <code>Tab</code> e possam ser acionados por meio da tecla <code>Space</code> ou <code>Enter</code>.</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Verifique o uso das cores em <code>cor de superfície</code> e <code>cor de leitura</code> no botão se correspondem às recomendadas na diretriz de design, garantindo um contraste adequado para uma boa acessibilidade;</p>\n</li>\n<li>\n<p>Quando utilizar botões com apenas ícones, certifique-se de exibir a informação do rótulo através do <em>tooltip</em> ao passar o mouse ou focar no botão;</p>\n</li>\n<li>\n<p>Em dispositivos mobile utilize ícones fortemente semânticos, aqueles que tragam um entendimento imediato aos usuários. Como estes dispositivos não possuem o recurso de <em>tooltip</em> com uso do <code>hover</code>, o uso de ícones mais conhecidos pode amenizar esta limitação. Veja algumas recomendações de ícones no <a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a>;</p>\n</li>\n<li>\n<p>Em dispositivos mobile, certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de <code>44px</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Recomenda-se utilizar a tag <code>&lt;button&gt;</code> como marcação semântica para construção do componente, apesar de existirem alternativas como <code>&lt;a&gt;</code> ou <code>&lt;input type=\"button\"&gt;</code>;</p>\n</li>\n<li>\n<p>Mantenha <strong>sempre</strong> habilitado o estado foco na configuração do navegador, para os elementos focados exibirem os recursos visuais próprios do estado;</p>\n</li>\n<li>\n<p>Caso seja utilizado um ícone decorativo, aquele que é usado como apoio ao lado do rótulo do botão, utilize <code>aria-hidden=true</code> e não utilize atributo <code>title</code>, evitando que os leitores de tela leiam duas vezes a mesma informação;</p>\n</li>\n<li>\n<p>Ao utilizar botões com apenas ícones, certifique-se de usar os atributos <code>title</code> ou <code>aria-label</code>;</p>\n</li>\n<li>\n<p>Caso sejam utilizados links <code>&lt;a&gt;</code> com formato de botão, recomenda-se configurá-los para aceitar a tecla <code>Space</code> como acionadora, visto que os links são ativados por padrão pela tecla <code>Enter</code>;</p>\n</li>\n<li>\n<p>Para botões com ações de alternância, utilize <code>aria-pressed</code> alternando seu valor entre <code>true</code> e <code>false</code> ou alternância de rótulo com texto que seja significativo para o entendimento do usuário (por exemplo: Expandir / Retrair).</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://guia-wcag.com/\">Guia WCAG</a></li>\n<li><a href=\"https://mayflower.digital.mass.gov/core/index.html?path=/docs/elements-buttons--button-primary\">Mayflower Design System</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/button/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/button/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-button",
+      "Container do componente."
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "primary ou secondary",
+      "Modifica a ênfase."
+     ],
+     [
+      "class",
+      "string",
+      "circle ou block",
+      "Modifica o tipo."
+     ],
+     [
+      "class",
+      "string",
+      "large ou small",
+      "Modifica a densidade."
+     ],
+     [
+      "class",
+      "string",
+      "dark-mode",
+      "Usar em fundos escuros."
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Estados",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Desativado",
+      "disabled",
+      ""
+     ],
+     [
+      "Ativado",
+      "class",
+      "active"
+     ],
+     [
+      "Carregando",
+      "class",
+      "loading"
+     ]
+    ]
+   },
+   {
+    "h2": "Informações adicionais",
+    "h3": "Botão bloco",
+    "rows": [
+     [
+      "classe",
+      "Descrição"
+     ],
+     [
+      "block",
+      "Aplica o Botão bloco para qualquer breakpoint"
+     ],
+     [
+      "block-sm",
+      "Aplica o Botão bloco a partir de --grid-breakpoint-sm"
+     ],
+     [
+      "block-md",
+      "Aplica o Botão bloco a partir de --grid-breakpoint-md"
+     ],
+     [
+      "block-lg",
+      "Aplica o Botão bloco a partir de --grid-breakpoint-lg"
+     ],
+     [
+      "block-xl",
+      "Aplica o Botão bloco a partir de --grid-breakpoint-xl"
+     ],
+     [
+      "auto-sm",
+      "Remove o Botão bloco a partir de --grid-breakpoint-sm"
+     ],
+     [
+      "auto-md",
+      "Remove o Botão bloco a partir de --grid-breakpoint-md"
+     ],
+     [
+      "auto-lg",
+      "Remove o Botão bloco a partir de --grid-breakpoint-lg"
+     ],
+     [
+      "auto-xl",
+      "Remove o Botão bloco a partir de --grid-breakpoint-xl"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-button {\n  --button-radius: 100em;\n  --button-xsmall: 24px;\n  --button-small: 32px;\n  --button-medium: 40px;\n  --button-large: 48px;\n  --button-size: var(--button-medium);\n  align-items: center;\n  background-color: transparent;\n  border: 0;\n  border-radius: var(--button-radius);\n  color: var(--interactive);\n  cursor: pointer;\n  display: inline-flex;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-semi-bold);\n  height: var(--button-size);\n  justify-content: center;\n  overflow: hidden;\n  padding: 0 var(--spacing-scale-3x);\n  position: relative;\n  text-align: center;\n  vertical-align: middle;\n  white-space: nowrap;\n  width: auto;\n}\n.br-button.block {\n  width: 100%;\n}\n@media (min-width: 576px) {\n  .br-button.block-sm {\n    width: 100%;\n  }\n  .br-button.auto-sm {\n    width: auto;\n  }\n}\n@media (min-width: 992px) {\n  .br-button.block-md {\n    width: 100%;\n  }\n  .br-button.auto-md {\n    width: auto;\n  }\n}\n@media (min-width: 1280px) {\n  .br-button.block-lg {\n    width: 100%;\n  }\n  .br-button.auto-lg {\n    width: auto;\n  }\n}\n@media (min-width: 1600px) {\n  .br-button.block-xl {\n    width: 100%;\n  }\n  .br-button.auto-xl {\n    width: auto;\n  }\n}\n.br-button.circle, .br-button[circle], .br-button.is-circle {\n  border-radius: 50%;\n  padding: 0;\n  width: var(--button-size);\n}\n.br-button.xsmall, .br-button[xsmall], .br-button.is-xsmall {\n  --button-size: var(--button-xsmall);\n}\n.br-button.small, .br-button[small], .br-button.is-small {\n  --button-size: var(--button-small);\n}\n.br-button.medium, .br-button[medium], .br-button.is-medium {\n  --button-size: var(--button-medium);\n}\n.br-button.large, .br-button[large], .br-button.is-large {\n  --button-size: var(--button-large);\n}\n.br-button.primary, .br-button[primary], .br-button.is-primary {\n  --interactive-rgb: var(--color-dark-rgb);\n  background-color: var(--interactive-light);\n  color: var(--color-dark);\n}\n.br-button.secondary, .br-button[secondary], .br-button.is-secondary {\n  background-color: var(--background-light);\n  border: 1px solid var(--interactive);\n}\n.br-button.danger, .br-button[danger], .br-button.is-danger {\n  background-color: var(--danger);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-button.success, .br-button[success], .br-button.is-success {\n  background-color: var(--success);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-button.warning, .br-button[warning], .br-button.is-warning {\n  background-color: var(--warning);\n  --interactive-rgb: var(--color-light-rgb);\n  color: var(--color-light);\n}\n.br-button.info, .br-button[info], .br-button.is-info {\n  background-color: var(--info);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-button:disabled {\n  cursor: not-allowed;\n}\n.br-button:not(:disabled) {\n  --focus-offset: var(--spacing-scale-half);\n}\n.br-button:not(:disabled):focus {\n  outline: none;\n}\n.br-button:not(:disabled).focus-visible, .br-button:not(:disabled):focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-button:not(:disabled):not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-button:not(:disabled):not(:disabled):active {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n.br-button.active, .br-button.is-active, .br-button[active] {\n  --hover: var(--hover-dark);\n  background-color: var(--active);\n  color: var(--color-dark);\n}\n.br-button.loading {\n  color: transparent !important;\n  cursor: progress;\n}\n.br-button.loading:not(:disabled):hover {\n  background-image: none;\n}\n.br-button.loading::before {\n  border-color: var(--interactive) var(--interactive) transparent;\n  border-style: solid;\n}\n.br-button.loading.primary::before, .br-button.loading.danger::before, .br-button.loading.success::before, .br-button.loading.info::before {\n  border-color: var(--background) var(--background) transparent;\n}\n.br-button.inverted, .br-button.is-inverted, .br-button[inverted], .br-button.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n  color: var(--interactive-dark);\n}\n.br-button.inverted.primary, .br-button.inverted[primary], .br-button.inverted.is-primary, .br-button.is-inverted.primary, .br-button.is-inverted[primary], .br-button.is-inverted.is-primary, .br-button[inverted].primary, .br-button[inverted][primary], .br-button[inverted].is-primary, .br-button.dark-mode.primary, .br-button.dark-mode[primary], .br-button.dark-mode.is-primary {\n  --interactive-rgb: var(--background-dark-rgb);\n  background-color: var(--interactive-dark);\n  color: var(--background-dark);\n}\n.br-button.inverted.secondary, .br-button.inverted[secondary], .br-button.inverted.is-secondary, .br-button.is-inverted.secondary, .br-button.is-inverted[secondary], .br-button.is-inverted.is-secondary, .br-button[inverted].secondary, .br-button[inverted][secondary], .br-button[inverted].is-secondary, .br-button.dark-mode.secondary, .br-button.dark-mode[secondary], .br-button.dark-mode.is-secondary {\n  background-color: var(--background-dark);\n}\n.br-button.inverted.active, .br-button.is-inverted.active, .br-button[inverted].active, .br-button.dark-mode.active {\n  --hover: var(--hover-light);\n  --interactive-rgb: var(--active-rgb);\n  background-color: var(--background-light);\n  color: var(--active);\n}\n\na.br-button {\n  font-weight: var(--font-weight-semi-bold);\n  text-decoration: none !important;\n}\n\n/*# sourceMappingURL=button.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Ênfases",
+    "arquivo": "button-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Ênfases · em fundo escuro",
+    "arquivo": "button-02.html",
+    "fundo": "escuro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo circular",
+    "arquivo": "button-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo circular · em fundo escuro",
+    "arquivo": "button-04.html",
+    "fundo": "escuro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo bloco",
+    "arquivo": "button-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo bloco · em fundo escuro",
+    "arquivo": "button-06.html",
+    "fundo": "escuro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "button-07.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Estados",
+    "arquivo": "button-08.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrButton",
+  "api": {
+   "interface": "BrButtonProps",
+   "props": [
+    {
+     "nome": "children",
+     "tipo": "ReactNode",
+     "padrao": "",
+     "descricao": "Conteúdo do botão (texto, imagem, etc)."
+    },
+    {
+     "nome": "primary",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o botão é do tipo \"Primário\"."
+    },
+    {
+     "nome": "secondary",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o botão é do tipo \"Secundário\"."
+    },
+    {
+     "nome": "circle",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o botão é circular."
+    },
+    {
+     "nome": "close",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se o botão é do tipo \"Fechar\"."
+    },
+    {
+     "nome": "inverted",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o botão tem cor invertida."
+    },
+    {
+     "nome": "block",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o botão ocupa uma linha inteira."
+    },
+    {
+     "nome": "clearBlock",
+     "tipo": "ClearBlock",
+     "padrao": "",
+     "descricao": "Definição responsiva se o botão ocupa uma linha inteira."
+    },
+    {
+     "nome": "size",
+     "tipo": "\"small\" | \"large\"",
+     "padrao": "",
+     "descricao": "Tamanho do botão."
+    },
+    {
+     "nome": "loading",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o botão tem a propriedade \"loading\"."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o botão está desabilitado."
+    },
+    {
+     "nome": "icon",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Classe de ícone FontAwesome para o botão."
+    },
+    {
+     "nome": "closeIcon",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Classe de ícone FontAwesome para o botão quando é dropwdown e está aberto. Útil para representar um botão de fechamento do dropdown."
+    },
+    {
+     "nome": "type",
+     "tipo": "\"button\" | \"submit\" | \"reset\"",
+     "padrao": "\"button\"",
+     "descricao": "Tipo do botão."
+    },
+    {
+     "nome": "signIn",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se o botão é do tipo Sign-In, especificamente para o botão de logar"
+    },
+    {
+     "nome": "isItem",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se é um botão do tipo \"br-item\""
+    },
+    {
+     "nome": "isItemSelected",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se um botão do tipo \"br-item\" está selecionado"
+    },
+    {
+     "nome": "onClick",
+     "tipo": "(event: React.MouseEvent<HTMLButtonElement, MouseEvent>) => void",
+     "padrao": "",
+     "descricao": "Função disparada ao clicar no botão."
+    },
+    {
+     "nome": "dropdownItems",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Itens de dropdown, caso seja um botão com dropdown"
+    },
+    {
+     "nome": "dropdownDirection",
+     "tipo": "\"right\" | \"left\"",
+     "padrao": "\"right\"",
+     "descricao": "Direção do menu dropdown."
+    },
+    {
+     "nome": "color",
+     "tipo": "BrInputStatus",
+     "padrao": "",
+     "descricao": "Cor de status do botão."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\nimport BrButton, { BrButtonProps } from \".\";\nimport BrAvatar from \"../BrAvatar\";\nimport BrNotification from \"../BrNotification\";\n\nexport default {\n  title: \"Formulários/Button\",\n  component: BrButton,\n} as Meta<BrButtonProps>;\n\nconst Template: Story<BrButtonProps> = (args) => <BrButton {...args} />;\n\nexport const Padrao = Template.bind({});\nPadrao.storyName = \"Padrão\";\nPadrao.args = {\n  children: \"Rótulo\",\n};\n\nexport const Primary = Template.bind({});\nPrimary.args = { ...Padrao.args, primary: true };\n\nexport const Secondary = Template.bind({});\nSecondary.args = { ...Padrao.args, secondary: true };\n\nexport const Circle = Template.bind({});\nCircle.args = { children: \"R\", circle: true, primary: true };\n\nexport const ComIcone = Template.bind({});\nComIcone.storyName = \"Com ícone\";\nComIcone.args = { children: \"Cancelar\", icon: \"times\", primary: true };\n\nexport const ComDropdown = Template.bind({});\nComDropdown.storyName = \"Com menu dropdown\";\nComDropdown.args = {\n  children: \"Selecione uma opção\",\n  icon: \"chevron-down\",\n  closeIcon: \"chevron-up\",\n  primary: true,\n  dropdownItems: (\n    <>\n      <BrButton isItem>Opção número 1</BrButton>\n      <BrButton isItem>Opção número 2</BrButton>\n      <BrButton isItem>Opção número 3</BrButton>\n    </>\n  ),\n};\n\nexport const NotificationButton: Story<BrButtonProps> = (args) => (\n  <div className=\"d-flex justify-content-end\">\n    <BrButton {...args} />\n  </div>\n);\n\nNotificationButton.storyName = \"Botão dropdown de notificações\";\nNotificationButton.args = {\n  ...Padrao.args,\n  icon: \"chevron-down\",\n  closeIcon: \"chevron-up\",\n  circle: true,\n  children: <BrAvatar src=\"https://picsum.photos/id/823/400\" type=\"image\" />,\n  dropdownItems: (\n    <BrNotification\n      title=\"Fulano da Silva\"\n      subtitle=\"nome.sobrenome@dominio.gov\"\n      items={[\n        {\n          content: \"Sair\",\n          icon: \"sign-out-alt\",\n          isDanger: true,\n          isCenter: true,\n          closeOnClick: true,\n          onClick() {\n            alert(\"Cliquei em Sair e o dropdown vai fechar\");\n          },\n        },\n      ]}\n    />\n  ),\n  dropdownDirection: \"left\",\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-button",
+   "descricao": "O `br-button` executa uma ação: salvar, enviar um formulário, abrir um modal, aplicar um filtro.\n\nO texto e o ícone vão dentro do botão. A aparência é definida por `emphasis` (`primary`, `secondary` ou `tertiary`) e `shape` (`circle`, `block` ou `pill`).\n\n```html\n<br-button emphasis=\"primary\" type=\"submit\">Enviar</br-button>\n\n<br-button shape=\"circle\" aria-label=\"Fechar\">\n  <br-icon src=\"/icones/fechar.svg\"></br-icon>\n</br-button>\n```\n\nO tipo padrão é `button`. Use `type=\"submit\"` ou `type=\"reset\"` para agir sobre o formulário em que o botão está. Durante uma operação demorada, ative `loading`.\n\n### Quando usar\n\n- Executar uma ação na página atual.\n- Abrir modal, menu ou painel.\n\n### Quando evitar\n\n- Para ir a outra página: use `br-link` ou `<a>`.\n- Para escolher entre opções: use `br-radio` ou `br-checkbox`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/button?tab=designer).",
+   "atributos": [
+    {
+     "nome": "color-mode",
+     "tipo": "ButtonColorMode",
+     "padrao": "",
+     "descricao": "Define se o botão usará um esquema de cores escuro. Valores inválidos são ignorados."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "density",
+     "tipo": "ButtonDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita a interação com o componente."
+    },
+    {
+     "nome": "emphasis",
+     "tipo": "ButtonEmphasis",
+     "padrao": "",
+     "descricao": "Define a ênfase do botão, alterando sua aparência para criar hierarquia visual e destacar ações importantes. Valores inválidos são ignorados."
+    },
+    {
+     "nome": "is-active",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Indica se o botão está no estado ativo.\nSe definido como verdadeiro, o botão será exibido como ativo."
+    },
+    {
+     "nome": "active",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Estado ativo atual. Quando informado, tem precedência sobre `isActive`."
+    },
+    {
+     "nome": "is-loading",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Aplica o estado de \"progresso\" ao botão.\nO botão exibirá um indicador de carregamento ou progresso."
+    },
+    {
+     "nome": "loading",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Estado de carregamento atual. Quando informado, tem precedência sobre `isLoading`."
+    },
+    {
+     "nome": "shape",
+     "tipo": "ButtonShape",
+     "padrao": "",
+     "descricao": "Define o formato do botão. Valores inválidos são ignorados."
+    },
+    {
+     "nome": "type",
+     "tipo": "ButtonType",
+     "padrao": "",
+     "descricao": "Define o tipo de botão, especificando seu comportamento padrão.\nQuando omitido, usa `button`; valores inválidos também usam `button` e geram aviso no console."
+    },
+    {
+     "nome": "value",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o valor inicial do botão em um formulário."
+    },
+    {
+     "nome": "custom-tab-index",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Define o índice de tabulação do botão.\nÚtil para remover o botão da sequência de tabulação (tabindex=\"-1\") quando ele é puramente decorativo ou o foco é gerenciado por um componente pai.\nAceita inteiros maiores ou iguais a -1; valores inválidos são ignorados."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Define o rótulo acessível usado por tecnologias assistivas."
+    },
+    {
+     "nome": "aria-pressed",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Define o estado de pressionado do botão.\nEste atributo é usado para indicar se o botão está atualmente pressionado ou não.\nÉ especialmente útil para botões que podem ser alternados entre os estados pressionado e não pressionado.\nO valor deve ser 'true' ou 'false'."
+    },
+    {
+     "nome": "aria-expanded",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Indica se um elemento controlado pelo botão está expandido ou recolhido.\nUse em botões que abrem menus, acordeões ou outros painéis expansíveis.\nO valor deve ser 'true' ou 'false'."
+    },
+    {
+     "nome": "aria-controls",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Referência ao ID do elemento que o botão controla.\nUse em conjunto com `ariaExpanded` para relacionar o botão ao painel que ele expande/recolhe."
+    },
+    {
+     "nome": "aria-haspopup",
+     "tipo": "AriaHasPopup | null",
+     "padrao": "null",
+     "descricao": "Indica que o botão abre um menu, listbox, tree, grid ou dialog.\nOs valores permitidos são: 'true', 'menu', 'listbox', 'tree', 'grid' ou 'dialog'.\nValores inválidos são removidos do elemento interno."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para o rótulo ou conteúdo do botão."
+    }
+   ],
+   "eventos": []
+  },
+  "familia": []
+ }
+}

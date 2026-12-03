@@ -1,0 +1,196 @@
+{
+ "id": "scrim",
+ "tipo": "componente",
+ "titulo": "Scrim",
+ "resumo": "Scrims são tratamentos temporários que podem ser aplicados às superfícies dos elementos de uma interface com o objetivo de tornar o conteúdo menos proeminente.",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/scrim",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>Scrims ajudam a redirecionar a atenção do usuário para outras partes ou elementos da tela, retirando possibilidade de foco, ou inibindo a interação com a superfície que o recebe.</p>\n<p>Multiplas áreas ou qualquer elemento (parcialmente ou não), pode receber scrim.\nPodem existir vários scrims ativos na mesma tela e de diferentes tipos.</p>\n<p>Usado fundamentalmente para oferecer:</p>\n<ul>\n<li><strong>Foco:</strong> Quando existe mudança de foco entre um elemento e outro;</li>\n<li><strong>Legibilidade:</strong> Quando um texto precisa ser aplicado sobre uma superfície e o contraste entre fundo/texto não é suficiente para gerar um contraste acessível;</li>\n<li><strong>Inibição:</strong> Simular elementos para o estado de desativado;</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<p>Um Scrim é uma sobreposição, ou seja, uma forma semi-transparente sobre uma área.</p>\n<p>Pode ser aplicado sobre um elemento inteiro, de forma pacial ou sobre toda a tela visível de um dispositivo.</p>\n<p>Em alguns casos, pode ser necessário a utilização de um <strong>scrim vazado</strong>, cuja característica é possuir uma área de fresta para dar destaque.</p>\n<p>A cor e o valor da opacidade variam de acordo com o tipo de scrim utilizado.</p>\n<hr />\n<h2>Tipo</h2>\n<p>Existem 3 tipos de scrim: <strong>Foco</strong>, <strong>Legibilidade</strong> e <strong>Inibição</strong>.\nA escolha deve ser feita baseada na necessidade de uso.</p>\n<hr />\n<h3>Foco</h3>\n<p>Usado para alterar o foco hierárquico de um elemento sobre outro ou sobre vários elementos ao mesmo tempo, onde um determinado conteúdo precisa de uma grande relevância sobre os demais.</p>\n<p>Usado principalmente quando um novo elemento surge na tela e necessita de uma atenção especial do usuário. As demais áreas que não requerem atenção do usuário ficam escuras, enquanto o elemento em questão ganha total atenção.</p>\n<p>O <strong>scrim vazado</strong> pode ser utilizado com esta finalidade, onde o elemento de atenção deve ser concentrado na área de fresta do scrim.</p>\n<p>O scrim recebe as seguintes especificações:</p>\n<ul>\n<li><strong>Cor:</strong> #000000</li>\n<li><strong>Opacidade:</strong> 40%</li>\n</ul>\n<hr />\n<h3>Legibilidade</h3>\n<p>Usados como um tipo de sobreposição (overlay), buscando melhorar o constraste e leitura do texto sobre qualquer superfície, podendo ser uma imagem ou não. Pode ser usado parcial ou totalmente sobre um elemento/componente.</p>\n<p>O scrim recebe as seguintes especificações:</p>\n<ul>\n<li><strong>Cor:</strong> #000000</li>\n<li><strong>Opacidade:</strong> 64%</li>\n</ul>\n<hr />\n<h3>Inibição</h3>\n<p>Por possuir um comportamento que impede a interação de elemento soprepostos, o scrim pode ser usado para simular o estado desativado de elementos dentro de uma área.</p>\n<p>A principal característica neste modo, é que o elemento que recebe o scrim ficará visualmente desativado, simulando transparência em relação ao fundo.</p>\n<blockquote>\n<p>Utilize o scrim de inibição sobre opções que ainda não podem ser obtidas pelo o usuário.</p>\n</blockquote>\n<p>Esse tipo de scrim deve ser utilizado com cautela, pois os elementos que estarão abaixo da scrim não estarão realmente em estado desativado. Esse recurso deve ser utilizado em situações onde uma grande área deve ser temporariamente desativada.</p>\n<p>Em pequenas áres ou componentes, sempre que possível, prefira configurar o elemento para o estado desativado,ao invés da utilização deste recurso.</p>\n<blockquote>\n<p><strong>Cuidado</strong>: não crie obstáculos para o usuário realizar uma busca ou utilizar a área de acessibilidade. Deve existir uma boa justificativa para impedir acesso a essas áreas de suporte.</p>\n</blockquote>\n<p>O scrim recebe as seguintes especificações:</p>\n<ul>\n<li><strong>Cor:</strong> cor de fundo predominante do elemento que recebe o scrim</li>\n<li><strong>Opacidade:</strong> 64%</li>\n</ul>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [
+   {
+    "code": ".br-scrim.foco {\n  background: var(--surface-overlay-scrim);\n  bottom: 0;\n  display: none;\n  height: 100%;\n  left: 0;\n  position: fixed;\n  right: 0;\n  top: 0;\n  width: 100%;\n  z-index: 999;\n}\n.br-scrim.foco .br-modal {\n  left: 50%;\n  max-height: 90%;\n  overflow: auto;\n  position: absolute;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  transform: translate(-50%, -50%);\n  z-index: 1000;\n}\n.br-scrim.foco.active {\n  display: block;\n}\n.br-scrim.inibicao {\n  position: relative;\n}\n.br-scrim.inibicao::before {\n  background: var(--surface-overlay-scrim);\n  content: \"\";\n  height: 100%;\n  left: 0;\n  position: absolute;\n  top: 0;\n  width: 100%;\n}\n.br-scrim.legibilidade {\n  position: relative;\n}\n.br-scrim.legibilidade .scrim-text {\n  background: var(--surface-overlay-text);\n  bottom: 0;\n  left: 0;\n  padding: var(--spacing-scale-3x) var(--spacing-scale-baseh);\n  position: absolute;\n  width: 100%;\n}\n\n.br-scrim-util.foco {\n  background: var(--surface-overlay-scrim);\n  bottom: 0;\n  display: none;\n  height: 100%;\n  left: 0;\n  position: fixed;\n  right: 0;\n  top: 0;\n  width: 100%;\n  z-index: 999;\n}\n.br-scrim-util.foco .br-modal {\n  left: 50%;\n  max-height: 90%;\n  overflow: auto;\n  position: absolute;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  transform: translate(-50%, -50%);\n  z-index: 1000;\n}\n.br-scrim-util.foco.active {\n  display: block;\n}\n.br-scrim-util.inibicao {\n  position: relative;\n}\n.br-scrim-util.inibicao::before {\n  background: var(--surface-overlay-scrim);\n  content: \"\";\n  height: 100%;\n  left: 0;\n  position: absolute;\n  top: 0;\n  width: 100%;\n}\n.br-scrim-util.legibilidade {\n  position: relative;\n}\n.br-scrim-util.legibilidade .scrim-text {\n  background: var(--surface-overlay-text);\n  bottom: 0;\n  left: 0;\n  padding: var(--spacing-scale-3x) var(--spacing-scale-baseh);\n  position: absolute;\n  width: 100%;\n}\n\n/*# sourceMappingURL=scrim.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "class BRScrim {\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setType()\n    this._setBehavior()\n  }\n\n  _setType() {\n    if (this.component.classList.contains('foco')) {\n      this._type = 'foco'\n    }\n    if (this.component.classList.contains('legibilidade')) {\n      this._type = 'legibilidade'\n    }\n    if (this.component.classList.contains('inibicao')) {\n      this._type = 'inibicao'\n    }\n  }\n\n  _setBehavior() {\n    if (this.component.classList.contains('foco')) {\n      this.component.addEventListener('click', (event) => {\n        this.outsideclick = true\n        if (event.target.classList.contains('br-scrim')) {\n          this.hideScrim(event)\n        }\n      })\n\n      const allComp = this.component.querySelectorAll(`[data-dismiss=${this.component.id}]`)\n\n      for (const buttonComponent of allComp) {\n        buttonComponent.addEventListener('click', () => {\n          this.component.classList.remove('active')\n        })\n      }\n    }\n  }\n\n  hideScrim(event) {\n    event.currentTarget.classList.remove('active')\n  }\n\n  showScrim() {\n    if (this._type === 'foco') {\n      this.component.classList.add('active')\n    }\n  }\n}\n// const scrimList = []\nexport default BRScrim\nfor (const buttonBloco1 of window.document.querySelectorAll('.scrimexemplo button')) {\n  buttonBloco1.addEventListener('click', () => {\n    const scrscrim = window.document.querySelector('#scrimexample')\n    const scrimfoco = new BRScrim('br-scrim', scrscrim)\n    scrimfoco.showScrim()\n  })\n}\n/**\n * Exemplo de scrim com muito texto\n */\nfor (const scrimexamplebig of window.document.querySelectorAll('#scrimexemplo-big')) {\n  scrimexamplebig.addEventListener('click', () => {\n    const scrscrim = window.document.querySelector('#scrimfocobig')\n    const scrimfoco = new BRScrim('br-scrim', scrscrim)\n    scrimfoco.showScrim()\n  })\n}\n\n//Exemplo de scrim close",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Uso Padrão",
+    "arquivo": "scrim-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Uso Padrão · variação",
+    "arquivo": "scrim-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": null,
+ "webcomponent": {
+  "principal": {
+   "tag": "br-scrim",
+   "descricao": "O `br-scrim` cria uma máscara visual escura sobre a tela ou sobre um elemento pai para focar a atenção do usuário.\n\nUse os métodos `show()`, `hide()` ou a propriedade `active` para controlar a exibição. Coloque o conteúdo em destaque no slot padrão.\n\n```html\n<br-scrim active>\n  <div class=\"destaque\">Conteúdo em evidência</div>\n</br-scrim>\n```\n\n### Quando usar\n\n- Destaque visual pontual de um elemento (tutoriais guiados ou máscaras personalizadas).\n\n### Quando evitar\n\n- Caixas de diálogo modais padrão: use `br-modal` (que já gerencia seu próprio scrim internamente).\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/scrim?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único.\nCaso não seja fornecido, um ID gerado automaticamente será usado."
+    },
+    {
+     "nome": "is-open",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Ativa/desativa o scrim"
+    },
+    {
+     "nome": "position-content",
+     "tipo": "ScrimPositionContent",
+     "padrao": "",
+     "descricao": "Posiciona o conteúdo no topo, centro, direita, esquerda, abaixo dentro do scrim"
+    },
+    {
+     "nome": "disable-close-on-click",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Desativa o fechamento do scrim ao ser clicado"
+    },
+    {
+     "nome": "z-index",
+     "tipo": "number | null",
+     "padrao": "null",
+     "descricao": "Define o valor de z-index do scrim. Deve ser um inteiro entre 0 e Number.MAX_SAFE_INTEGER; valores inválidos usam 0."
+    },
+    {
+     "nome": "bg-color",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Cor de fundo personalizada para o scrim.\nAceita os seguintes formatos de cor:\n- Cores nomeadas do CSS: 'red', 'blue', 'green', 'yellow', etc.\n- Códigos hexadecimais: '#ff0000', '#00ff00', '#0000ff', etc.\n- Valores RGB: 'rgb(255, 0, 0)', 'rgb(0, 255, 0)', etc.\n- Valores RGBA: 'rgba(255, 0, 0, 0.5)', 'rgba(0, 255, 0, 0.8)', etc.\n- Valores HSL: 'hsl(0, 100%, 50%)', 'hsl(120, 100%, 50%)', etc.\n- Valores HSLA: 'hsla(0, 100%, 50%, 0.5)', 'hsla(240, 100%, 50%, 0.7)', etc.\nSe não especificada, usa a cor padrão do tema."
+    },
+    {
+     "nome": "custom-opacity",
+     "tipo": "number | null",
+     "padrao": "null",
+     "descricao": "Define a opacidade personalizada do scrim. O valor é limitado ao intervalo `0`–`1`; entradas inválidas usam `0.4`."
+    },
+    {
+     "nome": "display-mode",
+     "tipo": "ScrimDisplayMode",
+     "padrao": "'fullscreen'",
+     "descricao": "Define o modo de exibição do scrim:\n- `'fullscreen'`: Ocupa toda a tela (`position: fixed`). (_padrão_)\n- `'parent'`: Ocupa apenas o elemento pai (`position: absolute`).\n  O elemento pai deve ter `position: relative` ou outro valor diferente de `static`.\n\nPara a variante `'legibility'`, este atributo é ignorado: o posicionamento é sempre\ncalculado automaticamente a partir das coordenadas do elemento pai."
+    },
+    {
+     "nome": "scroll-strategy",
+     "tipo": "ScrimScrollStrategy",
+     "padrao": "",
+     "descricao": "Define a estratégia de manipulação de rolagem quando scrim está aberto\n- 'block': Impede a rolagem completamente\n- 'close': Fecha o scrim quando ocorre rolagem"
+    },
+    {
+     "nome": "scroll-threshold",
+     "tipo": "number",
+     "padrao": "50",
+     "descricao": "Determina quanto de rolagem (em pixels) é necessário para acionar a ação de fechamento automático do scrim. Valores negativos usam `0`."
+    },
+    {
+     "nome": "activator",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Define o seletor para o elemento activator.\nNota: O slot 'activator' tem prioridade sobre esta propriedade."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Define um rótulo acessível personalizado para o diálogo.\nSe não fornecido, será usado \"Conteúdo do diálogo\" como padrão."
+    },
+    {
+     "nome": "variant",
+     "tipo": "ScrimVariant",
+     "padrao": "'focus'",
+     "descricao": "Define a variante semântica do scrim\n- `'focus'`: Redireciona o foco hierárquico do usuário. Cor #000000 com opacidade 40%. (_padrão_)\n- `'spotlight'`: Scrim vazado — destaca um elemento específico criando uma fresta no overlay.\n  Aplica as mesmas cores da variante `'focus'`. Use `spotlightTargetId` para indicar o elemento a ser destacado.\n- `'legibility'`: Melhora o contraste e leitura de texto sobre superfícies. Cor #000000 com opacidade 64%.\n  Para cobertura parcial, use `legibilityAnchor` + `legibilitySize`.\n  Para gradiente suave, use `bgColor` com um valor de gradiente CSS e `customOpacity=\"1\"`,\n  ex.: `bg-color=\"linear-gradient(to top, rgba(0,0,0,0.64), transparent)\"`..\n\nQuando definida, aplica automaticamente as especificações de cor e opacidade do Design System.\nAs propriedades `bgColor` e `customOpacity` têm prioridade e sobrepõem os valores da variante."
+    },
+    {
+     "nome": "legibility-anchor",
+     "tipo": "ScrimLegibilityAnchor",
+     "padrao": "'bottom'",
+     "descricao": "Define a borda de ancoragem da faixa de cobertura da variante `legibility`.\n\nControla de qual borda (ou centro) do elemento a máscara de overlay cresce,\ntendo seu tamanho determinado por `legibilitySize`.\n\n- `'top'`: faixa ancorada na borda superior, cresce para baixo.\n- `'bottom'`: faixa ancorada na borda inferior, cresce para cima.\n- `'left'`: faixa ancorada na borda esquerda, cresce para a direita.\n- `'right'`: faixa ancorada na borda direita, cresce para a esquerda.\n- `'center'`: faixa centralizada verticalmente no elemento.\n\nQuando `legibilitySize` é `null`, a máscara ocupa 100% independentemente\nda âncora definida, equivalendo a uma cobertura total.\n\nSó tem efeito quando `variant=\"legibility\"`."
+    },
+    {
+     "nome": "legibility-size",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Define o tamanho da faixa de cobertura da variante `legibility`, usado em\nconjunto com `legibilityAnchor`.\n\nAceita qualquer valor CSS de comprimento válido:\n- Percentual relativo ao elemento pai: `'40%'`, `'75%'`\n- Comprimento absoluto: `'120px'`, `'8rem'`, `'6em'`\n- Função CSS: `'calc(100% - 2rem)'`\n\nQuando `null` (padrão), a máscara ocupa **100%** da dimensão relevante:\n- **altura** para âncoras `top`, `bottom` e `center`\n- **largura** para âncoras `left` e `right`\n\nSó tem efeito quando `variant=\"legibility\"` está definido."
+    },
+    {
+     "nome": "legibility-target-id",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Seletor CSS do elemento que deve receber o posicionamento da variante\n`legibility`. Quando não informado (padrão), o alvo é o elemento pai\ndireto do `<br-scrim>`."
+    },
+    {
+     "nome": "spotlight-target-id",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Ativa o modo de scrim vazado (variante 'spotlight'), criando uma área de fresta no overlay\nque destaca o elemento referenciado pelo seletor CSS fornecido."
+    },
+    {
+     "nome": "spotlight-padding",
+     "tipo": "number",
+     "padrao": "8",
+     "descricao": "Espaçamento interno (em pixels) ao redor da área de fresta no scrim vazado. Valores negativos usam `0`."
+    },
+    {
+     "nome": "spotlight-shape",
+     "tipo": "ScrimSpotlightShape",
+     "padrao": "'rect'",
+     "descricao": "Define a forma da área de fresta no scrim vazado.\n- 'rect': Retangular com bordas retas.\n- 'rounded': Retangular com bordas arredondadas (border-radius de 8px).\n- 'circle': Elipse inscrita na área do elemento alvo."
+    },
+    {
+     "nome": "content-layout",
+     "tipo": "ScrimContentLayout",
+     "padrao": "'default'",
+     "descricao": "Define como o scrim aplica estilos de layout ao elemento filho (slot padrão).\n\n- `'default'`: O scrim gerencia o layout do conteúdo, centralizando, animando e aplicando transformações e opacidade automaticamente.\n\n- `'none'`: o scrim age como um componente controlado pelo pai. O filho recebe apenas a máscara visual, sem interferência de posicionamento, transformação ou opacidade.\nAdequado para componentes que gerenciam seu próprio layout e estado de abertura. Além disso:\n\n  - Foco e eventos globais** não são interceptados pelo scrim — o componente filho gerencia seu próprio foco, navegação por teclado e fechamento via ESC.\n  - Clique no scrim emite `brScrimClose` sem fechar o scrim internamente, delegando o controle de estado ao pai (quem define `isOpen`).\n  - Use `zIndex` apenas para sobrescrever a camada bloqueadora no fallback CSS. Máscara e painel devem usar subcamadas locais, sem aritmética entre camadas globais."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para o conteúdo principal a ser exibido sobre o fundo escurecido do scrim."
+    },
+    {
+     "nome": "activator",
+     "descricao": "Slot para o elemento ativador do scrim, com prioridade sobre a propriedade activator."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brScrimOpen",
+     "descricao": "Indica que o scrim foi aberto."
+    },
+    {
+     "nome": "brScrimClose",
+     "descricao": "Indica que o scrim foi fechado"
+    }
+   ]
+  },
+  "familia": []
+ }
+}

@@ -1,0 +1,445 @@
+{
+ "id": "footer",
+ "tipo": "componente",
+ "titulo": "Footer (Rodapé)",
+ "resumo": "Geralmente localizado na parte inferior das páginas, o footer (rodapé) pode ser organizado de formas distintas. Normalmente essa organização é definida através da combinação de elementos que reforçam a identidade visual com o conteúdo a ser informado, respeitando os objetivos de negócio e as necessidades do usuário.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/footer",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>Geralmente localizado na parte inferior das páginas, o <em>footer</em> (rodapé) pode ser organizado de formas distintas. Normalmente essa organização é definida através da combinação de elementos que reforçam a identidade visual com o conteúdo a ser informado, respeitando os objetivos de negócio e as necessidades do usuário.</p>\n<hr />\n<h2>Uso</h2>\n<p>O <em>footer</em>, deve ser utilizado como um elemento de \"fechamento\" de conteúdo de página, ajudando o usuário em sua localização e, em muitos casos, auxiliando-o com serviços úteis e informações complementares.</p>\n<p>Seu <em>layout</em> pode variar em seu conteúdo, cor e forma dependendo da necessidade do projeto ou do padrão da <em>grid</em> ao qual o <em>footer</em> deverá se adequar.</p>\n<hr />\n<h2>Tom e voz</h2>\n<p>O <em>footer</em> deve apresentar um padrão organizacional com <em>layout</em> consistente, previsível e facilmente detectável em todas as páginas do projeto.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>footer</em> é composto por vários elementos visuais e componentes organizados em espaços determinados. É importante notar que <strong>os elementos se repetem nas versões e variações do footer</strong>, podendo assumir outras formas dependendo do tipo escolhido ou da resolução da tela.</p>\n<p>A seguir, apresentamos os elementos e componentes mais utilizados no <em>footer</em>:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Área de Logo</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Área de Mapa do Site</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Componente <em>List</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/list?tab=designer\">Componente List</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Ícone \"expandir\"</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Ícone \"retrair\"</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Título do Conteúdo Secundário</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Conteúdo Secundário</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Logo assinatura</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Área de Informação Legal</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Conteúdo informação legal</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Destaque do conteúdo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>12</td>\n<td><em>container</em> do <em>footer</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>13</td>\n<td>Componente <em>divider</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Componente Divider</a></td>\n<td>Condicional</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Atenção:</strong> em caso de necessidade de inserção de novos componentes, a equipe de design responsável pelo <em>Design System</em> deverá ser contactada para a realização de um estudo preliminar.</p>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<p>O <em>footer</em> é organizado em quatro grandes áreas compostas por vários elementos. Neste tópico, exploraremos cada uma dessas áreas e seus respectivos elementos com mais detalhes:</p>\n<h4>1. Área de Logo</h4>\n<p>Esta área destina-se à inserção do logo do sistema ou portal, observando as alturas e larguras mínimas e máximas definidas nas Especificações.</p>\n<p>É permitido o uso de mais de um logo nesta área, desde que sirvam para identificar a solução em uso pelo usuário. Logotipos que não cumpram essa finalidade devem ser aplicados na Área Secundária.</p>\n<p>Por padrão, o logo está alinhado à esquerda, mas é possível configurar outros tipos de alinhamento.</p>\n<h4>2, 3, 4, e 5. Área de Mapa do <em>Site</em></h4>\n<p>O mapa do <em>site</em> é formado pela junção de vários componentes <em>list</em>. Cada <em>list</em> deverá se adaptar a todos os tipos de <em>grid</em>, respeitando as definições de espaçamento e alinhamento propostos, mantendo uma melhor organização quanto à responsividade.</p>\n<p><strong>Atenção:</strong> caso o mapa do <em>site</em> apresentado esteja muito extenso, correndo o risco de se tornar pesado e difícil de usar, será necessária a criação de um mapa completo do <em>site</em> em uma página separada e vinculá-lo ao <em>footer</em>, que é geralmente onde os usuários esperam encontrar essa informação.</p>\n<p><strong>Atenção:</strong> o componente <em>list</em>, em todos os itens que o compõe, possui a altura definida como comportamento de densidade.</p>\n<h5>Mapa do <em>Site</em> - adição de novas <em>Lists</em></h5>\n<p>Sempre que houver a necessidade de adicionar novas <em>lists</em>, estas deverão ser organizadas abaixo mantendo as especificações de colunas e de espaçamento já definidas nos <em>tokens</em>.</p>\n<h5>Comportamento de expansão de <em>list</em></h5>\n<p>O mapa do <em>site</em> quando utilizados em <em>layouts</em> com 4 e 8 colunas deve ser apresentado como <em>lists</em> no \"comportamento <em>list</em> expandir\", devida à limitação de espaço.</p>\n<p>Para o <em>footer</em> o \"comportamento <em>list</em> expandir\" transforma as categorias das <em>lists</em> expansíveis com ação <a href=\"https://www.gov.br/ds/padroes/design/collapse\"><em>collapse</em></a>. Cada categoria da <em>list</em>, quando acionada, apresentará em seu interior os itens da <em>list</em> que a compõe.</p>\n<p>Por definição, só deve ser apresentada uma <em>list</em> por vez, ou seja, quando uma categoria com seus itens estiver aberta, automaticamente as outras deverão permanecer fechadas.</p>\n<h4>6, 7 e 8. Área de Informações Secundárias</h4>\n<p>É formada pela junção das informações referentes às redes sociais e às marcas utilizadas como assinaturas.</p>\n<h5>Redes Sociais</h5>\n<p>Esta área fornece botões secundários de acesso rápido às redes sociais.</p>\n<h5>Logo Assinatura</h5>\n<p>Área destinada à apresentação de logos ou siglas que integrem uma empresa ou marcas parceiras que patrocinam ou endossam um evento ou projeto específico.</p>\n<h4>9, 10 e 11. Área de Informação Legal</h4>\n<p>Esta área apresenta informações indispensáveis ao sistema ou portal e deve ser utilizado sempre que for necessário.</p>\n<p><em>Atenção:</em> o componente <em>list</em> possui documentação com suas próprias especificações, no entanto, houve a necessidade de ajustes de cor para se adequar ao <em>layout</em> do componente <em>footer</em>. Ver mais detalhes na área de <em>token</em>.</p>\n<h4>13. Componente <em>Divider</em></h4>\n<p>Os <em>Dividers</em> devem ser utilizados para separar o <em>Footer</em> do restante do conteudo de uma página e a área de \"Logo + Mapa do Site + Secundária\" da área de Informação Legal.</p>\n<p>Caso essas áreas não estejam sendo utilizadas na interface, esses dividers não precisam ser exibidos.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<p>O componente <em>footer</em> deve se comportar de forma fluida em relação à resolução de tela utilizada. A tabela a seguir resume as dimensões de <em>footer</em> utilizadas referentes à quantidade de <em>grids</em>:</p>\n<p>Seguem exemplos de <em>footers</em> para cada <em>grid</em> disponível:</p>\n<p><strong>Atenção:</strong> mesmo existindo variação na quantidade de <em>lists</em> apresentadas para o <em>footer</em>, estes deverão se ajustar à disposição de sua respectiva <em>grid</em>.</p>\n<h3>2. Fundo Claro e Fundo Escuro</h3>\n<p>O <em>footer</em> pode ser utilizado com dois tipos de superfícies distintas: <em>Fundo Claro</em> e <em>Fundo Escuro</em>.</p>\n<h3>3. <em>Layout</em> Fluido</h3>\n<p>Em alguns casos, conforme a necessidade do projeto ou das regras de negócio, os elementos do <em>footer</em> podem apresentar mudanças de alinhamento, afetando desta forma seu <em>layout</em>.\nEsta organização e composição final deverá sempre respeitar o alinhamento na sua respectiva <em>grid</em>.</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n<th>Outros</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Título Redes Sociais</td>\n<td><code>-–font-size-scale-up-01</code></td>\n<td><code>-–font-weight-bold</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Texto Informações Legais</td>\n<td><code>-–font-size-scale-down-01</code></td>\n<td><code>-–font-weight-medium</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Texto Informações Legais - Destaque</td>\n<td><code>-–font-size-scale-down-01</code></td>\n<td><code>-–font-weight-extra-bold</code></td>\n<td>-</td>\n</tr>\n<tr>\n<td>Texto componente list (categoria)</td>\n<td><code>-–font-size-scale-down-02</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n<td><code>text-transform:uppercase;</code></td>\n</tr>\n<tr>\n<td>Texto componente list (itens)</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n<td>-</td>\n</tr>\n</tbody>\n</table>\n<h3>Cores</h3>\n<h4><em>Footer</em> Fundo Escuro</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Logo Principal</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Texto Componente Lista</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Container Componente Lista</td>\n<td>background color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Ícone Expandir</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Ícone Retrair</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Título Redes Sociais</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Container Informações Legais</td>\n<td>background color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Logo Assinatura</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Texto Informações Legais</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Texto Informações Legais - Destaque</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Container <em>Footer</em></td>\n<td>background color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n</tbody>\n</table>\n<h4><em>Footer</em> Fundo Claro</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Logo Principal</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Texto Componente Lista</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Container Componente Lista</td>\n<td>background color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Ícone Expandir</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Ícone Retrair</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Título Redes Sociais</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Container Informações Legais</td>\n<td>background color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Logo Assinatura</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Texto Informações Legais</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Texto Informações Legais - Destaque</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Container <em>Footer</em></td>\n<td>background color</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<h4>Áreas de Logo, Mapa do Site e Secundária</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Padding - Property</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Componente Divider</td>\n<td><code>0px</code> / <code>0px</code> / <code>48px</code> / <code>0px</code></td>\n</tr>\n<tr>\n<td>Área de Logo</td>\n<td><code>0px</code> / <code>0px</code> / <code>48px</code> / <code>0px</code></td>\n</tr>\n<tr>\n<td>Área de Mapa do Site</td>\n<td><code>0px</code> / <code>0px</code> / <code>48px</code> / <code>0px</code></td>\n</tr>\n<tr>\n<td>Área Secundária</td>\n<td><code>0px</code> / <code>0px</code> / <code>48px</code> / <code>0px</code></td>\n</tr>\n<tr>\n<td>Título do Conteúdo Secundário</td>\n<td><code>0px</code> / <code>0px</code> / <code>0px</code> / <code>24px</code></td>\n</tr>\n<tr>\n<td>Conteúdo Secundário</td>\n<td><code>16px</code> entre os elementos</td>\n</tr>\n</tbody>\n</table>\n<h4>Área Informação Legal</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Padding - Property</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Componente Divider</td>\n<td><code>0px</code> / <code>0px</code> / <code>0px</code> / <code>0px</code></td>\n</tr>\n<tr>\n<td>Texto Informações Legais</td>\n<td>alinhamento <code>centralizado</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensão</h3>\n<h4>Dimensões - Sem Informação Legal</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>4 Colunas</em></td>\n<td><em>width</em> / <em>height</em></td>\n</tr>\n<tr>\n<td>Componente Divider</td>\n<td><code>480px</code> /<code>1px</code></td>\n</tr>\n<tr>\n<td>Logo Principal e Assinatura - Tam. Mínimo</td>\n<td><code>102px</code> / <code>variável</code></td>\n</tr>\n<tr>\n<td>Logo Principal e Assinatura - Tam. Máximo</td>\n<td><code>180px</code> / <code>variável</code></td>\n</tr>\n<tr>\n<td>Container <em>Footer</em></td>\n<td><code>480px</code> / <code>133px</code></td>\n</tr>\n<tr>\n<td><em>8 Colunas</em></td>\n<td><em>width</em> / <em>height</em></td>\n</tr>\n<tr>\n<td>Componente Divider</td>\n<td><code>768px</code> / <code>1px</code></td>\n</tr>\n<tr>\n<td>Logo Principal e Assinatura - Tam. Mínimo</td>\n<td><code>102px</code> / <code>variável</code></td>\n</tr>\n<tr>\n<td>Logo Principal e Assinatura - Tam. Máximo</td>\n<td><code>180px</code> / <code>variável</code></td>\n</tr>\n<tr>\n<td>Container Redes Sociais</td>\n<td><code>688px</code> / <code>96px</code></td>\n</tr>\n<tr>\n<td>Container <em>Footer</em></td>\n<td><code>768px</code> / <code>variável (conteúdo)</code></td>\n</tr>\n<tr>\n<td><em>12 Colunas</em></td>\n<td><em>width</em> / <em>height</em></td>\n</tr>\n<tr>\n<td>Componente Divider</td>\n<td><code>1280px</code> / <code>1px</code></td>\n</tr>\n<tr>\n<td>Logo Principal e Assinatura - Tam. Mínimo</td>\n<td><code>102px</code> / <code>variável</code></td>\n</tr>\n<tr>\n<td>Logo Principal e Assinatura - Tam. Máximo</td>\n<td><code>180px</code> / <code>variável</code></td>\n</tr>\n<tr>\n<td>Container Redes Sociais</td>\n<td><code>1200px</code> / <code>96px</code></td>\n</tr>\n<tr>\n<td>Container <em>Footer</em></td>\n<td><code>1280px</code> / <code>variável (conteúdo)</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Dimensões - Área Informação Legal</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>4 Colunas</em></td>\n<td><em>width</em> / <em>height</em></td>\n</tr>\n<tr>\n<td>Componente divider</td>\n<td><code>480px</code> / <code>1px</code></td>\n</tr>\n<tr>\n<td>Container Informações Legais</td>\n<td><code>480px</code> / <code>48px</code></td>\n</tr>\n<tr>\n<td><em>8 Colunas</em></td>\n<td><em>width</em> / <em>height</em></td>\n</tr>\n<tr>\n<td>Componente Divider</td>\n<td><code>768px</code> / <code>1px</code></td>\n</tr>\n<tr>\n<td>Container Informações Legais</td>\n<td><code>788px</code> / <code>48px</code></td>\n</tr>\n<tr>\n<td><em>12 Colunas</em></td>\n<td><em>width</em> / <em>height</em></td>\n</tr>\n<tr>\n<td>Componente Divider</td>\n<td><code>1280px</code> / <code>1px</code></td>\n</tr>\n<tr>\n<td>Container Informações Legais</td>\n<td><code>1280px</code> / <code>48px</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Footer</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>O <em>footer</em> deve ter uma estrutura clara e organizada, com informações relevantes e úteis para o usuário;</p>\n</li>\n<li>\n<p>É recomendado que os <em>links</em> possam ser acessados via navegação por teclado através da tecla <code>Tab</code> e possam ser acionados por meio da tecla <code>Space</code> ou <code>Enter</code>;</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Verifique o uso das cores em <code>cor de superfície</code> e <code>cor de leitura</code> no <em>footer</em> se correspondem às recomendadas na diretriz de design, garantindo um contraste de cores adequado para uma boa acessibilidade;</p>\n</li>\n<li>\n<p>Em dispositivos <em>mobile</em> certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de <code>44px</code>;</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>É recomendado usar a <em>tag</em> semântica <code>&lt;footer&gt;</code> para o componente;</p>\n</li>\n<li>\n<p>Mantenha <strong>sempre</strong> habilitado o estado foco na configuração do navegador, para os elementos focados exibirem os recursos visuais próprios do estado;</p>\n</li>\n<li>\n<p>Todos os <em>links</em> no <em>footer</em> devem ser claramente identificados como tal, com texto descritivo que indique o destino do link;</p>\n</li>\n<li>\n<p>Use os atributos ARIA para descrever elementos interativos e permitir que usuários com deficiência visual possam interagir com o <em>footer</em>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Elementos obrigatórios",
+    "rows": [
+     [
+      "Elemento",
+      "Descrição"
+     ],
+     [
+      "br-footer",
+      "Container do componente"
+     ],
+     [
+      "logo",
+      "Container para o logo"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Elementos opcionais",
+    "rows": [
+     [
+      "Elemento",
+      "Descrição"
+     ],
+     [
+      "br-list",
+      "lista"
+     ],
+     [
+      "br-item",
+      "item"
+     ],
+     [
+      "social-network",
+      "Redes Sociais"
+     ],
+     [
+      "assigns",
+      "Assinatura de Governo"
+     ],
+     [
+      "br-divider",
+      "Separador"
+     ],
+     [
+      "info",
+      "Informações Legais"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributos Opcionais",
+    "rows": [
+     [
+      "Atributo",
+      "Descrição"
+     ],
+     [
+      "inverted",
+      "Aplicar tema 2"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Configurações obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Descrição"
+     ],
+     [
+      "data-toggle",
+      "Ativa a opcão de colapsar os itens (obrigatório)"
+     ],
+     [
+      "horizontal",
+      "Versão horizontal da lista (obrigatório)"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const listFooter = []\nfor (const brFooter of window.document.querySelectorAll('.br-footer')) {\n  listFooter.push(new core.BRFooter('br-footer', brFooter))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": "@charset \"UTF-8\";\n/* ----------------------------------------------------------------------- */\n/* Código criado para ajustar os espaçamentos entre as áreas do footer     */\n/* Deve ser removido na V4                                                 */\n/* ----------------------------------------------------------------------- */\n/* ----------------------------------------------------------------------- */\n.br-footer {\n  --footer-logo-height: 48px;\n  --footer-logo-width: 180px;\n  --footer-padding: var(--spacing-scale-6x) 0 0;\n  --footer-padding-bottom: 0 0 var(--spacing-scale-6x);\n  --footer-assigns-height: 46px;\n  --footer-assigns-width: 180px;\n  background: var(--background);\n  border-top: 1px solid var(--border-color);\n  color: var(--color);\n  display: block;\n  padding: var(--footer-padding);\n}\n.br-footer.no-divider {\n  border-top: none;\n  padding-top: 0;\n}\n.br-footer {\n  --background: var(--background-dark);\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-footer .br-item {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-footer[inverted], .br-footer.inverted {\n  --background: var(--background-light);\n  --color: var(--color-light);\n  --color-rgb: var(--color-light-rgb);\n  --text-color: var(--color-light);\n  --interactive: var(--interactive-light);\n  --interactive-rgb: var(--interactive-light-rgb);\n  --visited: var(--visited-light);\n  --hover: var(--hover-light);\n  --pressed: var(--pressed-light);\n  --focus-color: var(--focus-color-light);\n  --focus: var(--focus-color-light);\n}\n.br-footer[inverted] .br-item, .br-footer.inverted .br-item {\n  --color: var(--color-light);\n  --color-rgb: var(--color-light-rgb);\n  --text-color: var(--color-light);\n  --interactive: var(--interactive-light);\n  --interactive-rgb: var(--interactive-light-rgb);\n  --visited: var(--visited-light);\n  --hover: var(--hover-light);\n  --pressed: var(--pressed-light);\n  --focus-color: var(--focus-color-light);\n  --focus: var(--focus-color-light);\n}\n.br-footer .logo {\n  padding: var(--footer-padding-bottom);\n}\n.br-footer .logo img {\n  max-height: var(--footer-logo-height);\n  max-width: var(--footer-logo-width);\n}\n.br-footer .br-list.horizontal {\n  display: flex;\n  flex-wrap: wrap;\n  padding: var(--footer-padding-bottom);\n}\n.br-footer .br-list.horizontal .header {\n  width: 100%;\n}\n.br-footer .br-list.horizontal .col,\n.br-footer .br-list.horizontal [class*=col-] {\n  flex-grow: 0;\n  padding: 0;\n}\n@media (max-width: 991px) {\n  .br-footer .br-list.horizontal .col,\n  .br-footer .br-list.horizontal [class*=col-] {\n    flex-basis: 100% !important;\n    max-width: 100%;\n  }\n}\n.br-footer .social-network {\n  border: 0;\n}\n.br-footer .social-network .social-network-title {\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-extra-bold);\n  margin-bottom: var(--spacing-scale-3x);\n  text-transform: uppercase;\n}\n.br-footer .social-network a:not(:last-of-type) {\n  margin-right: var(--spacing-scale-2x);\n}\n.br-footer .social-network a:hover {\n  background-image: none;\n}\n.br-footer .social-network img {\n  max-height: var(--footer-assigns-height);\n  max-width: var(--footer-assigns-height);\n}\n.br-footer .assigns img {\n  max-height: var(--footer-assigns-height);\n  max-width: var(--footer-assigns-width);\n}\n.br-footer .info {\n  text-align: center;\n}\n.br-footer .br-divider {\n  margin-top: 0 !important;\n}\n.br-footer .d-none.d-sm-block > .row.align-items-end.justify-content-between.py-5 {\n  padding: var(--footer-padding-bottom) !important;\n}\n.br-footer .br-list {\n  --background: var(--background-dark);\n}\n.br-footer .br-list.horizontal .br-item,\n.br-footer .br-list.horizontal .br-list .br-item {\n  min-height: 4em;\n}\n.br-footer .br-list.horizontal .br-item .content,\n.br-footer .br-list.horizontal .br-list .br-item .content {\n  height: auto;\n  line-height: 16px;\n  padding: 0 var(--spacing-scale-2x);\n}\n@media (min-width: 992px) {\n  .br-footer .br-item.horizontal .br- {\n    background-image: none;\n    max-height: 200em !important;\n  }\n}\n.br-footer .br-item.horizontal .br-item {\n  min-height: 4em;\n}\n.br-footer .br-item.horizontal .br-item .content {\n  height: auto;\n  line-height: 16px;\n  padding: 0 var(--spacing-scale-2x);\n}\n.br-footer .br-item.horizontal .col .br-item.header.active,\n.br-footer .br-item.horizontal [class*=col-] .br-item.header.active {\n  border-bottom: 1px solid var(--border-color);\n}\n.br-footer .br-item.horizontal .col .br-item.header.active + .br-list,\n.br-footer .br-item.horizontal [class*=col-] .br-item.header.active + .br-list {\n  border-bottom: 1px solid var(--border-color);\n}\n.br-footer .br-item {\n  align-items: center;\n  display: flex;\n}\n.br-footer .br-item .content {\n  flex: 1;\n}\n.br-footer .br-item:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-footer .br-item.active {\n  background: transparent;\n}\n@media (min-width: 992px) {\n  .br-footer .br-item .support:last-child {\n    display: none;\n    pointer-events: none;\n  }\n  .br-footer .br-item .content {\n    flex: 1;\n  }\n}\n.br-footer[inverted] .br-list, .br-footer.inverted .br-list {\n  --background: var(--background-light);\n}\n\n/*# sourceMappingURL=footer.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/**\n * Classe do componente BRFooter\n */\nclass BRFooter {\n  /**\n   * Instancia um componente BRFooter\n   * @param {string} name - Nome do componente (br-footer)\n   * @param {object} component - Objeto que referencia o elemento DOM do componente\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setUp()\n    this._setBehavior()\n  }\n\n  /**\n   * Controla a configuração inicial do footer\n   */\n  _setUp() {\n    this.list = this.component.querySelector('.br-list.horizontal')\n  }\n\n  /**\n   * Controla os comportamentos do footer\n   * @private\n   */\n  _setBehavior() {\n    this._setCollapseBehavior()\n\n    window.onresize = function () {\n      if (window.matchMedia('(min-width: 992px)').matches) {\n        window.document.querySelectorAll('.br-footer .br-list:not(.horizontal)').forEach((trigger) => {\n          trigger.style.display = 'block'\n        })\n      } else {\n        window.document.querySelectorAll('.br-footer .br-list:not(.horizontal)').forEach((trigger) => {\n          trigger.style.display = 'none'\n        })\n\n        window.document.querySelectorAll('.br-footer i').forEach((iconComponent) => {\n          iconComponent.classList.remove('fa-angle-up')\n          iconComponent.classList.add('fa-angle-down')\n        })\n      }\n    }\n  }\n\n  /**\n   * Trata do comportamento de collapse do Footer\n   * @private\n   */\n  _setCollapseBehavior() {\n    this.britems = []\n    if (this.list) {\n      this.list.querySelectorAll('.br-list').forEach((trigger) => {\n        if (window.matchMedia('(max-width: 992px)').matches) {\n          trigger.style.display = 'none'\n        }\n      })\n\n      this.list.querySelectorAll('.br-item').forEach((trigger) => {\n        trigger.addEventListener('click', (e) => {\n          if (window.matchMedia('(max-width: 992px)').matches) {\n            this._showList(e)\n          }\n        })\n        this.britems.push(trigger)\n      })\n\n      this.list.querySelectorAll('.br-item').forEach((trigger) => {\n        trigger.addEventListener('keydown', (e) => {\n          if (e.keyCode === 13) {\n            if (window.matchMedia('(max-width: 992px)').matches) {\n              this._showList(e)\n            }\n          }\n        })\n        this.britems.push(trigger)\n      })\n    }\n  }\n\n  /**\n   * Controla a abertura e fachamento da lista\n   * @param {object} e - Objeto Event\n   * @private\n   */\n  _showList(e) {\n    parent = e.target.parentElement\n\n    parent = parent.classList.contains('col-2') ? e.target.parentElement : e.target.parentElement.parentElement\n    parent = parent.classList.contains('col-2') ? parent : e.target.parentElement.parentElement.parentElement\n    // debugger\n    this._closeAllColumns(parent)\n\n    parent.querySelectorAll('.br-list ').forEach((trigger) => {\n      trigger.style.display = trigger.style.display === 'block' ? 'none' : 'block'\n\n      const iconComponent = parent.querySelector('i')\n\n      trigger.style.display === 'block' ? this._iconAngleUP(iconComponent) : this._iconAngleDOWN(iconComponent)\n\n      this._setAriaAttributes(trigger, e)\n    })\n  }\n\n  /**\n   * Fecha todas colunas do Footer\n   */\n  _closeAllColumns(target) {\n    this.component.querySelectorAll('.br-list:not(.horizontal)').forEach((trigger) => {\n      if (target !== trigger.parentElement) {\n        trigger.style.display = 'none'\n        this.component.querySelectorAll('.header i').forEach((iconComponent) => {\n          this._iconAngleDOWN(iconComponent)\n        })\n      }\n    })\n  }\n\n  /**\n   *Inclui ícone 'fa-angle-up'\n   * @param {objetc} iconComponent - Elemento DOM que representa um ícone\n   * @private\n   */\n  _iconAngleUP(iconComponent) {\n    iconComponent.classList.remove('fa-angle-down')\n    iconComponent.classList.add('fa-angle-up')\n  }\n\n  /**\n   * Inclui ícone 'fa-angle-down'\n   * @param {object} iconComponent - Elemento DOM que representa um ícone\n   * @private\n   */\n  _iconAngleDOWN(iconComponent) {\n    iconComponent.classList.remove('fa-angle-up')\n    iconComponent.classList.add('fa-angle-down')\n  }\n\n  /**\n   * Define atributos ARIA para um elemento de lista com base na visibilidade de um trigger.\n   * @param {object} trigger - Elemento DOM que controla a visibilidade do elemento de lista\n   * @private\n   */\n  _setAriaAttributes(optionTriggerExternal, event) {\n    const itemList = this.list.querySelectorAll('.br-item')\n\n    itemList.forEach(() => {\n      const listId = `list-${Math.floor(Math.random() * 10000)}`\n      const isBlock = optionTriggerExternal.style.display === 'block'\n\n      const { parentElement } = event.target\n\n      parentElement.setAttribute('id', listId)\n      parentElement.setAttribute('data-visible', isBlock)\n      parentElement.setAttribute('aria-expanded', isBlock)\n      parentElement.setAttribute('aria-label', isBlock ? 'expandido' : 'recolhido')\n      parentElement.setAttribute('aria-controls', listId)\n      parentElement.setAttribute('data-group', 'group1')\n      parentElement.setAttribute('data-target', listId)\n    })\n  }\n}\n\nexport default BRFooter",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Tema 1",
+    "arquivo": "footer-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tema 2",
+    "arquivo": "footer-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrFooter",
+  "api": {
+   "interface": "BrFooterProps",
+   "props": [
+    {
+     "nome": "urlLogo",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "URL da Logo"
+    },
+    {
+     "nome": "links",
+     "tipo": "Array<{\n    category: string",
+     "padrao": "",
+     "descricao": "Links do footer"
+    },
+    {
+     "nome": "socialNetworks",
+     "tipo": "Array<{\n    icon: string",
+     "padrao": "",
+     "descricao": "Redes sociais do footer."
+    },
+    {
+     "nome": "userLicenseText",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Texto ao fim do footer, sobre a licença ou termos de uso."
+    },
+    {
+     "nome": "footerImages",
+     "tipo": "Array<{\n    url: string",
+     "padrao": "",
+     "descricao": "Imagens no fim do footer."
+    },
+    {
+     "nome": "inverted",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Tema invertido"
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\nimport BrFooter, { BrFooterProps } from \".\";\n\nexport default {\n  title: \"Layout e Tipografia/Footer\",\n  component: BrFooter,\n} as Meta;\n\nconst Template: Story<BrFooterProps> = (args) => <BrFooter {...args} />;\n\nexport const Padrao = Template.bind({});\nPadrao.storyName = \"Padrão\";\nPadrao.args = {\n  urlLogo: \"https://cdngovbr-ds.estaleiro.serpro.gov.br/design-system/images/logo-negative.png\",\n  links: [\n    {\n      category: \"Categoria 1\",\n      items: [\n        {\n          label: \"Ad deserunt nostrud\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n      ],\n    },\n    {\n      category: \"Categoria 2\",\n      items: [\n        {\n          label: \"Ex qui laborum consectetur aute commodo\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n        {\n          label: \"Ex qui laborum consectetur aute commodo\",\n          link: \"#\",\n        },\n      ],\n    },\n    {\n      category: \"Categoria 3\",\n      items: [\n        {\n          label: \"Ad deserunt nostrud\",\n          link: \"#\",\n        },\n        {\n          label: \"Ex qui laborum consectetur aute commodo\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n      ],\n    },\n    {\n      category: \"Categoria 4\",\n      items: [\n        {\n          label: \"Ad deserunt nostrud\",\n          link: \"#\",\n        },\n        {\n          label: \"Ex qui laborum consectetur aute commodo\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n      ],\n    },\n    {\n      category: \"Categoria 5\",\n      items: [\n        {\n          label: \"Ex qui laborum consectetur aute commodo\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n      ],\n    },\n    {\n      category: \"Categoria 6\",\n      items: [\n        {\n          label: \"Ex qui laborum consectetur aute commodo\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n        {\n          label: \"Nulla occaecat eiusmod\",\n          link: \"#\",\n        },\n      ],\n    },\n  ],\n  socialNetworks: [\n    { name: \"Facebook\", link: \"#\", icon: \"fab fa-facebook-square\" },\n    { name: \"Twitter\", link: \"#\", icon: \"fab fa-twitter-square\" },\n    { name: \"Linkedin\", link: \"#\", icon: \"fab fa-linkedin\" },\n  ],\n  footerImages: [\n    {\n      link: \"#\",\n      name: \"Footer Image 1\",\n      url: \"https://cdngovbr-ds.estaleiro.serpro.gov.br/design-system/images/logo-assign-negative.png\",\n    },\n    {\n      link: \"#\",\n      name: \"Footer Image 2\",\n      url: \"https://cdngovbr-ds.estaleiro.serpro.gov.br/design-system/images/logo-assign-negative.png\",\n    },\n  ],\n  userLicenseText: (\n    <>\n      Texto destinado a exibição de informações relacionadas à&nbsp;<b>licença de uso.</b>\n    </>\n  ),\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-footer",
+   "descricao": "O `br-footer` é o rodapé da página: logotipo, mapa do site, redes sociais, parceiros e informações legais.\n\n### Como montar\n\n| Área | Onde colocar |\n| --- | --- |\n| Logotipo | `br-footer-logo` no slot `logo` |\n| Mapa do site | `br-footer-category` com `br-footer-item`, no conteúdo do footer |\n| Redes sociais | `br-footer-social` no slot `social-network` |\n| Parceiros | `br-footer-logo partner` no slot `partner-logo` |\n| Informações legais | `br-footer-legal` no slot `legal` |\n\n```html\n<br-footer social-network-title=\"Redes sociais\">\n  <br-footer-logo slot=\"logo\" src=\"/logo.svg\" description=\"Nome do órgão\" href=\"/\"></br-footer-logo>\n\n  <br-footer-category label=\"Serviços\">\n    <br-footer-item href=\"/servicos/emitir\">Emitir documento</br-footer-item>\n    <br-footer-item href=\"/servicos/consultar\">Consultar processo</br-footer-item>\n  </br-footer-category>\n\n  <br-footer-social slot=\"social-network\" icon=\"instagram\" description=\"Instagram\" href=\"https://instagram.com/orgao\" target=\"_blank\"></br-footer-social>\n\n  <br-footer-legal slot=\"legal\">Texto destinado a exibir informações sobre o licenciamento.</br-footer-legal>\n</br-footer>\n```\n\nEm telas pequenas, as categorias viram seções que abrem e fecham. O tema padrão é escuro; use `theme=\"light\"` para o claro.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/footer?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "theme",
+     "tipo": "FooterTheme",
+     "padrao": "'dark'",
+     "descricao": "Indica o tema do rodapé."
+    },
+    {
+     "nome": "color-mode",
+     "tipo": "FooterTheme",
+     "padrao": "",
+     "descricao": "Esquema de cor padrão. Quando informado, tem precedência sobre `theme`."
+    },
+    {
+     "nome": "social-network-title",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Texto de descrição das redes sociais."
+    },
+    {
+     "nome": "layout-width",
+     "tipo": "FooterLayoutWidth",
+     "padrao": "'contained'",
+     "descricao": "Define a largura do container interno do rodapé.\n- `contained`: largura máxima limitada pela grade no breakpoint desktop (`container-lg`).\n- `full`: sempre ocupa 100% da largura disponível (`container-fluid`)."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "logo",
+     "descricao": "Slot para o logo do rodapé, utilizando o componente br-logo."
+    },
+    {
+     "nome": "default",
+     "descricao": "Slot para o mapa do site, utilizando br-footer-category e br-footer-item."
+    },
+    {
+     "nome": "social-network",
+     "descricao": "Slot para as redes sociais, utilizando br-footer-social."
+    },
+    {
+     "nome": "partner-logo",
+     "descricao": "Slot para logos de parceiros, utilizando br-logo."
+    },
+    {
+     "nome": "legal",
+     "descricao": "Slot para informações legais, utilizando br-footer-legal."
+    }
+   ],
+   "eventos": []
+  },
+  "familia": [
+   {
+    "tag": "br-footer-category",
+    "descricao": "Grupo de links do mapa do site no `br-footer`. O título vem de `label` e os links são `br-footer-item`.\n\nEm telas pequenas, a categoria vira uma seção que abre e fecha.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "label",
+      "tipo": "",
+      "padrao": "''",
+      "descricao": "Título da categoria exibido no cabeçalho da lista."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para os itens da categoria no rodapé, utilizando br-footer-item."
+     }
+    ],
+    "eventos": []
+   },
+   {
+    "tag": "br-footer-item",
+    "descricao": "Um link do mapa do site, dentro de um `br-footer-category`. Informe o destino em `href` e o texto no conteúdo.\n\nEm SPA, use `navigation-mode=\"event\"` e trate o evento `brNavigate`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL ou caminho para o qual o usuário será direcionado ao clicar no item.\nQuando definido, o item será renderizado como um link."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para o conteúdo do item no rodapé, incluindo texto ou componentes de roteamento para SPAs."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   },
+   {
+    "tag": "br-footer-legal",
+    "descricao": "Informações legais do `br-footer`, como licença de uso e direitos autorais. Use no slot `legal`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para informações legais no rodapé, como direitos autorais ou termos de uso."
+     }
+    ],
+    "eventos": []
+   },
+   {
+    "tag": "br-footer-logo",
+    "descricao": "Logotipo do `br-footer`. Use no slot `logo` para a marca do órgão, ou com `partner` no slot `partner-logo` para parceiros.\n\nInforme a imagem em `src` e o texto alternativo em `description`. Com `href`, a logo vira link.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "src",
+      "tipo": "",
+      "padrao": "''",
+      "descricao": "Url da logo padrão."
+     },
+     {
+      "nome": "description",
+      "tipo": "",
+      "padrao": "'logo'",
+      "descricao": "Descrição da logo."
+     },
+     {
+      "nome": "position",
+      "tipo": "FooterLogoPosition",
+      "padrao": "'left'",
+      "descricao": "Posição da logo."
+     },
+     {
+      "nome": "is-partner",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Define se a logo é de um parceiro."
+     },
+     {
+      "nome": "partner",
+      "tipo": "boolean",
+      "padrao": "",
+      "descricao": "Identifica logo de parceiro. Quando informada, tem precedência sobre `isPartner`."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL de destino quando a logo for clicada.\nSe fornecido, a logo será envolvida em um link."
+     },
+     {
+      "nome": "target",
+      "tipo": "BrLinkTarget",
+      "padrao": "'_self'",
+      "descricao": "Target do link quando href é fornecido."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+     }
+    ],
+    "slots": [],
+    "eventos": [
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   },
+   {
+    "tag": "br-footer-social",
+    "descricao": "Link para uma rede social no `br-footer`. Use no slot `social-network`.\n\nInforme em `icon` o nome do ícone de marca, como `instagram` ou `youtube`; em `description`, o nome da rede (usado como texto acessível); e em `href`, o endereço. Para outro ícone, use o slot `icon`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "icon",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Nome do ícone Font Awesome 5 Free presente no cache local, sem o prefixo\n`fa-brands:` (ex.: `instagram`). Use o slot `icon` para conteúdo próprio."
+     },
+     {
+      "nome": "description",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Descrição do ícone da rede social"
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL da rede social"
+     },
+     {
+      "nome": "target",
+      "tipo": "BrLinkTarget",
+      "padrao": "'_self'",
+      "descricao": "Target do link quando href é fornecido."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "icon",
+      "descricao": "Ícone personalizado. Quando preenchido, substitui o ícone definido por `icon`."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   }
+  ]
+ }
+}

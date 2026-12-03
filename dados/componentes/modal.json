@@ -1,0 +1,278 @@
+{
+ "id": "modal",
+ "tipo": "componente",
+ "titulo": "Modal (Janela de Exibição)",
+ "resumo": "Modal é uma janela que exibe um conteúdo adicional em uma camada acima da página atual, com uma sobreposição de superfície (overlay) cobrindo a página e tornando-a temporariamente inacessível.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/modal",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>Use modais quando houver necessidade de obter a atenção imediata do usuário para uma interrupção no fluxo de navegação de foma proposital.</p>\n<p>Por exemplo:</p>\n<ul>\n<li>Para informar sobre erros que impedem o fluxo normal de uma interface;</li>\n<li>Para informações críticas que requerem uma escolha, decisão ou reconhecimento específico do usuário;</li>\n<li>Para fornecer entrada de dados sem a perda contextual de uma tela.</li>\n</ul>\n<hr />\n<h2>Tom e voz</h2>\n<p>Modais devem manter uma comunicação direta nas informações e dedicadas à conclusão de uma determinada tarefa. Devem aparecer em resposta a uma tarefa ou ação do usuário, com informações relevantes e contextuais.</p>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Título</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Conteúdo</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Botões</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Botão terciário cancelar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Superfície <em>overlay</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Superfície (Obrigatório)</h3>\n<p>A superfície funciona como <em>background</em> para a modal onde deve ser observado o contraste entre o fundo e o conteúdo, pois a modal, mais que qualquer outro elemento, deve se destacar aos olhos do usuário. É recomendável utilização na cor branca.</p>\n<h3>2. Título (Opcional)</h3>\n<p>Precisa ser uma declaração ou pergunta específica, breve e clara.\nDeve-se evitar termos que expressem ambiguidade ou seja alarmante ao usuário, como: \"<em>Desculpe pela interrupção</em>\", \"<em>Aviso!</em>\", \"<em>Você tem certeza?</em>\".</p>\n<p>Se necessário, os títulos podem ocupar duas linhas. Acima de duas linhas, o texto deve ser contraído no espaço disponível e terminar com reticências (...). Ao passar o <em>mouse</em> sobre o texto contraído, o componente <em>tooltip</em> revelará o texto completo.</p>\n<h3>3. Conteúdo (Obrigatório)</h3>\n<p>A modal é flexível para se adaptar ao tamanho do conteúdo apresentado.</p>\n<p>Lembre-se que uma modal deve ser concisa e direta. Seja o mais objetivo possível em relação ao conteúdo apresentado.</p>\n<p>Evite, sempre que possível, que a modal ocupe quase todo o tamanho da tela. Em casos de conteúdos mais extensos opte pela barra de rolagem vertical. Essa recomendação não é possível para resoluções de telas menores.</p>\n<h3>4. Botões (Obrigatório)</h3>\n<p>Representam as três ações relativas à modal que o usuário poderá interagir. A ação determinará o tipo de botão utilizado:</p>\n<p><strong>Conhecimento:</strong> Quando a ciência do usuário é necessária para prosseguir, isto é, uma única ação é apresentada.\nUso do botão primário.</p>\n<p><strong>Confirmação:</strong> Quando confirma uma ação proposta. Essas ações podem envolver a opção de não concordância como \"Excluir\" ou \"Cancelar\".\nUso do botão primário.</p>\n<p><strong>Negação:</strong> Descartam uma ação proposta pelo ação de confirmação e retornam para o usuário a tela ou etapa de origem.\nUso do botão secundário.</p>\n<p>Os botões devem ser alinhados por padrão à direita, porém, opcionalmente, poderá estar centralizado no caso de ser a única ação proposta.</p>\n<h4>Quantidade de botões</h4>\n<p>É recomendado que em uma modal contenha no máximo dois botões:</p>\n<p>Se <em>uma</em> única ação for fornecida, ela deverá ser um botão de <em>conhecimento</em> <em>ou</em> de <em>negação</em>.</p>\n<p>Se <em>duas</em> ações são fornecidas, uma deve ser de <em>confirmação</em> <em>e</em> a outra de <em>negação</em>.</p>\n<p>Se a ação de <em>confirmação</em> for fornecida, <em>deverá</em> existir a ação de <em>negação</em>.</p>\n<p><strong>Atenção:</strong> não é recomendável fornecer um terceiro botão como \"<em>Saiba mais</em>\", pois ele afasta o usuário do foco principal, deixando a tarefa proposta pela modal inacabada.\nAo invés disso, um conteúdo expansível pode exibir as informações necessárias. Caso sejam necessárias informações mais extensas forneça-as antes da entrada da modal.</p>\n<h3>5. Botão Cancelar (Opcional)</h3>\n<p>O botão terciário Cancelar é opcional. Se precisar utilizá-lo, deve estar posicionado obrigatoriamente no canto superior direito da janela da modal. Este botão cumpre exatamente a mesma função de um botão secundário Cancelar ou Fechar.</p>\n<p><strong>Atenção:</strong> uma terceira possibilidade para fechamento da janela modal pode ser clicando em qualquer área da tela fora da janela da modal.</p>\n<h3>6. Superfície <em>overlay</em> (Opcional)</h3>\n<p>Geralmente uma modal deve vir acompanhada de uma superfície <em>overlay</em>. Isso é necessário pois o <em>overlay</em> funciona como um bloqueio do fluxo e passa o foco para a ação proposta pela modal. Desta forma, só é possível retornar para o fluxo principal cumprindo as opções propostas pela modal. Porém, há casos em que a modal pode ser utilizada sem o recurso do <em>overlay</em>.</p>\n<p>Veja o documento de superfície para mais informações a respeito do <em>overlay</em>.</p>\n<hr />\n<h2>Tipos</h2>\n<p>Há três Tipos de modais:</p>\n<ul>\n<li>Modal de Alerta;</li>\n<li>Modal de Opção;</li>\n<li>Modal de Entrada.</li>\n</ul>\n<p>A escolha vai depender da tarefa que o usuário deve realizar.</p>\n<h3>1. Modal de Alerta</h3>\n<p>Interrompe o usuário com informações, detalhes ou ações urgentes.</p>\n<p>Não se deve utilizar rótulos de ação que não indique claramente a ação realizada. Por exemplo: \"Cancelar\" e \"Excluir\" indicam melhor a ação do que \"Não\" e \"Sim\".\nNa modal do tipo alerta o título é opcional.</p>\n<p>Maneiras de fechar (cancelar):</p>\n<ul>\n<li>Clicando em um dos botões propostos.</li>\n</ul>\n<h3>2. Modal de Opção</h3>\n<p>Oferece opções de escolha para o usuário, podendo ser apresentado por uma lista ou por algum componente de seleção (dependendo da finalidade da tarefa).\nO uso de Título é altamente recomendável.</p>\n<h4>2.1. Por Lista</h4>\n<p>Exibem uma lista de itens que entram em vigor imediatamente quando selecionados.</p>\n<p>Pela característica da modal, esta opção deve ser utilizada com moderação. É preferível o uso de <em>dropdown</em> como uma opção menos disruptiva.\nEste tipo de modal não possui botões.</p>\n<p>Maneiras de fechar (cancelar):</p>\n<ul>\n<li>Clicando no botão terciário no topo (à direita) da janela da modal;</li>\n<li>Clicando em qualquer área da tela fora da janela da modal;</li>\n<li>Automaticamente após o usuário concluir a tarefa.</li>\n</ul>\n<h4>2.2. Por Seleção</h4>\n<p>Exige que o usuário confirme uma das opção apresentadas antes que seja submetida, permitindo a possibilidade de alterar a escolha. Uma vez confirmada, a ação será executada.</p>\n<p>As ações de confirmação e negação são obrigatórias.</p>\n<p>Maneiras de fechar a modal (cancelar):</p>\n<ul>\n<li>Clicando no botão secundário;</li>\n<li>Clicando no botão terciário no topo (à direita) da janela da modal;</li>\n<li>Clicando em qualquer área da tela fora da janela da modal.</li>\n</ul>\n<h3>3. Modal de Entrada</h3>\n<p>Contém ações que requerem uma série de tarefas para serem concluídas tais como campos de entrada, de escolha e outros componentes relacionados ao formulário.</p>\n<p>Maneiras de fechar (cancelar):</p>\n<ul>\n<li>Clicando no botão secundário;</li>\n<li>Clicando no botão terciário no topo (à direita) da janela da modal;</li>\n<li>Clicando em qualquer área da tela fora da janela da modal.</li>\n</ul>\n<p><strong>Atenção:</strong> Uma boa recomendação é que a ação para confirmação deva estar desativada até que todos os campos obrigatórios estejam preenchidos.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Interrupção</h3>\n<p>As modais utilizam superfície (<em>overlay</em>) criando uma área bloqueada e não interativa exigindo que os usuários interrompam sua tarefa atual.\nUtilize a modal com moderação, pois nem todas as opções ou cenários justificam essa interrupção.</p>\n<h3>2. Posição</h3>\n<p>A modal deve manter o foco total do usuário até que uma ação seja tomada. Não deve ser ocultada por outros elementos. Alguns componentes de importância maior como um <em>tooltip</em> ou o <em>datetimepicker</em> podem ocultar uma parte do modal temporariamente.</p>\n<p>Deve ser centralizado na tela do dispositivo ou pode ser exibido próximo ao elemento que \"solicitou/disparou\" a modal.</p>\n<h3>3. <em>Scroll bar</em> (Barra de rolagem)</h3>\n<p>Evite o máximo possível <em>scroll bar</em> (barra de rolagem) na modal. Quando necessária, o título deve ficar fixo no topo e os botões na parte inferior. Isso garante que o conteúdo permaneça sempre visível com o título e os botões durante a rolagem.</p>\n<p>É recomendável a utilização do efeito de sombra na divisão entre o título e os botões sempre que existir conteúdo oculto.</p>\n<p>Botões de Conhecimento e/ou de Confirmação podem estar desativados até que o usuário consiga rolar até o final da rolagem.</p>\n<p><strong>Atenção:</strong> Jamais utilize rolagem horizontal em modais.</p>\n<h3>4. Temporizador</h3>\n<p>Comportamento que pode ser aplicado em uma modal, geralmente no tipo alerta, fazendo com que o fechamento seja feito de forma automatizada (após alguns segundos), sem a necessidade de interação do usuário.</p>\n<p>Esse tipo de modal só pode ser utilizada em situações onde o conteúdo perde sentido após um determinado período, tal como o componente <em>loading</em>.</p>\n<p>O usuário deve ser capaz de cancelar modal a qualquer momento, por isso o botão de ação de negação é obrigatório.</p>\n<p><strong>Atenção:</strong> utilize este comportamento somente nos casos estritamente necessários.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Use uma modal quando precisar alterar o fluxo de conteúdo ou interação e ainda manter o contexto da página ou tarefa existente.</p>\n</li>\n<li>\n<p>Modais podem ser bastante intrusivas, então devem ser usadas com moderação. Para evitar a “cegueira do banner” e que as pessoas a dispensem imediatamente sem lê-las, mostre apenas nas interações do usuário, como um botão clicado, e não em eventos conduzidos pelo sistema, como imediatamente no carregamento da página.</p>\n</li>\n<li>\n<p>Todas as modais usam um único botão de ação principal. Se uma segunda ação for necessária, use um botão de ação secundária.</p>\n</li>\n<li>\n<p>Use uma linguagem precisa e combine o título e o texto do botão principal. Por exemplo, o título é “Excluir foto” e o botão principal é “Excluir”. Evite perguntas como “Tem certeza?”.</p>\n</li>\n<li>\n<p>Nunca empilhe várias modais juntas na tela ao mesmo tempo.</p>\n</li>\n<li>\n<p>Modais devem ser usadas ​​para diálogos curtos e diretos com o usuário. Se uma modal exigir que o usuário faça pesquisas complexas ou consulte fontes adicionais de informações (potencialmente bloqueadas pela modal), então não é o componente correto para essa interação. Considere usar um <em>popover</em> ou <em>tooltip</em> para esta finalidade.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Alinhamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Property</th>\n<th style=\"text-align: center;\">Spacing Vertical Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Button</td>\n<td style=\"text-align: center;\">center</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td style=\"text-align: center;\">center</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Botão Terciário Cancelar</td>\n<td style=\"text-align: center;\">center</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Property</th>\n<th style=\"text-align: center;\">Spacing Horizontal Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Button</td>\n<td style=\"text-align: center;\">center</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td style=\"text-align: center;\">center</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n<tr>\n<td>Botão Terciário Cancelar</td>\n<td style=\"text-align: center;\">center</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Escala</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Type</th>\n<th style=\"text-align: center;\">Top</th>\n<th style=\"text-align: center;\">Right</th>\n<th style=\"text-align: center;\">Bottom</th>\n<th style=\"text-align: center;\">Left</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Button</td>\n<td>Externo</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n<td style=\"text-align: center;\"><code>-</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td>Externo</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n<td style=\"text-align: center;\"><code>-</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Botão Terciário Cancelar</td>\n<td>Externo</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n<td style=\"text-align: center;\"><code>-</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Modal</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Token Shadow</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Superfície</td>\n<td style=\"text-align: center;\"><code>--shadow-xl</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Modal</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Ao acionar uma janela <em>modal</em> ou de diálogo, informe os usuários de leitores de tela qual o propósito da mesma;</p>\n</li>\n<li>\n<p>Os usuários devem ser capazes de navegar facilmente pela janela <em>modal</em>, por meio da tecla <code>Tab</code> ou <code>Shift + Tab</code> para retroceder na navegação;</p>\n</li>\n<li>\n<p>Após aberta, o fluxo de navegação deve percorrer apenas os elementos da janela <em>modal</em>, não passando por outros elementos da tela até que a <em>modal</em> seja fechada;</p>\n</li>\n<li>\n<p>O foco inicial na <em>modal</em> depende do tipo: se for uma janela apenas com conteúdo informativo o foco deve ir inicialmente no <code>botão fechar</code>. Caso seja uma janela em que haja uma ação do usuário, o foco deve estar no <code>botão de ação primária</code>. Caso seja uma janela com uma ação destrutiva, o <code>botão de ação secundária</code> assume o foco inicial (cancelar, por exemplo);</p>\n</li>\n<li>\n<p>A janela <em>modal</em> pode ser fechada após o usuário finalizar seu propósito, utilizando as teclas <code>Enter</code> ou <code>Space</code> nos controles interativos (como por exemplo: cancelar ou salvar), ou através da tecla <code>Esc</code>;</p>\n</li>\n<li>\n<p>É importante oferecer ao usuário a opção do botão <code>Fechar</code> e o fluxo de navegação deve passar por ele;</p>\n</li>\n<li>\n<p>Ao fechar a janela <em>modal</em>, o foco deve retornar ao último elemento focado na tela. Esta prática auxilia o usuário seguir o fluxo de navegação que vinha percorrendo, evitando se perder.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Identifique claramente a janela <em>modal</em> por meio de um título ou descrição;</p>\n</li>\n<li>\n<p>O conteúdo dentro da janela <em>modal</em> também deve ser acessível, incluindo rótulos claros, descrições de ajuda para os elementos interativos além de descrições informativas para imagens;</p>\n</li>\n<li>\n<p>As janelas <em>modais</em> devem ser usadas ​​com moderação, fornecendo apenas informações críticas. Outras informações menos críticas devem ser apresentadas na tela. Esta prática evita poluir o fluxo de navegação do usuário, com vários impedimentos para abertura de janelas de diálogo;</p>\n</li>\n<li>\n<p>Utilize o recurso de <em>overlay</em> por trás da janela <em>modal</em>, quando o objetivo for restringir o acesso do usuário apenas ao conteúdo da janela.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>A janela <em>modal</em> pode ser rotulada pelo atributo <code>aria-label</code>, usando a mesma <em>string</em> do título;</p>\n</li>\n<li>\n<p>Ao utilizar o recurso de <code>arial-modal</code> como <code>true</code>, pode impedir que os usuários de tecnologias assistivas sejam impedidos de acessar o conteúdo de fora da <em>modal</em>, quando esta estiver aberta. Portanto, faça isso apenas quando o objetivo for realmente este e a experiência seja a mesma para todos os tipos de usuários.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://m3.material.io/components/date-pickers/accessibility\">Material Design</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/date-picker/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://www.ufrgs.br/acessibilidadedigital/modais-com-acessibilidade/\">Acessibilidade Digital - UFRGS</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-modal",
+      "container do componente"
+     ],
+     [
+      "class",
+      "string",
+      "br-modal-body",
+      "corpo da modal"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-modal-header",
+      "cabeçalho da modal"
+     ],
+     [
+      "class",
+      "string",
+      "br-modal-footer",
+      "rodapé da modal"
+     ],
+     [
+      "class",
+      "string",
+      "modal-title",
+      "título com limite de 2 linhas"
+     ],
+     [
+      "class",
+      "string",
+      "xsmall, small, medium, large ou auto",
+      "Modifica a largura da modal"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-modal {\n  --modal-size: var(--modal-medium);\n  --modal-xsmall: 220px;\n  --modal-small: 300px;\n  --modal-medium: 500px;\n  --modal-large: 640px;\n  --modal-auto: auto;\n  background: var(--background);\n  box-shadow: var(--surface-shadow-sm);\n  display: flex;\n  flex-direction: column;\n  max-width: var(--modal-size);\n  z-index: var(--z-index-layer-4);\n}\n.br-modal-header {\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-bold);\n  padding: var(--spacing-scale-2x) var(--spacing-scale-2x) 0;\n  position: relative;\n}\n.br-modal-header .close {\n  position: absolute;\n  right: var(--spacing-scale-base);\n  top: var(--spacing-scale-base);\n}\n.br-modal .modal-title {\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-bold);\n  margin-right: 40px;\n  max-height: calc(var(--font-size-scale-up-01) * 3);\n  overflow: hidden;\n  text-overflow: ellipsis;\n}\n.br-modal-body {\n  flex: 1;\n  margin: var(--spacing-scale-3x) 0 var(--spacing-scale-2x);\n  overflow: auto;\n  padding: 0 var(--spacing-scale-2x);\n  width: auto;\n}\n.br-modal-body::-webkit-scrollbar {\n  height: var(--spacing-scale-base);\n  width: var(--spacing-scale-base);\n}\n.br-modal-body::-webkit-scrollbar-track {\n  background: var(--gray-10);\n}\n.br-modal-body::-webkit-scrollbar-thumb {\n  background: var(--gray-30);\n}\n.br-modal-body:hover::-webkit-scrollbar-thumb {\n  background: var(--gray-40);\n}\n.br-modal-body > *:last-child {\n  margin-bottom: 0;\n}\n.br-modal-footer {\n  display: flex;\n  flex-wrap: wrap;\n  padding: var(--spacing-scale-2x);\n}\n.br-modal.is-xsmall, .br-modal.xsmall {\n  --modal-size: var(--modal-xsmall);\n}\n.br-modal.is-small, .br-modal.small {\n  --modal-size: var(--modal-small);\n}\n.br-modal.is-medium, .br-modal.medium {\n  --modal-size: var(--modal-medium);\n}\n.br-modal.is-large, .br-modal.large {\n  --modal-size: var(--modal-large);\n}\n.br-modal.is-auto, .br-modal.auto {\n  --modal-size: var(--modal-auto);\n}\n.br-modal .loading.medium {\n  min-height: calc(var(--loading-indetermined-diameter-md) + var(--spacing-scale-2x) * 2);\n}\n.br-modal .terms {\n  border: 0;\n  box-shadow: var(--surface-shadow-sm-inset), var(--surface-shadow-sm-inset-up);\n  font-size: var(--font-size-scale-base);\n  height: 216px;\n  margin-bottom: var(--spacing-scale-2x);\n  margin-left: calc(var(--spacing-scale-2x) * -1);\n  margin-right: calc(var(--spacing-scale-2x) * -1);\n  overflow: auto;\n  padding: var(--spacing-scale-2x);\n  resize: none;\n  width: auto;\n}\n.br-modal .terms::-webkit-scrollbar {\n  height: var(--spacing-scale-base);\n  width: var(--spacing-scale-base);\n}\n.br-modal .terms::-webkit-scrollbar-track {\n  background: var(--gray-10);\n}\n.br-modal .terms::-webkit-scrollbar-thumb {\n  background: var(--gray-30);\n}\n.br-modal .terms:hover::-webkit-scrollbar-thumb {\n  background: var(--gray-40);\n}\n.br-modal .terms:active {\n  outline: none;\n}\n.br-modal .terms:hover::-webkit-scrollbar-thumb {\n  background: var(--color-secondary-07);\n}\n@media (max-width: 991px) {\n  .br-modal .terms {\n    margin-left: unset !important;\n    margin-right: unset !important;\n  }\n  .br-modal-header .close {\n    top: 0;\n  }\n}\n\n/*# sourceMappingURL=modal.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplo de acionamento",
+    "arquivo": "modal-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Modal simples",
+    "arquivo": "modal-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Modal carregando",
+    "arquivo": "modal-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Modal com scroll",
+    "arquivo": "modal-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrModal",
+  "api": {
+   "interface": "BrModalProps",
+   "props": [
+    {
+     "nome": "children",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Conteúdo interno do modal."
+    },
+    {
+     "nome": "title",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Título exibido no cabeçalho do modal."
+    },
+    {
+     "nome": "minWidth",
+     "tipo": "dimension",
+     "padrao": "",
+     "descricao": "Largura mínima do modal."
+    },
+    {
+     "nome": "minHeight",
+     "tipo": "dimension",
+     "padrao": "",
+     "descricao": "Altura mínima do modal."
+    },
+    {
+     "nome": "height",
+     "tipo": "dimension",
+     "padrao": "",
+     "descricao": "Altura do modal."
+    },
+    {
+     "nome": "width",
+     "tipo": "dimension",
+     "padrao": "",
+     "descricao": "Largura do modal."
+    },
+    {
+     "nome": "primaryAction",
+     "tipo": "ModalAction",
+     "padrao": "",
+     "descricao": "Configuração da ação primária do modal."
+    },
+    {
+     "nome": "secondaryAction",
+     "tipo": "ModalAction",
+     "padrao": "",
+     "descricao": "Configuração da ação secundária do modal."
+    },
+    {
+     "nome": "position",
+     "tipo": "\"top\" | \"center\" | \"bottom\"",
+     "padrao": "\"center\"",
+     "descricao": "Posição do modal na tela."
+    }
+   ]
+  },
+  "exemplos": "import BrButton from \"@/components/BrButton\";\nimport { Meta, Story } from \"@storybook/react\";\nimport { useEffect, useState } from \"react\";\n\nimport BrModal, { BrModalProps } from \".\";\nimport BrMessage from \"../BrMessage\";\n\nexport default {\n  title: \"Superfícies/Modal\",\n  component: BrModal,\n  args: {\n    children: \"Elementos que compõem o conteúdo do modal. Definem a largura e a altura do mesmo.\",\n  },\n  argTypes: {\n    children: { type: \"string\" },\n  },\n} as Meta<BrModalProps>;\n\nconst Template: Story<BrModalProps> = (args) => {\n  const [open, setOpen] = useState(args.isOpen);\n\n  useEffect(() => setOpen(args.isOpen), [args.isOpen]);\n\n  return (\n    <>\n      <BrModal {...args} isOpen={open} onClose={() => setOpen(false)} />\n\n      <BrButton primary onClick={() => setOpen(true)}>\n        Abrir Modal\n      </BrButton>\n\n      <div className=\"my-4\">\n        <BrMessage\n          category=\"feedback\"\n          message=\"Dica: ao clicar fora do modal, o mesmo é fechado.\"\n        />\n      </div>\n    </>\n  );\n};\n\nexport const Default = Template.bind({});\n\nexport const WithCloseButton = Template.bind({});\nWithCloseButton.storyName = \"Com botão de fechar\";\nWithCloseButton.args = {\n  showClose: true,\n};\n\nexport const StartOpen = Template.bind({});\nStartOpen.storyName = \"Iniciado aberto\";\nStartOpen.args = {\n  ...WithCloseButton.args,\n  isOpen: true,\n};\n\nexport const WithPrimaryAction = Template.bind({});\nWithPrimaryAction.storyName = \"Com ação primária\";\nWithPrimaryAction.args = {\n  ...WithCloseButton.args,\n  title: \"Título do Modal\",\n  primaryAction: { label: \"Ok\", action: () => \"\" },\n};\n\nexport const WithActions = Template.bind({});\nWithActions.storyName = \"Com ações primária e secundária\";\nWithActions.args = {\n  ...WithCloseButton.args,\n  title: \"Título do Modal\",\n  primaryAction: { action: () => \"\" },\n  secondaryAction: { action: () => \"\" },\n};\n\nexport const PositionTop = Template.bind({});\nPositionTop.storyName = \"Posicionado no topo\";\nPositionTop.args = {\n  children: \"Carregando informações...\",\n  position: \"top\",\n  isOpen: true,\n};\n\nexport const PositionBottom = Template.bind({});\nPositionBottom.storyName = \"Posicionado na parte inferior\";\nPositionBottom.args = {\n  title: \"Aviso de cookies\",\n  children:\n    \"Nós utilizamos cookies e outras tecnologias semelhantes para melhorar a sua experiência em nosso site.\",\n  position: \"bottom\",\n  isOpen: true,\n  primaryAction: { label: \"Aceitar\", action: () => \"\" },\n  secondaryAction: { label: \"Definir cookies\", action: () => \"\" },\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-modal",
+   "descricao": "O `br-modal` abre uma janela de diálogo bloqueadora sobre uma máscara, capturando a atenção imediata da pessoa usuária.\n\nControle a abertura com os métodos `open()`, `close()` e `showModal()`. Estruture o conteúdo usando os slots `header`, `default` (corpo) e `footer` (botões de ação).\n\n```html\n<br-modal title-text=\"Excluir item\">\n  <p>Deseja realmente excluir este registro? Esta ação não pode ser desfeita.</p>\n  <div slot=\"footer\">\n    <br-button emphasis=\"secondary\">Cancelar</br-button>\n    <br-button emphasis=\"primary\">Excluir</br-button>\n  </div>\n</br-modal>\n```\n\n### Quando usar\n\n- Confirmação de ações críticas ou irreversíveis (excluir registro, descartar alterações).\n- Formulários curtos e contextuais sem sair da tela atual.\n\n### Quando evitar\n\n- Mensagens informativas que não exigem confirmação: use `br-message`.\n- Conteúdos longos com navegação interna: use uma página dedicada.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/modal?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "title-text",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "O texto do título a ser exibido no cabeçalho do modal. Usado quando o slot `header` não é fornecido."
+    },
+    {
+     "nome": "show",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Controla a visibilidade do modal."
+    },
+    {
+     "nome": "auto-close",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Define o comportamento de fechamento do modal.\n\n- `true`: O modal fecha automaticamente ao clicar no botão fechar.\n- `false`: O modal emite `brModalBeforeClose` mas não fecha, permitindo a implementação de lógica customizada (validação, confirmação, etc.) antes do fechamento. O desenvolvedor deve\n  controlar manualmente o fechamento."
+    },
+    {
+     "nome": "initial-focus-selector",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Seletor CSS do elemento que deve receber foco quando o modal é aberto (ex: `\"#meu-elemento\"`)."
+    },
+    {
+     "nome": "size",
+     "tipo": "ModalSize",
+     "padrao": "'medium'",
+     "descricao": "Define o tamanho (largura) do modal. Valores inválidos usam `medium`."
+    },
+    {
+     "nome": "scrollable",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Se `true`, habilita a rolagem interna do conteúdo do modal."
+    },
+    {
+     "nome": "align-footer",
+     "tipo": "ModalFooterAlign",
+     "padrao": "'center'",
+     "descricao": "Define o alinhamento do conteúdo do rodapé (slot=\"footer\"). Valores inválidos usam `center`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "header",
+     "descricao": "Cabeçalho do modal. Se não for usado, o `title-text` será exibido."
+    },
+    {
+     "nome": "default",
+     "descricao": "Corpo do modal."
+    },
+    {
+     "nome": "footer",
+     "descricao": "Rodapé do modal."
+    },
+    {
+     "nome": "close-button",
+     "descricao": "Botão de fechar customizado. Se não for usado, o botão padrão será exibido."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brModalOpen",
+     "descricao": "Evento emitido quando o modal é aberto (quando `show` muda de `false` para `true`)."
+    },
+    {
+     "nome": "brModalClose",
+     "descricao": "Evento emitido após o modal ser fechado (quando `show` muda de `true` para `false`)."
+    },
+    {
+     "nome": "brModalBeforeClose",
+     "descricao": "Evento emitido antes do fechamento do modal (quando o botão X é clicado).\nSe autoClose está desativado, o desenvolvedor deve fechar manualmente o modal após este evento.\nSe autoClose está ativado, o modal fecha automaticamente após este evento."
+    },
+    {
+     "nome": "brModalOpened",
+     "descricao": "Evento emitido após o modal estar completamente aberto e com o foco estabilizado\ndentro dele. Complementa `brModalOpen` (que dispara imediatamente ao abrir):\nuse `brModalOpened` quando precisar interagir com o modal já pronto."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

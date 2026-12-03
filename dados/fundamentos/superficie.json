@@ -1,0 +1,228 @@
+{
+ "id": "superficie",
+ "tipo": "fundamento",
+ "titulo": "Superfície",
+ "resumo": "Superfície é qualquer forma indivisível que pode conter um ou mais elementos.",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/fundamentos-visuais/superficie",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>Todos os componentes desse <em>Design System</em> utilizam superfícies como base para a criação dos componentes.</p>\n<p><strong>Atenção:</strong> algumas vezes podemos nos referir à superfície com os termos genéricos <em>background</em> ou <em>container</em>.</p>\n<hr />\n<h2>Princípios</h2>\n<h3>Experiência Única</h3>\n<p>A superfície pode oferecer uma infinidade de características combinando os seus atributos de forma a proporcionar uma vasta variedade de tipos de superfícies, mas deve manter consistência dentro de um produto ou tema.</p>\n<blockquote>\n<p><strong>Exemplo:</strong> Se assumir que em determinado produto ou tema a superfície deva possuir bordas arredondadas, mantenha a consistência em todos os componentes que utilizem a mesma superfície. Crie e siga padrões.</p>\n</blockquote>\n<h3>Eficiência e Clareza</h3>\n<p>Ao utilizar superfícies na criação de componentes lembre sempre que o objetivo é conter, agrupar e organizar elementos na tela, aumentando a eficiência na compreensão da informação pelo usuário. Não exagere na quantidade de elementos dentro das superfícies utilizando somente o necessário. Quanto mais enxuto for o componente, mais facilidade o usuário terá para compreendê-lo. Crie hierarquias visuais e semânticas utilizando os atributos disponíveis.</p>\n<h3>Acessibilidade</h3>\n<p>Superfícies podem assumir qualquer cor da paleta cromática do <em>Design System</em> mas atenção para o contraste das cores escolhidas. Siga sempre as orientações de boas práticas deste manual.</p>\n<blockquote>\n<p><strong>Exemplo:</strong> A cor padrão para a superfície é branca por ser neutra e proporcionar um bom contraste com a cor padrão utilizada em textos. Porém, é critério do designer escolher a cor que melhor atenda às necessidades criativas e de usabilidade.</p>\n</blockquote>\n<h3>Reutilização e Colaboração</h3>\n<p>As superfícies foram pensadas para oferecer uma variedade de atributos que permitam a criação de diversas formas e possibilidades de uso. Prefira as opções disponibilizadas nesse documento, porém, caso haja necessidade, novos atributos podem ser sugeridos para uma maior personalização da superfície.</p>\n<hr />\n<h2>Propriedades</h2>\n<p>Propriedade da superfície são algumas características variáveis que podem ser manipuladas para criar superfícies personalizadas. São elas: cor, borda, canto, sombra e transparência. A seguir são detalhados cada um deles:</p>\n<h3>1. Cores</h3>\n<p>A superfície dos elementos pode apresentar qualquer cor prevista na paleta de cores do <em>Design System</em>.</p>\n<p><strong>Atenção:</strong> lembre sempre de verificar o contraste entre as cores utilizadas na superfície e nos elementos contidos na superfície.</p>\n<h3>2. Bordas</h3>\n<p>As bordas definem os limites de uma superfície e podem funcionar como espécie de separadores entre a superfície e o <em>background</em>. Apresentam diferentes tipos e espessuras. É possível também uma superfície não apresentar bordas visíveis.</p>\n<p>Use bordas quando necessitar um maior contraste com a cor do fundo, principalmente nos casos em que os componentes são brancos ou com cores claras e precisam se destacar.</p>\n<p><strong>Cuidado:</strong> o excesso de bordas pode ocasionar um ruído visual e dificuldade de legibilidade.</p>\n<p><strong>Atenção:</strong> nos <em>softwares</em> gráficos as bordas devem estar configurada conforme a imagem a seguir:</p>\n<ol>\n<li>Traçado interno;</li>\n<li>Arremate projetado;</li>\n<li>Junção de mitra.</li>\n</ol>\n<h4>Atributos para Bordas</h4>\n<h5>1. <em>Style</em></h5>\n<p>Define o tipo/estilo de borda. Pode ser: <code>solid</code> ou <code>dashed</code>.</p>\n<h5>2. Width</h5>\n<p>Refere-se à espessura do traço. Temos os seguintes tokens:</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">px</th>\n<th style=\"text-align: center;\">Width Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">0</td>\n<td style=\"text-align: center;\"><code>--surface-width-none</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">1</td>\n<td style=\"text-align: center;\"><code>--surface-width-sm</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">2</td>\n<td style=\"text-align: center;\"><code>--surface-width-md</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">4</td>\n<td style=\"text-align: center;\"><code>--surface-width-lg</code></td>\n</tr>\n</tbody>\n</table>\n<h5>3. <em>Color</em></h5>\n<p>Pode assumir qualquer cor prevista na <em>paleta de cores</em> do <em>Design System</em>.</p>\n<h5>4. <em>Side</em></h5>\n<p>Define os lados da superfície que a borda será aplicada. Pode ser: <code>top</code>, <code>right</code>, <code>bottom</code>, <code>left</code>, <code>all</code>.</p>\n<h4>Tipos de Bordas</h4>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Surface Border Token</th>\n<th style=\"text-align: center;\">Style</th>\n<th>Width</th>\n<th>Color</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-border-solid-none</code></td>\n<td style=\"text-align: center;\">solid</td>\n<td><code>--surface-width-none</code></td>\n<td><code>--gray-40</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-border-solid-sm</code></td>\n<td style=\"text-align: center;\">solid</td>\n<td><code>--surface-width-sm</code></td>\n<td><code>--gray-40</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-border-solid-md</code></td>\n<td style=\"text-align: center;\">solid</td>\n<td><code>--surface-width-md</code></td>\n<td><code>--gray-40</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-border-solid-lg</code></td>\n<td style=\"text-align: center;\">solid</td>\n<td><code>--surface-width-lg</code></td>\n<td><code>--gray-40</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-border-dashed-none</code></td>\n<td style=\"text-align: center;\">dashed</td>\n<td><code>--surface-width-none</code></td>\n<td><code>--gray-40</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-border-dashed-sm</code></td>\n<td style=\"text-align: center;\">dashed</td>\n<td><code>--surface-width-sm</code></td>\n<td><code>--gray-40</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-border-dashed-md</code></td>\n<td style=\"text-align: center;\">dashed</td>\n<td><code>--surface-width-md</code></td>\n<td><code>--gray-40</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-border-dashed-lg</code></td>\n<td style=\"text-align: center;\">dashed</td>\n<td><code>--surface-width-lg</code></td>\n<td><code>--gray-40</code></td>\n</tr>\n</tbody>\n</table>\n<h3>3. Cantos</h3>\n<p>As superfícies podem apresentar variações no arredondamento dos cantos das bordas. Podem apresentar desde cantos retos (quadrados) até totalmente arredondados. Esse atributo possibilita a criação de novas formas.</p>\n<p>Use as variações de arredondamento dos cantos para criar novas formas. Geralmente, quanto mais arredondados forem os cantos, mais orgânica é a forma. Use cantos retos para formas que necessitam transmitir solidez e seriedade e formas arredondadas para transmitir ideia de modernidade e informalidade.</p>\n<h4>Atributos para Cantos</h4>\n<h5>1. <em>Rounder</em></h5>\n<p>Refere-se ao arredondamento das bordas. Temos os seguintes <em>tokens</em>:</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">px</th>\n<th style=\"text-align: center;\">Rounder Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">0</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-none</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">4</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-sm</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">8</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-md</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-lg</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">altura/2</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-pill</code></td>\n</tr>\n</tbody>\n</table>\n<p>Pode-se construir superfícies com formas totalmente redondas utilizando a fórmula para os cantos <em>pill</em> <em>R=A/2</em>, onde:</p>\n<p><em>R = arredondamento dos cantos;</em>\n<em>A = altura da superfície.</em></p>\n<p>Na figura acima, a superfície circular tem uma altura de 150px, logo o arredondamento é de 75px. Assim, partindo de uma forma quadrada se consegue chegar a uma forma circular.</p>\n<p>Esse recurso é muito utilizado para a criação de botões estilo <em>pill</em> (pílula) e <em>tags</em>.</p>\n<ol>\n<li>Botão <em>Pill</em> (R=24px, A=48px);</li>\n</ol>\n<h5>2. <em>Side</em></h5>\n<p>Define os lados da superfície que a borda será aplicada podendo ser: <code>top/right</code>, <code>bottom/right</code>, <code>bottom/left</code>, <code>bottom/right</code>, <code>all</code>.</p>\n<h3>4. Opacidade</h3>\n<p>Opacidade é a propriedade do objeto de reter luz. Quanto mais transparente for a superfície, mais luz passa através dela e mais nitidez é perceptível nos elementos situados atrás. A superfície pode apresentar diferentes níveis de opacidade. Isso é relevante quando é necessário transparecer uma quantidade de informação do elemento que se encontra imediatamente atrás.</p>\n<p>Opacidades podem ainda ser utilizadas para sobrepor imagens ou cores e desta forma conseguir novas tonalidades. Chamamos esse comportamento de <em>overlay</em>. Mais adiante esse comportamento será melhor detalhado.</p>\n<h4>Atributos para Opacidade</h4>\n<h5>1. <em>Opacity</em></h5>\n<p>Define a transparência de uma superfície e é definido por valores entre 0 a 1. Temos os seguintes tokens:</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Value</th>\n<th style=\"text-align: center;\">Opacity Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">0</td>\n<td style=\"text-align: center;\"><code>--surface-opacity-none</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">1</td>\n<td style=\"text-align: center;\"><code>--surface-opacity-default</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">0.16</td>\n<td style=\"text-align: center;\"><code>--surface-opacity-xs</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">0.30</td>\n<td style=\"text-align: center;\"><code>--surface-opacity-sm</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">0.45</td>\n<td style=\"text-align: center;\"><code>--surface-opacity-md</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">0.65</td>\n<td style=\"text-align: center;\"><code>--surface-opacity-lg</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">0.85</td>\n<td style=\"text-align: center;\"><code>--surface-opacity-xl</code></td>\n</tr>\n</tbody>\n</table>\n<h3>5. Elevação</h3>\n<p>As superfícies estão localizadas em camadas imaginárias e assim projetam diferentes intensidades de sombra no plano de fundo (camada zero) ou em outra superfície situada em camada imediatamente atrás. Portanto a sombra está relacionada com a elevação da camada em que a superfície se encontra.</p>\n<p>Este assunto é tratado de forma mais detalhado em documento específico: Fundamentos&gt;Elevação</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Deslocável</h3>\n<p>As superfícies podem ser arrastadas para outra posição dentro da tela. Esse é um comportamento do estado <em>arrastado</em> e é melhor definido no documento de Fundamentos&gt;Estados.</p>\n<h3>2. Dimensionável</h3>\n<p>As superfícies são estruturas rígidas porém redimensionáveis no plano bidimensional. Alguns componentes podem ter superfícies flexíveis em relação ao conteúdo, isto é, crescem conforme a quantidade de conteúdo em seu interior. Já outros, possuem dimensões fixas e disponibilizam barra de rolagem para dar acesso ao conteúdo que extrapola as dimensões fixas.</p>\n<h3>3. <em>Overlay</em></h3>\n<p>Um <em>overlay</em> (sobreposição) é uma superfície semitransparente sobre um elemento específico ou sobre uma área da tela. <em>Overlays</em> podem ajudar a redirecionar a atenção do usuário, inibir a interação sobre outras áreas/elementos ou retornar feedback visuais para o usuário.</p>\n<p>Apesar de infinidade de aplicações, ela se destaca em dois usos:</p>\n<h4>1. Foco</h4>\n<p>Usado para alterar o foco hierárquico de um elemento (ou uma área) sobre outros, onde um determinado conteúdo precisa de uma grande relevância sobre os demais. Este uso é conhecido em outros lugares como <em>scrim</em>.</p>\n<p>É comum que esse tipo de uso permita inibir as interações de elementos sob a superfície <em>overlay</em>.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Surface overlay Token</th>\n<th>Color</th>\n<th>Color Opacity</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-overlay-scrim</code></td>\n<td><code>--pure-100</code></td>\n<td><code>--surface-opacity-md</code></td>\n</tr>\n</tbody>\n</table>\n<h4>2. Legibilidade</h4>\n<p>Usado quando um texto precisa ser aplicado sobre uma superfície e o contraste entre fundo/texto não é suficiente para gerar um contraste acessível;</p>\n<ol>\n<li>Imagem com texto (sem <em>overlay</em>): pouco contraste para leitura;</li>\n<li>Camada <em>overlay</em> com degradê;</li>\n<li>Imagem com texto (com <em>overlay</em>): maior contraste para leitura.</li>\n</ol>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Surface overlay Token</th>\n<th>Gradient</th>\n<th>Angle</th>\n<th>Color</th>\n<th>Color Opacity</th>\n<th>Hint</th>\n<th>Color</th>\n<th>Color Opacity</th>\n<th>Hint</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\"><code>--surface-overlay-text</code></td>\n<td><code>linear-gradient</code></td>\n<td><code>180deg</code></td>\n<td><code>--pure-0</code></td>\n<td><code>--surface-opacity-none</code></td>\n<td><code>0%</code></td>\n<td><code>--pure-100</code></td>\n<td><code>--surface-opacity-default</code></td>\n<td><code>100%</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Cuidados ao utilizar um <em>overlay</em></h4>\n<p>A versatilidade de uso de uma superfície <em>overlay</em> é muito grande.</p>\n<p>Podemos utilizar todas as propriedades listadas na superfície em conjunto com outros comportamentos para gerar aplicações muito mais ricas, como por exemplo, personalizar a forma da superfície <em>overlay</em> (com a propriedade canto) em conjunto com recursos de animação (<em>motion</em>) gerando interações mais dinâmicas para o usuário.</p>\n<p>Porém, o uso do <em>overlay</em> deve ser claro e dentro do seu propósito descrito no Design System, pois o uso indiscriminado pode interferir nas diretrizes.</p>\n<p><strong>Atenção:</strong> Evite a criação de novos matizes de cores: quando utilizada a superfície <em>overlay</em> \"colorida\" sobre uma superfície de cor distinta. Essa mistura de cores pode gerar distorções na identidade visual. <em>Prefira</em> o uso desse tipo de <em>overlay</em> em situações muito específicas (como feedback de interações executadas pelos usuários), ou em casos mais gerais, tente interferir somente no brilho e/ou na saturação dos elementos.</p>\n<ol>\n<li>Superfície <em>overlay</em> \"colorida\" com opacidade 45%;</li>\n<li>Superfície com outra cor distinta;</li>\n<li>Nova tonalidade de cor gerada pela sobreposição das duas superfícies.</li>\n</ol>",
+  "acessibilidade": "",
+  "tabelas": [
+   {
+    "h2": "Propriedades",
+    "h3": "2. Bordas",
+    "rows": [
+     [
+      "px",
+      "Width Token"
+     ],
+     [
+      "0",
+      "--surface-width-none"
+     ],
+     [
+      "1",
+      "--surface-width-sm"
+     ],
+     [
+      "2",
+      "--surface-width-md"
+     ],
+     [
+      "4",
+      "--surface-width-lg"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Bordas",
+    "rows": [
+     [
+      "Surface Border Token",
+      "Style",
+      "Width",
+      "Color"
+     ],
+     [
+      "--surface-border-solid-none",
+      "solid",
+      "--surface-width-none",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-solid-sm",
+      "solid",
+      "--surface-width-sm",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-solid-md",
+      "solid",
+      "--surface-width-md",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-solid-lg",
+      "solid",
+      "--surface-width-lg",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-dashed-none",
+      "dashed",
+      "--surface-width-none",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-dashed-sm",
+      "dashed",
+      "--surface-width-sm",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-dashed-md",
+      "dashed",
+      "--surface-width-md",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-dashed-lg",
+      "dashed",
+      "--surface-width-lg",
+      "--gray-40"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "3. Cantos",
+    "rows": [
+     [
+      "px",
+      "Rounder Token"
+     ],
+     [
+      "0",
+      "--surface-rounder-none"
+     ],
+     [
+      "4",
+      "--surface-rounder-sm"
+     ],
+     [
+      "8",
+      "--surface-rounder-md"
+     ],
+     [
+      "16",
+      "--surface-rounder-lg"
+     ],
+     [
+      "altura/2",
+      "--surface-rounder-pill"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "4. Opacidade",
+    "rows": [
+     [
+      "Value",
+      "Opacity Token"
+     ],
+     [
+      "0",
+      "--surface-opacity-none"
+     ],
+     [
+      "1",
+      "--surface-opacity-default"
+     ],
+     [
+      "0.16",
+      "--surface-opacity-xs"
+     ],
+     [
+      "0.30",
+      "--surface-opacity-sm"
+     ],
+     [
+      "0.45",
+      "--surface-opacity-md"
+     ],
+     [
+      "0.65",
+      "--surface-opacity-lg"
+     ],
+     [
+      "0.85",
+      "--surface-opacity-xl"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [],
+  "exemplos": [
+   {
+    "titulo": "Bordas",
+    "arquivo": "superficie-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Arredondamentos",
+    "arquivo": "superficie-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Opacidades",
+    "arquivo": "superficie-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Overflows",
+    "arquivo": "superficie-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Display",
+    "arquivo": "superficie-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Flexbox",
+    "arquivo": "superficie-06.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ }
+}

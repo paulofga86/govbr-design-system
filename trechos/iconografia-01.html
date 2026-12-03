@@ -1,0 +1,18 @@
+<p class="h3 my-3x">Tamanhos</p><i class="fas fa-home" aria-hidden="true"></i><i class="fas fa-home fa-3x" aria-hidden="true"></i><i class="fas fa-home fa-5x" aria-hidden="true"></i>
+<p class="h3 my-3x">Rotação nativa do Font Awesome</p><i class="fas fa-cog fa-4x fa-spin" aria-hidden="true"></i>
+<p class="h3 my-3x">Dentro de botão</p>
+<button class="br-button circle" type="button" id="olho" aria-label="Alterna entre visualizar e não visualizar"><i class="fas fa-eye" aria-hidden="true"></i>
+</button>
+<script>
+  document.getElementById('olho').addEventListener('click', function() {
+    // trocar ícone de visualizar para não visualizar
+    const icon = this.querySelector('i');
+    if (icon.classList.contains('fa-eye')) {
+      icon.classList.remove('fa-eye');
+      icon.classList.add('fa-eye-slash');
+    } else {
+      icon.classList.remove('fa-eye-slash');
+      icon.classList.add('fa-eye');
+    }
+  });
+</script>

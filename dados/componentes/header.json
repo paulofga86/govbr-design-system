@@ -1,0 +1,680 @@
+{
+ "id": "header",
+ "tipo": "componente",
+ "titulo": "Header (Cabeçalho)",
+ "resumo": "O componente Header é o principal elemento de uma página, onde podem ser agrupados componentes predefinidos que tem como finalidade auxiliar o usuário no acesso ou mesmo execução das funcionalidades principais site/sistema.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/header",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>O componente <em>Header</em> é o principal elemento de uma página, onde podem ser agrupados componentes predefinidos que tem como finalidade auxiliar o usuário no acesso ou mesmo execução das funcionalidades principais site/sistema.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize o <em>Header</em> quando necessitar identificar o nome do site/sistema, agrupar os elementos de navegação, de funcionalidades e de suporte ao usuário.</p>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Logo</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Assinatura</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Título</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Subtítulo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Botão Menu</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Área para Links</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Área para Funcionalidades</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Botão Autenticar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/signin?tab=designer\">Componente Sign-In</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Avatar do Usuário</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/avatar?tab=designer\">Componente Avatar</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Campo de Busca</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/input?tab=designer\">Componente Input</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Lista Dropdown</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/padroes/design/dropdown\">Padrão Dropdown</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>13</td>\n<td>Separadores</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Componente Divider</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Logo (Opcional)</h3>\n<p>Existem três tamanhos para a logo. Cada um usado para um nível ênfase determinado:</p>\n<ol>\n<li><strong>Large</strong>: maior ênfase</li>\n<li><strong>Medium</strong>: média ênfase</li>\n<li><strong>Small</strong>: baixa ênfase</li>\n</ol>\n<p><strong>OBS:</strong> Logos (imagens) são limitadas pela a altura. É recomendada que a largura tenha, no máximo, 4x a dimensão da altura (ênfase) escolhida.</p>\n<p><strong>Large</strong>: Usado quando temos espaço disponível e queremos dar maior destaque para marca do sistema/site. Comum no <em>Header</em> Padrão (Grid de 12 e 8 colunas);</p>\n<p><strong>Medium</strong>: Usado quando não temos tanto espaço disponível, mas mesmo assim queremos dar destaques para a marca. Comum em versão mobile (Grid de 4 colunas);</p>\n<p><strong>Small</strong>: Usado quando a marca não necessita de tanto destaque em relação a outros elementos, ou temos um espaço muito menor na tela. Comum nos <em>Headers</em> do tipo Compacto (Grid de 12 e 8 colunas) e em comportamentos de <em>Sticky Headers</em>.</p>\n<p>A logo é um elemento <em>opcional</em> como demonstrado nos exemplos abaixo:</p>\n<p><strong>OBS:</strong> Recomendamos a utilização do Separador sempre que utilizar algum outro elemento posicionado lado a lado com a Logo, como a Assinatura por exemplo. Isso pode facilitar a leitura e trazer um maior equilíbrio visual dentro do <em>Header</em>.</p>\n<h3>2. Assinatura (Opcional)</h3>\n<p>A assinatura serve para identificar uma subcategoria ou descrição relacionada à marca. Descreve uma categoria superior ao título do cabeçalho. Fica localizada ao lado da logo/marca. É um elemento opcional.</p>\n<p><strong>Atenção:</strong> recomendamos que a assinatura <em>permaneça oculta</em> em variações <em>mobile</em> (Grid de 4 colunas) e no <em>comportamento do Sticky Header</em>, como observa-se no exemplo abaixo:</p>\n<h3>3. Título (Obrigatório)</h3>\n<p>No <em>Header</em> deve sempre existir um título que identifique o site, sistema ou aplicativo. Em alguns dispositivos (como celulares), o título pode identificar a página atual.</p>\n<p>O título é o único elemento obrigatório no <em>Header</em>, porém é possível utilizar texto ou outro elemento para substituí-lo.</p>\n<p><strong>OBS:</strong> Caso não deseje utilizar o título textual, opte pelo elemento Logo que pode ser posicionamento no mesmo local do texto.</p>\n<h4>Comportamentos no formato Textual</h4>\n<h5>Tamanho da Fonte</h5>\n<p>O tamanho da tipografia no título do Header muda conforme se ajusta às diferentes resoluções e grids. Esses ajustes ocorrem de acordo com os <em>Breakpoints</em>.</p>\n<p><strong>OBS:</strong> Consulte os tamanhos das fontes tipográficas na seção <em>Design Tokens &gt; Tipografia</em>.</p>\n<h5>Quantidade de Caracteres</h5>\n<p>O título do Header poderá variar bastante em relação à quantidade de caracteres. Tendo em vista este aspecto essencial, o Header pode suportar <em>no máximo até duas linhas de texto</em>, não podendo ultrapassar este limite. Em casos extremos e raros, quando o título ultrapassar a quantidade de caracteres superior a duas linhas, o mesmo deve ser <em>truncado e adicionado três pontos (...)</em> ao final. Observe os exemplos abaixo:</p>\n<p>É importante salientar que quando o título cresce para duas linhas a altura do <em>header</em> acompanha o crescimento na vertical. O mesmo comportamento ocorre com a <em>versão compacta do Header</em>.</p>\n<p>O mesmo comportamento ocorre quando o <em>Título</em> vem acompanhado do <em>Subtítulo</em>. Veja abaixo:</p>\n<p><strong>OBS:</strong> Consulte na seção <em>Design Tokens &gt; Dimensões</em>, as mudanças na altura do Header em decorrência do número de linhas.</p>\n<h3>4. Subtítulo (Opcional)</h3>\n<p>Subtítulos servem para reforçar a identificação de uma categoria ou descrição associada ao título da página. Fica localizado imediatamente abaixo do título. Trata-se de um elemento opcional.</p>\n<p>Observe abaixo a utilização do <em>Subtítulo do Header</em> em diferentes grids.</p>\n<p><strong>Atenção:</strong> Note que o subtítulo permanece obrigatoriamente oculto nas versões mobile (grid de 4 colunas).</p>\n<p>Tanto o título quanto o subtítulo podem ser apresentados no formato de <em>hyperlinks</em>. A imagem a seguir ilustra essa possibilidade:</p>\n<h3>5. Botão Menu (Opcional)</h3>\n<p>Elemento opcional utilizado para interagir com o componente Menu (para exibir, esconder, retrair ou outro comportamento possível).</p>\n<h3>6. Área para Links (Opcional)</h3>\n<p>Trata-se de links opcionais de apoio. Devem ser usados apenas quando fizerem parte do contexto ou tema tratado no Site/Sistema. Neste caso, apontarão para sítios ou sistemas externos.</p>\n<p>Quando a quantidade de links não couber no espaço horizontal em decorrência do tamanho do título, número de links, ou resolução da tela, estes devem ser acessados através da <em>Lista Dropdown</em>. Veja o exemplo abaixo com suas variações:</p>\n<h3>7. Área para Funcionalidades (Opcional)</h3>\n<p>São itens opcionais e devem ser utilizados quando houver necessidades específicas em cada Site/Sistema.</p>\n<p>Quando a quantidade de ícones não couber no espaço horizontal em decorrência do tamanho do título, número de funcionalidades, ou resolução da tela, estes devem ser acessados através da <em>Lista Dropdown</em>.</p>\n<p>Preferencialmente, utilize o <em>Button</em> na versão com densidade alta.</p>\n<h3>8. Botão de Autenticar (Opcional)</h3>\n<p>O Botão de Autenticar é opcional e fica localizado no canto direito do <em>Header</em> e através dele o usuário poderá realizar os passos de autenticação no ambiente GovBr ou no sistema relacionado (<a href=\"https://www.gov.br/ds/components/signin?tab=designer\">veja Sign-in</a>).</p>\n<p>É apresentado apenas quando o usuário estiver \"deslogado\". Após o login, ele será substituído pelo Avatar.</p>\n<p>Preferencialmente, utilize o <em>Sign-in</em> na versão com densidade alta.</p>\n<h3>9. Avatar do Usuário (Opcional)</h3>\n<p>O Avatar do Usuário é um elemento opcional que consiste em uma imagem (ou ícone, caso o usuário não tenho escolhido uma foto para representá-lo no ambiente virtual) e dá acesso a algumas ferramentas úteis à configuração do usuário e notificações do sistema. <em>Este elemento só será apresentado quando o usuário estiver autenticado</em> no ambiente. A opção de <em>Logout</em> ou <em>Sair</em> ficará disponível no elemento <em>Dropdown</em> após o clique/toque no <em>Componente Avatar</em>.</p>\n<p>Há disponível um documento com maiores detalhes do componente Avatar. Por favor consulte-o para mais detalhes.</p>\n<h3>10. Busca (Opcional)</h3>\n<p>Através deste <em>Input</em> o usuário poderá realizar pesquisa no Site/Sistema por palavra-chave. Este elemento é opcional e deve ser usado de acordo com a necessidade de cada Site/Sistema.</p>\n<p>O <em>Input</em> foi estilizado para se adaptador as características de um <em>header</em>. O detalhe desse novos estilos estão descritos na área de <em>Especificação</em>.</p>\n<p>Abaixo seguem os exemplos de visualização da Busca no Header para diferentes <em>breakpoints</em>.</p>\n<h3>11. Lista <em>Dropdown</em> (Opcional)</h3>\n<p>A lista <em>dropdown</em> é utilizada na área para Links e para Funcionalidades.</p>\n<h4>Área para Links</h4>\n<p>O usuário deverá clicar sobre o ícone <code>ellipsis-v</code> e uma <strong>Lista Dropdown</strong> aparecerá flutuando sobre o conteúdo. Este elemento corresponde ao <strong>Componente List</strong>. Observe o modelo abaixo:</p>\n<h4>Área para Funcionalidades</h4>\n<p>O usuário deverá clicar sobre o ícone <code>th</code> e uma <strong>Lista Dropdown</strong> aparecerá flutuando sobre o conteúdo. Este elemento corresponde ao <strong>Componente List</strong>. Observe o modelo abaixo:</p>\n<h3>12. Superfície (Obrigatório)</h3>\n<p>A superfície foi utilizada para agrupar melhor todos os elementos que compõem o componente <em>Header</em>. Ela não possui um altura fixa (somente um espaçamento interno padrão), sendo flexível, se ajustando conforme a distribuição dos elementos internos.</p>\n<h3>13. Separadores (Obrigatório)</h3>\n<p>No <em>Header</em> utilizamos os separadores para agruparmos a área para Links, área para Funcionalidades e a Ação de busca (quando ele está no formato de botão).</p>\n<p>Também são recomendados para serem utilizados em imagens (como a Logo), sempre que existir outro elemento alinhado horizontalmente.</p>\n<hr />\n<h2>Tipos</h2>\n<p>É possível criar infinidades diferentes de <em>headers</em> que atendam diferentes necessidades. Esses \"tipos\" dependem de como se deseja configurar os elementos que estão previstos neste componente.</p>\n<p>Recomendamos duas configurações que podem atender a maioria das situações: <em>Padrão</em> e <em>Compacto</em>.</p>\n<h3>1. Header Padrão</h3>\n<p>Este tipo de <em>header</em> é utilizado quando se pretende exibir uma quantidade maior de informações e também quando for necessário dar mais ênfase a marca do site/sistema. Geralmente é mais utilizado em sites ou portais de notícias, mas não é uma exclusividade deste tipo.</p>\n<h3>2. Header Compacto</h3>\n<p>O tipo Compacto é mais utilizado quando as informações a serem exibidas forem mais sucintas ou seja necessário dar mais espaço visível à área de conteúdo. Muito utilizado em sistemas, porém não obrigatório.</p>\n<p><strong>Atenção:</strong> por padrão o <em>header</em> se encontra na <em>camada 1</em> por ser um elemento com relevância e desta forma apresenta sombra suave. Consulte o documento Fundamentos &gt; Elevação para mais detalhes.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<p>O componente <em>Header</em> deve se comportar de forma fluida em relação à resolução de tela utilizada. A seguir ilustramos os <em>Headers</em> para cada <em>Grid</em> disponível.</p>\n<p><strong>OBS:</strong> A superfície do <em>Header</em> sempre sangra na Grid (ocupando todo o espaço da margem), independente de qual Grid seja utilizada.</p>\n<h4>Header Padrão</h4>\n<h4>Header Compacto</h4>\n<h3>2. Densidade</h3>\n<p>Conforme descrito em <strong>Responsividade</strong>, o <em>header</em> possui um comportamento fluido em relação a grid utilizada, além de utilizar o conceito de sangria na grid. Por tanto, por padrão, o <em>header</em> só possui um espaçamento superior e inferior.</p>\n<p>Esses espaçamento podem assumir valores pré-definidos para cada tipo de <em>header</em> utilizado, podendo ainda sim, ser modificados:</p>\n<ul>\n<li><strong>Densidade Alta:</strong> utilizada quando se pretende ocupar menos espaço útil na interface.</li>\n<li><strong>Densidade Padrão:</strong> Funciona na maioria dos layouts.</li>\n<li><strong>Densidade Baixa:</strong> utilizado quando o <em>header</em> precisa se destacar dentro da interface.</li>\n</ul>\n<h3>3. Busca</h3>\n<p>O comportamento da busca varia conforme o tipo de <em>Header</em> e a <em>grid</em> utilizada. A seguir algumas sugestões:</p>\n<h4>Grid 12 Colunas na variação Padrão</h4>\n<p>Em se tratando de Header do tipo Padrão, a busca funciona como um <em>input</em> comum.</p>\n<h4>Demais Grids (8 e 4 Colunas) e variações do Header (Padrão e Compacto)</h4>\n<p>Ao acionar o ícone de \"Lupa\", o <em>Header</em> recebe um contexto de busca, apresentando as seguintes características:</p>\n<ul>\n<li>Todos os elementos exibidos no Header são ocultados;</li>\n<li>O <em>input</em> preenche todo a largura do Header recebendo o estado <em>Focus</em>;</li>\n<li>Um <em>Button</em> circular surge com a ação para \"fechar\" o <em>input</em>;</li>\n</ul>\n<p>Quando <em>Button</em> fechar é acionado:</p>\n<ul>\n<li>O <em>Header</em> volta para o contexto anterior, voltando todos os elementos que antes eram visíveis;</li>\n<li>Tanto o <em>Input</em> como o <em>button</em> desaparecem.</li>\n</ul>\n<h5>Normal</h5>\n<h5>Compacto</h5>\n<h3>4. Logado e Não Logado</h3>\n<p>Basicamente a diferença entre as duas variações é a substituição do <strong>Botão Acesso GovBr</strong> pelo componente <em>Avatar</em> que indica que o usuário está logado.</p>\n<h3>5. <em>Dropdown</em></h3>\n<p>A Lista Dropdown aparecerá flutuando sobre o cabeçalho logo abaixo do seu botão de acionamento correspondente. E fechará com um segundo clique no mesmo botão ou clique fora da lista.</p>\n<h4><em>Dropdown</em> - <em>Desktop</em> e <em>Tablet</em> (<em>Grid</em> de 12 e 8 colunas)</h4>\n<h4><em>Dropdown</em> - <em>Smartphone</em> (<em>Grid</em> de 4 colunas)</h4>\n<p>Na versão para <em>Smartphone</em> (Grid de 4 colunas) a Lista <em>Dropdown</em> terá o mesmo comportamento. Desta vez, com o evento <em>Touch</em>, a Lista aparecerá com uma formatação apropriada para <em>mobile</em>, como mostra o exemplo acima, ocupando toda largura do dispositivo e flutuando sobre o conteúdo da tela. Para fechá-la, basta acionar com um <em>touch</em> no mesmo botão.</p>\n<p><strong>Importante:</strong> Nos botões <em>Acionadores Dropdown</em>, é opcional a utilização do identificador <em>Dropdown</em>. Este posiciona-se à direita do <em>Acionador</em> e centralizado verticalmente. Consulte mais detalhes em <em>Padrões &gt; Dropdown</em>.</p>\n<h3>6. <em>Sticky Header</em></h3>\n<p>O comportamento <em>Sticky Header</em> ocorre quando o usuário faz a rolagem da página para cima. Neste momento, o <em>header</em> <em>fixa no topo</em> da área visível da página enquanto o conteúdo continua rolando por baixo dele.</p>\n<p>Ao rolar a página para baixo, e chegando na posição de topo inicial, o <em>header</em> volta a assumir seu comportamento normal.</p>\n<p>Quando o <em>header</em> possuir o comportamento <em>sticky</em> ele deve estar localizado na <strong>camada 3</strong> de elevação e portanto possuir sombras mais pronunciadas que o <em>header</em> padrão. Consulte o documento Fundamentos &gt; Elevação para mais detalhes.</p>\n<p><strong>Importante</strong>: neste comportamento é necessário simplificar o conteúdo do <em>header</em>, exibindo somente as informações estritamente necessárias.</p>\n<p>Abaixo seguem alguns exemplos do funcionamento do <em>Sticky Header</em> nas versões <strong>Padrão</strong> e <strong>Compacto</strong>:</p>\n<h4><em>Sticky Header</em> - Padrão</h4>\n<p>Quando o cabeçalho assume o comportamento <em>Sticky Header</em>, seu formato é <strong>otimizado</strong> e <strong>resumido</strong>, <strong>ocultando a assinatura do cabeçalho</strong>, <strong>reposicionando a busca</strong>, e consequentemente, reduzindo a altura do mesmo.</p>\n<p>Em resumo, ele assume as características de um <em>header</em> compacto.</p>\n<p>Neste formato, quando a <em>busca é acionada</em>, esta assume o formato mostrado abaixo, ocupando toda largura do cabeçalho.</p>\n<h4>Sticky Header - Compacto</h4>\n<p><strong>A única diferença</strong> é que na versão Compacta o <em>Header</em> <strong>não muda de formato</strong>, tendo em vista que esta versão já é bastante otimizada. Logo, todos os elementos do <em>Header</em> na versão Compacta permanecerão do mesmo jeito com o <em>Sticky Header</em> ativo.</p>\n<p>Com a <em>Busca ativa</em>, o campo de pesquisa ocupará toda largura do Cabeçalho.</p>\n<p><strong>Atenção:</strong> sempre que o <em>header</em> estiver com o comportamento <em>sticky</em> deverá necessariamente utilizar o recurso de sombra, pois o componente passar a pertencer à <em>camada 3</em>. Consulte o documento Fundamento &gt; Elevação para entender melhor o conceito de camadas.</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n<th>Outros</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Título (12 colunas) Padrão</td>\n<td><code>--font-size-scale-up-03</code></td>\n<td><code>--font-weight-regular</code></td>\n<td><code>text-transform:uppercase;</code></td>\n</tr>\n<tr>\n<td>Título (12 colunas) Compacto</td>\n<td><code>--font-size-scale-up-02</code></td>\n<td><code>--font-weight-regular</code></td>\n<td><code>text-transform:uppercase;</code></td>\n</tr>\n<tr>\n<td>Título (8 colunas) Padrão</td>\n<td><code>--font-size-scale-up-02</code></td>\n<td><code>--font-weight-regular</code></td>\n<td><code>text-transform:uppercase;</code></td>\n</tr>\n<tr>\n<td>Título (8 colunas) Compacto</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-regular</code></td>\n<td><code>text-transform:uppercase;</code></td>\n</tr>\n<tr>\n<td>Título (4 colunas) Padrão</td>\n<td><code>--font-size-scale-up-base</code></td>\n<td><code>--font-weight-regular</code></td>\n<td><code>text-transform:uppercase;</code></td>\n</tr>\n<tr>\n<td>Título (4 colunas) Compacto</td>\n<td><code>--font-size-scale-up-base</code></td>\n<td><code>--font-weight-regular</code></td>\n<td><code>text-transform:uppercase;</code></td>\n</tr>\n<tr>\n<td>Texto (Infos Adicionais)</td>\n<td><code>--font-size-scale-down-01</code></td>\n<td><code>--font-weight-regular</code></td>\n<td><code>text-transform:uppercase;</code></td>\n</tr>\n<tr>\n<td><em>Placeholder</em> (Busca)</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-medium</code></td>\n<td><code>text-transform:lowercase;</code></td>\n</tr>\n<tr>\n<td>Assinatura</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n<td><code>text-transform:lowercase;</code></td>\n</tr>\n<tr>\n<td>Subtítulo (12 colunas)</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n<td><code>text-transform:lowercase;</code></td>\n</tr>\n<tr>\n<td>Subtítulo (8 colunas)</td>\n<td><code>--font-size-scale-down-01</code></td>\n<td><code>--font-weight-medium</code></td>\n<td><code>text-transform:lowercase;</code></td>\n</tr>\n<tr>\n<td>Área para Links</td>\n<td><code>--font-size-scale-down-01</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n<td><code>text-decoration:none;</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia (12 e 8 colunas)</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Acessar Menu Principal (Compacto)</td>\n<td><i class=\"fas fa-bars\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-bars</code></td>\n</tr>\n<tr>\n<td>Acessar Menu Principal (Padrão)</td>\n<td><i class=\"fas fa-bars\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-bars</code></td>\n</tr>\n<tr>\n<td>Ícones Funcionalidades</td>\n<td><i class=\"fas fa-th\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-th</code></td>\n</tr>\n<tr>\n<td>Pesquisar Padrão (12 colunas)</td>\n<td><i class=\"fas fas fa-search\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-search</code></td>\n</tr>\n<tr>\n<td>Pesquisar Compacto (12 colunas)</td>\n<td><i class=\"fas fas fa-search\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-search</code></td>\n</tr>\n<tr>\n<td>Pesquisar Padrão (8 colunas)</td>\n<td><i class=\"fas fas fa-search\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-search</code></td>\n</tr>\n<tr>\n<td>Pesquisar Compacto (8 colunas)</td>\n<td><i class=\"fas fas fa-search\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-search</code></td>\n</tr>\n<tr>\n<td>Fechar (Busca)</td>\n<td><i class=\"fas fas fa-times\"></i></td>\n<td><code>--icon-size-2x</code></td>\n<td><code>fa-times</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia (4 colunas)</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Acessar Menu Principal (Padrão)</td>\n<td><i class=\"fas fa-bars\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-bars</code></td>\n</tr>\n<tr>\n<td>Acessar Menu Principal (Compacto)</td>\n<td><i class=\"fas fa-bars\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-bars</code></td>\n</tr>\n<tr>\n<td>Ícones Funcionalidades</td>\n<td><i class=\"fas fa-th\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-th</code></td>\n</tr>\n<tr>\n<td>Pesquisar</td>\n<td><i class=\"fas fas fa-search\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-search</code></td>\n</tr>\n<tr>\n<td>Ícone Links</td>\n<td><i class=\"fas fas fa-ellipsis-v\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-ellipsis-v</code></td>\n</tr>\n<tr>\n<td>Fechar (Busca)</td>\n<td><i class=\"fas fas fa-times\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-times</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Título</td>\n<td>text color</td>\n<td><code>--pure-100</code></td>\n</tr>\n<tr>\n<td>Subtítulo</td>\n<td>text color</td>\n<td><code>--gray-70</code></td>\n</tr>\n<tr>\n<td>Assinatura</td>\n<td>text color</td>\n<td><code>--gray-70</code></td>\n</tr>\n<tr>\n<td>Links</td>\n<td>text color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Todos os ícones</td>\n<td>icon</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Superfície (<em>Header</em>)</td>\n<td>Background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Busca (Input)</td>\n<td>Background</td>\n<td><code>--gray-2</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Borda</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Style</th>\n<th style=\"text-align: center;\">Width</th>\n<th style=\"text-align: center;\">Color</th>\n<th style=\"text-align: center;\">Side</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Busca (Input)</td>\n<td style=\"text-align: center;\"><code>none</code></td>\n<td style=\"text-align: center;\"><code>--surface-width-none</code></td>\n<td style=\"text-align: center;\">-</td>\n<td style=\"text-align: center;\"><code>top</code>/<code>right</code>/<code>bottom</code>/<code>left</code></td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Border-radius</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Busca (Input)</td>\n<td style=\"text-align: center;\"><code>--surface-rounder-md</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensão</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Busca (Input)</td>\n<td>width</td>\n<td style=\"text-align: center;\"><code>56px</code></td>\n</tr>\n<tr>\n<td>Logo (Large)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td>Logo (Medium)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>24px</code></td>\n</tr>\n<tr>\n<td>Logo (Small)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>16px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície (Densidade Padrão)</td>\n<td>padding-top / padding-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Superfície (Densidade Baixa)</td>\n<td>padding-top / padding-bottom</td>\n<td><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Superfície (Densidade Alta)</td>\n<td>padding-top / padding-bottom</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento (Grid 12 colunas)</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>padding-top</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>padding-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Logo</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Logo</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Logo (Header Compacto)</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Assinatura</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Assinatura</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Título (Header Compacto)</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Assinatura</td>\n<td>margin-top</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Assinatura (Header Compacto)</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Botão Menu</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Área para Links</td>\n<td>align-horizontal</td>\n<td><code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Área para Links (Header Compacto)</td>\n<td>align-vertical</td>\n<td><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Links (Área para Links)</td>\n<td>margin-left</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Área Funcionalidades</td>\n<td>align-horizontal</td>\n<td><code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Área Funcionalidades (Header Compacto)</td>\n<td>align-vertical</td>\n<td><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Ícones (Área Funcionalidades)</td>\n<td>margin-left</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Separator</td>\n<td>margin-left</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Separator</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Separator (Header Compacto)</td>\n<td>align-vertical</td>\n<td><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Botão Acesso Gov</td>\n<td>align-horizontal</td>\n<td><code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Botão Acesso Gov (Header Compacto)</td>\n<td>align-vertical</td>\n<td><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Botão Acesso Gov</td>\n<td>margin-left</td>\n<td><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Avatar</td>\n<td>align-horizontal</td>\n<td><code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Avatar (Header Compacto)</td>\n<td>align-vertical</td>\n<td><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Avatar</td>\n<td>margin-left</td>\n<td><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Ícone Busca (Header Compacto)</td>\n<td>align-vertical</td>\n<td><code>--spacing-vertical-center</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento (4 colunas)</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Container</td>\n<td>padding-top</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Container</td>\n<td>padding-bottom</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Separator</td>\n<td>margin-left</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Separator</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Avatar</td>\n<td>margin-left</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Botão Acesso Gov</td>\n<td>margin-left</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Botão Menu</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Shadow</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Superfície</td>\n<td style=\"text-align: center;\"><code>--surface-shadow-sm</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">Superfície (sticky)</td>\n<td style=\"text-align: center;\"><code>--surface-shadow-xl</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Header</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Verifique se é possível navegar pelo <em>header</em> usando apenas o teclado, sem o uso do <em>mouse</em>;</p>\n</li>\n<li>\n<p>Ofereça aos usuários navegação através das teclas <code>Tab</code> e <code>Shift + Tab</code> e acionamento dos elementos interativos por meio das teclas <code>Space</code> ou <code>Enter</code>;</p>\n</li>\n<li>\n<p>Certifique-se de que a ordem dos elementos do <em>header</em> faça sentido e siga um fluxo lógico. Isso ajuda as pessoas que usam tecnologias assistivas a entenderem como navegar pelo conteúdo do <em>header</em>;</p>\n</li>\n<li>\n<p>Não sobrecarregue o <em>header</em> com um número excessivo de funcionalidades. Priorize somente as essenciais.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Evite o uso excessivo de imagens, mas caso haja necessidade, forneça uma alternativa textual para cada uma delas;</p>\n</li>\n<li>\n<p>Em dispositivos <em>mobile</em> utilize ícones fortemente semânticos, aqueles que tragam um entendimento imediato aos usuários. Como estes dispositivos não possuem o recurso de <em>tooltip</em> com uso do <code>hover</code>, o uso de ícones mais conhecidos pode amenizar esta limitação.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Para o componente <em>header</em> recomenda-se usar o marcador semântico correto, a <em>tag</em> <code>&lt;header&gt;</code>. Isso ajuda as pessoas que usam tecnologias assistivas a entenderem a estrutura do documento;</p>\n</li>\n<li>\n<p>Adicione texto descritivo para cada elemento do <em>header</em>, para ajudar as pessoas que usam leitores de tela a entenderem o conteúdo e como ele se relaciona com o restante do site.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-header",
+      "Container do componente"
+     ],
+     [
+      "class",
+      "string",
+      "header-bottom",
+      "Agrupador de menu, título, subtítulo e busca"
+     ],
+     [
+      "class",
+      "string",
+      "header-menu",
+      "Container acionador do menu principal, título e subtítulo"
+     ],
+     [
+      "class",
+      "string",
+      "header-title",
+      "Título"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "header-top",
+      "Agrupador de logo, links, funcionalidades e login"
+     ],
+     [
+      "class",
+      "string",
+      "header-logo",
+      "Container do logo"
+     ],
+     [
+      "class",
+      "string",
+      "header-sign",
+      "Assinatura"
+     ],
+     [
+      "class",
+      "string",
+      "header-actions",
+      "Container para links, funcionalidades, acionador de busca e login"
+     ],
+     [
+      "class",
+      "string",
+      "header-links",
+      "Lista de links"
+     ],
+     [
+      "class",
+      "string",
+      "header-functions",
+      "Lista de funcionalidades"
+     ],
+     [
+      "class",
+      "string",
+      "header-search-trigger",
+      "Acionador de busca (breakpoints menores e modo sticky)"
+     ],
+     [
+      "class",
+      "string",
+      "header-login",
+      "Container para botão sign-in e avatar"
+     ],
+     [
+      "class",
+      "string",
+      "header-sign-in",
+      "Container para botão Sign-in"
+     ],
+     [
+      "class",
+      "string",
+      "header-avatar",
+      "Container para Avatar"
+     ],
+     [
+      "class",
+      "string",
+      "header-menu-trigger",
+      "Container para Menu"
+     ],
+     [
+      "class",
+      "string",
+      "header-subtitle",
+      "Subtítulo"
+     ],
+     [
+      "class",
+      "string",
+      "header-search",
+      "Container para busca"
+     ],
+     [
+      "class",
+      "string",
+      "large, medium ou small",
+      "Modifica densidade"
+     ],
+     [
+      "class",
+      "string",
+      "compact",
+      "Aplica modo compacto"
+     ],
+     [
+      "data-sticky",
+      "boolean",
+      "",
+      "Aplica modo sticky"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const headerList = []\nfor (const brHeader of window.document.querySelectorAll('.br-header')) {\n  headerList.push(new core.BRHeader('br-header', brHeader))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-header {\n  --header-padding: var(--header-padding-medium);\n  --header-padding-small: var(--spacing-scale-base);\n  --header-padding-medium: var(--spacing-scale-2x);\n  --header-padding-large: var(--spacing-scale-3x);\n  --header-logo-size: var(--header-logo-medium);\n  --header-logo-small: 16px;\n  --header-logo-medium: 24px;\n  --header-logo-large: 40px;\n  --header-title-size: var(--font-size-scale-base);\n  --header-subtitle-size: var(--font-size-scale-down-01);\n  --header-logo-desktop-width: 120px;\n  --header-logo-desktop-height: 48px;\n  --header-logo-compact: 60px;\n  --header-logo-compact-height: 32px;\n  --header-logo-mobile-width: 80px;\n  --header-logo-mobile-height: 40px;\n  background: var(--background);\n  box-shadow: var(--surface-shadow-sm);\n  display: flex;\n  padding: var(--header-padding) 0;\n  position: relative;\n}\n.br-header .header-top,\n.br-header .header-bottom {\n  display: flex;\n}\n.br-header .header-top {\n  justify-content: flex-end;\n}\n.br-header .header-bottom {\n  justify-content: space-between;\n  margin-top: var(--header-padding-small);\n}\n@media (min-width: 576px) {\n  .br-header {\n    --header-padding: var(--header-padding-medium);\n  }\n}\n.br-header.small {\n  --header-padding: var(--header-padding-small);\n}\n.br-header.medium {\n  --header-padding: var(--header-padding-medium);\n}\n.br-header.large {\n  --header-padding: var(--header-padding-large);\n}\n.br-header .header-logo {\n  align-items: center;\n  display: flex;\n  flex: 1;\n  float: left;\n  gap: var(--spacing-scale-2x);\n}\n.br-header .header-logo img,\n.br-header .header-logo svg {\n  max-height: var(--header-logo-size);\n}\n.br-header .header-logo .br-divider {\n  display: none;\n}\n.br-header .header-logo .header-sign {\n  color: var(--color);\n  display: none;\n  font-weight: 500;\n  overflow: hidden;\n}\n.br-header[data-no-logo] .header-logo img {\n  display: none;\n}\n.br-header[data-no-sign] .header-logo .header-sign {\n  display: none;\n}\n@media (min-width: 576px) {\n  .br-header .header-logo {\n    --header-logo-size: var(--header-logo-large);\n    margin: 0;\n  }\n  .br-header .header-logo .br-divider {\n    display: block;\n  }\n  .br-header .header-logo .header-sign {\n    display: block;\n  }\n}\n.br-header .header-actions {\n  align-items: center;\n  display: flex;\n  justify-content: flex-end;\n}\n.br-header .header-actions .dropdown.show .br-list {\n  display: block;\n  z-index: var(--z-index-layer-1);\n}\n.br-header .header-actions .dropdown.show .br-button.active .svg-inline--fa,\n.br-header .header-actions .dropdown.show .br-button.active .fa,\n.br-header .header-actions .dropdown.show .br-button.active .fab,\n.br-header .header-actions .dropdown.show .br-button.active .fad,\n.br-header .header-actions .dropdown.show .br-button.active .fal,\n.br-header .header-actions .dropdown.show .br-button.active .far,\n.br-header .header-actions .dropdown.show .br-button.active .fas {\n  transform: rotate(180deg);\n}\n.br-header .header-actions .dropdown.show .br-notification {\n  display: block;\n  right: -16px;\n  width: 100vw;\n  z-index: var(--z-index-layer-1);\n}\n.br-header .header-actions .dropdown.show .br-notification div.close {\n  display: none;\n}\n.br-header .header-actions .dropdown:not(.show) .br-notification {\n  display: none;\n}\n@media (max-width: 1279px) {\n  .br-header .header-actions .dropdown:not(.show) .br-list {\n    display: none;\n  }\n}\n.br-header .header-actions .header-links .br-list,\n.br-header .header-actions .header-functions .br-list {\n  background: var(--background);\n  left: -4em;\n}\n.br-header .header-actions .header-links .br-item,\n.br-header .header-actions .header-functions .br-item {\n  white-space: nowrap;\n}\n.br-header .header-actions .header-links ul,\n.br-header .header-actions .header-functions ul {\n  display: none;\n}\n.br-header .header-actions .header-functions .br-list .br-button {\n  --button-size: auto;\n  --button-font-size: var(--font-size-scale-base);\n  --button-font-weight: var(--item-font-weight);\n  border-radius: 0;\n  color: var(--color);\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--item-font-weight);\n  justify-content: flex-start;\n  padding: var(--item-padding);\n  width: 100%;\n}\n.br-header .header-actions .header-functions .br-list .br-button .text {\n  margin-left: var(--spacing-scale-2x);\n}\n.br-header .header-actions .header-functions .br-item {\n  padding: 0;\n}\n.br-header .header-actions .header-functions ul {\n  display: none;\n}\n.br-header .header-actions .header-login {\n  margin-left: var(--spacing-scale-base);\n}\n.br-header .header-actions .sign-in {\n  --button-padding: 0 var(--spacing-scale-2x);\n}\n.br-header .header-actions .avatar {\n  align-items: center;\n  display: flex;\n}\n.br-header .header-actions .avatar .br-list {\n  min-width: 200px;\n  right: 0;\n  top: 100%;\n}\n.br-header[data-no-links] .header-actions .header-links {\n  display: none;\n}\n.br-header[data-no-functions] .header-actions .header-functions {\n  display: none;\n}\n.br-header[data-no-login] .header-actions .header-login {\n  display: none;\n}\n@media (min-width: 576px) {\n  .br-header .header-actions .header-links .br-list,\n  .br-header .header-actions .header-functions .br-list {\n    background: var(--background);\n    left: auto;\n    right: 0;\n  }\n  .br-header .header-actions .header-links .br-notification,\n  .br-header .header-actions .header-functions .br-notification {\n    width: 100vw;\n  }\n}\n@media (min-width: 1280px) {\n  .br-header .header-actions .header-links [data-toggle=dropdown],\n  .br-header .header-actions .header-functions [data-toggle=dropdown] {\n    display: none;\n  }\n  .br-header .header-actions .header-links .br-list,\n  .br-header .header-actions .header-functions .br-list {\n    box-shadow: none;\n    display: flex;\n    margin-right: var(--spacing-scale-2x);\n    position: static;\n  }\n  .br-header .header-actions .header-links .br-list .header,\n  .br-header .header-actions .header-functions .br-list .header {\n    display: none;\n  }\n  .br-header .header-actions .header-links .br-item,\n  .br-header .header-actions .header-functions .br-item {\n    --focus-offset: var(--spacing-scale-half);\n    --interactive-rgb: var(--interactive-light-rgb);\n    color: var(--interactive-light);\n    padding: 0;\n  }\n  .br-header .header-actions .header-links .br-item:not(:last-child),\n  .br-header .header-actions .header-functions .br-item:not(:last-child) {\n    border-bottom: 0;\n    margin-right: var(--spacing-scale-3x);\n  }\n  .br-header .header-actions .header-links .br-notification,\n  .br-header .header-actions .header-functions .br-notification {\n    width: 50vw;\n  }\n  .br-header .header-actions .header-functions .br-list {\n    margin-right: 0;\n  }\n  .br-header .header-actions .header-functions .br-list .br-button {\n    --button-size: var(--button-small);\n    border-radius: 50%;\n    color: var(--interactive);\n    justify-content: center;\n    padding: 0;\n    width: var(--button-size);\n  }\n  .br-header .header-actions .header-functions .br-list .br-button .text {\n    display: none;\n  }\n  .br-header .header-actions .header-functions .br-item {\n    margin-right: var(--spacing-scale-base);\n  }\n  .br-header .header-actions .header-functions .br-item:not(:last-child) {\n    margin-right: var(--spacing-scale-base);\n  }\n  .br-header .header-actions .header-search-trigger {\n    display: none;\n  }\n}\n.br-header .header-menu {\n  align-items: center;\n  display: flex;\n  flex: 1;\n}\n.br-header .header-menu .header-menu-trigger + .header-info {\n  margin-left: var(--spacing-scale-2x);\n}\n.br-header .header-menu .header-title {\n  color: var(--color);\n  font-size: var(--header-title-size);\n}\n.br-header .header-menu .header-subtitle {\n  color: var(--color);\n  display: none;\n  font-size: var(--header-subtitle-size);\n  font-weight: 500;\n  margin-top: var(--spacing-scale-half);\n}\n.br-header[data-no-subtitle] .header-menu .header-subtitle {\n  display: none;\n}\n@media (min-width: 576px) {\n  .br-header .header-menu {\n    --header-title-size: var(--font-size-scale-up-02);\n    align-items: flex-start;\n  }\n  .br-header .header-menu .header-menu-trigger {\n    margin-top: 3px;\n  }\n  .br-header .header-menu .header-info {\n    padding-top: var(--spacing-scale-half);\n  }\n  .br-header .header-menu .header-subtitle {\n    display: block;\n  }\n}\n@media (min-width: 1280px) {\n  .br-header .header-menu {\n    --header-title-size: var(--font-size-scale-up-03);\n    --header-subtitle-size: var(--font-size-scale-base);\n  }\n  .br-header .header-menu .header-info {\n    padding-top: 0;\n  }\n}\n.br-header .header-search, .br-header.compact .header-search {\n  align-items: center;\n  background: var(--background);\n  bottom: 0;\n  display: none;\n  left: 0;\n  padding: 0 var(--spacing-scale-2x);\n  position: absolute;\n  right: 0;\n  top: 0;\n}\n.br-header .header-search .br-input, .br-header.compact .header-search .br-input {\n  align-items: center;\n  display: flex;\n  flex: 1;\n}\n.br-header .header-search .br-input label, .br-header.compact .header-search .br-input label {\n  display: none;\n}\n.br-header .header-search .br-input input, .br-header.compact .header-search .br-input input {\n  border-color: transparent;\n}\n.br-header .header-search .br-input input:not(:focus), .br-header.compact .header-search .br-input input:not(:focus) {\n  background: var(--gray-2);\n}\n.br-header .header-search .br-input .icon,\n.br-header .header-search .br-input .br-button, .br-header.compact .header-search .br-input .icon,\n.br-header.compact .header-search .br-input .br-button {\n  --focus-offset: 0;\n  bottom: auto;\n  right: 4px;\n  top: auto;\n}\n.br-header .header-search .search-close, .br-header.compact .header-search .search-close {\n  --focus-offset: calc(var(--spacing-scale-half) * -1);\n  display: none;\n}\n.br-header .header-search.active, .br-header.compact .header-search.active {\n  display: flex;\n}\n.br-header .header-search.active .search-close, .br-header.compact .header-search.active .search-close {\n  display: inline-flex;\n}\n.br-header[data-no-search] .header-search {\n  display: none;\n}\n@media (min-width: 1280px) {\n  .br-header .header-search {\n    display: flex;\n    padding: 0;\n    position: static;\n  }\n  .br-header .header-search.active .search-close {\n    display: none;\n  }\n  .br-header .br-input {\n    min-width: 385px;\n  }\n}\n.br-header .br-input.has-icon .br-button.circle {\n  margin-top: 0;\n  position: absolute;\n  right: 4px;\n}\n.br-header.compact {\n  --header-logo-size: var(--header-logo-small);\n  --header-padding: var(--header-padding-small);\n}\n.br-header.compact .header-actions .header-search-trigger {\n  display: block;\n}\n@media (min-width: 576px) {\n  .br-header.compact .container-lg {\n    position: relative;\n  }\n  .br-header.compact .header-top {\n    display: block;\n  }\n  .br-header.compact .header-logo {\n    --header-logo-size: var(--header-logo-small);\n    float: left;\n  }\n  .br-header.compact .header-logo .br-divider {\n    display: none;\n  }\n  .br-header.compact .header-sign {\n    display: none;\n  }\n  .br-header.compact .header-actions {\n    float: right;\n    margin-top: var(--spacing-scale-2x);\n    position: relative;\n  }\n  .br-header.compact .header-bottom {\n    clear: left;\n  }\n  .br-header.compact .header-menu {\n    --header-title-size: var(--font-size-scale-up-01);\n  }\n  .br-header.compact .header-menu .header-menu-trigger {\n    margin-top: 0;\n  }\n}\n@media (min-width: 1280px) {\n  .br-header.compact .header-menu {\n    --header-title-size: var(--font-size-scale-up-02);\n  }\n}\n.br-header[data-sticky] {\n  position: sticky;\n  top: 0;\n  transition: all 150ms ease;\n  z-index: var(--z-index-layer-2);\n}\n.br-header[data-sticky] .header-logo img,\n.br-header[data-sticky] .header-actions,\n.br-header[data-sticky] .header-menu-trigger,\n.br-header[data-sticky] .header-title {\n  transition: all 150ms ease;\n}\n.br-header[data-sticky] .header-logo img {\n  margin-right: var(--spacing-scale-base);\n}\n\n/*# sourceMappingURL=header.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Tooltip from '../../partial/js/behavior/tooltip'\n\n/** Classe para instanciar um objeto BRHeader*/\nclass BRHeader {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this.componentSearch = this.component.querySelector('.header-search')\n    this.componentSearchInput = this.component.querySelector('.header-search input')\n    this.componentSearchTrigger = this.component.querySelector('[data-toggle=\"search\"]')\n    this.componentSearchDismiss = this.component.querySelector('[data-dismiss=\"search\"]')\n    this.hideDrop = null\n    this.menuTrigger = this.component.querySelector('[data-target=\"#main-navigation\"]')\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setLogoutBehavior()\n    this._setSearchBehaviors()\n    this._setKeyboardBehaviors()\n    this._setDropdownBehavior()\n    this._setSticky()\n  }\n\n  /**\n   * Define comportamentos de login\n   * @private\n   */\n  _setLoginBehavior() {\n    for (const login of this.component.querySelectorAll('[data-trigger=\"login\"]')) {\n      login.addEventListener('click', () => {\n        const loginParent = login.closest('.header-login')\n        loginParent.querySelector('.header-sign-in').classList.add('d-none')\n        loginParent.querySelector('.header-avatar').classList.remove('d-none')\n      })\n    }\n  }\n\n  /**\n   * Define comportamentos de logout\n   * @private\n   */\n  _setLogoutBehavior() {\n    for (const logout of this.component.querySelectorAll('[data-trigger=\"logout\"]')) {\n      logout.addEventListener('click', () => {\n        const logoutParent = logout.closest('.header-login')\n        logoutParent.querySelector('.avatar').classList.remove('show')\n        logoutParent.querySelector('[data-toggle=\"dropdown\"]').classList.remove('active')\n        logoutParent.querySelector('.header-sign-in').classList.remove('d-none')\n        logoutParent.querySelector('.header-avatar').classList.add('d-none')\n      })\n    }\n  }\n\n  /**\n   * Define comportamentos de busca\n   * @private\n   */\n  _setSearchBehaviors() {\n    // Abrir busca\n    if (this.componentSearchTrigger) {\n      this.componentSearchTrigger.addEventListener('focus', () => {\n        this._cleanDropDownHeader()\n      })\n      this.componentSearchTrigger.addEventListener('click', () => {\n        this._openSearch()\n      })\n    }\n\n    // Fechar busca\n    if (this.componentSearchDismiss) {\n      this.componentSearchDismiss.addEventListener('click', () => {\n        this._closeSearch()\n      })\n    }\n  }\n\n  /**\n   * Define comportamentos do teclado\n   * @private\n   */\n  _setKeyboardBehaviors() {\n    if (this.componentSearchInput) {\n      this.componentSearchInput.addEventListener('keydown', (event) => {\n        switch (event.keyCode) {\n          // Tecla ESC\n          case 27:\n            this._closeSearch()\n            break\n          default:\n            break\n        }\n      })\n    }\n    for (const trigger of this.component.querySelectorAll('.dropdown [data-toggle=\"dropdown\"]')) {\n      trigger.addEventListener('keydown', (event) => {\n        switch (event.keyCode) {\n          // Tecla ESC\n          case 32:\n            if (event.target.parentNode.classList.contains('show')) {\n              event.target.parentNode.click()\n              event.target.parentNode.classList.remove('show')\n              event.target.classList.remove('active')\n              event.stopPropagation()\n            }\n            break\n          default:\n            break\n        }\n      })\n    }\n  }\n\n  /**\n   * Visualização da busca\n   * @private\n   */\n  _openSearch() {\n    if (this.componentSearch) {\n      this.componentSearch.classList.add('active')\n      this.componentSearch.querySelector('input').focus()\n    }\n  }\n\n  /**\n   * Esconde a busca\n   * @private\n   */\n  _closeSearch() {\n    if (this.componentSearch) {\n      this.componentSearch.classList.remove('active')\n      //this.componentSearchTrigger.focus()\n      this._nextFocusElement().focus()\n    }\n  }\n\n  /**\n   * Exibe notificação\n   * @param {event} event - referencia ao evento\n   */\n  handleEvent(event) {\n    const notificationElement = this.component.querySelector('.br-notification')\n\n    if (notificationElement && !notificationElement.contains(event.target)) {\n      if (this.activateTr !== event.target.parentNode) {\n        this._cleanDropDownHeaderRef(this.component)\n      }\n    }\n  }\n\n  /**\n   * Define comportamentos do dropdown\n   * @private\n   */\n  _setDropdownBehavior() {\n    // TODO: Trocar o código abaixo pelo utilitário dropdown\n    this.cleaned = false\n    let hideDrop\n    this.activateTr = 'teste'\n\n    for (const trigger of this.component.querySelectorAll('.dropdown [data-toggle=\"dropdown\"]')) {\n      // eslint-disable-next-line no-loop-func\n      trigger.addEventListener('click', (event) => {\n        this._headerTooltip()\n        clearTimeout(hideDrop)\n\n        this.activateTr = trigger\n        document.addEventListener('mousedown', this, false)\n        event.stopImmediatePropagation()\n        // Toggle de abrir / fechar\n        const hasShow = trigger.classList.contains('active')\n\n        if (hasShow) {\n          trigger.classList.remove('active')\n          trigger.closest('.dropdown').classList.remove('show')\n        } else {\n          this._cleanDropDownHeader()\n          trigger.classList.add('active')\n          trigger.closest('.dropdown').classList.add('show')\n\n          // Evita que o componente feche o drop ao navegar pelo teclado\n          const next = this._nextFocusElement()\n          next.addEventListener('focus', () => {\n            clearTimeout(hideDrop)\n          })\n        }\n        event.stopPropagation()\n        return ''\n      })\n\n      // Faz o drop fechar ao clicar fora\n      // eslint-disable-next-line no-loop-func\n    }\n    this.menuTrigger.addEventListener('focus', () => {\n      this._cleanDropDownHeader()\n    })\n  }\n\n  /**\n   * Define comportamentos do tooltip\n   * @private\n   */\n  _headerTooltip() {\n    if (this.TooltipExampleList) {\n      this.TooltipExampleList.forEach((tooltipElem) => {\n        tooltipElem.component.remove()\n        tooltipElem.popperInstance.destroy()\n      })\n    }\n    this.TooltipExampleList = []\n\n    this.component.querySelectorAll('.notification-tooltip').forEach((TooltipExample) => {\n      const texttooltip = TooltipExample.getAttribute('data-tooltip-text')\n      const config = {\n        activator: TooltipExample,\n        placement: 'top',\n        textTooltip: texttooltip,\n      }\n      const x = new Tooltip(config)\n\n      this.TooltipExampleList.push(x)\n    })\n  }\n\n  /**\n   * Limpa referencias do dorpdown\n   * @private\n   * @param {object} ref - Referência ao componente header\n   */\n  _cleanDropDownHeaderRef(ref) {\n    if (this.cleaned === false) {\n      for (const trigger of ref.querySelectorAll('.dropdown.show')) {\n        trigger.classList.remove('show')\n        trigger.parentNode.classList.remove('show')\n        for (const button of ref.querySelectorAll('.br-button')) {\n          button.classList.remove('active')\n        }\n      }\n    }\n    this.cleaned = false\n  }\n\n  /**\n   * Limpa referencias do dorpdown\n   * @private\n   */\n  _cleanDropDownHeader() {\n    this._cleanDropDownHeaderRef(this.component)\n  }\n\n  /**\n   * Define modo sticky ao header\n   * @private\n   */\n  _setSticky() {\n    if (this.component.hasAttribute('data-sticky')) {\n      window.onscroll = () => {\n        if (window.pageYOffset > this.component.offsetHeight) {\n          this.component.classList.add('sticky', 'compact')\n        } else {\n          this.component.classList.remove('sticky', 'compact')\n        }\n      }\n    }\n  }\n\n  /**\n   * Foca no próximo elmento de ação\n   * @private\n   */\n  _nextFocusElement() {\n    //lista de elementos de ação\n    const focussableElements =\n      'a:not([disabled]), button:not([disabled]), input[type=text]:not([disabled]), [tabindex]:not([disabled]):not([tabindex=\"-1\"])'\n    if (document.activeElement) {\n      const focussable = Array.prototype.filter.call(document.body.querySelectorAll(focussableElements), (element) => {\n        //check for visibility while always include the current activeElement\n        return element.offsetWidth > 0 || element.offsetHeight > 0 || element === document.activeElement\n      })\n      const index = focussable.indexOf(document.activeElement)\n      if (index > -1) {\n        const nextElement = focussable[index + 1] || focussable[0]\n        //nextElement.focus();\n        return nextElement\n      }\n    }\n    return null\n  }\n}\n\nexport default BRHeader",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Header padrão",
+    "arquivo": "header-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Compacto",
+    "arquivo": "header-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "header-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrHeader",
+  "api": {
+   "interface": "BrHeaderProps",
+   "props": [
+    {
+     "nome": "fluid",
+     "tipo": "boolean | \"sm\" | \"md\" | \"lg\" | \"xl\"",
+     "padrao": "",
+     "descricao": "Tamanho do container do header"
+    },
+    {
+     "nome": "urlLogo",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "URL da imagem para o logo no header."
+    },
+    {
+     "nome": "signature",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do sistema. Aparece ao lado do logo."
+    },
+    {
+     "nome": "title",
+     "tipo": "ReactNode",
+     "padrao": "",
+     "descricao": "Título da página."
+    },
+    {
+     "nome": "subTitle",
+     "tipo": "ReactNode",
+     "padrao": "",
+     "descricao": "Subtítulo da página."
+    },
+    {
+     "nome": "compact",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se é o header compacto ou não."
+    },
+    {
+     "nome": "density",
+     "tipo": "\"small\" | \"medium\" | \"large\"",
+     "padrao": "",
+     "descricao": "Densidade do header.  - small: pequena - medium: normal - large: grande."
+    },
+    {
+     "nome": "quickAccessLinks",
+     "tipo": "BrHeaderLink[] | null",
+     "padrao": "",
+     "descricao": "Links de acesso rápido."
+    },
+    {
+     "nome": "features",
+     "tipo": "BrHeaderFeature[] | null",
+     "padrao": "",
+     "descricao": "Links de features."
+    },
+    {
+     "nome": "showSearchBar",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se mostra ou não a barra de busca."
+    },
+    {
+     "nome": "onSearch",
+     "tipo": "(terms: string) => void",
+     "padrao": "",
+     "descricao": "Evento disparado quando realiza uma busca pela barra de busca."
+    },
+    {
+     "nome": "showLoginButton",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se mostra ou não o botão de login."
+    },
+    {
+     "nome": "loggedIn",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se está logado ou não."
+    },
+    {
+     "nome": "onClickLogin",
+     "tipo": "() => void",
+     "padrao": "",
+     "descricao": "Evento disparado ao clicar no botão de log-in."
+    },
+    {
+     "nome": "avatar",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Avatar que é mostrado ao se logar."
+    },
+    {
+     "nome": "showMenuButton",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Mostrar ou não o menu"
+    },
+    {
+     "nome": "menuId",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "ID do menu a ser ativado/desativado pelo botão de menu."
+    },
+    {
+     "nome": "sticky",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o header está fixo no topo."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\nimport BrHeader, { BrHeaderProps } from \".\";\nimport BrAvatar from \"../BrAvatar\";\nimport BrButton from \"../BrButton\";\nimport BrNotification from \"../BrNotification\";\n\nexport default {\n  title: \"Layout e Tipografia/Header\",\n  component: BrHeader,\n  args: {\n    signature: \"React Components\",\n    showMenuButton: true,\n    showSearchBar: true,\n    menuId: \"main-navigation\",\n    urlLogo: \"https://www.gov.br/ds/assets/img/govbr-logo.png\",\n    title: \"React Components\",\n    subTitle: `${import.meta.env.VITE_APP_VERSION} - ${import.meta.env.MODE.toUpperCase()}`,\n    quickAccessLinks: [\n      { label: \"Acesso Rápido 1\", onClick: () => alert(\"Acesso rápido 1\") },\n      { label: \"Acesso Rápido 2\", onClick: () => alert(\"Acesso rápido 2\") },\n    ],\n    features: [\n      { label: \"Funcionalidade 1\", icon: \"chart-bar\", onClick: () => alert(\"Funcionalidade 1\") },\n      {\n        label: \"Funcionalidade 2\",\n        icon: \"headset\",\n        onClick: () => alert(\"Funcionalidade 2\"),\n      },\n      { label: \"Funcionalidade 3\", icon: \"comment\", onClick: () => alert(\"Funcionalidade 3\") },\n      { label: \"Funcionalidade 4\", icon: \"adjust\", onClick: () => alert(\"Funcionalidade 4\") },\n    ],\n  },\n} as Meta<BrHeaderProps>;\n\nconst Template: Story<BrHeaderProps> = (args) => {\n  return <BrHeader {...args} />;\n};\n\nexport const NotLogged = Template.bind({});\nNotLogged.storyName = \"Não logado\";\n\nexport const Logged = Template.bind({});\nLogged.storyName = \"Logado\";\nLogged.args = {\n  ...NotLogged.args,\n  loggedIn: true,\n  avatar: (\n    <BrButton\n      icon=\"chevron-down\"\n      closeIcon=\"chevron-up\"\n      circle\n      dropdownDirection=\"left\"\n      dropdownItems={\n        <BrNotification\n          title=\"Fulano da Silva\"\n          subtitle=\"nome.sobrenome@dominio.gov\"\n          items={[\n            {\n              content: \"Sair\",\n              icon: \"sign-out-alt\",\n              isDanger: true,\n              isCenter: true,\n              closeOnClick: true,\n              onClick() {\n                alert(\"Cliquei em Sair\");\n              },\n            },\n          ]}\n        />\n      }\n    >\n      <BrAvatar src=\"https://picsum.photos/id/823/400\" type=\"image\" />\n    </BrButton>\n  ),\n};\n\nexport const LoggedWithPicture = Template.bind({});\nLoggedWithPicture.storyName = \"Logado (com foto nas notificações)\";\nLoggedWithPicture.args = {\n  ...NotLogged.args,\n  loggedIn: true,\n  avatar: (\n    <BrButton\n      icon=\"chevron-down\"\n      closeIcon=\"chevron-up\"\n      circle\n      dropdownDirection=\"left\"\n      dropdownItems={\n        <BrNotification\n          title={\n            <div className=\"d-flex align-items-center\" style={{ minWidth: 250 }}>\n              <img\n                src=\"https://picsum.photos/id/823/400\"\n                width=\"50\"\n                className=\"mr-2\"\n                alt=\"Fulano da Silva\"\n              />\n              <div className=\"d-flex flex-column\">\n                Fulano da Silva\n                <span className=\"text-down-01 text-weight-regular\">nome.sobrenome@dominio.gov</span>\n              </div>\n            </div>\n          }\n          items={[\n            {\n              content: \"Sair\",\n              icon: \"sign-out-alt\",\n              isDanger: true,\n              isCenter: true,\n              closeOnClick: true,\n              onClick() {\n                alert(\"Cliquei em Sair\");\n              },\n            },\n          ]}\n        />\n      }\n    >\n      <BrAvatar src=\"https://picsum.photos/id/823/400\" type=\"image\" />\n    </BrButton>\n  ),\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-header",
+   "descricao": "O `br-header` é o cabeçalho da página: logotipo, nome do sistema, links, atalhos, busca, acesso e botão do menu.\n\n### Como montar\n\nCada área tem um slot:\n\n| Área | Slot | Componente sugerido |\n| --- | --- | --- |\n| Logotipo | `logo` | `br-header-logo` |\n| Nome e subtítulo | — | props `caption` e `subcaption` |\n| Links | `links` | `br-header-list` com `br-header-link` |\n| Atalhos (contraste, ajuda…) | `functions` | `br-header-list` com `br-header-function` |\n| Busca | `search` e `search-icon` | `br-input` e um `br-button` com ícone |\n| Entrar | `access` | `br-sign-in` |\n| Menu | `menu-trigger` | `br-button` que abre o `br-menu` |\n\n```html\n<br-header caption=\"Nome do sistema\" subcaption=\"Nome do órgão\" sticky>\n  <br-header-logo slot=\"logo\" src=\"/logo.svg\" description=\"gov.br\"></br-header-logo>\n\n  <br-header-list slot=\"links\" list-title=\"Acesso rápido\">\n    <br-header-link href=\"/servicos\">Serviços</br-header-link>\n  </br-header-list>\n\n  <br-input slot=\"search\" label=\"Buscar\" type=\"search\"></br-input>\n\n  <br-button slot=\"menu-trigger\" shape=\"circle\" aria-label=\"Abrir menu\" data-toggle=\"menu\" data-target=\"#menu-principal\">\n    <br-icon src=\"/icones/menu.svg\"></br-icon>\n  </br-button>\n</br-header>\n```\n\nUse `sticky` para manter o cabeçalho visível ao rolar a página e `compact` para a versão reduzida. Em telas menores, a busca fica escondida até o clique no botão do slot `search-icon`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/header?tab=designer).",
+   "atributos": [
+    {
+     "nome": "caption",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "Texto exibido como título do cabeçalho."
+    },
+    {
+     "nome": "caption-url",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "URL associada ao título do cabeçalho."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "density",
+     "tipo": "HeaderDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "is-compact",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Ativa o modo compacto do cabeçalho."
+    },
+    {
+     "nome": "compact",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Estado compacto. Quando informado, tem precedência sobre `isCompact`."
+    },
+    {
+     "nome": "is-sticky",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Fixa o cabeçalho no topo durante a rolagem.\nQuando `compact` ou `is-compact` é definido explicitamente, o modo visual\npermanece fixo durante a rolagem. Sem essa configuração, o header sticky\nalterna automaticamente entre os modos compacto e expandido."
+    },
+    {
+     "nome": "sticky",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Fixa o cabeçalho no topo. Quando informado, tem precedência sobre `isSticky`."
+    },
+    {
+     "nome": "signature",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "Texto da assinatura exibida ao lado da logo."
+    },
+    {
+     "nome": "shrink-first",
+     "tipo": "HeaderShrinkFirst",
+     "padrao": "'functions'",
+     "descricao": "Define qual lista encolhe primeiro quando o espaço é limitado."
+    },
+    {
+     "nome": "subcaption",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "Texto exibido como subtítulo do cabeçalho."
+    },
+    {
+     "nome": "subcaption-url",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "URL associada ao subtítulo do cabeçalho."
+    },
+    {
+     "nome": "navigation-mode",
+     "tipo": "BrNavigationMode",
+     "padrao": "'native'",
+     "descricao": "Controla como os links internos do cabeçalho integram a navegação mantendo `href` real.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir."
+    },
+    {
+     "nome": "layout-width",
+     "tipo": "HeaderLayoutWidth",
+     "padrao": "'contained'",
+     "descricao": "Define a largura do container interno do cabeçalho.\n- `contained`: largura máxima limitada pela grade no breakpoint desktop (`container-lg`).\n- `full`: sempre ocupa 100% da largura disponível (`container-fluid`)."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "logo",
+     "descricao": "Slot para a logo do cabeçalho."
+    },
+    {
+     "nome": "signature",
+     "descricao": "Slot para a assinatura visual da organização."
+    },
+    {
+     "nome": "links",
+     "descricao": "Slot para links de navegação principais."
+    },
+    {
+     "nome": "functions",
+     "descricao": "Slot para botões de ação no cabeçalho."
+    },
+    {
+     "nome": "search-icon",
+     "descricao": "Botão que mostra o campo de busca em telas menores e no modo compacto."
+    },
+    {
+     "nome": "search",
+     "descricao": "Slot para o campo de busca."
+    },
+    {
+     "nome": "access",
+     "descricao": "Slot para o botão de acesso ou autenticação."
+    },
+    {
+     "nome": "menu-trigger",
+     "descricao": "Slot para o botão que abre o menu."
+    },
+    {
+     "nome": "caption",
+     "descricao": "Slot para o título do cabeçalho."
+    },
+    {
+     "nome": "subcaption",
+     "descricao": "Slot para o subtítulo do cabeçalho."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "headerCompactChange",
+     "descricao": "Evento disparado quando o cabeçalho entra ou sai do modo compacto.\nO evento contém os detalhes do estado compacto e o ID do componente pai."
+    },
+    {
+     "nome": "brHeaderCompactChange",
+     "descricao": "Evento emitido quando o modo compacto muda."
+    },
+    {
+     "nome": "headerWidthChange",
+     "descricao": "Evento disparado para indicar qual lista deve encolher primeiro.\nO evento contém os detalhes do ID do componente pai e o nome da lista."
+    },
+    {
+     "nome": "brMenuToggle",
+     "descricao": "Evento disparado para alternar o estado de um menu associado."
+    },
+    {
+     "nome": "brNavigate",
+     "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-header-function",
+    "descricao": "Atalho do `br-header`, como contraste ou ajuda, dentro de um `br-header-list` no slot `functions`.\n\nColoque o ícone no slot `icon` e o nome no conteúdo:\n\n```html\n<br-header-function href=\"/ajuda\">\n  <br-icon slot=\"icon\" src=\"/icones/ajuda.svg\"></br-icon>\n  Ajuda\n</br-header-function>\n```\n\nEm telas grandes, aparece como botão de ícone, e o nome é usado como texto acessível. Em telas menores, aparece com ícone e nome dentro do menu da lista.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL de destino da funcionalidade."
+     },
+     {
+      "nome": "icon-name",
+      "tipo": "string",
+      "padrao": "null",
+      "descricao": "Identificador legado do ícone exibido. Nomes conhecidos são resolvidos pelo\nregistro SVG local; para novos usos, prefira o slot `icon` com um SVG, asset\nlocal ou elemento de ícone controlado pela aplicação."
+     },
+     {
+      "nome": "target",
+      "tipo": "BrLinkTarget",
+      "padrao": "'_self'",
+      "descricao": "Define o alvo do link quando `href` está presente. Pode ser:\n- `_blank` para abrir em uma nova aba,\n- `_self` para abrir na mesma aba,\n- `_parent` para abrir na aba pai,\n- `_top` para abrir na aba superior."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para o nome ou rótulo da funcionalidade."
+     },
+     {
+      "nome": "icon",
+      "descricao": "Slot para ícone que representa a funcionalidade."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   },
+   {
+    "tag": "br-header-link",
+    "descricao": "Link do `br-header`, dentro de um `br-header-list` no slot `links`. Informe o destino em `href` e o texto no conteúdo.\n\nEm SPA, use `navigation-mode=\"event\"` e trate `brNavigate`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL do link."
+     },
+     {
+      "nome": "target",
+      "tipo": "BrLinkTarget",
+      "padrao": "'_self'",
+      "descricao": "Define o alvo do link quando `href` está presente. Pode ser:\n- `_blank` para abrir em uma nova aba,\n- `_self` para abrir na mesma aba,\n- `_parent` para abrir na aba pai,\n- `_top` para abrir na aba superior."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para o conteúdo do link exibido no cabeçalho."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   },
+   {
+    "tag": "br-header-list",
+    "descricao": "Lista de links ou atalhos do `br-header`. Use no slot `links`, com `br-header-link`, ou no slot `functions`, com `br-header-function`.\n\nEm telas menores, a lista vira um menu que abre e fecha; o título desse menu vem de `list-title`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "list-title",
+      "tipo": "string",
+      "padrao": "null",
+      "descricao": "Título da lista."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para o conteúdo da lista de navegação no cabeçalho."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "headerListUpdate",
+      "descricao": "Evento disparado para indicar qual lista deve encolher primeiro.\nO evento envia o ID do componente pai e o nome da lista."
+     },
+     {
+      "nome": "headerListFocused",
+      "descricao": "Evento disparado quando a lista recebe foco.\nO evento envia o ID do componente."
+     }
+    ]
+   },
+   {
+    "tag": "br-header-logo",
+    "descricao": "Logotipo do `br-header`. Use no slot `logo`.\n\nInforme a imagem em `src` e o texto alternativo em `description`. Com `href`, a logo vira link; em SPA, use `navigation-mode=\"event\"` e trate `brNavigate`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "description",
+      "tipo": "",
+      "padrao": "'logo'",
+      "descricao": "Texto alternativo/descritivo da logo."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL de destino quando a logo for clicada.\nSe fornecido, a logo será envolvida em um link."
+     },
+     {
+      "nome": "is-compact",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Alterna para versão compacta quando true."
+     },
+     {
+      "nome": "target",
+      "tipo": "BrLinkTarget",
+      "padrao": "'_self'",
+      "descricao": "Target do link quando href é fornecido.\nAceita `_self`, `_blank`, `_parent` ou `_top`. Valores inválidos usam `_self`."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos.\nValores inválidos usam `native`."
+     },
+     {
+      "nome": "src",
+      "tipo": "",
+      "padrao": "''",
+      "descricao": "Url da logo padrão."
+     },
+     {
+      "nome": "width",
+      "tipo": "string",
+      "padrao": "null",
+      "descricao": "Largura da imagem."
+     },
+     {
+      "nome": "height",
+      "tipo": "string",
+      "padrao": "null",
+      "descricao": "Altura da imagem."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para a logo personalizada exibida no cabeçalho."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   }
+  ]
+ }
+}

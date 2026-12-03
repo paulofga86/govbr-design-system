@@ -1,0 +1,53 @@
+<div class="br-checkbox pb-3x">
+  <input id="toggle" name="toggle" type="checkbox"/>
+  <label for="toggle">Ver margem e gaps</label>
+</div>
+<div class="container-fluid" id="container">
+  <div class="bg-pure-0">
+    <p class="py-3x m-0">As colunas abaixo dividem em todas as resoluções</p>
+    <div class="gap">
+      <div class="row">
+        <div class="col-6">
+          <div class="br-card m-0 bg-pure-0">
+            <div class="card-content">col-6</div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="br-card m-0 bg-pure-0">
+            <div class="card-content">col-6</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="py-3x m-0">As colunas abaixo dividem a partir de 536px</p>
+    <div class="gap">
+      <div class="row">
+        <div class="col-sm-4">
+          <div class="br-card m-0 bg-pure-0">
+            <div class="card-content">col-sm-4</div>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="br-card m-0 bg-pure-0">
+            <div class="card-content">col-sm-4</div>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="br-card m-0 bg-pure-0">
+            <div class="card-content">col-sm-4</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  const toggle = document.getElementById('toggle');
+  const container = document.getElementById('container');
+  toggle.addEventListener('change', () => {
+    container.classList.toggle('bg-green-cool-vivid-10', toggle.checked);
+    document.querySelectorAll('.gap').forEach(el => {
+      el.classList.toggle('bg-blue-cool-vivid-10', toggle.checked);
+    });
+  });
+</script>

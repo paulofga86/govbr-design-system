@@ -1,0 +1,788 @@
+{
+ "id": "menu",
+ "tipo": "componente",
+ "titulo": "Menu de Navegação",
+ "resumo": "Os menus de navegação (ou simplesmente menus) são listas de categorias de conteúdo ou recursos, normalmente apresentados como um conjunto de links ou ícones agrupados com um estilo visual diferente do resto do design.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/menu",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>O menu de navegação deve ser utilizado com o objetivo de oferecer acesso a todas as áreas ou páginas do <em>site</em>/sistema. Esse acesso é feito por meio de <em>links</em> categorizados em seções e subseções definidos pela arquitetura da informação.</p>\n<hr />\n<h2>Tom e voz</h2>\n<p>Seguindo as boas práticas de design e usabilidade, o tom e voz utilizado no menu devem ser sucintos e objetivos. Por conta do espaço limitado, deve-se evitar o uso de textos longos e quebra do texto em duas ou mais linhas. Aqui deve-se usar o bom senso, a substituição de palavras longas por sinônimos menores, com o objetivo de atender à comunicação clara ao usuário e, ao mesmo tempo, garantir a boa estética.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O menu é constituído por:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Ícone de acionamento</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Superfície <em>scrim</em></td>\n<td style=\"text-align: center;\">---</td>\n<td>Condicional</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Cabeçalho do menu</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/header?tab=designer\">Header</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Botão Fechar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Item de 1º nível</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Item</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Item de 2º nível</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Item</a></td>\n<td>Condicional</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Ícone Expandir/Retrair</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Condicional</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Ícone representativo do item</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Ícone Acessar Subitens</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Condicional</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Componente <em>divider</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=desenvolvedor\">Divider</a></td>\n<td>Condicional</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Painel do menu</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Rodapé do menu</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/footer?tab=designer\">Footer</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Ícone de acionamento (Opcional)</h3>\n<p>A partir deste ícone/botão o usuário pode acionar o menu e ter acesso aos <em>links</em> para navegação.</p>\n<h3>2. Superfície <em>scrim</em> (Condicional)</h3>\n<p>Este elemento serve para adicionar contraste entre o componente menu e o conteúdo da tela ao fundo, direcionando a atenção do usuário ao conteúdo do menu. Neste contexto, será utilizado a superfície <em>scrim</em>.</p>\n<p>Este elemento é condicional porque só será apresentado com o primeiro tipo de abertura do menu principal, quando este se apresenta sobre a tela cobrindo o conteúdo.</p>\n<p>Veja mais informações sobre modos de abertura do menu em: Comportamentos &gt; Acionamento/Fechamento.</p>\n<p><strong>Atenção:</strong> nesse caso, o menu passará a ocupar a <em>camada 3</em> na hierarquia de elevação e apresentará a sombra correspondente a essa camada.</p>\n<p>Veja mais detalhes no documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/elevacao\">Fundamentos Elevação</a>.</p>\n<h3>3. Cabeçalho do menu (Opcional)</h3>\n<p>Identifica o <em>site</em> ou sistema. Seu uso é opcional e pode ser utilizado com o logo, o título ou algum elemento que identifique o <em>site</em> ou o menu.</p>\n<h3>4. Botão Fechar (Opcional)</h3>\n<p>Este elemento está localizado no cabeçalho do menu e seu uso é opcional, visto que é possível optar pelo fechamento com um clique em qualquer área da tela fora do menu.\nÉ recomendado, porém, oferecer as duas opções de fechamento do menu concomitantemente: botão Fechar e clique fora do menu.</p>\n<p><strong>Atenção:</strong> em alguns casos, o menu pode ser fixo na tela e não oferecer a possibilidade de fechamento e abertura.</p>\n<h3>5. Itens de 1º nível (Opcional)</h3>\n<p>São formados pelo componente item e utilizados essencialmente para possibilitar a navegação pelo menu. Os itens de primeiro nível podem funcionar como itens agrupadores ou como itens de navegação. Quando utilizado como agrupador, use o ícone Expandir/Retrair à direita para reforçar a existência de subitens. Garanta que a área de interação seja em toda a área do item.</p>\n<h3>6. Item de 2º nível (Condicional)</h3>\n<p>Este elemento é condicionado à necessidade de uso de subitens.</p>\n<p>São também formados pelo componente item e possuem algumas distinções em relação aos itens de 1º nível a fim de garantir contraste visual entre os dois níveis de itens do menu:</p>\n<ul>\n<li>São utilizados com uma indentação maior;</li>\n<li>Apresentam cor de fundo diferenciada;</li>\n<li>Não deve utilizar o componente <em>divider</em> para separá-los.</li>\n</ul>\n<p>Quando um item de 2º nível apresentar subitens, um ícone de seta deve ser utilizado à direta e nestes casos levam o usuário para um painel com os itens filhos.</p>\n<h3>7. Ícone Expandir/Retrair (Condicional)</h3>\n<p>Utilize os ícones Expandir/Retrair para acionar o comportamento <em>collapse</em> para acionamento dos subníveis.</p>\n<h3>8. Ícones representativos (Opcional)</h3>\n<p>Ícones representativos do item é um elemento opcional e pode ser usado para dar ênfase visual aos <em>links</em> de navegação, reforçando a semântica do texto.</p>\n<p>Preze pelas boas práticas de utilização:</p>\n<ul>\n<li>\n<p>Utilize a família de ícones adotada no Design System (<em>Font Awesome</em>);</p>\n</li>\n<li>\n<p>Padronize a utilização de ícones.\n  Por exemplo: utilize em todos os itens do mesmo bloco ou em todos os itens do menu.</p>\n</li>\n</ul>\n<h3>9. Ícone Acessar Subitens (Condicional)</h3>\n<p>Este elemento é condicionado à existência de subitens no 2º nível do menu.\nOs itens filhos devem ser apresentados em um painel separado.</p>\n<p>Veja mais detalhes em Comportamento &gt; 2º nível.</p>\n<h3>10. Componente <em>divider</em> (Condicional)</h3>\n<p>O componente <em>divider</em> deve ser utilizado apenas no 1º nível do menu. Os itens de 2º nível não utilizam <em>dividers</em>.</p>\n<h3>11. Painel do menu (Obrigatório)</h3>\n<p>O painel é utilizado como superfície de suporte para os itens do menu. Quando acionado, abrirá flutuando e deslizando lateralmente da esquerda para direita. Opcionalmente, pode ocorrer com a utilização do elemento <em>scrim</em> ocupando toda a área da tela.</p>\n<p>O painel pode conter também outros elementos auxiliares.</p>\n<h3>12. Rodapé do menu (Opcional)</h3>\n<p>Está posicionado na parte inferior do painel do menu e contém algumas áreas de apoio, como <em>links</em> para acesso a <em>sites</em> externos, mídias sociais, informações adicionais, etc.</p>\n<p><strong>Atenção:</strong> o rodapé deve ser utilizado conforme a necessidade e é flexível para conter qualquer tipo de informações adicionais.</p>\n<hr />\n<h2>Tipos</h2>\n<h3>1. Menu Principal</h3>\n<p>Por meio do menu principal o usuário tem acesso a todos os <em>links</em> para as páginas do <em>site</em>/sistema.</p>\n<p>O menu principal deve ser fácil de ser acessado de qualquer página do <em>site</em>/sistema.</p>\n<h3>2. Menu Contextual</h3>\n<p>O menu contextual ou secundário, é utilizado de forma auxiliar ao principal. Geralmente é aplicado para navegações de páginas internas ou itens relacionados (âncoras). É menos relevante e por isso costuma ser uma versão simplificada do menu principal.</p>\n<p>O menu contextual se encontra na <em>camada zero</em> de elevação e portanto não apresenta sombra.</p>\n<p><strong>Atenção:</strong> Por ser uma versão \"enxuta\" do menu principal, evite subníveis e excesso de elementos. Menus contextuais devem ser simples e diretos portanto, quanto menos elementos, melhor performance apresentará.</p>\n<p>Tenha em mente que ambos os menus (principal e contextual) funcionam de modo independente. Evite, portanto, dispor <em>links</em> comuns nos dois menus. Deixe bem claro para o usuário o nível de navegação que cada menu oferece.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Localização</h3>\n<p>O menu principal pode se comportar de duas maneiras distintas na tela:</p>\n<ul>\n<li>Flutuando;</li>\n<li>Fixo.</li>\n</ul>\n<h4>Flutuando</h4>\n<p>O menu é aberto por meio de um elemento acionador localizado no cabeçalho do <em>site</em>/sistema e aparece flutuando sobre o conteúdo da tela. Este comportamento do menu principal deve estar associado ao elemento <em>scrim</em>, que \"bloqueia\" o acesso ao conteúdo da tela enquanto o menu estiver aberto.</p>\n<p>Neste caso, o menu deverá se encontrar na <em>camada 3</em> na hierarquia de elevação e apresenta a sombra correspondente a essa camada.</p>\n<p>Veja mais detalhes no documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/elevacao\">Fundamentos Elevação</a>.</p>\n<p>Para fechar o menu, basta clicar novamente no mesmo elemento acionador, no ícone fechar no cabeçalho do menu ou em qualquer área da tela fora do menu.</p>\n<h4>Fixo</h4>\n<p>O menu principal é acionado por meio de um elemento acionador localizado no cabeçalho e é aberto na lateral da página sem sobrepor o conteúdo. O conteúdo da página é então deslocado para direita</p>\n<p>Neste caso, não há sobreposição de camadas porém, pelo fato de ser considerado um elemento relevante deve ser apresentado na <em>camada 1</em> de elevação e por isso apresenta sombra suave.</p>\n<p>Veja mais detalhes no documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/elevacao\">Fundamentos Elevação</a>.</p>\n<p>Para fechar o menu, basta clicar no no elemento acionador, que deve ter o ícone alterado para \"fechar\".</p>\n<h4>Menu contextual</h4>\n<p>O menu contextual, quando houver, pode ser fixo ou <em>sticky</em> e e geralmente fica posicionado no extremo direito da tela para não competir com o menu principal. Geralmente não há a possibilidade do usuário abri-lo ou fechá-lo.</p>\n<h3>2. Rolagem</h3>\n<p>Menus podem apresentar muitos itens, ultrapassando a altura da tela do dispositivo (<em>desktop</em>, <em>tablet</em> ou <em>smartphone</em>).</p>\n<p>De acordo com <a href=\"https://www.gov.br/ds/templates/base?tab=designer\">padrão da diretriz Template Base</a>, a Área de navegação pode existir um barra de rolagem interna para acessar o conteúdo.</p>\n<p>Porém nos <em>smartphones</em>, como a altura do dispositivo geralmente são bem menor, a rolagem deve ocorrer de forma natural, rolando todo conteúdo do menu para cima ou para baixo utilizando a própria rolagem do navegador. Em outras palavras, evite o uso de rolagem interna na grid de 4 colunas!</p>\n<h3>3. Agrupamento de itens</h3>\n<p>Agrupamentos de itens podem ser utilizados tanto no menu principal quanto no menu contextual.</p>\n<p>Há três formas de agrupar:</p>\n<ul>\n<li>Agrupamento por expansão;</li>\n<li>Agrupamento por rótulos;</li>\n<li>Agrupamento por <em>dividers</em>.</li>\n</ul>\n<h4>Agrupamento por expansão</h4>\n<p>O usuário pode expandir ou retrair os blocos de agrupamento para acessar os subitens que estão ocultos.</p>\n<h4>Agrupamento por rótulos</h4>\n<p>Os blocos de agrupamento são classificados por rótulos e não há a ação de expansão/retração dos subitens.</p>\n<h4>Agrupamento por <em>dividers</em></h4>\n<p>Os itens do menu são separados pelos componentes <em>dividers</em>.</p>\n<p><strong>Atenção:</strong> evite utilizar agrupamentos no meu contextual. Caso seja realmente necessário, prefira os agrupamentos por rótulos ou por <em>dividers</em>.</p>\n<h3>4. Navegação em subníveis</h3>\n<p>Realce a existência de subníveis ocultos utilizando ícones de seta.</p>\n<p>Clicando nos itens agrupadores, o menu desliza para baixo e apresenta os subitens de 1º nível. O mesmo ocorre do 1º para o 2º nível. Para retornar os níveis basta realizar o processo inverso.</p>\n<p>Pode haver subníveis dentro de subníveis e o comportamento de navegação é sempre o mesmo. Desta forma, o usuário tem sempre a sua frente a opção escolhida e a possibilidade de retornar ao nível anterior.</p>\n<p><strong>Atenção:</strong> se o menu for fechado e aberto em seguida, apresente o 1º nível de itens.</p>\n<h3>5. Responsividade</h3>\n<p>Tendo em vista a variedade de resoluções e dispositivos existentes, não é possível determinar uma largura fixa para o componente menu. Sendo assim, a largura deve ser ajustada à <em>grid</em> para cada <em>layout</em>, respeitando os diversos tamanhos de dispositivos.</p>\n<h4><em>Grid</em> de 12 colunas</h4>\n<p>Em <em>grids</em> de 12 colunas o menu principal e o menu contextual podem ocorrer conjuntamente sem problemas.</p>\n<h4><em>Grid</em> de 8 colunas</h4>\n<p>Em <em>grids</em> de 8 colunas o menu contextual deve mudar de comportamento e ocupar uma barra inferior <em>dropdown</em>. Maiores detalhes são expostos na explicação da <em>grid</em> de 4 colunas.</p>\n<h4><em>Grid</em> de 4 colunas</h4>\n<h4>Menu principal</h4>\n<p>Em dispositivos smartphones o menu principal assumirá a largura completa da tela ocupando todas as colunas da <em>grid</em>.</p>\n<p><strong>Atenção:</strong> no menu principal flutuante, por se tratar de um elemento dropdown, não há necessidade de adequação à grid, pois são elementos flutuantes e não recebem influência da mesma. Porém, é importante definir um percentual da dimensão deste conteúdo. Recomenda-se que a largura do menu ocupe de 25% a 35% da área visível da tela, enquanto que em grids de 4 colunas a ocupação deve ser de 100% da área visível.</p>\n<h4>Menu grid 4 colunas contextual</h4>\n<p>Na <em>grid</em> de 4 colunas há uma adaptação substancial no menu contextual que é apresentado como uma barra na base da área visível da tela. Ao ser acionado, o menu contextual expande de baixo para cima e ocupa parte da tela que é preenchida pelo componente <em>scrim</em>, reforçando a ênfase no menu.</p>\n<p><strong>Atenção:</strong> ao rolar a tela, a barra do menu contextual permanece fixa na base da área visível da tela.</p>\n<h3>6. Estados</h3>\n<h4>Estado interativo</h4>\n<h4>Estado <em>hover</em></h4>\n<h4>Estado foco</h4>\n<h4>Estado desabilitado</h4>\n<h4>Estado ativo</h4>\n<p>Para mais detalhes a respeito das regras de funcionamento dos estados, consulte <a href=\"https://www.gov.br/ds/fundamentos-visuais/estados\">Fundamentos Visuais &gt; Estados.</a></p>\n<h3>7. Densidade</h3>\n<p>O menu pode ser implementado em três densidades, que se referem ao nível de espaçamento interno nos itens:</p>\n<ul>\n<li>\n<p><strong>Densidade alta:</strong> os itens têm o espaçamento interno mais condensado. Este tipo de densidade é útil quando há a necessidade de otimizar o espaço vertical.</p>\n</li>\n<li>\n<p><strong>Densidade média:</strong> é a densidade padrão dos itens do menu. Neste modo há maior equilíbrio entre economia de espaço e separação de elementos.</p>\n</li>\n<li>\n<p><strong>Densidade baixa:</strong> oferece maior espaçamento interno possível. É recomendado o uso em dispositivos móveis, pois é necessário um espaço maior nos elementos para a interação com os dedos (<em>touch</em>).</p>\n</li>\n</ul>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Não use menus ou ícones de menu minúsculos em telas com resolução grande. Os menus não devem ser ocultados quando houver muito espaço para exibi-los.</p>\n</li>\n<li>\n<p>Os usuários esperam encontrar elementos da interface onde já os viram antes em outros <em>sites</em> ou aplicativos (por exemplo, barra esquerda, parte superior da tela). Faça com que essas expectativas trabalhem a seu favor, posicionando seus menus onde as pessoas esperam encontrá-los.</p>\n</li>\n<li>\n<p>Faça os <em>links</em> do menu parecerem interativos. Os usuários podem nem perceber que é um menu se as opções não parecerem clicáveis ​​(ou tocáveis).</p>\n</li>\n<li>\n<p>Teste sempre seu menu com o usuário final e valide se a arquitetura de informação utilizada faz sentido.</p>\n</li>\n<li>\n<p>Use o estado ativo para indicar aos usuários \"onde\" a tela atualmente visível está localizada nas opções do menu. “Onde estou?” é uma das perguntas fundamentais que os usuários precisam responder para navegar com sucesso. Os usuários contam com dicas visuais de menus (e outros elementos de navegação, como <em>breadcrumbs</em>) para responder a essa pergunta crítica. Deixar de indicar a localização atual é provavelmente o erro mais comum que vemos nos menus de sites. Ironicamente, esses menus têm a maior necessidade de orientar os usuários, já que os visitantes muitas vezes não entram pela página inicial.</p>\n</li>\n<li>\n<p>Use rótulos de <em>link</em> compreensíveis. Descubra o que os usuários estão procurando e use rótulos de agrupamentos familiares e relevantes. Use uma terminologia que descreva claramente o conteúdo e os recursos.</p>\n</li>\n<li>\n<p>Se as pessoas desejam frequentemente comparar produtos relacionados ou concluir várias tarefas em uma única seção, torne essas páginas próximas visíveis com um menu de navegação contextual, em vez de forçá-las a \"pular\" para cima e para baixo na hierarquia do menu principal.</p>\n</li>\n<li>\n<p>Dê a opção para o usuário decidir deixar o menu fixo na tela (principalmente em <em>sites</em> com conteúdo muito extenso) ou retraí-lo (para um melhor aproveitamento da leitura do conteúdo).</p>\n</li>\n<li>\n<p>Considere utilizar o recurso de busca juntamente com o menu. Ofereça outras maneiras de o usuário buscar o conteúdo desejado.</p>\n</li>\n<li>\n<p>Por regra geral o menu contextual funciona independentemente do menu principal e geralmente é utilizado na navegação interna de telas com grande quantidade de conteúdo. Desta forma, evite o uso de itens que apontam para outras telas ou para informações externas ao <em>site</em>. Reserve essa função ao o menu principal.\n  O menu contextual pode estar localizado em qualquer área da página, mas lembre-se de garantir a consistência do <em>layout</em>. Geralmente é aplicado na lateral direita da tela de modo fixo ou flutuante.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<h4>Painel</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Painel flutuante</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Painel fixo</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Cabeçalho do menu</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Background do cabeçalho</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Cor do título</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Cor do ícone Fechar</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Item 1º nível</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Background do item</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Cor do texto</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Ícone representativo</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Ícone ação</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Item 2º nível</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Background do item</td>\n<td>background</td>\n<td><code>--gray-2</code></td>\n</tr>\n<tr>\n<td>Background do item em destaque</td>\n<td>background</td>\n<td><code>--gray-2</code></td>\n</tr>\n<tr>\n<td>Cor do Texto</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Cor do Texto em destaque</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-80</code></td>\n</tr>\n<tr>\n<td>Ícone representativo</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Ícone ação</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Rodapé do menu</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Background do rodapé</td>\n<td>background color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Cor do título</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Cor do texto</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Cor do ícone link</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<h4>Cabeçalho menu</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Expandir</td>\n<td><i class=\"fas fa-chevron-down\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-chevron-down</code></td>\n</tr>\n<tr>\n<td>Ícone Retrair</td>\n<td><i class=\"fas fa-chevron-up\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-chevron-up</code></td>\n</tr>\n<tr>\n<td>Ícone Fechar</td>\n<td><i class=\"fas fa-times\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-times</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Item do menu (1º e 2º níveis)</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Expandir</td>\n<td><i class=\"fas fa-chevron-down\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-chevron-down</code></td>\n</tr>\n<tr>\n<td>Ícone Retrair</td>\n<td><i class=\"fas fa-chevron-up\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-chevron-up</code></td>\n</tr>\n<tr>\n<td>Acionar subnível</td>\n<td><i class=\"fas fa-angle-right\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-angle-right</code></td>\n</tr>\n<tr>\n<td>Retornar subnível</td>\n<td><i class=\"fas fa-angle-left\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>fa-angle-left</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Rodapé menu</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone link externo</td>\n<td><i class=\"fas fa-external-link-square-alt\"></i></td>\n<td><code>--icon-size-sm</code></td>\n<td><code>fa-external-link-square-alt</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<h4>Cabeçalho menu</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Texto do cabeçalho</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Item do menu</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Texto do item</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Texto do item em destaque</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Rodapé menu</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Título do rodapé</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Texto do rodapé</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cabeçalho do menu</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>56px</code></td>\n</tr>\n<tr>\n<td>Cabeçalho do menu</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Item do menu</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>56px</code></td>\n</tr>\n<tr>\n<td>Item do menu</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Rodapé do menu</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Rodapé do menu</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<h4>Menu tamanho padrão</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cabeçalho do menu</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Cabeçalho do menu</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>item do menu</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>item do menu</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Rodapé</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-7x</code></td>\n</tr>\n<tr>\n<td>Rodapé</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Rodapé</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3xh</code></td>\n</tr>\n<tr>\n<td>Rodapé</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Menu largura mínima (320px)</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cabeçalho do menu</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Cabeçalho do menu</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>item do menu</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>item do menu</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Rodapé</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Rodapé</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Rodapé</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3xh</code></td>\n</tr>\n<tr>\n<td>Rodapé</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Shadow</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Superfície (menu fixo)</td>\n<td style=\"text-align: center;\"><code>--surface-shadow-sm-right</code></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">Superfície (menu flutuando)</td>\n<td style=\"text-align: center;\"><code>--surface-shadow-lg-right</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Menu</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>O componente menu pode ser acionado pelo elemento gatilho utilizando a tecla <code>Enter</code> ou <code>Space</code>;</p>\n</li>\n<li>\n<p>Para fechar o menu, utilize a tecla <code>Esc</code>;</p>\n</li>\n<li>\n<p>O usuário deve conseguir navegar pelos itens do menu usando as teclas <code>Tab</code> e <code>Shift + Tab</code> para retroceder a navegação ou, como alternativa, também podem ser utilizadas as teclas direcionais <code>arrowUp</code> e <code>arrowDown</code>;</p>\n</li>\n<li>\n<p>Após abertura do menu, o foco deve cair imediatamente sobre o botão fechar, se houver. Isso auxilia o usuário, caso ele queira desistir da navegação pelos itens do menu;</p>\n</li>\n<li>\n<p>Os itens interativos ou agrupadores com itens filhos, podem ser acionados pelas teclas <code>Enter</code> ou <code>Space</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Utilize rótulos claros e objetivos para os textos nos itens do menu. Evite textos longos e jargões técnicos. O objetivo é trazer um entendimento fácil e de forma rápida para o usuário sobre os tópicos abordados;</p>\n</li>\n<li>\n<p>Utilize o padrão de cores corretamente, conforme especificado na diretriz do componente. Isto garante o contraste adequado para leitura com acessibilidade dentro do padrão;</p>\n</li>\n<li>\n<p>Certifique-se de consultar a diretriz de estados e usá-los corretamente nos itens do menu. Como por exemplo: <code>hover</code>, <code>ativo</code>, <code>foco</code>, entre outros. O feedback visual é muito importante para todos os usuários durante a interação com o menu.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>Para a construção do menu, é recomendável utilizar a tag semântica <code>&lt;nav&gt;</code>, e as tags de lista <code>&lt;ul&gt;</code>, <code>&lt;li&gt;</code> para os itens internos.</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/overflow-menu/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/menubar/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-menu",
+      "Container do componente"
+     ],
+     [
+      "class",
+      "string",
+      "menu-container",
+      "Agrupa scrim e painel"
+     ],
+     [
+      "class",
+      "string",
+      "menu-scrim",
+      "Aplica o efeito de scrim"
+     ],
+     [
+      "class",
+      "string",
+      "menu-panel",
+      "Agrupa cabeçalho, corpo e rodapé"
+     ],
+     [
+      "class",
+      "string",
+      "menu-header",
+      "Agrupa o botão de fechar e título"
+     ],
+     [
+      "class",
+      "string",
+      "menu-close",
+      "Container para botão de fechar menu"
+     ],
+     [
+      "class",
+      "string",
+      "menu-title",
+      "Container para título"
+     ],
+     [
+      "class",
+      "string",
+      "menu-body",
+      "Agrupa pastas de itens de menu"
+     ],
+     [
+      "class",
+      "string",
+      "menu-folder",
+      "Pasta com itens de menu"
+     ],
+     [
+      "class",
+      "string",
+      "menu-item",
+      "Item de menu"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "push",
+      "Ativa modo “empurra”"
+     ],
+     [
+      "class",
+      "string",
+      "menu-footer",
+      "Container para rodapé do componente"
+     ],
+     [
+      "data-breakpoints",
+      "string",
+      "",
+      "Modifica breakpoint do componente"
+     ],
+     [
+      "data-visible",
+      "string",
+      "false",
+      "Valor true exibe o header/footer no menu push"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const menuList = []\nfor (const brMenu of window.document.querySelectorAll('.br-menu')) {\n  menuList.push(new core.BRMenu('br-menu', brMenu))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-menu {\n  --menu-zindex: var(--z-index-layer-3);\n  --menu-background-submenu: var(--gray-2);\n  --menu-logo: 40px;\n  --menu-item-ng: var(--menu-item-medium);\n  --menu-item-padding: var(--menu-item-medium);\n  --menu-item-small: var(--spacing-scale-base);\n  --menu-item-medium: var(--spacing-scale-2x);\n  --menu-item-large: var(--spacing-scale-3x);\n}\n.br-menu .menu-container {\n  display: none;\n}\n.br-menu .menu-scrim {\n  background: var(--surface-overlay-scrim);\n  bottom: 0;\n  left: 0;\n  right: 0;\n  top: 0;\n}\n.br-menu .menu-panel {\n  --focus-offset: calc(var(--spacing-scale-half) * -1);\n  background: var(--background);\n  display: flex;\n  flex-direction: column;\n  height: 100vh;\n}\n.br-menu.active .menu-container {\n  bottom: 0;\n  display: flex;\n  left: 0;\n  position: fixed;\n  right: 0;\n  top: 0;\n  z-index: var(--menu-zindex);\n}\n.br-menu.active .menu-panel {\n  flex: 1;\n  overflow: auto;\n  position: relative;\n  z-index: calc(var(--menu-zindex) + 1);\n}\n.br-menu.active .menu-scrim {\n  position: absolute;\n}\n.br-menu .menu-header {\n  align-items: center;\n  border-bottom: 1px solid var(--border-color);\n  display: flex;\n  padding: var(--spacing-scale-base) var(--spacing-scale-base);\n}\n.br-menu .menu-header .menu-title {\n  align-items: center;\n  display: flex;\n  flex: 1;\n  margin-left: var(--spacing-scale-base);\n}\n.br-menu .menu-header .menu-title img {\n  max-height: var(--menu-logo);\n}\n.br-menu .menu-header .menu-title img + * {\n  margin-left: var(--spacing-scale-base);\n}\n.br-menu .menu-body ul,\n.br-menu .menu-body li {\n  margin: 0;\n  padding: 0;\n}\n.br-menu .menu-body ul {\n  list-style: none;\n}\n.br-menu .menu-body > .divider {\n  border-bottom: 1px solid var(--border-color);\n}\n.br-menu .menu-body .menu-folder > ul > li:last-child > .menu-item {\n  border-bottom: 1px solid var(--border-color);\n}\n.br-menu .menu-body .menu-folder > .menu-item + ul {\n  background: var(--menu-background-submenu);\n}\n.br-menu .menu-body .menu-folder > .menu-item + ul .menu-item {\n  padding-left: var(--spacing-scale-5x);\n}\n.br-menu .menu-body .drop-menu > .menu-item {\n  border-bottom: 1px solid var(--border-color);\n}\n.br-menu .menu-body .drop-menu.active > .menu-item {\n  border-bottom: 0;\n}\n.br-menu .menu-body .drop-menu > ul {\n  background: var(--menu-background-submenu);\n  display: none;\n}\n.br-menu .menu-body .drop-menu.active > .menu-item:not(:hover) {\n  background-color: var(--background);\n}\n.br-menu .menu-body .drop-menu.active > .menu-item .support .svg-inline--fa,\n.br-menu .menu-body .drop-menu.active > .menu-item .support .fa,\n.br-menu .menu-body .drop-menu.active > .menu-item .support .fab,\n.br-menu .menu-body .drop-menu.active > .menu-item .support .fad,\n.br-menu .menu-body .drop-menu.active > .menu-item .support .fal,\n.br-menu .menu-body .drop-menu.active > .menu-item .support .far,\n.br-menu .menu-body .drop-menu.active > .menu-item .support .fas {\n  transform: rotate(180deg);\n}\n.br-menu .menu-body .drop-menu.active > ul {\n  display: block;\n}\n.br-menu .menu-footer > *:not(:last-child) {\n  border-bottom: 1px solid var(--border-color);\n}\n.br-menu .menu-footer .menu-logos {\n  column-gap: var(--spacing-scale-2x);\n  display: grid;\n  grid-template-columns: 1fr 1fr 1fr;\n  padding: var(--spacing-scale-base) var(--spacing-scale-5x);\n  row-gap: var(--spacing-scale-2x);\n}\n.br-menu .menu-footer .menu-links {\n  --focus-offset: var(--spacing-scale-half);\n  padding: var(--spacing-scale-2x) var(--spacing-scale-5x);\n}\n.br-menu .menu-footer .menu-links a {\n  display: block;\n}\n.br-menu .menu-footer .menu-links a:not(:last-child) {\n  margin-bottom: var(--spacing-scale-2x);\n}\n.br-menu .menu-footer .menu-links a:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-menu .menu-footer .social-network,\n.br-menu .menu-footer .menu-social {\n  padding: var(--spacing-scale-base) var(--spacing-scale-5x);\n}\n.br-menu .menu-footer .social-network .social-network-title,\n.br-menu .menu-footer .menu-social .social-network-title {\n  font-weight: var(--font-weight-semi-bold);\n  margin-bottom: var(--spacing-scale-half);\n}\n.br-menu .menu-footer .social-network .sharegroup,\n.br-menu .menu-footer .menu-social .sharegroup {\n  display: flex;\n}\n.br-menu .menu-footer .menu-info {\n  padding: var(--spacing-scale-2x);\n}\n.br-menu .menu-item {\n  --focus-offset: calc(var(--spacing-scale-half) * -1);\n  background: transparent;\n  display: flex;\n  padding: var(--menu-item-padding) var(--spacing-scale-2x);\n}\n.br-menu .menu-item .icon {\n  margin-right: var(--spacing-scale-2x);\n}\n.br-menu .menu-item .content {\n  flex: 1;\n}\n.br-menu a.menu-item {\n  color: var(--interactive);\n}\n.br-menu .side-menu > ul {\n  background: var(--menu-background-submenu);\n  display: none;\n}\n.br-menu .side-menu.active > .menu-item {\n  --interactive: var(--active);\n  --interactive-rgb: var(--active-rgb);\n  background-color: var(--background);\n  flex-direction: row-reverse;\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-menu .side-menu.active > .menu-item .icon {\n  margin-right: 0;\n}\n.br-menu .side-menu.active > .menu-item .support {\n  margin-right: var(--spacing-scale-2x);\n}\n.br-menu .side-menu.active > .menu-item .support .svg-inline--fa,\n.br-menu .side-menu.active > .menu-item .support .fa,\n.br-menu .side-menu.active > .menu-item .support .fab,\n.br-menu .side-menu.active > .menu-item .support .fad,\n.br-menu .side-menu.active > .menu-item .support .fal,\n.br-menu .side-menu.active > .menu-item .support .far,\n.br-menu .side-menu.active > .menu-item .support .fas {\n  transform: rotate(180deg);\n}\n.br-menu .side-menu.active > ul {\n  display: block;\n}\n.br-menu .side-menu.active .menu-item {\n  padding-left: var(--spacing-scale-2x) !important;\n}\n.br-menu.small .menu-item {\n  --menu-item-padding: var(--menu-item-small);\n}\n.br-menu.medium .menu-item {\n  --menu-item-padding: var(--menu-item-medium);\n}\n.br-menu.large .menu-item {\n  --menu-item-padding: var(--menu-item-large);\n}\n.br-menu.push .menu-trigger,\n.br-menu.push .menu-scrim {\n  display: none;\n}\n@media (min-width: 576px) {\n  .br-menu.push {\n    --menu-zindex: var(--z-index-layer-0);\n  }\n}\n@media (min-width: 576px) {\n  .br-menu.push .menu-header,\n  .br-menu.push .menu-footer {\n    display: none;\n  }\n  .br-menu.push .menu-header[data-visible=true] {\n    display: flex;\n  }\n  .br-menu.push .menu-footer[data-visible=true] {\n    display: block;\n  }\n  .br-menu.push .menu-panel {\n    height: auto;\n  }\n  .br-menu.push .menu-scrim {\n    display: none;\n  }\n  .br-menu.push.active .menu-container {\n    position: static;\n  }\n}\n.br-menu.contextual {\n  --menu-zindex: calc(var(--z-index-layer-3) - 10);\n  overflow: auto;\n}\n.br-menu.contextual .menu-body .menu-folder > .menu-item + ul .menu-item {\n  padding-left: var(--spacing-scale-2x);\n}\n.br-menu.contextual .menu-body .menu-folder > ul > li:last-child > .menu-item {\n  border-bottom: 0;\n}\n.br-menu.contextual .menu-trigger {\n  bottom: 0;\n  left: 0;\n  position: fixed;\n  right: 0;\n  z-index: calc(var(--menu-zindex) - 1);\n}\n.br-menu.contextual .menu-trigger .br-button {\n  --button-radius: 0;\n}\n.br-menu.contextual .menu-container {\n  display: none;\n  flex-direction: column-reverse;\n  position: static;\n}\n.br-menu.contextual .menu-panel {\n  height: auto;\n}\n.br-menu.contextual.active {\n  bottom: 0;\n  display: flex;\n  flex-direction: column;\n  height: 100vh;\n  justify-content: flex-end;\n  left: 0;\n  position: fixed;\n  right: 0;\n  z-index: var(--menu-zindex);\n}\n.br-menu.contextual.active .menu-trigger {\n  position: relative;\n  z-index: calc(var(--menu-zindex) + 1);\n}\n.br-menu.contextual.active .menu-trigger .svg-inline--fa,\n.br-menu.contextual.active .menu-trigger .fa,\n.br-menu.contextual.active .menu-trigger .fab,\n.br-menu.contextual.active .menu-trigger .fad,\n.br-menu.contextual.active .menu-trigger .fal,\n.br-menu.contextual.active .menu-trigger .far,\n.br-menu.contextual.active .menu-trigger .fas {\n  transform: rotate(180deg);\n}\n.br-menu.contextual.active .menu-container {\n  display: flex;\n  overflow: auto;\n}\n@media (min-width: 992px) {\n  .br-menu.contextual .menu-trigger {\n    display: none;\n    position: absolute;\n  }\n  .br-menu.contextual .menu-container {\n    display: block;\n  }\n  .br-menu.contextual.active {\n    height: 100%;\n    position: absolute;\n  }\n}\n.br-menu .menu-item[hidden] {\n  display: none;\n}\n.br-menu .menu-item:disabled {\n  cursor: not-allowed;\n  opacity: var(--disabled);\n}\n.br-menu .menu-item:disabled * {\n  pointer-events: none;\n}\n.br-menu a.menu-item:not(:disabled).active {\n  --interactive: var(--color-dark);\n  --interactive-rgb: var(--color-dark-rgb);\n  background-color: var(--active);\n}\n.br-menu a.menu-item:not(:disabled).active:focus {\n  outline-color: var(--focus-color-dark);\n}\n.br-menu a.menu-item:not(:disabled):not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n\n/*# sourceMappingURL=menu.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/** Classe para instanciar um objeto BRMenu*/\nclass BRMenu {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this.id = this.component.id\n    this.breakpoints = this.component.dataset.breakpoints\n      ? this.component.dataset.breakpoints.split(' ')\n      : ['col-sm-4', 'col-lg-3']\n    this.pushShadow = 'shadow-lg-right'\n    this.trigger = document.querySelector(`[data-target=\"#${this.id}\"]`)\n    this.contextual = this.component.querySelector('[data-toggle=\"contextual\"]')\n    this.dismiss = this.component.querySelectorAll('[data-dismiss=\"menu\"]')\n    this.scrim = this.component.querySelector('.menu-scrim')\n    this.componentFolders = this.component.querySelectorAll('.menu-folder')\n    this.componentSiders = this.component.querySelectorAll('.side-menu')\n    this.componentItems = this.component.querySelectorAll('.menu-item')\n    this.elementOpenMenu = HTMLElement\n    this.inSubmenu = false\n    this.triggerParent = HTMLElement\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._toggleMenu()\n    this._setDropMenu()\n    this._setSideMenu()\n    this._setKeyboardBehaviors()\n    this._setBreakpoints()\n    this._setView()\n    this._addARIAAttributes()\n    window.addEventListener('resize', () => {\n      this._setView()\n    })\n  }\n\n  /**\n   * Define visual do componente\n   * @private\n   */\n  _setView() {\n    const template = document.querySelector('body')\n    const menuContextual = document.querySelector('.menu-trigger')\n    // const panel = document.querySelector('.menu-panel')\n    if (menuContextual && window.innerWidth < 992) {\n      template.classList.add('mb-5')\n    } else {\n      template.classList.remove('mb-5')\n    }\n  }\n\n  /**\n   * Define breakpoints do menu\n   * @private\n   */\n  _setBreakpoints() {\n    if (!this.component.classList.contains('push') && !this.contextual) {\n      this.component.querySelector('.menu-panel').classList.add(...this.breakpoints)\n    }\n  }\n\n  /**\n   * Define ações do teclado\n   * @private\n   */\n  _setKeyboardBehaviors() {\n    // Fechar com tecla ESC\n    this.component.addEventListener('keydown', (event) => {\n      // Código da tecla\n\n      const keyCode = event.code\n      switch (keyCode) {\n        case 'Escape':\n          event.preventDefault()\n\n          if (this.trigger) {\n            this._closeMenu()\n          }\n\n          break\n        case 'ArrowDown':\n          event.preventDefault()\n          this._navigateToNextElment(event.target, 1)\n          break\n        case 'ArrowUp':\n          event.preventDefault()\n          this._navigateToNextElment(event.target, -1)\n          break\n        default:\n          break\n      }\n    })\n    // Fechar com Tab fora do menu\n    if (this.scrim) {\n      // this.scrim.addEventListener('keyup', () => {\n      //   return this._closeMenu()\n      // })\n    }\n  }\n\n  /**\n   * Navega para o próximo elemento na lista com base em um operador.\n   *\n   * @param {HTMLElement} element - O elemento de referência a partir do qual a navegação será realizada.\n   * @param {number} operator - Um operador numérico que indica a direção da navegação.\n   *                             Um valor positivo indica a navegação para baixo, enquanto um valor negativo\n   *                             indica a navegação para cima.\n   */\n  _navigateToNextElment(element, operator) {\n    // Obtém o contêiner pai com base na hierarquia\n    const parentFolder = element.parentNode.closest('.side-menu.active')\n      ? element.parentNode.closest('.side-menu.active')\n      : element.closest('.br-menu')\n    // Obtém todos os elementos irmãos relacionados ao elemento de referência dentro do contêiner pai\n    const elementSiblings =\n      parentFolder.classList.contains('br-menu') || parentFolder.classList.contains('menu-body')\n        ? parentFolder.querySelectorAll(\n            '.menu-body > .menu-item, .menu-body > .menu-folder > .menu-item,.menu-body > .menu-folder.active > .side-menu.active, .menu-body > .menu-folder.active > ul > li > .menu-item'\n          )\n        : parentFolder.querySelectorAll('.side-menu.active > .menu-item,.side-menu.active > ul > li > .menu-item')\n    // Determina a posição do elemento de referência na lista de elementos irmãos\n    const posicao = Array.from(elementSiblings).findIndex((el) => {\n      return el === element\n    })\n\n    // Calcula a nova posição na lista com base no operador\n    const soma = posicao + operator\n\n    // Foca no próximo elemento na lista, ajustando para o início ou o final da lista se necessário\n    if (soma >= 0 && soma < elementSiblings.length) {\n      const nextElement = elementSiblings[soma]\n\n      if (nextElement.getAttribute('role') === 'group' || nextElement.getAttribute('role') === 'tree') {\n        const nextSibling = elementSiblings[soma + operator]\n        nextSibling.focus()\n      } else {\n        nextElement.focus()\n      }\n    } else {\n      // Se a nova posição estiver fora dos limites, foca no primeiro ou no último elemento da lista, dependendo do operador\n      const lastIndex = elementSiblings.length - 1\n      const targetElement = operator === 1 ? 0 : lastIndex\n      const target = elementSiblings[targetElement]\n      target.focus()\n    }\n  }\n\n  /**\n   * Define comportamentos de abrir/fechar menu\n   * @private\n   */\n  _toggleMenu() {\n    const trigger = this.contextual ? this.contextual : this.trigger\n    // Clicar no trigger\n    if (trigger) {\n      trigger.addEventListener('keydown', (event) => {\n        if (event.code === 'Enter' || event.code === 'Space') {\n          event.preventDefault() // Impede o comportamento padrão do botão Enter ou Space\n          // Fechar Menu caso esteja aberto\n          if (this.component.classList.contains('active')) {\n            this._closeMenu()\n          } else {\n            // Abre Menu\n            this._openMenu()\n\n            this._focusOnFirstVisibleItem()\n          }\n        }\n      })\n\n      trigger.addEventListener('click', () => {\n        // Fechar Menu caso esteja aberto\n        if (this.component.classList.contains('active')) {\n          this._closeMenu()\n        } else {\n          this._openMenu()\n          this._focusOnFirstVisibleItem()\n        }\n      })\n    }\n    // Clicar no dismiss\n    for (const close of this.dismiss) {\n      close.addEventListener('click', () => {\n        return this._closeMenu()\n      })\n    }\n  }\n\n  /**\n   *  Focar no primeiro item de nível 1 visível\n   * @private\n   */\n  _focusOnFirstVisibleItem() {\n    const activeMenu = this.component.querySelector('.menu-body .menu-item:not([hidden]):not(.inactive)')\n    if (activeMenu) {\n      activeMenu.focus()\n      activeMenu.scrollIntoView({ block: 'nearest' }) // Foca e traz para a visualização se necessário\n      return\n    }\n\n    const firstVisibleItem = this.component.querySelector('.menu-body > .menu-item:not([hidden]):not(.inactive)')\n\n    if (firstVisibleItem) {\n      firstVisibleItem.focus()\n      firstVisibleItem.scrollIntoView({ block: 'nearest' }) // Foca e traz para a visualização se necessário\n    }\n  }\n\n  /**\n   * Define visual do menu aberto\n   * @private\n   */\n  _openMenu() {\n    this.elementOpenMenu = document.activeElement\n    this.component.classList.add('active')\n    this.component.setAttribute('aria-expanded', 'true')\n\n    if (this.component.classList.contains('push')) {\n      this.component.classList.add(...this.breakpoints, 'px-0')\n    }\n  }\n\n  /**\n   * Define visual do menu fechado\n   * @private\n   */\n  _closeMenu() {\n    this.component.classList.remove('active')\n    if (this.component.classList.contains('push')) {\n      this.component.classList.remove(...this.breakpoints, 'px-0')\n    }\n  }\n\n  /**\n   * Configura Drop Menu para filho imediato de \".menu-folder\"\n   * @private\n   */\n  _setDropMenu() {\n    for (const item of this.component.querySelectorAll('.menu-folder > a.menu-item')) {\n      // Inclui ícone de Drop Menu\n      this._createIcon(item, 'fa-chevron-down')\n      // Configura como Drop Menu\n      item.parentNode.classList.add('drop-menu')\n      //Configura aria indicando que submenu está fechado\n      item.setAttribute('aria-expanded', 'false')\n      // Inicializa Drop Menu\n      this._handleMenuInteraction(item)\n    }\n  }\n\n  /**\n   * Foca no próximo elemento\n   * @private\n   */\n  _focusNextElement() {\n    //lista de elementos que desejamos focar\n    const focussableElements =\n      'a:not([disabled]), button:not([disabled]), input[type=text]:not([disabled]), [tabindex]:not([disabled]):not([tabindex=\"-1\"])'\n    if (document.activeElement) {\n      const focussable = Array.prototype.filter.call(this.component.querySelectorAll(focussableElements), (element) => {\n        // testa a visibilidade e inclui o elemento ativo\n        return element.offsetWidth > 0 || element.offsetHeight > 0 || element === document.activeElement\n      })\n      const index = focussable.indexOf(document.activeElement)\n      const nextElement = focussable[index + 1] || focussable[0]\n      nextElement.focus()\n    }\n  }\n\n  /**\n   * Configura Side Menu para quem não for filho imediato de \".menu-folder\"\n   * @private\n   */\n  _setSideMenu() {\n    for (const ul of this.component.querySelectorAll('a.menu-item + ul')) {\n      if (!ul.parentNode.classList.contains('menu-folder')) {\n        // Inclui ícone de Side Menu\n        this._createIcon(ul.previousElementSibling, 'fa-angle-right')\n        // Configura como Side Menu\n        ul.parentNode.classList.add('side-menu')\n        ul.parentNode.setAttribute('role', 'none')\n        // Inicializa Side Menu\n        this._handleSideMenuInteraction(ul.previousElementSibling)\n      }\n    }\n  }\n\n  /**\n   * Gerencia eventos de cliques e interações por teclado no menu - tecla espaço\n   * @private\n   * @param {object} element - referência ao Objeto que fará a ação\n   */\n  _handleMenuInteraction(element) {\n    if (!element.hasAttribute('data-click-listener')) {\n      element.addEventListener('click', () => {\n        this._toggleDropMenu(element)\n      })\n\n      element.addEventListener('keydown', (event) => {\n        const menuFolder = element.closest('.menu-folder')\n        const menuItem = menuFolder.querySelector('a.menu-item')\n\n        if (menuFolder) {\n          if (event.key === ' ' || event.key === 'Spacebar') {\n            if (menuItem && menuItem.classList.contains('focus-visible')) {\n              event.preventDefault()\n              this._toggleDropMenu(element)\n            }\n          }\n          if (event.key === '2') {\n            // event.preventDefault()\n\n            this._toggleDropMenu(element)\n          }\n        }\n      })\n\n      element.setAttribute('data-click-listener', 'true')\n    }\n  }\n\n  /**\n   * Muda estado do Drop Menu - aberto/fechado\n   * @private\n   * @param {object} element - referência ao Objeto que fará a ação\n   */\n  _toggleDropMenu(element) {\n    if (element.parentNode.classList.contains('active')) {\n      // this.inSubmenu = false\n      this._closeMenuElement(element)\n    } else {\n      element.parentNode.classList.add('active')\n      element.setAttribute('aria-expanded', 'true')\n\n      this.inSubmenu = true\n      element.parentElement.querySelectorAll('ul li ul a').forEach((menuItem) => {\n        this.triggerParent = menuItem.parentElement\n        menuItem.addEventListener('keydown', (event) => {\n          const { parentElement } = menuItem.parentElement\n          const keyCode = event.code\n\n          switch (keyCode) {\n            case 'Escape':\n              event.preventDefault()\n              this._backMenu(parentElement)\n              break\n            case 'Backspace':\n              event.preventDefault()\n              this._backMenu(parentElement)\n              break\n            case 'ArrowLeft':\n              event.preventDefault()\n              this._backMenu(parentElement)\n              break\n            default:\n              break\n          }\n        })\n      })\n    }\n  }\n\n  _backMenu(parentElement) {\n    //\n\n    parentElement.parentElement.querySelector('[data-click-listener]').click()\n  }\n\n  _closeMenuElement(element) {\n    element.parentNode.classList.remove('active')\n    element.setAttribute('aria-expanded', 'false')\n  }\n\n  /**\n   * Gerencia eventos de cliques e interações por teclado no Side Menu - tecla espaço\n   * @private\n   * @param {object} element - referência ao Objeto que fará a ação\n   */\n  _handleSideMenuInteraction(element) {\n    // Verifica se o elemento já possui click listener através de um atributo especial\n    if (!element.hasAttribute('data-click-listener')) {\n      element.addEventListener('click', () => {\n        this.inSubmenu = false\n        this._toggleSideMenu(element)\n      })\n\n      element.addEventListener('keydown', (event) => {\n        const sideMenu = element.closest('.side-menu')\n        const menuItem = sideMenu.querySelector('a.menu-item')\n\n        if (sideMenu) {\n          if (event.key === ' ' || event.key === 'Spacebar') {\n            if (menuItem && menuItem.classList.contains('focus-visible')) {\n              event.preventDefault()\n              this._toggleSideMenu(element)\n            }\n          }\n        }\n      })\n\n      element.setAttribute('data-click-listener', 'true')\n    }\n  }\n\n  /**\n   * Muda estado do Side Menu - aberto/fechado\n   * @private\n   * @param {object} element - referência ao Objeto que fará a ação\n   */\n  _toggleSideMenu(element) {\n    this._hideItems(element)\n\n    // Mostra itens do Side Menu ativo\n    element.setAttribute('aria-expanded', 'true')\n    this._showItems(element.parentNode)\n\n    // Fecha Side Menu caso esteja aberto\n    if (element.parentNode.classList.contains('active')) {\n      this._closeSideMenu(element)\n      element.focus()\n      return\n    }\n\n    // Abre Side Menu\n    element.parentNode.classList.add('active')\n\n    // Foca no primeiro item do Side Menu\n    const submenu = element.nextElementSibling\n    if (submenu) {\n      const firstMenuItem = submenu.querySelector('.menu-item')\n      if (firstMenuItem) {\n        firstMenuItem.focus()\n      }\n    }\n  }\n\n  /**\n   * Fecha Side Menu\n   * @private\n   * @param {object} element - referência ao Objeto que fará a ação\n   */\n  _closeSideMenu(element) {\n    element.parentNode.classList.remove('active')\n    element.setAttribute('aria-expanded', 'false')\n    // Verifica se existe Side Menu anterior, caso contrário mostra todos os itens de volta\n    const parentFolder = element.parentNode.closest('.side-menu.active')\n      ? element.parentNode.closest('.side-menu.active')\n      : element.closest('.menu-body')\n    this._showItems(parentFolder)\n  }\n\n  /**\n   * Esconde os elementos proximos a referencia\n   * @private\n   * @param {object} element - referencia ao Objeto que fará a ação\n   */\n  _hideItems(element) {\n    for (const item of element.closest('.menu-body').querySelectorAll('.menu-item')) {\n      item.setAttribute('hidden', '')\n    }\n  }\n\n  /**\n   * Mostra os elementos proximos a referencia\n   * @private\n   * @param {object} element - referência ao Objeto que fará a ação\n   */\n  _showItems(element) {\n    for (const item of element.querySelectorAll('.menu-item')) {\n      item.removeAttribute('hidden')\n    }\n  }\n\n  /**\n   * Cria icone filho a referencia\n   * @private\n   * @param {object} element - referência ao Objeto pai\n   * @param {string} icon - nome da classe font awesome do ícone\n   */\n  _createIcon(element, icon) {\n    // Verifica se já existe container para o ícone\n    if (!element.querySelectorAll('span.support').length) {\n      const menuIconContainer = document.createElement('span')\n      menuIconContainer.classList.add('support')\n\n      const menuIcon = document.createElement('i')\n      menuIcon.classList.add('fas')\n      menuIcon.classList.add(icon)\n      menuIcon.setAttribute('aria-hidden', 'true')\n\n      menuIconContainer.appendChild(menuIcon)\n      element.appendChild(menuIconContainer)\n    }\n  }\n\n  /**\n   * Adiciona atributos role=menu e role=menuitem com base na hierarquia dos elementos\n   * @private\n   */\n  _addARIAAttributes() {\n    // Adiciona atributo role=\"menubar\" à classe .menu-body\n    const menuBody = this.component.querySelector('.menu-body')\n    // menuBody.setAttribute('role', 'menubar')\n    menuBody.setAttribute('role', 'tree')\n    if (this.contextual) {\n      menuBody.setAttribute('role', 'menubar')\n    }\n\n    // Adiciona atributo role=\"group\" nos elementos .menu-item que são filhos de .menu-folder e não são drop-down\n    const nonDropdownItems = this.component.querySelectorAll('.menu-folder:not(.drop-menu) > .menu-item')\n    nonDropdownItems.forEach((item) => {\n      item.setAttribute('role', 'tree')\n      if (this.contextual) {\n        item.setAttribute('role', 'menubar')\n      }\n    })\n\n    // Adiciona atributo role=\"menuitem\" somente aos elementos <a> com a classe .menu-item que não têm .menu-folder como pai\n    const menuItems = this.component.querySelectorAll('.menu-folder.drop-menu > a.menu-item, li > a.menu-item')\n    menuItems.forEach((item) => {\n      item.setAttribute('role', 'treeitem')\n      if (this.contextual) {\n        item.setAttribute('role', 'menuitem')\n      }\n    })\n\n    // Adiciona atributo role=\"menu\" e aria-label nos elementos <ul> que são filhos de .side-menu\n    const sideMenuLists = this.component.querySelectorAll('.side-menu > ul')\n    sideMenuLists.forEach((list) => {\n      const menuItem = list.parentNode.querySelector('.menu-item .content')\n      const menuItemText = menuItem.textContent.trim()\n\n      list.setAttribute('role', 'group')\n      list.setAttribute('aria-label', menuItemText)\n    })\n\n    // Adiciona atributo role=\"menu\" e aria-label nos elementos <ul> que são filhos de .menu-folder\n    const menuFolderLists = this.component.querySelectorAll('.menu-folder > ul')\n    menuFolderLists.forEach((list) => {\n      const menuItem = list.parentNode.querySelector('.menu-item .content')\n      const menuItemText = menuItem.textContent.trim()\n      list.setAttribute('role', 'tree')\n      if (this.contextual) {\n        list.setAttribute('role', 'menubar')\n      }\n      list.setAttribute('aria-label', menuItemText)\n    })\n\n    const sideMenuItems = this.component.querySelectorAll('li.side-menu > .menu-item')\n    for (const submenu of sideMenuItems) {\n      submenu.setAttribute('aria-haspopup', 'true')\n      submenu.setAttribute('aria-expanded', 'false')\n    }\n\n    const folderMenuItems = this.component.querySelectorAll('.menu-folder.drop-menu > .menu-item')\n    for (const submenu of folderMenuItems) {\n      submenu.setAttribute('aria-haspopup', 'true')\n      submenu.setAttribute('aria-expanded', 'false')\n    }\n  }\n}\n\nexport default BRMenu",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Menu Principal Flutuando (Off Canvas)",
+    "arquivo": "menu-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Menu Principal Empurrando (Push)",
+    "arquivo": "menu-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Agrupamentos de items",
+    "arquivo": "menu-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "menu-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Menu Contextual",
+    "arquivo": "menu-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrMenu",
+  "api": {
+   "interface": "BrMenuProps",
+   "props": [
+    {
+     "nome": "systemLogoUrl",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Logo do sistema para ser exibido no cabeçalho do menu."
+    },
+    {
+     "nome": "systemName",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do sistema para ser exibido no cabeçalho do menu."
+    },
+    {
+     "nome": "contextualTriggerTitle",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Título do botão de acionamento do menu contextual."
+    },
+    {
+     "nome": "data",
+     "tipo": "IMenuItem[]",
+     "padrao": "",
+     "descricao": "Array de itens do menu principal."
+    },
+    {
+     "nome": "logos",
+     "tipo": "IMenuLogo[]",
+     "padrao": "",
+     "descricao": "Array de logos para serem exibidos no rodapé do menu."
+    },
+    {
+     "nome": "externalLinks",
+     "tipo": "IMenuLink[]",
+     "padrao": "",
+     "descricao": "Array de links externos para serem exibidos no rodapé do menu."
+    },
+    {
+     "nome": "socialNetworks",
+     "tipo": "ISocialNetwork[]",
+     "padrao": "",
+     "descricao": "Array de redes sociais para serem exibidas no rodapé do menu."
+    },
+    {
+     "nome": "info",
+     "tipo": "React.ReactNode",
+     "padrao": "",
+     "descricao": "Conteúdo adicional para ser exibido no rodapé do menu."
+    },
+    {
+     "nome": "type",
+     "tipo": "\"normal\" | \"push\" | \"contextual\"",
+     "padrao": "\"normal\"",
+     "descricao": "Tipo do menu: normal (padrão), push (empurra o conteúdo) ou contextual (fixo na parte inferior)."
+    },
+    {
+     "nome": "startActive",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Define se o menu deve iniciar aberto."
+    },
+    {
+     "nome": "shadow",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Define se o menu deve ter sombra."
+    },
+    {
+     "nome": "closable",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define se o menu pode ser fechado através de um botão."
+    },
+    {
+     "nome": "density",
+     "tipo": "\"small\" | \"normal\" | \"large\"",
+     "padrao": "\"normal\"",
+     "descricao": "Densidade do menu: small (pequeno), normal (padrão) ou large (grande)."
+    },
+    {
+     "nome": "showFooter",
+     "tipo": "boolean",
+     "padrao": "true",
+     "descricao": "Define se o rodapé do menu deve ser exibido."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrMenu, { BrMenuProps } from \".\";\nimport BrButton from \"../BrButton\";\n\nexport default {\n  title: \"Navegação/Menu\",\n  component: BrMenu,\n  args: {\n    closable: true,\n    id: \"main-navigation\",\n    systemName: \"Nome da aplicação\",\n    systemLogoUrl: \"https://www.gov.br/ds/assets/img/govbr-logo.png\",\n    data: [\n      {\n        label: \"Página Inicial\",\n        icon: \"home\",\n        onClick: () => alert(\"Página Inicial\"),\n        divider: true,\n      },\n      {\n        label: \"Folder\",\n        icon: \"calendar\",\n        submenu: [\n          {\n            label: \"Sub Folder 1\",\n            onClick: () => alert(\"Sub Folder 1\"),\n            icon: \"moon\",\n          },\n          {\n            label: \"Sub Folder 2\",\n            icon: \"sun\",\n            submenu: [\n              {\n                label: \"Sub Sub Folder 1\",\n                icon: \"wifi\",\n                onClick: () => alert(\"Sub Sub Folder 1\"),\n              },\n            ],\n          },\n        ],\n      },\n    ],\n    logos: [\n      {\n        src: \"https://www.gov.br/ds/assets/img/govbr-logo.png\",\n        alt: \"Logo 01\",\n      },\n      {\n        src: \"https://www.gov.br/ds/assets/img/govbr-logo.png\",\n        alt: \"Logo 02\",\n      },\n    ],\n    externalLinks: [\n      {\n        link: \"https://google.com/\",\n        label: \"Link externo 01\",\n      },\n      {\n        link: \"https://google.com/\",\n        label: \"Link externo 02\",\n      },\n    ],\n    socialNetworks: [\n      {\n        link: \"#\",\n        icon: \"fab fa-facebook-f\",\n        name: \"Facebook\",\n      },\n      {\n        link: \"#\",\n        icon: \"fab fa-twitter\",\n        name: \"Twitter\",\n      },\n      {\n        link: \"#\",\n        icon: \"fab fa-linkedin-in\",\n        name: \"Linkedin\",\n      },\n      {\n        link: \"#\",\n        icon: \"fab fa-whatsapp\",\n        name: \"Whatsapp\",\n      },\n    ],\n    info: (\n      <div className=\"text-center text-down-01\">\n        Todo o conteúdo deste site está publicado sob a licença{\" \"}\n        <strong>Creative Commons Atribuição-SemDerivações 3.0</strong>\n      </div>\n    ),\n  },\n} as Meta<BrMenuProps>;\n\nconst Template: Story<BrMenuProps> = (args) => (\n  <>\n    <BrButton data-target=\"#main-navigation\" icon=\"bars\" size=\"small\">\n      Ativar menu\n    </BrButton>\n    <BrMenu {...args} />\n  </>\n);\n\nconst TemplateSingle: Story<BrMenuProps> = (args) => <BrMenu {...args} />;\n\nexport const Normal = Template.bind({});\n\nexport const Push = Template.bind({});\nPush.args = { type: \"push\", closable: undefined };\n\nexport const PushInitOpen = TemplateSingle.bind({});\nPushInitOpen.args = { type: \"push\", showFooter: true, closable: undefined, startActive: true };\nPushInitOpen.storyName = \"Push iniciando aberto e com rodapé\";\n\nexport const Contextual = Template.bind({});\nContextual.args = { type: \"contextual\", contextualTriggerTitle: \"Menu contextual\" };"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-menu",
+   "descricao": "O `br-menu` organiza a navegação lateral da aplicação em gaveta retrátil ou barra fixa.\n\nUse `is-open` para controlar a visibilidade, ou chame os métodos `open()`, `close()` e `toggle()`. Estruture a navegação com os subcomponentes `br-menu-header`, `br-menu-group`, `br-menu-list` e `br-menu-item`.\n\n```html\n<br-menu id=\"menu-principal\">\n  <div slot=\"header\">\n    <br-menu-header title-text=\"Menu Principal\"></br-menu-header>\n  </div>\n  <br-menu-list>\n    <br-menu-item>\n      <br-menu-link href=\"/inicio\">Início</br-menu-link>\n    </br-menu-item>\n    <br-menu-item>\n      <br-menu-link href=\"/servicos\">Serviços</br-menu-link>\n    </br-menu-item>\n  </br-menu-list>\n</br-menu>\n```\n\n### Quando usar\n\n- Menus com hierarquia de seções, grupos ou múltiplos níveis de páginas.\n- Navegação lateral que precisa ser recolhida em telas móveis com fechamento por máscara (`br-scrim`).\n\n### Quando evitar\n\n- Poucos itens que cabem diretamente no cabeçalho: use `br-header`.\n- Alternar visões na mesma página: use `br-tab`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/menu?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "breakpoints",
+     "tipo": "string",
+     "padrao": "''",
+     "descricao": "Classes de coluna do grid GovBR para definir a largura responsiva do painel sobreposto.\nExemplo: `col-sm-4 col-lg-3`. Os modos `push`, `fixed` e `contextual` não usam esta propriedade.\nQuando vazia, o painel ocupa a largura disponível."
+    },
+    {
+     "nome": "push",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define se o menu deve usar comportamento push.\nQuando ativado, o menu permanece fixo na lateral e empurra o conteúdo principal."
+    },
+    {
+     "nome": "fixed",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Mantém o menu como uma barra lateral fixa quando estiver aberto.\nO menu continua podendo ser ocultado alterando `isOpen` ou chamando `close()`.\nA largura padrão é `20rem`, limitada à viewport, e pode ser sobrescrita\npela variável CSS `--menu-fixed-width`."
+    },
+    {
+     "nome": "is-open",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define se o painel do menu está aberto/visível.\nEm modo push, esta propriedade permite controle externo da visibilidade.\nO nome permanece porque o método público `open()` já ocupa a propriedade `open` no host."
+    },
+    {
+     "nome": "contextual",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define se o menu deve usar comportamento contextual (aparece na parte inferior).\nQuando ativado, o menu é posicionado na parte inferior da tela em dispositivos móveis."
+    },
+    {
+     "nome": "density",
+     "tipo": "MenuDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade dos itens do menu, alterando o espaçamento interno.\n- `small` (densidade alta): itens mais compactos\n- `medium` (padrão): equilíbrio entre economia de espaço e separação\n- `large` (densidade baixa): maior espaçamento (recomendado em touch)\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "social-title",
+     "tipo": "string",
+     "padrao": "'Redes Sociais'",
+     "descricao": "Título da seção de redes sociais exibida no rodapé do menu.\nUtilize esta propriedade para personalizar o texto que aparece acima dos ícones sociais."
+    },
+    {
+     "nome": "contextual-label",
+     "tipo": "string",
+     "padrao": "'Menu Contextual'",
+     "descricao": "Rótulo do botão trigger do menu contextual.\nExibido apenas em modo contextual e em telas menores (mobile)."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para o conteúdo principal do menu (menu-list, menu-group e menu-item)."
+    },
+    {
+     "nome": "header",
+     "descricao": "Slot para o cabeçalho do menu, exibido apenas em modo não contextual e não push."
+    },
+    {
+     "nome": "logo",
+     "descricao": "Slot para logotipos de parceiros no rodapé."
+    },
+    {
+     "nome": "link",
+     "descricao": "Slot para links externos no rodapé (use br-menu-link)."
+    },
+    {
+     "nome": "social",
+     "descricao": "Slot para ícones de redes sociais no rodapé."
+    },
+    {
+     "nome": "info",
+     "descricao": "Slot para informações adicionais no rodapé."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brMenuStateChange",
+     "descricao": "Evento emitido quando o menu abre ou fecha."
+    },
+    {
+     "nome": "brMenuOpenChange",
+     "descricao": "Evento emitido quando o menu abre ou fecha.\n`detail.open` contém o estado concluído e `detail.sourceId` identifica a instância pelo `id` ou `customId`."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-menu-group",
+    "descricao": "Agrupa itens de menu sob um título ou categoria comum. Use dentro do `br-menu`.\n\nDefina o título do grupo pelo slot `label` ou pela propriedade `label`. Insira a lista de itens (`br-menu-list`) no slot padrão.",
+    "atributos": [
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Rótulo visual do grupo. O elemento não entra na ordem de foco."
+     },
+     {
+      "nome": "divider",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Exibe uma linha separadora antes do grupo."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Itens do grupo."
+     }
+    ],
+    "eventos": []
+   },
+   {
+    "tag": "br-menu-header",
+    "descricao": "Cabeçalho do menu lateral com título e botão de fechar. Use no slot `header` do `br-menu`.\n\nDefina o título da área em `title-text`. O botão de fechar emite o fechamento para o `br-menu` pai.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "logo-src",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL da imagem do logo no cabeçalho do menu"
+     },
+     {
+      "nome": "logo-alt",
+      "tipo": "",
+      "padrao": "'Logo'",
+      "descricao": "Texto alternativo para a imagem do logo"
+     },
+     {
+      "nome": "signature",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto de identificação do site ou sistema"
+     }
+    ],
+    "slots": [
+     {
+      "nome": "logo",
+      "descricao": "Slot para logo personalizado no cabeçalho."
+     },
+     {
+      "nome": "signature",
+      "descricao": "Slot para a assinatura personalizada do sistema."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brMenuToggle",
+      "descricao": "Evento emitido para alternar o estado do menu"
+     }
+    ]
+   },
+   {
+    "tag": "br-menu-info",
+    "descricao": "Exibe informações de apoio (versão do sistema, dados do usuário ou licença) no menu. Use no slot `info` ou no rodapé do `br-menu`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "info",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Informações adicionais em formato de texto"
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para conteúdo personalizado no lugar do texto padrão de informações."
+     }
+    ],
+    "eventos": []
+   },
+   {
+    "tag": "br-menu-item",
+    "descricao": "Representa uma linha de navegação ou botão de submenu dentro do `br-menu-list`.\n\nColoque um `br-menu-link` ou texto no slot padrão. Para submenus multiníveis, adicione a lista filha no interior do item.",
+    "atributos": [
+     {
+      "nome": "icon",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador legado do ícone exibido no item do menu.\nNomes simples conhecidos são resolvidos pelo registro SVG local; para\nclasses CSS, SVGs ou bibliotecas externas, prefira o slot `icon`."
+     },
+     {
+      "nome": "href",
+      "tipo": "",
+      "padrao": "'#'",
+      "descricao": "URL de destino do link do item do menu.\nUtilize esta propriedade para definir o endereço para onde o usuário será direcionado ao clicar no item."
+     },
+     {
+      "nome": "target",
+      "tipo": "BrLinkTarget",
+      "padrao": "'_self'",
+      "descricao": "Define como o link será aberto.\n- `_self`: abre no mesmo contexto de navegação (padrão)\n- `_blank`: abre em nova aba ou janela\n- `_parent`: abre no contexto pai\n- `_top`: abre no contexto de nível superior\nValores inválidos usam `_self`."
+     },
+     {
+      "nome": "divider",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Define se o item deve exibir um divisor visual.\nQuando ativado, adiciona uma linha separadora para organizar visualmente os itens do menu."
+     },
+     {
+      "nome": "active",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Define se o item do menu está ativo/selecionado.\nQuando ativado, aplica estilos visuais para destacar o item como atual ou selecionado."
+     },
+     {
+      "nome": "display-mode",
+      "tipo": "MenuItemDisplayMode",
+      "padrao": "'none'",
+      "descricao": "Define o modo de exibição do item, controlando os ícones de expansão.\n- `accordion`: exibe setas para cima/baixo (usado em menus de nível 0).\n- `drill-down`: exibe seta para a direita (usado em menus de níveis 1+).\n- `none`: não exibe ícones de expansão.\nValores inválidos usam `none`."
+     },
+     {
+      "nome": "expanded",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Indica se o item está expandido para fins de acessibilidade (ARIA).\nEste estado é controlado externamente (por exemplo, por br-menu-list).\nNão altera o estado visual de \"active\"."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos.\nValores inválidos usam `native`."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Conteúdo textual principal exibido no item de menu."
+     },
+     {
+      "nome": "icon",
+      "descricao": "Ícone personalizado. Quando preenchido, substitui o ícone definido por `icon`."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   },
+   {
+    "tag": "br-menu-link",
+    "descricao": "Hiperlink de navegação dentro do `br-menu`. Use dentro de um `br-menu-item` ou no rodapé do menu.\n\nAponte o destino em `href`. Para destinos externos, use `target=\"_blank\"`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL do link."
+     },
+     {
+      "nome": "target",
+      "tipo": "BrLinkTarget",
+      "padrao": "'_self'",
+      "descricao": "Destino do link."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+     },
+     {
+      "nome": "titulo",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Título do link"
+     },
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto do link. Quando informado, tem precedência sobre `titulo`."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "icon",
+      "descricao": "Slot para ícone personalizado do link."
+     },
+     {
+      "nome": "url",
+      "descricao": "Slot para o texto exibido no link."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brLinkClick",
+      "descricao": "Evento emitido quando o link externo é clicado."
+     },
+     {
+      "nome": "brMenuLinkClick",
+      "descricao": "Evento emitido quando o link externo é clicado."
+     },
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   },
+   {
+    "tag": "br-menu-list",
+    "descricao": "Lista de itens de navegação dentro do `br-menu` ou `br-menu-group`.\n\nInsira os elementos `br-menu-item` no slot padrão para compor a lista navegável.",
+    "atributos": [
+     {
+      "nome": "icon",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador legado do ícone exibido no item principal do menu.\nNomes simples conhecidos são resolvidos pelo registro SVG local; para\nclasses CSS, SVGs ou bibliotecas externas, prefira o slot `icon`."
+     },
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto do label do item do menu.\nUtilize esta propriedade para definir o texto que será exibido no item do menu."
+     },
+     {
+      "nome": "menu-level",
+      "tipo": "",
+      "padrao": "0",
+      "descricao": "Nível do menu na hierarquia de navegação.\nUtilizado para determinar o comportamento do menu (acordeão para nível 0, drill-down para níveis superiores)."
+     },
+     {
+      "nome": "divider",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Define se o item deve exibir um divisor visual.\nQuando ativado, adiciona uma linha separadora para organizar visualmente os itens do menu."
+     },
+     {
+      "nome": "expanded",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Define se o menu-list inicia expandido.\nÚtil para manter agrupamentos abertos por padrão no menu contextual."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Itens filhos renderizados no conteúdo do grupo."
+     },
+     {
+      "nome": "icon",
+      "descricao": "Ícone personalizado do item principal. Quando preenchido, substitui `icon`."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "folderToggled",
+      "descricao": "Emitido quando um folder é expandido ou recolhido no nível 0 (comportamento acordeão)."
+     },
+     {
+      "nome": "navigateToSubmenu",
+      "descricao": "Emitido quando navegando para um submenu nos níveis 1+ (comportamento drill-down)."
+     }
+    ]
+   },
+   {
+    "tag": "br-menu-logo",
+    "descricao": "Exibe o logotipo institucional no interior do `br-menu`. Use no cabeçalho ou rodapé do menu.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "src",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL da imagem"
+     },
+     {
+      "nome": "fallback-src",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL opcional usada uma única vez quando `src` falha."
+     },
+     {
+      "nome": "alt",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto alternativo da imagem"
+     },
+     {
+      "nome": "width",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Largura da imagem (com unidade, ex: '100px', '50%')"
+     },
+     {
+      "nome": "height",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Altura da imagem (com unidade, ex: '80px', 'auto')"
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para logo ou conteúdo que substitui a imagem padrão."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brMenuLogoError",
+      "descricao": "Emitido quando a imagem principal e o fallback falham."
+     },
+     {
+      "nome": "brMenuLogoError",
+      "descricao": ""
+     }
+    ]
+   },
+   {
+    "tag": "br-menu-social",
+    "descricao": "Bloco de canais e redes sociais institucionais dentro do `br-menu`. Use no slot `social` ou rodapé do menu.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL do link."
+     },
+     {
+      "nome": "target",
+      "tipo": "BrLinkTarget",
+      "padrao": "'_self'",
+      "descricao": "Target do link quando href é fornecido.\nAceita `_self`, `_blank`, `_parent` ou `_top`. Valores inválidos usam `_self`."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos.\nValores inválidos usam `native`."
+     },
+     {
+      "nome": "aria-label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Define o rótulo acessível usado por tecnologias assistivas."
+     },
+     {
+      "nome": "icon",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Nome do ícone Font Awesome 5 Free presente no cache local, sem o prefixo\n`fa-brands:` (ex.: `facebook-f`). Use o slot `icon` para conteúdo próprio."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "icon",
+      "descricao": "Slot para ícone personalizado da rede social."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brSocialClick",
+      "descricao": "Evento emitido quando o link de rede social é clicado."
+     },
+     {
+      "nome": "brMenuSocialClick",
+      "descricao": "Evento emitido quando o link de rede social é clicado."
+     },
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   }
+  ]
+ }
+}

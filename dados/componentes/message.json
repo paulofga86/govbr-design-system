@@ -1,0 +1,245 @@
+{
+ "id": "message",
+ "tipo": "componente",
+ "titulo": "Message (Mensagem)",
+ "resumo": "O Message (Mensagem) é um Componente de Interface que tem como finalidade proporcionar feedback ao usuário sobre o que ocorre no sistema.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/message",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>O <em>Message</em> (Mensagem) é um Componente de Interface que tem como finalidade proporcionar <em>feedback</em> ao usuário sobre o que ocorre no sistema.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize o <em>Message</em> quando houver a necessidade de transmitir qualquer informação ao usuário em decorrência de interações com o sistema, ou em decorrência de eventos previamente programados pelo sistema.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>Message</em> é composto pelos seguintes elementos:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Superfície do Message</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Ícones</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Título do Message</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Mensagem</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Botão Fechar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Superfície do <em>Message</em> (Obrigatório)</h4>\n<p>A Superfície do <em>Message</em> é o elemento do <em>Componente Message</em> que agrupará todos os outros elementos que o compõe e que estão previamente listadas na anatomia. A Superfície do <em>Message</em> tem a função de definir semanticamente o tipo de mensagem está sendo transmitida, além de destacar a mensagem sobre todos os outros elementos da <em>interface</em>.</p>\n<p>Logo, a Superfície do <em>Message</em> pode ser apresentada em diferentes cores, com funções semânticas. Veja mais detalhes em <a href=\"https://www.gov.br/ds/fundamentos-visuais/estados\">Fundamento Estados</a>.</p>\n<p><strong>Atenção:</strong> a Superfície do <em>Message</em> pode variar de tamanho em decorrência do Tipo do <em>Message</em>, conteúdo interno, ou tamanho da tela. Consulte detalhes na seção <em>Comportamentos</em>.</p>\n<h4>2. Ícones (Opcional)</h4>\n<p>O <em>Ícone</em> é um elemento opcional do <em>Componente Message</em> e tem a função de reforçar o <em>Estado Semântico</em> da mensagem. É recomendável utilizar estas categorias de <em>Ícones</em>, correspondente a cada <em>Estado</em> <em>Semântico</em> da mensagem e correspondente a ação desejada. Observe abaixo:</p>\n<p>A - Sucesso - (<em>Check-Circle</em>)\nB - Alerta - (<em>Exclamation-Triangle</em>)\nC - Erro - (<em>Times-Circle</em>)\nD - Informação - (<em>Info-Circle</em>)\nE - Ação Fechar - (<em>Times</em>)</p>\n<p>Consulte maiores detalhes e referências na seção <em>Design Tokens</em>.</p>\n<h5>Posição dos Ícones</h5>\n<p>Os ícones de função semântica devem ser posicionados à esquerda na Superfície do <em>Message</em>, enquanto o <em>Botão Fechar</em>, deve ser posicionado no topo e à direita.</p>\n<p>A - Ícones de função semântica\nB - Ícone de ação <em>Fechar</em></p>\n<h4>3. Título do Message (Opcional)</h4>\n<p>O Título do <em>Message</em> é um elemento opcional e serve dar destaque à mensagem textual. É utilizado logo no início do texto ou acima dele. Geralmente se utiliza uma palavra ou pequena frase de efeito, resumindo a ideia da descrição textual.</p>\n<p>O Título do <em>Message</em> pode ser posicionado:</p>\n<p>A - No início, na mesma linha da mensagem;</p>\n<p>B - No início, acima da mensagem.</p>\n<h5>Tom e Voz do Título</h5>\n<p>É recomendável utilizar uma palavra ou pequena frase que sintetize toda ideia descrita na mensagem.</p>\n<h4>4. Mensagem (Obrigatório)</h4>\n<p>A mensagem é o elemento essencial e obrigatório do <em>Componente Message</em>. Através dela é transmitida ao usuário a informação de <em>feedback</em> do sistema.</p>\n<h5>Tom e Voz da Mensagem</h5>\n<p>Deve-se optar por um texto curto, claro e objetivo, compreendendo toda informação necessária ao usuário.</p>\n<h4>5. Botão Fechar (Opcional)</h4>\n<p>Este elemento é o <strong>Componente Botão - Ênfase Terciária de Alta Densidade</strong>. É um elemento opcional e tem a função de ocultar o Componente <em>Message</em> da tela. É um recurso útil por oferecer ao usuário a opção de liberar mais espaço em tela após ler a mensagem.</p>\n<p>No tipo <strong>Mensagem Contextual</strong>, não existe a opção de utilização do <em>Botão Fechar</em>. Utilize o <strong>Botão Fechar</strong> apenas no Tipo de <em>Message</em> Padrão.</p>\n<p><strong>Atenção:</strong> Geralmente, quando a mensagem possui um conteúdo muito importante, não é recomendável utilizar o <strong>Botão Fechar</strong>, garantindo que o conteúdo esteja sempre visível ao usuário, porém, não é uma ação obrigatória.</p>\n<hr />\n<h2>Tipos</h2>\n<h3>1. Mensagem Tipo Padrão</h3>\n<p>A Mensagem Tipo Padrão é utilizada quando há a necessidade de oferecer ao usuário um <em>feedback</em> de contexto global, ou seja, que tenha relação com um processo ou interação referente à tela ou seção em que o usuário está interagindo.</p>\n<h3>2. Mensagem Tipo Contextual</h3>\n<p>A <strong>Mensagem Tipo Contextual</strong> é utilizada quando o <em>feedback</em> está relacionado a algum elemento ou componente dentro de uma tela ou seção. Refere-se diretamente à ação do usuário sobre algum <strong>Componente</strong>.</p>\n<p>Por exemplo, a mensagem de validação de campo de texto é uma <em>Mensagem Contextual</em>.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<p>A Superfície do <em>Message</em> se estenderá até o limite à direita da tela, oferecendo espaço ao texto da mensagem. Quando o espaço da tela for menor que a largura do texto da mensagem, a Superfície do <em>Message</em> também se estenderá até o limite, porém sua altura também será aumentada, acompanhando a quebra de linha do texto da mensagem. Observe abaixo.</p>\n<p><strong>Atenção:</strong> É importante notar que a posição do <em>Botão Fechar</em> permanece a mesma, enquanto o <em>Ícone</em> de função semântica será posicionado centralizado na vertical, enquanto a <em>Superfície do Message</em> aumentar sua altura.</p>\n<h3>2. Superfície do <em>Message</em> x Quebra de Linha</h3>\n<p>Quando o tamanho da mensagem de texto for maior que a largura da tela, o comportamento padrão é que ocorra quebra de linha na mensagem, aumentando a altura da <strong>Superfície do Message</strong>.</p>\n<p>A - A mensagem é menor que a largura da tela: a <strong>Superfície do Message</strong> mantém sua altura padrão e sua largura se estende até o final da tela;</p>\n<p>B - A mensagem é maior que a largura da tela: a <strong>Superfície do Message</strong> mantém sua largura até o limite da tela enquanto que sua altura acompanha o texto.</p>\n<p>B e C - O <strong>Botão Fechar</strong> permanece na mesma posição, enquanto o <strong>Ícone</strong> de função semântica se mantém centralizado na vertical da <strong>Superfície do Message</strong>.</p>\n<p>Na <em>Mensagem Contextual</em> a Superfície do <em>Message</em> acompanha sempre o conteúdo interno em sua largura e altura, porém a <em>Superfície do Message</em> tem seu limite relacionado à largura do <em>Componente</em> ao qual se refere. Observe a imagem acima.</p>\n<p>D - A <em>Superfície do Message</em> tem sua largura relacionada ao tamanho do texto;</p>\n<p>E - A Superfície do <em>Message</em> acompanha o tamanho do texto até o limite de largura do <em>Componente</em> ao qual está relacionado.</p>\n<p>F - Quando o tamanho do texto da mensagem for maior que a largura do <em>Componente</em> relacionado, ocorre a quebra de linha e a altura da Superfície do <em>Message</em> acompanha a altura do texto.</p>\n<h3>3. Posicionamento</h3>\n<p>Existem duas formas de posicionamento para as <em>mensagens do tipo padrão</em>. Deverão ser apresentados de acordo com a necessidade de uso. São elas: <em>Mensagem para uso global</em> e <em>Mensagem para uso direcionado</em>.</p>\n<h4>Mensagem para uso global</h4>\n<p>A informação deste tipo de notificação, deve, de forma geral, ser uma resposta à funcionalidade de toda a página ou sistema e deverá ser apresentado entre o cabeçalho e o componente <em>breadcrumb</em>, se estendendo até o limite da sua largura. Neste tipo de posicionamento, a superfície do <em>Message</em> deverá se estender, sangrando a área da <em>Grid</em>, enquanto seu conteúdo interno deverá respeitar as margens da área útil. Como exemplificado abaixo:</p>\n<h4>Mensagem para uso direcionado</h4>\n<p>A notificação para uso direcionado deve ser uma resposta do sistema relacionado-o a uma funcionalidade específica ou local, que não impacte em todo conteúdo da página. Sempre que possível, recomenda-se posicionar a mensagem próximo ao elemento ao qual a mensagem se refere.</p>\n<p>No exemplo abaixo, a informação de sucesso está diretamente relacionada a uma ação realizada em um dos itens do componente <em>tab</em>.</p>\n<h3>4. Estados</h3>\n<p>O <em>Message</em> pode ser apresentado nos seguintes estados:</p>\n<h4>Estado Informativo</h4>\n<p>É o estado padrão de utilização do <em>Message</em>. Deve ser usado quando o objetivo da mensagem for uma informação neutra.</p>\n<h4>Estado Sucesso</h4>\n<p>Deve ser usado quando o objetivo da mensagem for transmitir uma ideia de finalização de tarefa/passo ou conclusão bem sucedida.</p>\n<h4>Estado Alerta</h4>\n<p>Deve ser usado quando o objetivo da mensagem for transmitir uma ideia de advertência ao usuário. Geralmente, uma mensagem que alerte o usuário a evitar erros.</p>\n<h4>Estado Erro</h4>\n<p>Deve ser usado quando o objetivo da mensagem for transmitir um alerta de erro por parte do sistema ou por parte do usuário.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>É importante evitar textos de mensagens muito longos, que proporcionem muitas quebras de linha. O ideal é que quando ocorra a quebra de linha seja numa situação excepcional ou eventual como os casos de responsividade.</p>\n</li>\n<li>\n<p>Deve-se evitar situações iguais à representada na imagem do exemplo 'F'. Onde a <em>Mensagem Contextual</em> cresce com mais de uma linha.</p>\n</li>\n<li>\n<p>Deve-se evitar o uso de múltiplas <em>Mensagens do Tipo Padrão</em>. Quando for necessário dar ênfase a vários elementos em tela, utilize a <em>Mensagem do Tipo Contextual</em>. Observe abaixo:</p>\n</li>\n<li>\n<p>Quando houver a necessidade de apresentar informações adicionais relacionadas a mensagem de erro do sistema, a descrição principal deverá ser apresentada por um estilo tipográfico (padrão) enquanto as informações complementares deverão ser apresentados em uma formatação diferente.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<h4>Cores do Estado Informativo</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície do Message</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-10</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Context</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-60</code></td>\n</tr>\n<tr>\n<td>Ícone</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-60</code></td>\n</tr>\n<tr>\n<td>Título do Message</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Mensagem Tipo Context</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-60</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Cores do Estado Sucesso</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície do Message</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--green-cool-vivid-5</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Context</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--green-cool-vivid-50</code></td>\n</tr>\n<tr>\n<td>Ícone</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--green-cool-vivid-50</code></td>\n</tr>\n<tr>\n<td>Título do Message</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Mensagem Tipo Context</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Mensagem</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--green-cool-vivid-50</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Cores do Estado Alerta</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície do Message</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--yellow-vivid-5</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Context</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--yellow-vivid-20</code></td>\n</tr>\n<tr>\n<td>Título do Message</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Mensagem</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Mensagem Tipo Context</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Cores do Estado Erro</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície do Message</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--red-vivid-10</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Context</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--red-vivid-50</code></td>\n</tr>\n<tr>\n<td>Ícone</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--red-vivid-50</code></td>\n</tr>\n<tr>\n<td>Título do Message</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Mensagem</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Mensagem Tipo Context</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--red-vivid-50</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Título do Message</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Mensagem</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Mensagem Tipo Context</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Ícone</th>\n<th>Token Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Botão Fechar</td>\n<td><i class=\"times\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>times</code></td>\n</tr>\n<tr>\n<td>Ícone Informativo - Tipo Padrão</td>\n<td><i class=\"info-circle\"></i></td>\n<td><code>--icon-size-lg</code></td>\n<td><code>info-circle</code></td>\n</tr>\n<tr>\n<td>Ícone Informativo - Tipo Context</td>\n<td><i class=\"info-circle\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>info-circle</code></td>\n</tr>\n<tr>\n<td>Ícone Sucesso - Tipo Padrão</td>\n<td><i class=\"check-circle\"></i></td>\n<td><code>--icon-size-lg</code></td>\n<td><code>check-circle</code></td>\n</tr>\n<tr>\n<td>Ícone Sucesso - Tipo Context</td>\n<td><i class=\"check-circle\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>check-circle</code></td>\n</tr>\n<tr>\n<td>Ícone Alerta - Tipo Padrão</td>\n<td><i class=\"exclamation-triangle\"></i></td>\n<td><code>--icon-size-lg</code></td>\n<td><code>exclamation-triangle</code></td>\n</tr>\n<tr>\n<td>Ícone Alerta - Tipo Context</td>\n<td><i class=\"exclamation-triangle\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>exclamation-triangle</code></td>\n</tr>\n<tr>\n<td>Ícone Erro - Tipo Padrão</td>\n<td><i class=\"times-circle\"></i></td>\n<td><code>--icon-size-lg</code></td>\n<td><code>times-circle</code></td>\n</tr>\n<tr>\n<td>Ícone Erro - Tipo Context</td>\n<td><i class=\"times-circle\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>times-circle</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície do Message Tipo Padrão</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Padrão</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Context</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Context</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície do Message Tipo Padrão</td>\n<td>padding-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Padrão</td>\n<td>padding-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Padrão</td>\n<td>padding-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Superfície do Message Tipo Padrão</td>\n<td>padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Ícone Tipo Padrão</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Ícone Tipo Padrão</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Ícone Tipo Padrão</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Ícone Tipo Padrão</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Ícone Tipo Context</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Ícone Tipo Context</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Ícone Tipo Context</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Ícone Tipo Context</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Título e Message Tipo Padrão</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Título e Message Tipo Padrão</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Título e Message Tipo Padrão</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Título e Message Tipo Padrão</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Message Tipo Context</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Message Tipo Context</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Message Tipo Context</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Message Tipo Context</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Message</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Ao exibir uma mensagem de <em>feedback</em> em resposta à ação do usuário, permita que o leitor de tela leia imediatamente a mensagem;</p>\n</li>\n<li>\n<p>No momento da exibição da mensagem, o foco do navegador deve estar sobre o botão fechar, quando houver. Isto permite que o usuário possa sair da mensagem e voltar ao fluxo de navegação original;</p>\n</li>\n<li>\n<p>É importante que após o fechamento da mensagem, o foco do navegador volte ao local original no fluxo de navegação.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Use uma linguagem clara e compreensível para seu público. Evite jargões ou textos complexos;</p>\n</li>\n<li>\n<p>Use as cores semânticas recomendadas para cada tipo de mensagem: informação, sucesso, alerta e erro. Isto ajuda a garantir os padrões de acessibilidade;</p>\n</li>\n<li>\n<p>Lembre-se que o uso de cores semânticas não atende a todos os públicos, sempre forneça uma alternativa para usuários de leitores de tela;</p>\n</li>\n<li>\n<p>Ao exibir uma mensagem, pode ser útil disparar um som de alerta característico. Isto ajuda os usuários de tecnologias assistivas a identificar que houve um <em>feedback</em> do sistema antes da mensagem ser lida;</p>\n</li>\n<li>\n<p>Evite projetar mensagens que desapareçam automaticamente. Uma mensagem que some rapidamente pode passar despercebida pelo usuário;</p>\n</li>\n<li>\n<p>Outro ponto de atenção é a frequência de interrupção causada pelas mensagens. Interrupções frequentes podem inibir a usabilidade, principalmente para pessoas com deficiência cognitiva e visual.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/alert/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-message",
+      "Container para Tipo Padrão"
+     ],
+     [
+      "class",
+      "string",
+      "feedback",
+      "Container para Tipo Contextual"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "danger",
+      "Mensagens de Erro"
+     ],
+     [
+      "class",
+      "string",
+      "success",
+      "Mensagens de Sucesso"
+     ],
+     [
+      "class",
+      "string",
+      "info",
+      "Mensagens de Informação"
+     ],
+     [
+      "class",
+      "string",
+      "warning",
+      "Mensagens de Alerta"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const alertList = []\nfor (const brAlert of window.document.querySelectorAll('.br-message')) {\n  alertList.push(new core.BRAlert('br-message', brAlert))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-message {\n  --message-background: var(--background);\n  --message-color-icon: var(--color);\n  --feedback-background: var(--background);\n  --message-text: var(--color);\n  background: var(--message-background);\n  display: flex;\n  margin-bottom: var(--spacing-scale-2x);\n}\n.br-message .content {\n  color: var(--message-text);\n  flex: 1;\n  font-size: var(--font-size-scale-up-01);\n  padding: var(--spacing-scale-3x) var(--spacing-scale-base) var(--spacing-scale-3x) var(--spacing-scale-2x);\n}\n.br-message .content .message-title {\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-message .content .message-body {\n  font-weight: var(--font-weigth-regular);\n}\n.br-message .content a {\n  font-weight: var(--font-weight-bold);\n  text-decoration: underline;\n}\n.br-message .content *:last-child {\n  margin-bottom: 0;\n}\n.br-message .icon {\n  align-items: center;\n  color: var(--message-color-icon);\n  display: flex;\n  justify-content: center;\n  margin: var(--spacing-vertical-center) var(--spacing-scale-2x);\n  padding-left: var(--spacing-scale-2x);\n  padding-right: var(--spacing-scale-2x);\n}\n.br-message .icon + .content {\n  padding-left: 0;\n}\n.br-message .close {\n  margin-right: var(--spacing-scale-base);\n  margin-top: var(--spacing-scale-base);\n}\n.br-message.is-success, .br-message.success, .br-message[success] {\n  --message-background: var(--success-alternative);\n  --feedback-background: var(--success);\n  --message-color-icon: var(--success);\n}\n.br-message.is-success .close .br-button, .br-message.success .close .br-button, .br-message[success] .close .br-button {\n  --interactive: var(--message-color-icon);\n  --interactive-rgb: var(--success-rgb);\n}\n.br-message.is-danger, .br-message.danger, .br-message[danger] {\n  --message-background: var(--danger-alternative);\n  --feedback-background: var(--danger);\n  --message-color-icon: var(--danger);\n}\n.br-message.is-danger .close .br-button, .br-message.danger .close .br-button, .br-message[danger] .close .br-button {\n  --interactive: var(--message-color-icon);\n  --interactive-rgb: var(--danger-rgb);\n}\n.br-message.is-info, .br-message.info, .br-message[info] {\n  --message-background: var(--info-alternative);\n  --feedback-background: var(--info);\n  --message-color-icon: var(--info);\n}\n.br-message.is-info .close .br-button, .br-message.info .close .br-button, .br-message[info] .close .br-button {\n  --interactive: var(--message-color-icon);\n  --interactive-rgb: var(--info-rgb);\n}\n.br-message.is-warning, .br-message.warning, .br-message[warning] {\n  --message-background: var(--warning-alternative);\n  --feedback-background: var(--warning);\n}\n.br-message.is-warning .close .br-button, .br-message.warning .close .br-button, .br-message[warning] .close .br-button {\n  --interactive: var(--color);\n  --interactive-rgb: var(--color-rgb);\n}\n\n.feedback {\n  --message-background: var(--background);\n  --message-color-icon: var(--color);\n  --feedback-background: var(--background);\n  --message-text: var(--color);\n  align-items: center;\n  background: var(--feedback-background);\n  color: var(--message-text);\n  display: inline-flex;\n  font-style: italic;\n  font-weight: var(--font-weight-medium);\n  margin-bottom: 0;\n  padding: var(--spacing-scale-half);\n}\n.feedback .svg-inline--fa,\n.feedback .fa,\n.feedback .fab,\n.feedback .fad,\n.feedback .fal,\n.feedback .far,\n.feedback .fas {\n  margin-right: var(--spacing-scale-half);\n}\n.feedback:not(.is-warning):not(.warning):not([warning]) {\n  --message-text: var(--pure-0);\n}\n.feedback.is-warning, .feedback.warning, .feedback[warning] {\n  --color: var(--color-light);\n  --color-rgb: var(--color-light-rgb);\n  --text-color: var(--color-light);\n  --interactive: var(--interactive-light);\n  --interactive-rgb: var(--interactive-light-rgb);\n  --visited: var(--visited-light);\n  --hover: var(--hover-light);\n  --pressed: var(--pressed-light);\n  --focus-color: var(--focus-color-light);\n  --focus: var(--focus-color-light);\n}\n.feedback.is-success, .feedback.success, .feedback[success] {\n  --message-background: var(--success-alternative);\n  --feedback-background: var(--success);\n  --message-color-icon: var(--success);\n}\n.feedback.is-success .close .br-button, .feedback.success .close .br-button, .feedback[success] .close .br-button {\n  --interactive: var(--message-color-icon);\n  --interactive-rgb: var(--success-rgb);\n}\n.feedback.is-danger, .feedback.danger, .feedback[danger] {\n  --message-background: var(--danger-alternative);\n  --feedback-background: var(--danger);\n  --message-color-icon: var(--danger);\n}\n.feedback.is-danger .close .br-button, .feedback.danger .close .br-button, .feedback[danger] .close .br-button {\n  --interactive: var(--message-color-icon);\n  --interactive-rgb: var(--danger-rgb);\n}\n.feedback.is-info, .feedback.info, .feedback[info] {\n  --message-background: var(--info-alternative);\n  --feedback-background: var(--info);\n  --message-color-icon: var(--info);\n}\n.feedback.is-info .close .br-button, .feedback.info .close .br-button, .feedback[info] .close .br-button {\n  --interactive: var(--message-color-icon);\n  --interactive-rgb: var(--info-rgb);\n}\n.feedback.is-warning, .feedback.warning, .feedback[warning] {\n  --message-background: var(--warning-alternative);\n  --feedback-background: var(--warning);\n}\n.feedback.is-warning .close .br-button, .feedback.warning .close .br-button, .feedback[warning] .close .br-button {\n  --interactive: var(--color);\n  --interactive-rgb: var(--color-rgb);\n}\n\n/*# sourceMappingURL=message.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/** Classe para instanciar um objeto BRAlert */\nclass BRAlert {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    for (const button of this.component.querySelectorAll('.br-message .close')) {\n      button.addEventListener('click', () => {\n        this._dismiss(this.component)\n      })\n    }\n  }\n\n  /**\n   * Desvincula a instancia do objeto\n   * @private\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  _dismiss(component) {\n    component.parentNode.removeChild(component)\n  }\n}\n\nexport default BRAlert",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Tipo padrão",
+    "arquivo": "message-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo contextual",
+    "arquivo": "message-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrMessage",
+  "api": {
+   "interface": "BrMessageProps",
+   "props": []
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrMessage, { BrMessageProps } from \".\";\n\nexport default {\n  title: \"Feedback/Message\",\n  component: BrMessage,\n} as Meta<BrMessageProps>;\n\nconst Template: Story<BrMessageProps> = (args) => <BrMessage {...args} />;\n\nexport const Padrao = Template.bind({});\nPadrao.storyName = \"Padrão (info)\";\nPadrao.args = {\n  message: \"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus, a!\",\n};\n\nexport const Info = Template.bind({});\nInfo.args = {\n  ...Padrao.args,\n  status: \"info\",\n};\n\nexport const Success = Template.bind({});\nSuccess.args = {\n  ...Padrao.args,\n  status: \"success\",\n};\n\nexport const Warning = Template.bind({});\nWarning.args = {\n  ...Padrao.args,\n  status: \"warning\",\n};\n\nexport const Danger = Template.bind({});\nDanger.args = {\n  ...Padrao.args,\n  status: \"danger\",\n};\n\nexport const ComTitulo = Template.bind({});\nComTitulo.storyName = \"Com título\";\nComTitulo.args = {\n  ...Padrao.args,\n  title: \"Título\",\n};\n\nexport const ComTituloInline = Template.bind({});\nComTituloInline.storyName = \"Com título (inline)\";\nComTituloInline.args = {\n  ...ComTitulo.args,\n  inlineTitle: true,\n};\n\nexport const Closable = Template.bind({});\nClosable.args = {\n  ...Padrao.args,\n  closable: true,\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-message",
+   "descricao": "O `br-message` apresenta um aviso contextual ou feedback em linha sobre uma operação ou estado do sistema.\n\nDefina o tipo de mensagem em `state` (`success`, `danger`, `warning` ou `info`). Opcionalmente, adicione um botão para fechar com `closable`.\n\n```html\n<br-message state=\"success\" message-title=\"Sucesso\">\n  Operação realizada com sucesso.\n</br-message>\n<br-message state=\"danger\" closable>\n  Não foi possível salvar os dados. Tente novamente.\n</br-message>\n```\n\n### Quando usar\n\n- Feedback sobre uma ação recém-executada na página (salvar, excluir, atualizar).\n- Mensagens de erro ou orientação em formulários (no slot `feedback` de inputs).\n\n### Quando evitar\n\n- Avisos críticos que exigem decisão antes de prosseguir: use `br-modal`.\n- Notificações acumuladas em uma central: use `br-notification`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/message?tab=designer).",
+   "atributos": [
+    {
+     "nome": "message-title",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o título da mensagem, que é exibido no início, acima da mensagem principal.\nEste título serve para destacar a mensagem textual. Não é aplicável para mensagens do tipo feedback."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "message",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o texto da mensagem que será exibido.\nEste é o conteúdo principal da mensagem. A propriedade `message` é obrigatória e deve ser fornecida para que a mensagem apareça."
+    },
+    {
+     "nome": "is-inline",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Exibe o rótulo e o controle na mesma linha."
+    },
+    {
+     "nome": "inline",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Exibe o conteúdo em linha. Quando informada, tem precedência sobre `isInline`."
+    },
+    {
+     "nome": "is-closable",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Se definido como verdadeiro, um botão de fechar será exibido para permitir que o usuário feche a mensagem.\nO fechamento emitirá o evento `brDidClose`, mas não removerá automaticamente o componente do DOM, a menos que a propriedade `autoRemove` também esteja definida como `true`.\nEste recurso não está disponível para mensagens do tipo feedback."
+    },
+    {
+     "nome": "closable",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Exibe ação de fechar. Quando informada, tem precedência sobre `isClosable`."
+    },
+    {
+     "nome": "auto-remove",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Controla o comportamento do fechamento do componente quando `isClosable` é verdadeiro.\n- Se definido como `true`, o componente será automaticamente removido do DOM ao clicar no botão de fechar.\n- Se definido como `false`, o componente permanecerá no DOM e apenas emitirá o evento `brDidClose`.\n\nEsta propriedade não tem efeito se `isClosable` for `false`.\nO valor padrão é `false`."
+    },
+    {
+     "nome": "show-icon",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Se definido como verdadeiro, um ícone associado à mensagem será exibido.\nUse esta propriedade para mostrar ou ocultar o ícone da mensagem conforme necessário."
+    },
+    {
+     "nome": "is-feedback",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Define se a mensagem é do tipo feedback, geralmente usada para fornecer contexto adicional sobre ações do usuário.\nExemplos incluem mensagens de validação em campos de formulário. Não disponível para mensagens que não sejam de feedback."
+    },
+    {
+     "nome": "feedback",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Usa apresentação de feedback. Quando informada, tem precedência sobre `isFeedback`."
+    },
+    {
+     "nome": "state",
+     "tipo": "BrFeedbackState",
+     "padrao": "'info'",
+     "descricao": "Define o estado do message. Valores inválidos usam `info`.\nOs possíveis valores são:\n- 'info': Mensagem informativa.\n- 'warning': Mensagem de aviso.\n- 'danger': Mensagem de erro ou alerta.\n- 'success': Mensagem de sucesso.\nO valor padrão é 'info'."
+    },
+    {
+     "nome": "feedback-state",
+     "tipo": "BrFeedbackState",
+     "padrao": "",
+     "descricao": "Estado de feedback. Quando informado, tem precedência sobre `state`."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o rótulo acessível usado por tecnologias assistivas."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Conteúdo principal da mensagem. Quando utilizado, a prop `message` é ignorada."
+    },
+    {
+     "nome": "icon",
+     "descricao": "Ícone customizado da mensagem. Quando utilizado, o ícone padrão gerado pela prop `state` é ignorado."
+    },
+    {
+     "nome": "message-title",
+     "descricao": "Título customizado da mensagem. Quando utilizado, a prop `messageTitle` é ignorada."
+    },
+    {
+     "nome": "message-body",
+     "descricao": "Corpo customizado da mensagem. Quando utilizado, a prop `message` é ignorada."
+    },
+    {
+     "nome": "close-button",
+     "descricao": "Botão de fechar customizado. Quando utilizado, o botão padrão é substituído."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brDidClose",
+     "descricao": "Evento emitido quando o usuário fecha a mensagem, se closable for true."
+    },
+    {
+     "nome": "brMessageClose",
+     "descricao": "Evento emitido quando a mensagem é fechada."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

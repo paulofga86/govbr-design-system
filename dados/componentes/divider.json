@@ -1,0 +1,276 @@
+{
+ "id": "divider",
+ "tipo": "componente",
+ "titulo": "Divider (Divisor)",
+ "resumo": "Utilize divide quando precisar separar na tela seções de conteúdo ou quando os espaços em branco não forem suficientes para indicar a separação dos elementos ou sessões.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/divider",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Divider</em>, também conhecido como <strong>Divisor</strong> ou <strong>Separador</strong>, é uma linha neutra que separa conteúdos, sessões ou temas afins.</p>\n<hr />\n<h2>Uso</h2>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>divider</em> composto pela borda de uma superfície formando uma linha reta.</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Borda</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Posição</h3>\n<p>O <em>divider</em> pode ser utilizado tanto na posição horizontal quanto na vertical, conforme a necessidade:</p>\n<h3>2. Fundo</h3>\n<p>O <em>divider</em> pode ser utilizado em fundos de qualquer cor. A seguir é ilustrado a aplicação do <em>divider</em> em um fundo claro e um fundo escuro:</p>\n<p>Alterne as cores do componente nos casos em que o fundo tenha a cor igual ou parecida com a do <em>divider</em> tornando-o imperceptível.</p>\n<p><strong>Atenção:</strong> evite o uso de cores aleatórias nos <em>dividers</em>. Eles foram pensados para funcionar com as cores indicadas neste manual.</p>\n<h3>3. Estados</h3>\n<p><em>Dividers</em> são elementos neutros e não interativos. Em hipótese alguma devem se comportar com estados.</p>\n<h3>4. Responsividade</h3>\n<p><em>Dividers</em> são estruturas flexíveis e se adaptam perfeitamente à largura da tela. Por isso, ele pode ser usado sem prejuízo em qualquer resolução.</p>\n<h3>5. Estilos e Espessuras</h3>\n<p><em>Dividers</em> podem apresentar estilos e espessuras diferentes seguindo sempre as diretrizes de superfície do Design System.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Os <em>divider</em> devem ser usados com moderação.</p>\n</li>\n<li>\n<p>Os <em>dividers</em> devem ser usados quando os elementos não puderem ser separados por distanciamento (espaços vazios).</p>\n</li>\n<li>\n<p>Utilize o <em>divider</em> apenas para separar na tela seções de conteúdo.</p>\n</li>\n<li>\n<p>Os <em>dividers</em> devem ser visíveis em um <em>layout</em>, porém não devem \"destoar\" chamando mais atenção que o próprio conteúdo.</p>\n</li>\n<li>\n<p>Não utilize <em>dividers</em> para circundar um item. Prefira bordas.</p>\n</li>\n<li>\n<p>Opte por utilizá-los para criar agrupamentos em vez de itens separados.</p>\n</li>\n<li>\n<p>O componente <em>divider</em> pode \"sangrar\" (ausência de margens) quando utilizado dentro de outro componente.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>Divider</em> (fundo claro)</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--gray-20</code></td>\n</tr>\n<tr>\n<td><em>Divider</em> (fundo escuro)</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>Divider</em> horizontal</td>\n<td>top/bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td><em>Divider</em> vertical</td>\n<td>left/right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Divider</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>Por se tratar de um elemento decorativo, o <em>divider</em> deve ser <strong>ignorado</strong> pelos leitores de tela e o foco não deve passar por ele. Essa prática evita que os usuários de tecnologias assistivas percam tempo com paradas irrelevantes durante o fluxo de navegação.</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li><em>Dividers</em> <strong>não</strong> possuem requisitos mínimos de contraste, visto que são apenas elementos decorativos;</li>\n<li>Evite o uso excessivo de <em>dividers</em> no <em>layout</em>, para não distrair ou confundir os usuários.</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>Utilize o elemento semântico apropriado para o <em>divider</em>, a tag <code>&lt;hr&gt;</code>. Como alternativas, também podem ser usadas as tags <code>&lt;div&gt;</code> ou <code>&lt;span&gt;</code>;</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://m3.material.io/components/divider/accessibility\">Material Design System</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-divider",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "vertical",
+      "Aplica versão vertical."
+     ],
+     [
+      "class",
+      "string",
+      "dashed",
+      "Aplica versão tracejado"
+     ],
+     [
+      "class",
+      "string",
+      "sm, md ou lg",
+      "Modifica a espessura"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-divider,\nhr {\n  --divider-size: var(--surface-width-sm);\n  border-color: var(--border-color);\n  border-style: solid;\n  border-width: 0;\n  border-top-width: var(--divider-size);\n  display: block;\n}\n.br-divider.content,\nhr.content {\n  align-items: center;\n  border: 0;\n  display: flex;\n  justify-content: center;\n}\n.br-divider.content::after, .br-divider.content::before,\nhr.content::after,\nhr.content::before {\n  border-color: var(--border-color);\n  border-style: solid;\n  border-width: 0;\n  border-top-width: var(--divider-size);\n  content: \"\";\n  flex: 1;\n}\n.br-divider.content::after,\nhr.content::after {\n  margin-left: var(--spacing-scale-base);\n}\n.br-divider.content::before,\nhr.content::before {\n  margin-right: var(--spacing-scale-base);\n}\n.br-divider.vertical,\nhr.vertical {\n  align-self: stretch;\n  border-right-width: var(--divider-size);\n  border-top-width: 0;\n}\n.br-divider.vertical.content,\nhr.vertical.content {\n  flex-direction: column;\n}\n.br-divider.vertical.content::after, .br-divider.vertical.content::before,\nhr.vertical.content::after,\nhr.vertical.content::before {\n  border-right-width: var(--divider-size);\n  border-top-width: 0;\n  margin: 0;\n}\n.br-divider.inverted, .br-divider.dark-mode,\nhr.inverted,\nhr.dark-mode {\n  --border-color: var(--pure-0);\n}\n.br-divider.dashed,\nhr.dashed {\n  border-style: dashed;\n}\n.br-divider.sm,\nhr.sm {\n  --divider-size: var(--surface-width-sm);\n}\n.br-divider.md,\nhr.md {\n  --divider-size: var(--surface-width-md);\n}\n.br-divider.lg,\nhr.lg {\n  --divider-size: var(--surface-width-lg);\n}\n\nhr {\n  --divider-padding: var(--spacing-scale-2x);\n  margin: var(--divider-padding) 0;\n}\n\n/*# sourceMappingURL=divider.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Horizontal",
+    "arquivo": "divider-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Horizontal · variação",
+    "arquivo": "divider-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Horizontal tracejado",
+    "arquivo": "divider-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Horizontal tracejado · variação",
+    "arquivo": "divider-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Vertical",
+    "arquivo": "divider-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Vertical Tracejado",
+    "arquivo": "divider-06.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Espessuras",
+    "arquivo": "divider-07.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Espessuras · variação",
+    "arquivo": "divider-08.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Espessuras · variação",
+    "arquivo": "divider-09.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrDivider",
+  "api": {
+   "interface": "BrDividerProps",
+   "props": [
+    {
+     "nome": "vertical",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o divider será vertical ou não."
+    },
+    {
+     "nome": "dashed",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se é tracejado ou não."
+    },
+    {
+     "nome": "size",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Tamanho.  - sm: 2x o tamanho original - md: 3x o tamanho original - lg: 4x o tamanho original"
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrDivider, { BrDividerProps } from \".\";\n\nexport default {\n  title: \"Utilidades/Divider\",\n  component: BrDivider,\n} as Meta;\n\nexport const Horizontal: Story<BrDividerProps> = () => (\n  <div>\n    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>\n    <BrDivider mt={3} mb={3} />\n    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>\n  </div>\n);\n\nexport const Vertical: Story<BrDividerProps> = () => (\n  <div className=\"d-flex\">\n    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>\n    <BrDivider ml={3} mr={3} vertical={true} />\n    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>\n  </div>\n);"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-divider",
+   "descricao": "O `br-divider` é uma linha que separa seções ou grupos de conteúdo. Pode ser horizontal ou vertical e ter um texto no meio.\n\n```html\n<br-divider></br-divider>\n\n<br-divider>ou</br-divider>\n\n<br-divider orientation=\"vertical\" thickness=\"medium\" border-style=\"dashed\"></br-divider>\n```\n\n### Quando usar\n\n- Marcar o fim de um bloco e o início de outro.\n- Separar alternativas, como \"Entrar com gov.br\" ou \"Entrar com certificado digital\".\n\n### Quando evitar\n\n- Quando o espaço em branco já separa bem o conteúdo.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/divider?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "orientation",
+     "tipo": "DividerOrientation",
+     "padrao": "'horizontal'",
+     "descricao": "Orientação do divisor. Em modo vertical, posicione dentro de um container com `display: flex`. Valores inválidos usam `horizontal`."
+    },
+    {
+     "nome": "thickness",
+     "tipo": "DividerThickness",
+     "padrao": "'small'",
+     "descricao": "Espessura visual do divisor. Valores inválidos usam `small`."
+    },
+    {
+     "nome": "border-style",
+     "tipo": "DividerBorderStyle",
+     "padrao": "'solid'",
+     "descricao": "Estilo de borda do divisor. Valores inválidos usam `solid`."
+    },
+    {
+     "nome": "is-dark-mode",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Ativa variante de alto contraste para fundos escuros."
+    },
+    {
+     "nome": "color-mode",
+     "tipo": "'light' | 'dark'",
+     "padrao": "",
+     "descricao": "Esquema de cor padrão. Quando informado, tem precedência sobre `isDarkMode`; valores inválidos usam `light`."
+    },
+    {
+     "nome": "color",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Cor do divisor.\nAceita os seguintes formatos de cor:\n- Cores nomeadas do CSS: 'red', 'blue', 'green', 'yellow', etc.\n- Códigos hexadecimais: '#ff0000', '#00ff00', '#0000ff', etc.\n- Valores RGB: 'rgb(255, 0, 0)', 'rgb(0, 255, 0)', etc.\n- Valores RGBA: 'rgba(255, 0, 0, 0.5)', 'rgba(0, 255, 0, 0.8)', etc.\n- Valores HSL: 'hsl(0, 100%, 50%)', 'hsl(120, 100%, 50%)', etc.\n- Valores HSLA: 'hsla(0, 100%, 50%, 0.5)', 'hsla(240, 100%, 50%, 0.7)', etc.\nSe não definida, usa a cor padrão do tema."
+    },
+    {
+     "nome": "align",
+     "tipo": "DividerAlign",
+     "padrao": "",
+     "descricao": "Alinhamento do conteúdo quando há slot interno. Valores inválidos são ignorados."
+    },
+    {
+     "nome": "bleed",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Faz o divisor ocupar toda a largura do container, compensando paddings laterais."
+    },
+    {
+     "nome": "margin-top",
+     "tipo": "number",
+     "padrao": "null",
+     "descricao": "Margin top em pixels; se omitido, aplica padrão interno.\nDeve ser um número finito; valores inválidos usam 0."
+    },
+    {
+     "nome": "margin-bottom",
+     "tipo": "number",
+     "padrao": "null",
+     "descricao": "Margin bottom em pixels; se omitido, aplica padrão interno.\nDeve ser um número finito; valores inválidos usam 0."
+    },
+    {
+     "nome": "margin-left",
+     "tipo": "number",
+     "padrao": "null",
+     "descricao": "Margin left em pixels; se omitido, aplica padrão interno.\nDeve ser um número finito; valores inválidos usam 0."
+    },
+    {
+     "nome": "margin-right",
+     "tipo": "number",
+     "padrao": "null",
+     "descricao": "Margin right em pixels; se omitido, aplica padrão interno.\nDeve ser um número finito; valores inválidos usam 0."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot opcional para conteúdo dentro do divisor (texto, ícones ou elementos personalizados)."
+    }
+   ],
+   "eventos": []
+  },
+  "familia": []
+ }
+}

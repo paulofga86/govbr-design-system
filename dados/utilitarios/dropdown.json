@@ -1,0 +1,159 @@
+{
+ "id": "dropdown",
+ "tipo": "utilitario",
+ "titulo": "Dropdown",
+ "resumo": "javascript",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/js/dropdown",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Como usar</h2>\n<h3>Atributos no elemento acionador</h3>\n<h4>Obrigatórios</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>data-toggle=\"dropdown\"</code></td>\n<td>atributo</td>\n<td>Indica que o elemento é o acionador do comportamento e qual o tipo de comportamento</td>\n</tr>\n<tr>\n<td><code>data-target=\"id-target\"</code></td>\n<td>atributo</td>\n<td>Indica qual o elemento que é o alvo (aquele que será aberto/fechado)</td>\n</tr>\n<tr>\n<td><code>id</code></td>\n<td>atributo</td>\n<td>id do alvo</td>\n</tr>\n</tbody>\n</table>\n<h4>Opcionais</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>aria-controls=\"id-target\"</code></td>\n<td>atributo</td>\n<td>Atributo de acessibilidade</td>\n</tr>\n<tr>\n<td><code>aria-expanded=\"true/false\"</code></td>\n<td>atributo</td>\n<td>Atributo de acessibilidade</td>\n</tr>\n<tr>\n<td><code>data-visible=\"true/false\"</code></td>\n<td>atributo</td>\n<td>Atributo de controle de visibilidade em relação ao alvo</td>\n</tr>\n</tbody>\n</table>\n<blockquote>\n<p>Os atributos opcionais do acionador são gerados automaticamente pelo JavaScript.</p>\n</blockquote>\n<h3>Atributo no elemento alvo</h3>\n<h4>Obrigatórios</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>id=\"id-target\"</code></td>\n<td>atributo</td>\n<td>O id é usado para referenciar o alvo</td>\n</tr>\n</tbody>\n</table>\n<h4>Opcionais</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>aria-hidden=\"true/false\"</code></td>\n<td>atributo</td>\n<td>Atributo de acessibilidade</td>\n</tr>\n<tr>\n<td><code>hidden</code></td>\n<td>atributo</td>\n<td>Atributo que abre/fecha o alvo</td>\n</tr>\n</tbody>\n</table>\n<blockquote>\n<p>Os atributos opcionais do alvo são gerados pelo JavaScript.</p>\n</blockquote>\n<h3>JavaScript</h3>\n<p><strong>Para cada acionador (trigger)</strong>, instanciar a classe dropdown passando um objeto de configuração.</p>\n<p>this.element.querySelectorAll('[data-toggle=\"dropdown\"]').forEach((trigger) =&gt; {\n  const config = {\n    iconToHide: 'fa-chevron-up',\n    iconToShow: 'fa-chevron-down',\n    trigger,\n    useIcons: true,\n  }\n  const dropdown = new Dropdown(config)\n  dropdown.setBehavior()\n})\n```</p>\n<h4>Objeto de configuração</h4>\n<table>\n<thead>\n<tr>\n<th>Propriedade</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>trigger</code></td>\n<td>Object</td>\n<td>Referência ao elemento (DOM) acionador</td>\n</tr>\n<tr>\n<td><code>iconToShow</code></td>\n<td>String</td>\n<td>Classe CSS para o ícone com o significado de \"mostrar o conteúdo\"</td>\n</tr>\n<tr>\n<td><code>iconToHide</code></td>\n<td>String</td>\n<td>Classe CSS para o ícone com o significado de \"esconder o conteúdo\"</td>\n</tr>\n<tr>\n<td><code>useIcons</code></td>\n<td>Boolean</td>\n<td>Indica se o comportamento usará ou não ícones</td>\n</tr>\n<tr>\n<td><code>target</code></td>\n<td>Object</td>\n<td>Referência ao elemento (DOM) alvo</td>\n</tr>\n</tbody>\n</table>\n<blockquote>\n<p>As propriedades <code>iconToShow</code>, <code>iconToHide</code> e <code>useIcons</code> possuem, por padrão, os valores <code>fa-chevron-down</code>, <code>fa-chevron-up</code> e <code>true</code>, respectivamente. Por tanto, são <strong>opcionais</strong> no objeto de configuração.</p>\n</blockquote>",
+  "acessibilidade": "",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Atributos no elemento acionador",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "data-toggle=\"dropdown\"",
+      "atributo",
+      "Indica que o elemento é o acionador do comportamento e qual o tipo de comportamento"
+     ],
+     [
+      "data-target=\"id-target\"",
+      "atributo",
+      "Indica qual o elemento que é o alvo (aquele que será aberto/fechado)"
+     ],
+     [
+      "id",
+      "atributo",
+      "id do alvo"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributos no elemento acionador",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "aria-controls=\"id-target\"",
+      "atributo",
+      "Atributo de acessibilidade"
+     ],
+     [
+      "aria-expanded=\"true/false\"",
+      "atributo",
+      "Atributo de acessibilidade"
+     ],
+     [
+      "data-visible=\"true/false\"",
+      "atributo",
+      "Atributo de controle de visibilidade em relação ao alvo"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributo no elemento alvo",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "id=\"id-target\"",
+      "atributo",
+      "O id é usado para referenciar o alvo"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributo no elemento alvo",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "aria-hidden=\"true/false\"",
+      "atributo",
+      "Atributo de acessibilidade"
+     ],
+     [
+      "hidden",
+      "atributo",
+      "Atributo que abre/fecha o alvo"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "JavaScript",
+    "rows": [
+     [
+      "Propriedade",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "trigger",
+      "Object",
+      "Referência ao elemento (DOM) acionador"
+     ],
+     [
+      "iconToShow",
+      "String",
+      "Classe CSS para o ícone com o significado de “mostrar o conteúdo”"
+     ],
+     [
+      "iconToHide",
+      "String",
+      "Classe CSS para o ícone com o significado de “esconder o conteúdo”"
+     ],
+     [
+      "useIcons",
+      "Boolean",
+      "Indica se o comportamento usará ou não ícones"
+     ],
+     [
+      "target",
+      "Object",
+      "Referência ao elemento (DOM) alvo"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "this.element.querySelectorAll('[data-toggle=\"dropdown\"]').forEach((trigger) => {\n  const config = {\n    iconToHide: 'fa-chevron-up',\n    iconToShow: 'fa-chevron-down',\n    trigger,\n    useIcons: true,\n  }\n  const dropdown = new Dropdown(config)\n  dropdown.setBehavior()\n})",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplo do comportamento dropdown",
+    "arquivo": "dropdown-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ }
+}

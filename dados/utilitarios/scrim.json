@@ -1,0 +1,137 @@
+{
+ "id": "scrim",
+ "tipo": "utilitario",
+ "titulo": "Scrim",
+ "resumo": "\\\\Exemplo de como criar um Scrim passando um objeto de configuração.",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/js/scrim",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Como usar</h2>\n<h3>Atributos no elemento alvo</h3>\n<h4>Obrigatórios</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>data-scrim=\"true/false\"</code></td>\n<td>atributo</td>\n<td>Indica que o elemento é o scrim</td>\n</tr>\n<tr>\n<td><code>aria-modal=\"true/false\"</code></td>\n<td>atributo</td>\n<td>Adiciona semântica para o leitor de tela</td>\n</tr>\n<tr>\n<td><code>role=\"dialog\"</code></td>\n<td>atributo</td>\n<td>Indica que tem um dialogo para o leitor de tela</td>\n</tr>\n</tbody>\n</table>\n<h4>Opcionais</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>data-dismiss=\"true\"</code></td>\n<td>atributo</td>\n<td>Clicando no elemento com essa propriedade, o Scrim será fechado.</td>\n</tr>\n<tr>\n<td><code>data-visible=\"true/false\"</code></td>\n<td>atributo</td>\n<td>Atributo de controle de visibilidade do Scrim</td>\n</tr>\n</tbody>\n</table>\n<blockquote>\n<p>Os atributos opcionais do acionador são gerados automaticamente pelo JavaScript.</p>\n</blockquote>\n<h3>JavaScript</h3>\n<p>**Exemplo de como criar um Scrim passando um objeto de configuração.</p>\n<pre><code class=\"language-javascript\">const buttonActivateModalScrim = window.document.querySelector('#buttonactivatemodal')\nconst scrscrim = window.document.querySelector('#scrimutilexamplemodal')\n\nconst scrimfoco = new Scrim({\n  trigger: scrscrim,\n  escEnable: true,\n  limitTabKey: true,\n})\nbuttonActivateModalScrim.addEventListener('click', (event) =&gt; {\n  scrimfoco.showScrim()\n})\n</code></pre>\n<p>**Exemplo de como criar um Scrim com um seletor para os elementos internos que ao clicar fechará o Scrim.</p>\n<pre><code class=\"language-javascript\">    const btnActivateModal = window.document.querySelector('#buttonactivatemodal')\n    const modalScrim  = window.document.querySelector('#scrimutilexamplemodal')\n\n    const scrimInstance = new Scrim({\n      closeElement: '.clicktoclose'\n      trigger: modalScrim ,\n      escEnable: true,\n      limitTabKey: true\n    })\n    btnActivateModal.addEventListener('click',(event)=&gt;{\n      scrimInstance.showScrim()\n    })\n</code></pre>\n<h4>Objeto de configuração</h4>\n<table>\n<thead>\n<tr>\n<th>Propriedade</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>trigger</code></td>\n<td>Object</td>\n<td>Referência ao elemento (DOM) Scrim</td>\n</tr>\n<tr>\n<td><code>closeElement</code></td>\n<td>String</td>\n<td>Seletor JS id ou classe do (DOM) que ao ser clicado fechará o Scrim</td>\n</tr>\n<tr>\n<td><code>limitTabKey</code></td>\n<td>boolean</td>\n<td>Default é false, ao modificar para true a navegacao via tab ficará presa ao contexto do Scrim</td>\n</tr>\n<tr>\n<td><code>escEnable</code></td>\n<td>Boolean</td>\n<td>Default é false, ao modificar para true a tecla ESC fechará o Scrim</td>\n</tr>\n</tbody>\n</table>\n<h4>Métodos da instância do comportamento Scrim</h4>\n<table>\n<thead>\n<tr>\n<th>Nome</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>showScrim</code></td>\n<td>estática</td>\n<td>Alterna o estado do comportamento scrim para visível</td>\n</tr>\n<tr>\n<td><code>hideScrim</code></td>\n<td>estática</td>\n<td>Alterna o estado do comportamento scrim para escondido</td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Atributos no elemento alvo",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "data-scrim=\"true/false\"",
+      "atributo",
+      "Indica que o elemento é o scrim"
+     ],
+     [
+      "aria-modal=\"true/false\"",
+      "atributo",
+      "Adiciona semântica para o leitor de tela"
+     ],
+     [
+      "role=\"dialog\"",
+      "atributo",
+      "Indica que tem um dialogo para o leitor de tela"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributos no elemento alvo",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "data-dismiss=\"true\"",
+      "atributo",
+      "Clicando no elemento com essa propriedade, o Scrim será fechado."
+     ],
+     [
+      "data-visible=\"true/false\"",
+      "atributo",
+      "Atributo de controle de visibilidade do Scrim"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "JavaScript",
+    "rows": [
+     [
+      "Propriedade",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "trigger",
+      "Object",
+      "Referência ao elemento (DOM) Scrim"
+     ],
+     [
+      "closeElement",
+      "String",
+      "Seletor JS id ou classe do (DOM) que ao ser clicado fechará o Scrim"
+     ],
+     [
+      "limitTabKey",
+      "boolean",
+      "Default é false, ao modificar para true a navegacao via tab ficará presa ao contexto do Scrim"
+     ],
+     [
+      "escEnable",
+      "Boolean",
+      "Default é false, ao modificar para true a tecla ESC fechará o Scrim"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "JavaScript",
+    "rows": [
+     [
+      "Nome",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "showScrim",
+      "estática",
+      "Alterna o estado do comportamento scrim para visível"
+     ],
+     [
+      "hideScrim",
+      "estática",
+      "Alterna o estado do comportamento scrim para escondido"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const buttonActivateModalScrim = window.document.querySelector('#buttonactivatemodal')\nconst scrscrim = window.document.querySelector('#scrimutilexamplemodal')\n\nconst scrimfoco = new Scrim({\n  trigger: scrscrim,\n  escEnable: true,\n  limitTabKey: true,\n})\nbuttonActivateModalScrim.addEventListener('click', (event) => {\n  scrimfoco.showScrim()\n})",
+    "lang": "javascript"
+   },
+   {
+    "code": "const btnActivateModal = window.document.querySelector('#buttonactivatemodal')\n    const modalScrim  = window.document.querySelector('#scrimutilexamplemodal')\n\n    const scrimInstance = new Scrim({\n      closeElement: '.clicktoclose'\n      trigger: modalScrim ,\n      escEnable: true,\n      limitTabKey: true\n    })\n    btnActivateModal.addEventListener('click',(event)=>{\n      scrimInstance.showScrim()\n    })",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplo do comportamento Scrim",
+    "arquivo": "scrim-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ }
+}

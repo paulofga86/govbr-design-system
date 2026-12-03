@@ -1,0 +1,613 @@
+{
+ "id": "cookiebar",
+ "tipo": "componente",
+ "titulo": "CookieBar",
+ "resumo": "O cookieBar é o componente responsável por fazer a gestão de cookies de um determinado produto, ele deve ser utilizado quando houver a necessidade de fazer qualquer tipo de tratamento de dados do usuário por meio de cookies. O componente permite que o usuário possa habilitar/desabilitar cada cookie de acordo com as definições e regras de negócio do produto, visualizar detalhes sobre cada cookie, finalidades, tempo de duração, dados que são coletados, dar consentimento ao tratamento dos dados, entre outros, conforme orientação da LGPD.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/cookiebar",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>O <em>cookieBar</em> é o componente responsável por fazer a gestão de <em>cookies</em> de um determinado produto, ele deve ser utilizado quando houver a necessidade de fazer qualquer tipo de tratamento de dados do usuário por meio de <em>cookies</em>. O componente permite que o usuário possa habilitar/desabilitar cada <em>cookie</em> de acordo com as definições e regras de negócio do produto, visualizar detalhes sobre cada <em>cookie</em>, finalidades, tempo de duração, dados que são coletados, dar consentimento ao tratamento dos dados, entre outros, conforme orientação da LGPD.</p>\n<hr />\n<h2>Uso</h2>\n<p>Trata-se de um componente obrigatório em <em>sites</em> e aplicativos que fazem a coleta de qualquer dado do usuário e deve ser utilizado na tela inicial ficando sempre visível, até que o usuário dê o consentimento ou revogue o tratamento dos dados.</p>\n<p><a href=\"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm\">Confira o texto oficial da lei nº 13.709/18</a></p>\n<hr />\n<h2>Tom e voz</h2>\n<p>Apesar de tratar de um tema bastante técnico procure ser o mais claro e objetivo possível. Utilize vocabulário e termos simples e de fácil entendimento por leigos. Lembre-se que seu usuário não é obrigado a compreender expressões específicas restritas a áreas técnicas.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>Tenha em mente que o <em>cookieBar</em> é um componente único, no entanto, para facilitar a explicação este guia o divide em duas etapas:</p>\n<ul>\n<li><strong>CookieBar default</strong>: etapa em que o usuário se encontra na tela inicial;</li>\n<li><strong>CookieBar aberto</strong>: etapa em que o usuário interage com o botão \"Definir Cookies\" ou \"Ver Política de Cookies\".</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A</td>\n<td>Área de conteúdo global</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>B</td>\n<td>Área de conteúdo introdutório</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>C</td>\n<td>Área de conteúdo principal</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>D</td>\n<td>Área de conteúdo complementar</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>E</td>\n<td>Área de ação</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Botão primário</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Botão secundário</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Superfície <em>scrim</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Título principal</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Informação sobre atualização</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Texto introdutório</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Botão terciário fechar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Título da lista de classes de <em>cookies</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Nome da classe do <em>cookie</em></td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Descrição da classe do <em>cookie</em></td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>12</td>\n<td><em>Checkbox</em> para ativação/desativação de todos os <em>cookies</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/checkbox?tab=designer\">Componente Checkbox</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>13</td>\n<td>Botão terciário para abertura/fechamento da classe do <em>cookie</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>14</td>\n<td>Aviso <em>opt in</em></td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>15</td>\n<td><em>Checkboxes</em> para ativação/desativação de classes de <em>cookies</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/checkbox?tab=designer\">Componente Checkbox</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>16</td>\n<td><em>Card</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/card?tab=designer\">Componente Card</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>17</td>\n<td><em>Switch</em> para ativação/desativação de <em>cookie</em> específico</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/switch?tab=designer\">Componente Switch</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>18</td>\n<td>Mensagem do sistema</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/message?tab=designer\">Componente Message</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>19</td>\n<td><em>Link</em> para mais informações</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/estados\">Fundamento Estados</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>A. Área de Conteúdo Global (Obrigatório)</h3>\n<p>Na etapa <em>cookieBar default</em> a área de conteúdo global se limita a um texto descritivo informando que os dados do usuário serão gravados por meio de <em>cookies</em>, assim como os respectivos benefícios para uma melhor experiência de navegação. É fundamental que este texto seja claro e direto e informe que os dados do usuário poderão ser gravados mesmo que não seja aceito a política de <em>cookies</em>. Além disso, algumas funcionalidades poderão não funcionar corretamente prejudicando a experiência de navegação como um todo.</p>\n<p>Na etapa <em>cookieBar</em> aberto, o conteúdo deve ser mais amplo e detalhado e é dividido em três subáreas:</p>\n<h3>B. Conteúdo Introdutório (Obrigatório)</h3>\n<p>Trata de informações a respeito do título da tela, última atualização do conteúdo e um breve texto introdutório.</p>\n<h3>C. Conteúdo Principal (Obrigatório)</h3>\n<p>Trata do conteúdo principal com informações sobre os <em>cookies</em> utilizados e possibilidades de configurá-los, quando se tratar de <em>opt out</em>.</p>\n<h3>D. Conteúdo complementar (Opcional)</h3>\n<p>Conteúdo opcional que, quando existir, deve oferecer <em>links</em> para conteúdos externos que complementam o entendimento do usuário.</p>\n<h3>E. Área de ação (Opcional)</h3>\n<p>Esta área disponibiliza botões de ação.</p>\n<ul>\n<li>\n<p><strong>Quando opt in</strong>: deve conter os botões <strong>\"Ver Política de Cookies\"</strong> e <strong>\"Aceitar\"</strong>;</p>\n</li>\n<li>\n<p><strong>Quando opt out</strong>: deve conter os botões <strong>\"Definir Cookies\"</strong> e <strong>\"Aceitar\"</strong>.</p>\n</li>\n</ul>\n<h3>16. <em>Cards</em> (Obrigatório)</h3>\n<p>Os <em>cards</em> devem apresentar as informações detalhadas de cada um dos <em>cookies</em>.</p>\n<ul>\n<li>\n<p><strong>Quando opt in</strong>: O <em>card</em> deve apresentar apenas informações não interativas.</p>\n</li>\n<li>\n<p><strong>Quando opt out</strong>: O <em>card</em> deve apresentar, além das informações não interativas, <em>switches</em> para que os usuários possam configurar os <em>cookies</em>.</p>\n</li>\n</ul>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. <em>Opt In</em> e <em>Opt Out</em></h3>\n<p>Pensando em toda complexidade e cenários existentes, o componente foi desenvolvido de forma ser o mais flexível possível para tratar desde serviços que estão <em>opt in</em> como <em>opt out</em>.</p>\n<p>1- É recomendável sempre que possível a utilização do padrão <em>opt out</em>. Nesse caso o <em>cookieBar</em> deve apresentar os botões: <strong>Definir Cookies</strong> e <strong>Aceitar</strong>.</p>\n<ul>\n<li>\n<p>Ao acionar o botão <em>Aceitar</em>, o usuário informa ao sistema que aceita a configuração padrão de <em>cookies</em> pré-definida pelo sistema. O <em>cookieBar</em> é então recolhido com um movimento para baixo (micro interação) e o usuário está pronto para navegar pelo <em>site</em>.</p>\n</li>\n<li>\n<p>Ao acionar o botão <em>\"Definir Cookies\"</em> o usuário é levado à etapa <em>cookieBar</em> aberto e tem a possibilidade de configurar os <em>cookies</em> conforme o seu desejo, além de ter acesso às informações técnicas a respeito dos <em>cookies</em> utilizados pelo sistema.</p>\n</li>\n</ul>\n<p>2- Já na configuração <em>opt in</em> o usuário não tem permissão para definir <em>cookies</em> e por isso o botão <strong>Definir Cookies</strong> é alterado para <strong>Ver Política de Cookies</strong>. Ao acionar este botão o usuário tem acesso às mesmas informações do padrão <em>opt out</em>, porém sem a possibilidade de alterar <em>cookies</em>.</p>\n<h3>2. Navegação no <em>CookieBar default</em></h3>\n<p>O <strong>cookieBar na etapa default</strong> deve ser disponibilizado sempre no primeiro acesso do usuário na tela inicial do <em>site</em>/aplicativo e pode apresentar duas versões distintas: <strong>opt in</strong> e <strong>opt out</strong>:</p>\n<p>O <em>cookieBar default</em> só é apresentado no primeiro acesso do usuário e só pode ser fechado se o usuário aceitar os termos definidos pelo texto apresentado. A partir de então os dados são armazenados pelo sistema e o <em>cookieBar</em> não estará mais disponível ao usuário. Caso o usuário deseje redefinir os <em>cookies</em> poderá fazê-lo por meio de um item de menu localizado no <em>header</em> do <em>site</em>/aplicativo (ou outro local de destaque).</p>\n<p><strong>Atenção:</strong> quando o componente <em>cookieBar default</em> é apresentado, o conteúdo da tela pode estar bloqueado. Esse comportamento é opcional é varia de acordo com cada regra de negócio. Quando estiver bloqueado, utilize uma camada de superfície transparente (<em>scrim</em>) para demonstrar que não é possível navegar enquanto não houver a concordância com a política de <em>cookies</em> apresentada pelo <em>cookieBar default</em>.</p>\n<p>Se o usuário clicar em <strong>\"Definir Cookies\"</strong> o <strong>cookieBar default</strong> se expande para cima cobrindo inteiramente a tela (micro interação) passando então para a etapa <em>cookieBar</em> aberto.</p>\n<h3>3. Navegação no <em>cookieBar</em> aberto</h3>\n<p>Esta etapa deve apresentar tudo o que o usuário necessita para entender como cada <em>cookie</em> funciona além de permitir, nos casos <em>opt out</em>, que o usuário possa configurar as preferências de <em>cookies</em> da maneira que preferir.</p>\n<h4>Classes</h4>\n<p>Quando houver grupos de <em>cookies</em> que apresentem algum tipo de relação entre si, eles poderão ser agrupados em <em>classes</em>. Cada classe exibe entre parênteses a quantidade de <em>cookies</em> que contém. Para expandir uma classe e ter acesso a cada um dos <em>cookies</em> basta clicar na seta correspondente à classe desejada.</p>\n<p><strong>Atenção:</strong> agrupar os <em>cookies</em> por afinidades é uma boa maneira de organizar o conteúdo mas cada produto pode estruturar a informação da forma que achar mais apropriada.</p>\n<p>A figura 1 ilustra o caso em que só é permitida ao usuário a seleção de <em>checkbox</em> para toda a classes. Já na figura 2 é possível selecionar cada <em>cookie</em> individualmente por meio de <em>switches</em>.</p>\n<p><strong>Atenção:</strong> geralmente o usuário ativa/desativa a classe de <em>cookies</em>, mas também é possível definir <em>cookies</em> individualmente, conforme a necessidade de cada caso. Há também a possibilidade de o usuário selecionar/desselecionar todas as classes por meio de um <em>checkbox</em> localizado no <em>header</em> da lista de <em>cookies</em>. Entre parêntese é possível informar ao usuário quantos <em>cookies</em> foram selecionados em relação ao total.</p>\n<p>Desta forma, cada classe pode ser ativada ou desativada conforme a preferência do usuário. Podem ainda existir classes marcadas com o texto <em>\"Sempre ativos\"</em> na cor verde. Isso significa que essas classes não podem ser desativadas por motivos de performance do sistema e neste caso, não haverá <em>checkbox</em> para o usuário interagir.</p>\n<h4><em>Card</em></h4>\n<p>Ao clicar no ícone seta de qualquer uma das classes de <em>cookies</em> a mesma é aberta e detalhes sobre cada <em>cookie</em> são apresentados ao usuário em <em>cards</em>. Cada <em>cookie</em> pode apresentar um <em>switch</em> para habilitá-lo ou não, conforme a natureza do <em>cookie</em>.</p>\n<p><strong>Atenção:</strong> cada <em>cookie</em> deve ser mostrado individualmente em um <em>card</em>. As informações descritivas sobre cada <em>cookie</em> são de responsabilidade do Órgão responsável pelo <em>site/aplicativo</em>.</p>\n<h4>Aviso sobre <em>cookies</em></h4>\n<p>O último item da lista é o <strong>Aviso sobre cookies</strong>. Nesse item o usuário encontra apenas informações textuais em forma de pergunta-respostas, de acordo com a imagem abaixo:</p>\n<p><strong>Atenção:</strong> o padrão de pergunta-respostas é amplamente aceito na internet por ser uma forma rápida e objetiva de transmitir informação e por isso é bastante recomendável. Porém, o conteudista é sempre livre para criar o conteúdo da maneira que for mais interessante para seu negócio.</p>\n<h4>Botão fechar</h4>\n<p>A qualquer momento, independentemente de haver definido os <em>cookies</em> ou não, é possível fechar a tela de conteúdo. Para tanto, basta clicar no ícone fechar no topo à direita da tela. Após confirmar a ação de fechamento, o usuário retornará à tela inicial do <em>site</em>/aplicativo com o <em>cookieBar default</em> sendo apresentado ao usuário.</p>\n<p><strong>Atenção:</strong> lembre-se que ao fechar o <em>cookieBar</em> sem aceitar a política de <em>cookie</em> o usuário poderá ter uma navegação comprometida (ou mesmo bloqueada, dependendo do caso) e ainda assim seus dados poderão ser gravados. <strong>Deixe essa informação de forma explícita no texto da área de conteúdo do cookieBar default.</strong></p>\n<p>É interessante que o sistema apesente uma mensagem ao usuário informando que os <em>cookies</em> não foram efetivamente salvos e que caso tenha sido feita algumas seleções, elas serão perdidas. Além disso, é de bom tom informar ao usuário como é possível retornar ao <em>cookieBar</em> para configurar ou reconfigurar os <em>cookies</em>.</p>\n<h3>4. Mensagens</h3>\n<p>Caso o usuário desabilite um <em>cookie</em> essencial que comprometa a experiência de navegação um aviso deve ser apresentado e desta forma o usuário poderá decidir se manterá a sua escolha.\nEsta mensagem deve ser exibida logo abaixo do <em>checkbox</em> ou <em>switch</em> correspondente ao clique do usuário, de acordo com as imagens a seguir:</p>\n<p><strong>Atenção:</strong> se o padrão adotado for o <em>opt in</em> o usuário apenas poderá visualizar as informações disponíveis mas não haverá componentes <em>checkboxes</em> e <em>switches</em> para que os <em>cookies</em> possam ser alterados. Lembre-se de deixar essa informação clara no texto da área de conteúdo introdutório.</p>\n<h3>5. Responsividade</h3>\n<p>Tudo o que é mencionado sobre o uso do <em>cookieBar</em> neste documento deve ser considerado para todas as resoluções. O componente <em>cookieBar</em> e todo o conteúdo devem se adaptar à qualquer resolução. A seguir, é ilustrado como exemplo os <em>layouts</em> deste componente na resolução de quatro colunas:</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>O <em>cookieBar</em> é <strong>obrigatório</strong> em todos os produtos do Governo que necessitem coletar/tratar dados dos usuários e garante o consentimento do usuário para o uso de <em>cookies</em> na sua experiência de navegação.</p>\n</li>\n<li>\n<p>Prefira sempre que possível utilizar o padrão <em>opt out</em> que dá autonomia para o usuário decidir sobre a coleta/tratamento de seus dados. Somente utilize o padrão <em>opt in</em> em casos restritos.</p>\n</li>\n<li>\n<p>O conteúdo do <em>cookieBar</em> é de responsabilidade de cada serviço. Esteja atento para abordar todos os aspectos legais e técnicos.</p>\n</li>\n<li>\n<p><strong>Lembre-se:</strong> o usuário poderá ter a navegação bloqueada ou autorizada mesmo que não aceite a política de <em>cookies</em> do <em>site</em>. Neste último caso, ele pode ter seus dados gravados mesmo assim além de ter um prejuízo na experiência de navegação. É muito importante que essa informação esteja escrita de forma muito clara no texto do <em>cookieBar default</em>.</p>\n</li>\n<li>\n<p>É uma ótima ideia oferecer <em>links</em> para detalhamentos legais.</p>\n</li>\n<li>\n<p>É interessante pensar na possibilidade de oferecer suporte para o usuário entrar em contato caso necessite tirar algum tipo de dúvida.</p>\n</li>\n<li>\n<p>Caso haja uma alteração na política de <em>cookies</em> após o usuário já houver definido as suas escolhas, o <em>cookieBar</em> deverá ser apresentado novamente com o texto explicando o motivo a solicitação de nova ação por parte do usuário. Todo o procedimento é idêntico ao já explicado neste documento.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Texto Sempre Ativo</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--green-cool-vivid-50</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Alinhamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Botão primário e secundário (cookieBar default)</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Botão primário (cookieBar aberto)</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Text (cookieBar default)</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-left</code></td>\n</tr>\n<tr>\n<td>Conteúdo</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n<tr>\n<td>Botão terciário (Declaração de Conformidade)</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n<tr>\n<td>Switch (Header)</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Mensagem</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-right</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Botão primário (cookie default)</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Botão primário (cookie default)</td>\n<td>margin-down</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Botão primário (cookie aberta)</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Botão primário (cookie aberto)</td>\n<td>margin-top/down</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2xh</code></td>\n</tr>\n<tr>\n<td>Text (cookieBar default)</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3xh</code></td>\n</tr>\n<tr>\n<td>Conteúdo</td>\n<td>margin-left/right/top/down</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Botão terciário (Declaração de Conformidade)</td>\n<td>margin-top/down</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5x</code></td>\n</tr>\n<tr>\n<td>Switch (Header)</td>\n<td>margin-top/down</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6x</code></td>\n</tr>\n<tr>\n<td>Mensagem</td>\n<td>margin-top/down</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Text (cookieBar default)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>––font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Text (cookieBar default)</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Text (cookieBar default)</td>\n<td>line-height</td>\n<td style=\"text-align: center;\"><code>-–font-lineheight-medium</code></td>\n</tr>\n<tr>\n<td>Text título (cookBar aberto)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-up-06</code></td>\n</tr>\n<tr>\n<td>Text título (cookieBar default)</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Text última atualização (cookBar aberto)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-up-01</code></td>\n</tr>\n<tr>\n<td>Text última atualização (cookieBar default)</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Text conteúdo (cookBar aberto)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Text conteúdo (cookieBar default)</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Text (Sempre ativo)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>––font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Text (Sempre ativo)</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Text (Sempre ativo)</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--color-highlight</code></td>\n</tr>\n<tr>\n<td>Text col. esquerda (card)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Text col. esquerda (card)</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Text col. direita (card)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-up-01</code></td>\n</tr>\n<tr>\n<td>Text col. direita (card)</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Shadow</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Superfície</td>\n<td style=\"text-align: center;\"><code>--surface-shadow-xl-up</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no CookieBar</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Inclua uma descrição clara do propósito do <em>cookieBar</em>, explicando por que os <em>cookies</em> estão sendo usados no site e quais informações são coletadas;</p>\n</li>\n<li>\n<p>É recomendado que os botões do <em>cookieBar</em> possam ser acessados via navegação por teclado através da tecla <code>Tab</code> e possam ser acionados por meio da tecla <code>Space</code> ou <code>Enter</code>;</p>\n</li>\n<li>\n<p>O <em>cookieBar</em> deve ser apresentado em uma linguagem simples e clara, sem termos técnicos ou jargões que possam ser difíceis de entender para alguns usuários;</p>\n</li>\n<li>\n<p>Certifique-se de que o <em>cookieBar</em> seja fácil de encontrar e acessar para todos os usuários, incluindo aqueles que usam tecnologias assistivas, como leitores de tela;</p>\n</li>\n<li>\n<p>Forneça uma opção para que os usuários possam optar por não aceitar <em>cookies</em>, se desejarem. Isso deve ser facilmente acessível e claro para todos os usuários;</p>\n</li>\n<li>\n<p>O <em>cookieBar</em> deve ser projetado de forma que não interfira no conteúdo principal do site e não prejudique a navegação dos usuários.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>Em dispositivos <em>mobile</em> certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de <code>44px</code>;</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>Certifique-se de que o <em>cookieBar</em> seja compatível com as tecnologias assistivas, como leitores de tela e teclados.</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n</ul>",
+  "tabelas": [],
+  "compartilhado": [
+   {
+    "code": "const cookiebarList = []\n\n// É necessário informar o json de entrada no formato string e, também, uma funçao de callback.\n\nfor (const brCookiebar of window.document.querySelectorAll('.br-cookiebar')) {\n  const params = {\n    name: 'br-cookiebar',\n    component: brCookiebar,\n    json: json,\n    lang: 'pt-br',\n    mode: 'default',\n    callback: callback,\n  }\n  cookiebarList.push(new core.BRCookiebar(params))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": "function callback(jsonSaida) {\n  // Implementar o tratamento dos cookeis segundo as regras de negócio.\n  console.log(jsonSaida)\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": "BRCookiebar.createCookiebar(json, callback)",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-cookiebar {\n  --cookiebar-shadow: var(--surface-shadow-lg-up);\n  --cookiebar-layer: var(--z-index-layer-4);\n  bottom: 0;\n  box-shadow: var(--cookiebar-shadow);\n  color: var(--color-secondary-08);\n  cursor: default;\n  font-family: inherit;\n  font-size: var(--font-size-scale-up-01);\n  left: 0;\n  outline: none;\n  position: fixed;\n  right: 0;\n  top: 0;\n  z-index: var(--cookiebar-layer);\n}\n@media (min-width: 576px) {\n  .br-cookiebar .actions .br-button.secondary {\n    margin-right: var(--spacing-scale-5x);\n  }\n}\n@media (max-width: 575px) {\n  .br-cookiebar {\n    font-size: var(--font-size-scale-down-01);\n  }\n  .br-cookiebar .actions .br-button.primary {\n    margin-bottom: var(--spacing-scale-2xh);\n  }\n  .br-cookiebar .actions .br-button.secondary {\n    margin-bottom: var(--spacing-scale-2xh);\n    margin-right: 0;\n  }\n  .br-cookiebar .br-modal-header.entry-content .br-modal-title {\n    margin-bottom: 0;\n  }\n  .br-cookiebar .br-modal-header.entry-content .br-modal-title p {\n    font-size: var(--font-size-scale-up-02);\n  }\n  .br-cookiebar .br-modal-header.entry-content .last-update {\n    font-size: var(--font-size-scale-down-01);\n  }\n  .br-cookiebar .group-description {\n    font-size: var(--font-size-scale-down-01);\n  }\n  .br-cookiebar .br-switch label {\n    font-size: var(--font-size-scale-down-01);\n  }\n  .br-cookiebar .br-switch .switch-data::before {\n    font-size: var(--font-size-scale-down-01);\n  }\n  .br-cookiebar .group-name,\n  .br-cookiebar .group-size {\n    font-size: var(--font-size-scale-down-01);\n  }\n}\n.br-cookiebar.default {\n  top: unset;\n}\n.br-cookiebar.default .entry-content {\n  display: none;\n}\n.br-cookiebar.default .info-text {\n  display: block;\n}\n.br-cookiebar.default .main-content {\n  display: none;\n}\n.br-cookiebar.default .complementary-content {\n  display: none;\n}\n.br-cookiebar.default .br-modal > .br-card {\n  --card-shadow: var(--surface-offset-none);\n}\n.br-cookiebar.default .br-modal .wrapper {\n  overflow-y: unset;\n}\n.br-cookiebar.default .actions {\n  border-top: 0;\n}\n.br-cookiebar.default .container-fluid.p-2xh {\n  padding-bottom: var(--spacing-scale-3x) !important;\n}\n.br-cookiebar .row {\n  float: none;\n  width: auto;\n}\n.br-cookiebar .entry-text {\n  margin-bottom: 0;\n}\n.br-cookiebar .wrapper {\n  display: flex;\n  flex-direction: column;\n  overflow-y: scroll;\n  padding-top: 6px !important;\n}\n.br-cookiebar .info-text {\n  display: none;\n  line-height: var(--font-line-height-medium);\n}\n.br-cookiebar .br-modal-header .br-modal-title {\n  font-size: var(--font-size-scale-up-06);\n  margin-bottom: 0;\n  margin-right: 0;\n  max-height: unset;\n  width: auto;\n}\n.br-cookiebar .br-modal-header .close {\n  margin-top: var(--spacing-scale-base);\n  opacity: 1;\n}\n.br-cookiebar .br-modal-header .close:hover::after {\n  background: currentColor;\n  bottom: 0;\n  content: \"\";\n  left: 0;\n  opacity: var(--hover);\n  position: absolute;\n  right: 0;\n  top: 0;\n}\n.br-cookiebar .br-modal-header .last-update {\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-cookiebar .br-modal-header .last-update span {\n  display: inline-block;\n  margin-left: var(--spacing-scale-half);\n}\n.br-cookiebar .br-modal-body {\n  flex: 1;\n  margin: 0;\n  overflow: unset;\n}\n.br-cookiebar .br-modal-body:focus {\n  outline: none;\n}\n.br-cookiebar .br-modal-body .br-list .br-list {\n  max-height: 0;\n  overflow: hidden;\n  transition: all 400ms ease-in-out;\n}\n.br-cookiebar .br-modal-body .br-list .br-item.open + .br-list,\n.br-cookiebar .br-modal-body .br-list .br-item.open .br-list {\n  max-height: 200em;\n}\n.br-cookiebar .br-modal-body .br-list .header {\n  display: block;\n}\n.br-cookiebar .br-modal-body .br-list .header .row div:nth-child(2) {\n  flex: 0 0 185px;\n}\n.br-cookiebar .br-modal-footer.actions {\n  padding-top: var(--spacing-scale-2xh);\n}\n.br-cookiebar .group-name,\n.br-cookiebar .cookies-checked,\n.br-cookiebar .group-size {\n  color: var(--color-primary-default);\n  cursor: pointer;\n}\n.br-cookiebar .group-info .row div:nth-child(2) {\n  flex: 0 0 225px;\n}\n.br-cookiebar .group-info .fa {\n  font-weight: 900;\n}\n.br-cookiebar .group-info .group-size {\n  display: inline-block;\n}\n.br-cookiebar .group-info.selected {\n  --color: var(--color-light);\n  --color-rgb: var(--color-light-rgb);\n  --text-color: var(--color-light);\n  --interactive: var(--interactive-light);\n  --interactive-rgb: var(--interactive-light-rgb);\n  --visited: var(--visited-light);\n  --hover: var(--hover-light);\n  --pressed: var(--pressed-light);\n  --focus-color: var(--focus-color-light);\n  --focus: var(--focus-color-light);\n  background-color: var(--background);\n}\n.br-cookiebar .group-info .br-button {\n  color: var(--color-primary-default);\n}\n.br-cookiebar .group-info .br-switch,\n.br-cookiebar .cookie-info .br-switch {\n  margin-bottom: var(--spacing-scale-2x);\n  margin-top: var(--spacing-scale-2x);\n  padding: var(--spacing-scale-half);\n  width: 120px;\n}\n.br-cookiebar .group-info .fixed-width,\n.br-cookiebar .cookie-info .fixed-width {\n  padding-left: var(--spacing-scale-base);\n  width: 100px;\n}\n.br-cookiebar .always-active {\n  color: var(--color-highlight);\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-cookiebar .cookie-info .br-card {\n  margin-bottom: var(--card-margin);\n}\n.br-cookiebar .cookie-info .cookie-term {\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-cookiebar .notes p:first-child {\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-cookiebar .actions {\n  border-top: 1px solid var(--color-secondary-05);\n  padding-left: var(--spacing-scale-3x);\n  padding-right: var(--spacing-scale-2xh);\n  padding-top: var(--spacing-scale-3x);\n}\n.br-cookiebar .complementary-content {\n  padding: var(--spacing-scale-base) 0;\n}\n.br-cookiebar [class^=container] {\n  --grid-margin: 0;\n}\n.br-cookiebar .br-checkbox:not(.hidden-label) {\n  --item-padding-y: 1px;\n}\n.br-cookiebar .br-modal {\n  --modal-size: var(--modal-auto);\n}\n\n/*# sourceMappingURL=cookiebar.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Checkgroup from '../../partial/js/behavior/checkgroup'\nimport { CookiebarData } from './cookiebar-data'\nimport { CookiebarTemplates } from './cookiebar-templates'\nimport * as selectors from './selectors'\n\n/** Classe para instanciar um objeto cookiebar */\nexport default class BRCookiebar {\n  /**\n   * Instancia um objeto cookiebar\n   * @param {object} objeto - Objeto para destructuring com as propriedades abaixo\n   * @property {string} name - Nome do componente em minúsculo (br-cookiebar)\n   * @property {object} component - Objeto referenciando a raiz do componente DOM\n   * @property {string} json - JSON de entrada com dados do cookiebar\n   * @property {string} lang - Lingua para filtrar o JSON de entrada\n   * @property {string} mode - Mode de renderização do cookibar ('default' | 'open')\n   * @property {function} callback - Chamada no aceite do cookiebar com o JSON de saída como argumento\n   */\n  constructor({ name, component, json, lang, mode = 'default', callback }) {\n    this.name = name\n    this.component = component\n    this.data = new CookiebarData(json, lang)\n    this.templates = new CookiebarTemplates(this.data)\n    this.mode = mode\n    this.callback = callback\n    this._setUp()\n  }\n\n  /**\n   * Controla a instanciação do cookiebar\n   * @private\n   */\n  _setUp() {\n    this._buildCookiebar()\n    this._setAccessibility()\n    this._setBehavior()\n    this._showCookiebar()\n  }\n\n  /**\n   * Controla a construção do cookiebar com o uso de templates\n   * @private\n   */\n  _buildCookiebar() {\n    this.component.innerHTML = this.templates.setGlobalContentArea()\n  }\n\n  /**\n   * Configura o componente para a acessibiilidade com o leitor de tela\n   * @private\n   */\n  _setAccessibility() {\n    this.component.setAttribute('role', 'dialog')\n    this.component.setAttribute('aria-modal', true)\n    this.component.setAttribute('aria-describedby', 'info-t')\n    this.component.setAttribute('aria-label', 'Componente para definição de Cookies')\n  }\n\n  /**\n   * Controla o comportamento dos itens interativos do cookiebar\n   * @private\n   */\n  _setBehavior() {\n    this._setAcceptButtonBehavior()\n    this._setPoliticsButtonBehavior()\n    this._setCloseButtonBehavior()\n    this._setToggleGroupBehavior()\n    this._setCheckboxBehavior()\n    this._setSelectionBehavior()\n    this._setWindowResizeBehavior()\n  }\n\n  /**\n   * Trata o comportamento do botão de aceite do cookiebar\n   * @private\n   */\n  _setAcceptButtonBehavior() {\n    const acceptButton = this.component.querySelector(selectors.ACCEPT_BUTTON)\n\n    // Trata o aceite do cookiebar\n    acceptButton.addEventListener('click', () => {\n      this._hideCookiebar()\n      // this._resetCookiebar()\n      document.body.style.overflowY = 'auto'\n      this.callback(this._setOutputJSON())\n    })\n\n    // (Navegação por teclado) Mantém o foco no cookiebar quando ele está aberto\n    acceptButton.addEventListener('keydown', (event) => {\n      if (event.key === 'Tab') {\n        if (!this.component.classList.contains('default')) {\n          this.component.focus()\n        }\n      }\n    })\n\n    this._setActionButtonResponsive(acceptButton)\n  }\n\n  /**\n   * Trata o comportamento do botão de políticas/definições de cookies\n   * @private\n   */\n  _setPoliticsButtonBehavior() {\n    this.component.querySelectorAll(selectors.POLITICS_BUTTON).forEach((politicsButton) => {\n      // Expande o cookiebar\n      politicsButton.addEventListener('click', () => {\n        politicsButton.classList.add('d-none')\n        this.component.classList.remove('default')\n        this.component.focus()\n        document.body.style.overflowY = 'hidden'\n        this._setOpenView()\n      })\n\n      this._setActionButtonResponsive(politicsButton)\n    })\n  }\n\n  /**\n   * Trata o comportamento do botão de fechar do cookiebar no modo open\n   * @orivate\n   */\n  _setCloseButtonBehavior() {\n    this.component.querySelectorAll(selectors.CLOSE_BUTTON).forEach((closeButton) => {\n      // encolhe o cookiebar (volta ao cookiebar default)\n      closeButton.addEventListener('click', () => {\n        this.component.classList.add('default')\n        switch (this.mode) {\n          case 'open':\n            this._hideCookiebar()\n          // this._resetCookiebar()\n          default:\n        }\n\n        this.component.querySelector(selectors.POLITICS_BUTTON).classList.remove('d-none')\n        document.body.style.overflowY = 'auto'\n\n        this._setDefaultView()\n      })\n    })\n  }\n\n  /**\n   * Trata o redimensionamento da tela\n   * @private\n   */\n  _setWindowResizeBehavior() {\n    window.addEventListener('resize', () => {\n      if (!this.component.classList.contains('default')) {\n        this._setOpenView()\n      }\n      this.component.querySelectorAll(selectors.ACTION_BUTTONS).forEach((button) => {\n        this._setActionButtonResponsive(button)\n      })\n    })\n  }\n\n  /**\n   * Trata a responsividade de um botão de ação baseado na largura da tela\n   * @param {object} button - Elemento DOM que representa um botão de ação\n   * @private\n   */\n  _setActionButtonResponsive(button) {\n    if (window.matchMedia('(max-width: 574px)').matches) {\n      button.classList.add('block')\n    }\n    if (window.matchMedia('(min-width: 575px)').matches) {\n      button.classList.remove('block')\n    }\n  }\n\n  /**\n   * Trata a abertura/fechamento do grupo de cookies\n   * @private\n   */\n  _setToggleGroupBehavior() {\n    this.component\n      .querySelectorAll(\n        `${`${selectors.GROUP_BUTTON}, ${selectors.GROUP_NAME}, ${selectors.COOKIES_CHECKED}, ${selectors.GROUP_SIZE}`}`\n      )\n      .forEach((clickable) => {\n        clickable.addEventListener('click', this._handleToggleGroupClick.bind(this))\n      })\n  }\n\n  /**\n   * Handler que trata do evento de click no grupo\n   * @param {object} event - Objeto Event\n   * @param {number} groupIndex - Índice do grupo\n   * @private\n   */\n  _handleToggleGroupClick(event) {\n    const element = this._getParentElementByClass(event.currentTarget, 'br-item')\n\n    if (element.classList.contains('open')) {\n      element.classList.remove('open')\n      element.nextElementSibling.querySelectorAll(selectors.BR_SWITCH).forEach((check) => {\n        check.setAttribute('tabindex', -1)\n      })\n\n      this._setGroupAttributes(element, `Expandir o grupo de Cookies ${element.querySelector('.group-name').innerText}`)\n\n      this._toggleIcon(element, 'fa-angle-up', 'fa-angle-down')\n    } else {\n      element.classList.add('open')\n      element.nextElementSibling.querySelectorAll(selectors.BR_SWITCH).forEach((check) => {\n        check.setAttribute('tabindex', 0)\n      })\n\n      this._setGroupAttributes(element, `Retrair o grupo de Cookies ${element.querySelector('.group-name').innerText}`)\n\n      this._toggleIcon(element, 'fa-angle-down', 'fa-angle-up')\n      this._scrollUp(element)\n    }\n  }\n\n  /**\n   * Trata do comportamento do grupo de checkboxes do cookiebar\n   * @private\n   */\n  _setCheckboxBehavior() {\n    this.component.querySelectorAll(selectors.PARENT_CHECKBOX).forEach((trigger) => {\n      this.checkgroupBehavior = new Checkgroup(trigger)\n      this.checkgroupBehavior.setBehavior()\n    })\n  }\n\n  /**\n   * Trata da seleção dos checkboxes\n   * @private\n   */\n  _setSelectionBehavior() {\n    this.component.querySelectorAll(selectors.CHECKBOX).forEach((checkbox) => {\n      checkbox.addEventListener('change', this._controlSelection.bind(this))\n    })\n  }\n\n  /**\n   * Handler para o evento change na seleção dos checkboxes\n   * @param {object} event - Objeto eventDOM\n   * @private\n   */\n  _controlSelection(event) {\n    const segment = event.currentTarget.id.split('-')\n    switch (segment[1]) {\n      case 'all':\n        this._setCheckAllBehavior(event.currentTarget)\n        break\n      case 'group':\n        this._setCheckgroupBehavior(event.currentTarget, segment[2])\n        break\n      case 'cookie':\n        this._setCheckCookieBehavior(event.currentTarget, segment[2], segment[3])\n        break\n      default:\n    }\n  }\n\n  /**\n   * Trata a seleção do checkbox geral\n   * @param {object} checkbox - Elemento DOM que represeta um checkbox geral\n   * @private\n   */\n  _setCheckAllBehavior(checkbox) {\n    this.data.selectAll = checkbox.checked\n    this.data.allIndeterminated = checkbox.hasAttribute('indeterminate') ? true : false\n    this._displayBroadAlertMessage()\n  }\n\n  /**\n   * Trata da seleção do checkbox de grupo\n   * @param {object} checkbox - Elemento DOM que represta um checkbox de grupo\n   * @param {number} groupIndex - Índice do grupo\n   * @private\n   */\n  _setCheckgroupBehavior(checkbox, groupIndex) {\n    this.data.cookieGroups[groupIndex].groupSelected = checkbox.checked\n    this.data.cookieGroups[groupIndex].groupIndeterminated = checkbox.hasAttribute('indeterminate') ? true : false\n    this.data.cookieGroups[groupIndex].cookieList.forEach((cookieData, cookieIndex) => {\n      if (!cookieData.cookieOptOut) {\n        cookieData.cookieSelected = checkbox.checked\n        this._displayCookieAlertMessage(groupIndex, cookieIndex)\n      }\n    })\n    this._displayGroupAlertMessage(groupIndex)\n  }\n\n  /**\n   * Trata da seleção do checkbox de cookie\n   * @param {object} checkbox - Elemento DOM que represeta um checkbox de cookie\n   * @param {number} groupIndex - Índice do grupo\n   * @param {number} cookieIndex - Índicd do cookie dentro do grupo\n   * @private\n   */\n  _setCheckCookieBehavior(checkbox, groupIndex, cookieIndex) {\n    this.data.cookieGroups[groupIndex].cookieList[cookieIndex].cookieSelected = checkbox.checked\n    this._displayCookieAlertMessage(groupIndex, cookieIndex)\n  }\n\n  /**\n   * Controla a apresentação da mensagem geral\n   * @private\n   */\n  _displayBroadAlertMessage() {\n    this.component.querySelectorAll(selectors.BROAD_ALERT).forEach((broadAlert) => {\n      if (this.data.allAlertMessage && (!this.data.selectAll || this.data.allIndeterminated)) {\n        broadAlert.classList.remove('d-none')\n      } else {\n        broadAlert.classList.add('d-none')\n      }\n    })\n  }\n\n  /**\n   * Controla a apresentação da mensagem de grupo\n   * @param {number} groupIndex - Índice do grupo\n   * @private\n   */\n  _displayGroupAlertMessage(groupIndex) {\n    const group = this.component.querySelectorAll(selectors.GROUP_INFO)[groupIndex]\n    group.querySelectorAll(selectors.GROUP_ALERT).forEach((groupAlert) => {\n      if (\n        this.data.cookieGroups[groupIndex].groupAlertMessage &&\n        (!this.data.cookieGroups[groupIndex].groupSelected || this.data.cookieGroups[groupIndex].groupIndeterminated)\n      ) {\n        groupAlert.classList.remove('d-none')\n      } else {\n        groupAlert.classList.add('d-none')\n      }\n    })\n  }\n\n  /**\n   * Controla a apresentação da mensagem de cookie\n   * @param {number} groupIndex - Índice do grupo\n   * @param {number} cookieIndex - Índice do cookie dentro do grupo\n   */\n  _displayCookieAlertMessage(groupIndex, cookieIndex) {\n    const group = this.component.querySelectorAll(selectors.GROUP_INFO)[groupIndex]\n    const cookie = group.nextElementSibling.querySelectorAll(selectors.COOKIE_CARD)[cookieIndex]\n    cookie.querySelectorAll(selectors.COOKIE_ALERT).forEach((cookieAlert) => {\n      if (\n        this.data.cookieGroups[groupIndex].cookieList[cookieIndex].alertMessage &&\n        !this.data.cookieGroups[groupIndex].cookieList[cookieIndex].cookieSelected\n      ) {\n        cookieAlert.classList.remove('d-none')\n      } else {\n        cookieAlert.classList.add('d-none')\n      }\n    })\n  }\n\n  /**\n   * Busca um elemento DOM pai com uma determinada classe\n   * @param {object} element - Elemento DOM\n   * @param {string} className - Nome de uma classe para busca\n   * @returns {object} - Elemento DOM representando que contém uma determinada classe\n   * @private\n   */\n  _getParentElementByClass(element, className) {\n    parent = element.parentNode\n    while (!parent.classList.contains(className)) {\n      parent = parent.parentNode\n    }\n    return parent\n  }\n\n  /**\n   * Troca a classe do icone\n   * @param {object} element - Elemento DOM referente ao icone\n   * @param {string} oldIcon - Classe do icone que será retirada\n   * @param {string} newIcon - Classe do icone que será incluido\n   * @private\n   */\n  _toggleIcon(element, oldIcon, newIcon) {\n    element.querySelectorAll(selectors.BUTTON_ICON).forEach((icon) => {\n      icon.classList.remove(oldIcon)\n      icon.classList.add(newIcon)\n    })\n  }\n\n  /**\n   * Trata a label do atributo aria-label\n   * @param {object} element - Elemento DOM referente ao grupo\n   * @param {string} label - Label para o aria-label\n   * @private\n   */\n  _setGroupAttributes(element, label) {\n    element\n      .querySelectorAll(\n        `${`${selectors.GROUP_BUTTON}, ${selectors.GROUP_NAME}, ${selectors.COOKIES_CHECKED}, ${selectors.GROUP_SIZE}`}`\n      )\n      .forEach((item) => {\n        item.setAttribute('aria-label', label)\n      })\n  }\n\n  /**\n   * Trata a rolagem da tela do grupo de cookies aberto\n   * @param {object} element - Elemento DOM que representa a grupo de cookies\n   * @private\n   */\n  _scrollUp(element) {\n    setTimeout(() => {\n      this.component.querySelectorAll(selectors.WRAPPER).forEach(() => {\n        setTimeout(() => {\n          element.scrollIntoView({\n            behavior: 'smooth',\n            block: 'start',\n          })\n        }, 150)\n      }, 5000)\n    })\n  }\n\n  /**\n   * Mostra o cookiebar na tela com foco e no modo escolhido\n   * @private\n   */\n  _showCookiebar() {\n    this.component.classList.remove('d-none')\n    this.component.focus()\n    switch (this.mode) {\n      case 'open':\n        this.component.classList.remove('default')\n        this.component.querySelectorAll(selectors.POLITICS_BUTTON).forEach((button) => {\n          button.classList.add('d-none')\n        })\n        document.body.style.overflowY = 'hidden'\n        this._setOpenView()\n      default:\n    }\n  }\n\n  /**\n   * Oculta o cookiebar na tela\n   * @private\n   */\n  _hideCookiebar() {\n    this.component.classList.add('d-none')\n  }\n\n  /**\n   * Configura a altura da parte rolável do cookiebar de acordo com a altura da janela\n   * @private\n   */\n  _setOpenView() {\n    const wrapper = this.component.querySelector(selectors.WRAPPER)\n    const containerFluid = this.component.querySelector(selectors.CONTAINER_FLUID)\n    const modalFooter = this.component.querySelector(selectors.MODAL_FOOTER)\n    const padding = window.getComputedStyle(containerFluid, null).getPropertyValue('padding-top').match(/\\d+/)\n    const height = `${window.innerHeight - padding * 2 - modalFooter.offsetHeight}px`\n    wrapper.style.height = height\n  }\n\n  /**\n   * Configura a altura do cookiebar no modo default\n   * @private\n   */\n  _setDefaultView() {\n    this.component.querySelector(selectors.WRAPPER).removeAttribute('style')\n  }\n\n  /**\n   * Cria o JSON de saída do cookiebar\n   * @returns {string} - JSON de saída do cookiebar\n   * @private\n   */\n  _setOutputJSON() {\n    this.output = {}\n    this.output.selectAll = this.data.allIndeterminated ? 'indeterminated' : this.data.selectAll\n    this.output.cookieGroups = []\n    this.data.cookieGroups.forEach((groupData) => {\n      const cookies = []\n      groupData.cookieList.forEach((cookieData) => {\n        cookies.push({\n          cookieId: cookieData.cookieId,\n          cookieSelected: cookieData.cookieSelected,\n        })\n      })\n      this.output.cookieGroups.push({\n        cookieList: cookies,\n        groupId: groupData.groupId,\n        groupSelected: groupData.groupIndeterminated ? 'indeterminated' : groupData.groupSelected,\n      })\n    })\n    return JSON.stringify(this.output)\n  }\n\n  static createCookiebar(json, callback) {\n    const brCookiebar = document.createElement('div')\n    brCookiebar.classList.add('br-cookiebar', 'default', 'd-none')\n    brCookiebar.setAttribute('tabindex', 1)\n\n    document.body.appendChild(brCookiebar)\n\n    const params = {\n      callback,\n      component: brCookiebar,\n      json,\n      lang: 'pt-br',\n      mode: 'default',\n      name: 'br-cookiebar',\n    }\n\n    return new BRCookiebar(params)\n  }\n}",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Cookiebar",
+    "arquivo": "cookiebar-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": null,
+ "webcomponent": {
+  "principal": {
+   "tag": "br-cookiebar",
+   "descricao": "O `br-cookiebar` avisa sobre o uso de cookies e registra o consentimento da pessoa, por categoria e por cookie.\n\nEle aparece como uma barra no rodapé (`mode=\"default\"`) e abre um painel com as categorias quando a pessoa escolhe \"Definir Cookies\" (`mode=\"open\"`).\n\n### Como usar\n\n1. Escreva o texto da barra em `info-text`.\n2. Coloque o título e a introdução do painel em um `br-cookiebar-header`.\n3. Crie um `br-cookiebar-group` por categoria e, dentro dele, um `br-cookiebar-cookie` por cookie. Use `group-opt-out=\"false\"` nas categorias que não podem ser desativadas.\n4. Adicione os links de política em `br-cookiebar-link`, no slot `links`.\n5. Ouça `brCookiebarResponse` para salvar a escolha e ative `show` somente enquanto não houver escolha salva.\n\n```html\n<br-cookiebar info-text=\"Usamos cookies para melhorar sua experiência.\">\n  <br-cookiebar-header slot=\"header\" main-title=\"Aviso de cookies\" entry-text=\"Escolha quais cookies aceitar.\"></br-cookiebar-header>\n\n  <br-cookiebar-group group-id=\"necessarios\" group-name=\"Necessários\" group-text=\"Essenciais para o site funcionar.\" group-opt-out=\"false\">\n    <br-cookiebar-cookie cookie-id=\"sessao\" cookie-name=\"sessao\" expires=\"Ao fechar o navegador\" domain=\"exemplo.gov.br\" enterprise=\"Próprio\" purpose=\"Manter a sessão\" description=\"Identifica a sessão de acesso.\"></br-cookiebar-cookie>\n  </br-cookiebar-group>\n\n  <br-cookiebar-link slot=\"links\" name=\"Política de privacidade\" href=\"/privacidade\"></br-cookiebar-link>\n</br-cookiebar>\n```\n\n```js\nconst cookiebar = document.querySelector('br-cookiebar');\ncookiebar.show = !localStorage.getItem('consentimento');\ncookiebar.addEventListener('brCookiebarResponse', (event) => {\n  localStorage.setItem('consentimento', JSON.stringify(event.detail));\n});\n```\n\n`event.detail` traz o estado de cada categoria (`cookieGroups`) e de cada cookie (`cookieList`). Para reabrir o painel depois, por exemplo num link \"Preferências de cookies\", chame `openPanel()`.\n\n### Quando evitar\n\n- Avisos que não tratam de consentimento: use `br-message` ou `br-notification`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/cookiebar?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único; gerado automaticamente quando omitido."
+    },
+    {
+     "nome": "show",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Controla a visibilidade do componente.\nO consumidor é responsável por definir este valor com base na persistência do consentimento\n(ex: verificar se já existe um cookie de consentimento salvo)."
+    },
+    {
+     "nome": "mode",
+     "tipo": "CookiebarMode",
+     "padrao": "'default'",
+     "descricao": "Estado visual atual do painel. Valores inválidos usam `default`.\n- `default`: barra inferior com texto e botões.\n- `open`: painel de tela cheia com grupos de cookies configuráveis."
+    },
+    {
+     "nome": "all-opt-out",
+     "tipo": "boolean",
+     "padrao": "true",
+     "descricao": "Define se o cookiebar opera no padrão opt-out (`true`, recomendado) ou opt-in (`false`).\n- **opt-out** (`true`): botão secundário \"Definir Cookies\"; usuário pode configurar cookies.\n- **opt-in** (`false`): botão secundário \"Ver Política de Cookies\"; painel é somente leitura."
+    },
+    {
+     "nome": "info-text",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto informativo exibido na barra inferior (modo default), descrevendo a política de cookies."
+    },
+    {
+     "nome": "accept-button",
+     "tipo": "string",
+     "padrao": "'Aceitar'",
+     "descricao": "Texto do botão primário de aceite. Padrão: `Aceitar`."
+    },
+    {
+     "nome": "reject-button",
+     "tipo": "string",
+     "padrao": "'Rejeitar não obrigatórios'",
+     "descricao": "Texto do botão de rejeição dos cookies não obrigatórios.\nExibido apenas quando `show-reject-button=\"true\"`."
+    },
+    {
+     "nome": "show-reject-button",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Quando `true`, exibe o botão \"Rejeitar não obrigatórios\" nos painéis default e open.\nCookies de grupos com `group-opt-out=\"false\"` (sempre ativos) não são afetados."
+    },
+    {
+     "nome": "opt-out-button",
+     "tipo": "string",
+     "padrao": "'Definir Cookies'",
+     "descricao": "Texto do botão secundário quando `all-opt-out=\"true\"`."
+    },
+    {
+     "nome": "opt-in-button",
+     "tipo": "string",
+     "padrao": "'Ver Política de Cookies'",
+     "descricao": "Texto do botão secundário quando `all-opt-out=\"false\"`."
+    },
+    {
+     "nome": "close-label",
+     "tipo": "string",
+     "padrao": "'Fechar'",
+     "descricao": "`aria-label` do botão fechar exibido no canto do painel expandido (`mode=\"open\"`).\nPermite traduzir o rótulo para outros idiomas."
+    },
+    {
+     "nome": "panel-label",
+     "tipo": "string",
+     "padrao": "'Configurações de cookies'",
+     "descricao": "`aria-label` do painel expandido (`mode=\"open\"`), que possui `role=\"dialog\"`.\nLeitores de tela anunciam este texto ao entrar no diálogo modal de configuração de cookies.\nDeve descrever o propósito do diálogo de forma sucinta (ex: \"Configurações de cookies\")."
+    },
+    {
+     "nome": "default-panel-label",
+     "tipo": "string",
+     "padrao": "'Aviso de cookies'",
+     "descricao": "`aria-label` da barra de aviso de cookies (`mode=\"default\"`).\nDeve descrever o propósito da região de forma sucinta (ex: \"Aviso de cookies\")."
+    },
+    {
+     "nome": "cookie-groups-label",
+     "tipo": "string",
+     "padrao": "'Classes de cookies'",
+     "descricao": "Rótulo do título da seção de grupos de cookies."
+    },
+    {
+     "nome": "links-label",
+     "tipo": "string",
+     "padrao": "'Links complementares'",
+     "descricao": "`aria-label` do elemento `<nav>` que envolve os links complementares no painel expandido.\nPermite traduzir o rótulo para outros idiomas."
+    },
+    {
+     "nome": "select-all",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Estado inicial do checkbox \"Selecionar tudo\".\nQuando `true`, todos os grupos opt-out iniciam selecionados."
+    },
+    {
+     "nome": "select-all-label",
+     "tipo": "string",
+     "padrao": "'Selecionar tudo'",
+     "descricao": "Texto do checkbox geral quando está totalmente selecionado (ação: desselecionar)."
+    },
+    {
+     "nome": "unselect-all-label",
+     "tipo": "string",
+     "padrao": "'Desselecionar tudo'",
+     "descricao": "Texto do checkbox geral quando está desmarcado ou indeterminado (ação: selecionar)."
+    },
+    {
+     "nome": "all-alert-message",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Mensagem exibida abaixo do checkbox geral quando está desmarcado ou com seleção parcial."
+    },
+    {
+     "nome": "scrim",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Quando `true`, exibe uma camada semitransparente (scrim) sobre o conteúdo da página\nabaixo do painel default, sinalizando que o cookiebar requer atenção.\n\n**Efeito no foco:** com `scrim=true`, o atributo `inert` é aplicado nos irmãos do\ncookiebar no DOM, prendendo o foco e o cursor virtual do leitor de tela dentro do\npainel default enquanto ele estiver visível. Com `scrim=false` (padrão), nenhum trap\né ativado — o usuário pode navegar livremente pela página, em conformidade com\nWCAG 2.1.2 (No Keyboard Trap). Use `scrim=true` apenas quando o cenário de negócio\nexigir que a decisão sobre cookies seja tomada antes de qualquer outra interação.\n\nNo modo `open` (diálogo modal), o `inert` é aplicado independentemente do valor de `scrim`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Recebe os subcomponentes `br-cookiebar-group`, `br-cookiebar-note-group` e `br-cookiebar-note`."
+    },
+    {
+     "nome": "header",
+     "descricao": "Recebe `br-cookiebar-header` ou HTML livre."
+    },
+    {
+     "nome": "links",
+     "descricao": "Recebe links complementares (`br-cookiebar-link` ou elementos `<a>` livres)."
+    },
+    {
+     "nome": "actions",
+     "descricao": "Recebe botões de ação. Se vazio, o componente renderiza os botões padrão."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brCookiebarShow",
+     "descricao": "Emitido quando o componente se torna visível (`show` → true)."
+    },
+    {
+     "nome": "brCookiebarHide",
+     "descricao": "Emitido quando o componente é ocultado (`show` → false)."
+    },
+    {
+     "nome": "brCookiebarOpen",
+     "descricao": "Emitido quando o painel expande para modo open."
+    },
+    {
+     "nome": "brCookiebarClose",
+     "descricao": "Emitido quando o painel recolhe para modo default."
+    },
+    {
+     "nome": "brCookiebarAccept",
+     "descricao": "Sinal emitido quando o usuário clica em Aceitar.\nNão carrega payload — ouça `brCookiebarResponse` para obter o estado completo de consentimento."
+    },
+    {
+     "nome": "brCookiebarReject",
+     "descricao": "Sinal emitido quando o usuário clica em \"Rejeitar não obrigatórios\".\nNão carrega payload — ouça `brCookiebarResponse` para obter o estado completo de consentimento."
+    },
+    {
+     "nome": "brCookiebarResponse",
+     "descricao": "Emitido após `brCookiebarAccept` ou `brCookiebarReject`, com o estado final de consentimento.\nÉ o único evento que carrega `CookiebarOutputData` — use-o para persistir o consentimento\n(localStorage, cookie HTTP, API etc.).\nNão é disparado durante interações com checkboxes e switches internos."
+    },
+    {
+     "nome": "brCookiebarPolicyClick",
+     "descricao": "Emitido quando o usuário clica no botão secundário no modo opt-in (`allOptOut=false`).\nO consumidor é responsável por navegar para a página de Política de Cookies."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-cookiebar-cookie",
+    "descricao": "Descreve um cookie dentro de um `br-cookiebar-group`: nome, validade, domínio, empresa responsável, finalidade e descrição.\n\nUse `cookie-opt-out=\"false\"` quando o cookie não puder ser desativado.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "ID interno gerado automaticamente. Não é necessário informar."
+     },
+     {
+      "nome": "cookie-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do cookie. Usado internamente para montar o JSON de resposta."
+     },
+     {
+      "nome": "cookie-name",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Nome do cookie."
+     },
+     {
+      "nome": "cookie-opt-out",
+      "tipo": "boolean",
+      "padrao": "true",
+      "descricao": "Indica se o usuário pode desativar este cookie.\n- `true` (padrão): exibe o switch e permite desativar.\n- `false`: o cookie é sempre ativo e o switch não aparece."
+     },
+     {
+      "nome": "cookie-selected",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Estado atual do switch: ligado ou desligado."
+     },
+     {
+      "nome": "expires",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Tempo de vida do cookie (ex: `30 minutos`, `1 ano`, `Sessão`)."
+     },
+     {
+      "nome": "domain",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Domínio ao qual o cookie pertence (ex: `serpro.gov.br`)."
+     },
+     {
+      "nome": "enterprise",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Nome da empresa responsável pelo cookie (ex: `Serpro`, `Google`)."
+     },
+     {
+      "nome": "purpose",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Para que serve este cookie (ex: `Autenticação`, `Análise de tráfego`)."
+     },
+     {
+      "nome": "description",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Descrição detalhada do cookie e como ele é utilizado."
+     },
+     {
+      "nome": "alert-message",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Mensagem exibida quando o switch é desligado, alertando sobre o impacto."
+     },
+     {
+      "nome": "on-label",
+      "tipo": "string",
+      "padrao": "'Ligado'",
+      "descricao": "Texto exibido no switch quando está ligado."
+     },
+     {
+      "nome": "off-label",
+      "tipo": "string",
+      "padrao": "'Desligado'",
+      "descricao": "Texto exibido no switch quando está desligado."
+     },
+     {
+      "nome": "cookie-name-label",
+      "tipo": "string",
+      "padrao": "'Cookies'",
+      "descricao": "Rótulo do item \"nome do cookie\" na lista."
+     },
+     {
+      "nome": "expires-label",
+      "tipo": "string",
+      "padrao": "'Vencimento'",
+      "descricao": "Rótulo do item \"vencimento\" na lista."
+     },
+     {
+      "nome": "domain-label",
+      "tipo": "string",
+      "padrao": "'Domínio'",
+      "descricao": "Rótulo do item \"domínio\" na lista."
+     },
+     {
+      "nome": "enterprise-label",
+      "tipo": "string",
+      "padrao": "'Empresa'",
+      "descricao": "Rótulo do item \"empresa\" na lista."
+     },
+     {
+      "nome": "purpose-label",
+      "tipo": "string",
+      "padrao": "'Finalidade'",
+      "descricao": "Rótulo do item \"finalidade\" na lista."
+     },
+     {
+      "nome": "description-label",
+      "tipo": "string",
+      "padrao": "'Descrição'",
+      "descricao": "Rótulo do item \"descrição\" na lista."
+     },
+     {
+      "nome": "extra-label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Rótulo de um campo extra opcional exibido ao final da lista de itens.\nUse junto com `extra-value` para adicionar uma informação personalizada\nsem precisar usar o slot."
+     },
+     {
+      "nome": "extra-value",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Valor do campo extra. Exibido ao lado do `extra-label`."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Área livre para inserir conteúdo personalizado abaixo dos itens do cookie."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brCookiebarCookieChange",
+      "descricao": "Emitido ao ligar/desligar o switch.\nBorbulha até o `br-cookiebar-group` pai para recalcular o estado do grupo."
+     }
+    ]
+   },
+   {
+    "tag": "br-cookiebar-group",
+    "descricao": "Uma categoria de cookies dentro do `br-cookiebar`, como \"Necessários\" ou \"Estatísticas\". Contém um `br-cookiebar-cookie` para cada cookie.\n\nInforme `group-id`, `group-name` e `group-text`. Use `group-opt-out=\"false\"` quando a categoria não puder ser desativada: ela aparece como \"Sempre ativo\".",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "ID interno gerado automaticamente. Não é necessário informar."
+     },
+     {
+      "nome": "group-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único do grupo. Usado internamente para montar o JSON de resposta."
+     },
+     {
+      "nome": "group-name",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Nome exibido no cabeçalho do grupo (ex: `Desempenho`, `Marketing`)."
+     },
+     {
+      "nome": "group-text",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto descritivo exibido abaixo do cabeçalho, explicando a finalidade do grupo."
+     },
+     {
+      "nome": "group-opt-out",
+      "tipo": "boolean",
+      "padrao": "true",
+      "descricao": "Indica se o usuário pode desativar este grupo de cookies.\n- `true` (padrão): exibe checkbox e permite desativar.\n- `false`: exibe \"Sempre ativo\" e não permite desativar."
+     },
+     {
+      "nome": "group-selected",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Estado de seleção do checkbox do grupo.\nPode ser controlado externamente pelo `br-cookiebar` (propagação top-down)\nou recalculado automaticamente a partir do estado dos cookies filhos (bottom-up)."
+     },
+     {
+      "nome": "group-alert-message",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Mensagem exibida quando o grupo é desmarcado, alertando sobre o impacto."
+     },
+     {
+      "nome": "expanded",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Controla se a lista de cookies está visível."
+     },
+     {
+      "nome": "select-all-group-label",
+      "tipo": "string",
+      "padrao": "'Selecionar toda classe'",
+      "descricao": "Texto do checkbox quando o grupo está totalmente selecionado (ação: desselecionar)."
+     },
+     {
+      "nome": "unselect-all-group-label",
+      "tipo": "string",
+      "padrao": "'Desselecionar toda classe'",
+      "descricao": "Texto do checkbox quando o grupo está desmarcado ou indeterminado (ação: selecionar)."
+     },
+     {
+      "nome": "always-active-label",
+      "tipo": "string",
+      "padrao": "'Sempre ativo'",
+      "descricao": "Texto exibido no lugar do checkbox quando `group-opt-out=\"false\"`."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Recebe os subcomponentes `br-cookiebar-cookie` do grupo."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brCookiebarGroupChange",
+      "descricao": "Emitido quando o estado de seleção do grupo muda (por interação do usuário ou propagação).\nO `br-cookiebar` pai escuta este evento para recalcular o checkbox \"Selecionar todos\"."
+     },
+     {
+      "nome": "brCookiebarGroupToggle",
+      "descricao": "Emitido ao expandir ou recolher a lista de cookies do grupo."
+     }
+    ]
+   },
+   {
+    "tag": "br-cookiebar-header",
+    "descricao": "Título e texto de introdução do painel do `br-cookiebar`. Use no slot `header` do cookiebar.\n\nInforme `main-title`, `entry-text` e, se quiser, a data em `last-update`. Para outro layout, coloque seu próprio conteúdo dentro do componente.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "ID interno gerado automaticamente. Não é necessário informar."
+     },
+     {
+      "nome": "main-title",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Título principal exibido no topo do cabeçalho (ex: `Política de Cookies`)."
+     },
+     {
+      "nome": "entry-text",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto introdutório exibido abaixo do título e da data, descrevendo a política."
+     },
+     {
+      "nome": "last-update",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Data da última atualização da política de cookies.\nQuando não informada, a linha de data não é exibida."
+     },
+     {
+      "nome": "last-update-label",
+      "tipo": "string",
+      "padrao": "'Última atualização'",
+      "descricao": "Rótulo exibido antes da data de atualização."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Conteúdo HTML personalizado que substitui o layout estruturado. Quando preenchido, as props `main-title`, `entry-text` e `last-update` são ignoradas."
+     }
+    ],
+    "eventos": []
+   },
+   {
+    "tag": "br-cookiebar-link",
+    "descricao": "Link do `br-cookiebar` para a política de privacidade ou os termos de uso. Use no slot `links` do cookiebar.\n\nInforme `name` e `href`. Em SPA, use `navigation-mode=\"event\"` e trate o evento `brNavigate`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "ID interno gerado automaticamente. Não é necessário informar."
+     },
+     {
+      "nome": "name",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto visível do link (ex: `Política de Privacidade`)."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL de destino do link."
+     },
+     {
+      "nome": "target",
+      "tipo": "string",
+      "padrao": "'_self'",
+      "descricao": "Define onde o link será aberto.\n- `_self` (padrão): abre na mesma aba.\n- `_blank`: abre em uma nova aba, com ícone de link externo e `rel=\"noopener noreferrer\"` automáticos."
+     },
+     {
+      "nome": "navigation-mode",
+      "tipo": "BrNavigationMode",
+      "padrao": "'native'",
+      "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+     }
+    ],
+    "slots": [],
+    "eventos": [
+     {
+      "nome": "brNavigate",
+      "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+     }
+    ]
+   },
+   {
+    "tag": "br-cookiebar-note",
+    "descricao": "Uma pergunta e resposta complementar no painel do `br-cookiebar`. Informe `question` e `answer`.\n\nPara reunir várias notas, coloque-as em um `br-cookiebar-note-group`.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único; gerado automaticamente quando omitido."
+     },
+     {
+      "nome": "question",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto da pergunta."
+     },
+     {
+      "nome": "answer",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto da resposta."
+     }
+    ],
+    "slots": [],
+    "eventos": []
+   },
+   {
+    "tag": "br-cookiebar-note-group",
+    "descricao": "Agrupa notas do `br-cookiebar` em uma seção que pode ser expandida. O título vem de `note-title`.\n\nColoque dentro dele elementos `br-cookiebar-note` ou outro conteúdo.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "ID interno gerado automaticamente. Não é necessário informar."
+     },
+     {
+      "nome": "note-title",
+      "tipo": "string",
+      "padrao": "'Aviso sobre cookies'",
+      "descricao": "Título exibido no cabeçalho da seção."
+     },
+     {
+      "nome": "expanded",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Define se a seção começa expandida (`true`) ou recolhida (`false`, padrão)."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Recebe `br-cookiebar-note` ou qualquer conteúdo HTML livre."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brCookiebarNoteGroupToggle",
+      "descricao": "Emitido ao expandir ou recolher a seção."
+     }
+    ]
+   }
+  ]
+ }
+}

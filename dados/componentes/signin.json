@@ -1,0 +1,300 @@
+{
+ "id": "signin",
+ "tipo": "componente",
+ "titulo": "Sign-in (Autenticação)",
+ "resumo": "Utilizado quando se deseja saber quem é o usuário ativo para fornecer conteúdo personalizado ou oportunidades para realizar uma compra.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/signin",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Sign-in</em> é um botão que envia um ID de <em>login</em> do usuário e senha ao servidor para autenticação e é utilizado para direcionar o usuário a uma área de confirmação de acesso que utiliza dados do usuário previamente cadastrados.</p>\n<hr />\n<h2>Uso</h2>\n<p>Quando utilizar:</p>\n<ul>\n<li>Quando existir a necessidade de restringir o acesso a determinado conteúdo;</li>\n<li>Quando houver a necessidade de controlar quais usuários têm acesso a um determinado conteúdo;</li>\n<li>Quando houver informações contextuais a serem apresentadas ao usuário. O contexto pode depender da geografia, fuso horário, idade, interesses ou mesmo das interações anteriores do usuário com o <em>site</em> (amigos adicionados, conteúdo enviado etc.);</li>\n<li>Para proteger as informações do usuário.</li>\n</ul>\n<p>O uso desse recurso visa facilitar o acesso por parte dos usuários que possuem um cadastro prévio em seu banco de dados, facilitando seu acesso em outros <em>websites</em> e sistemas. Atualmente essa funcionalidade é muito utilizada, por exemplo, como <em>login</em> de acesso rápido, fazendo uso das informações de perfis já cadastrados nas redes sociais.</p>\n<p><strong>Atenção:</strong> grande parte dos <em>sites</em> e sistemas que utilizam esse recurso, também oferecem a opção de cadastro tradicional, em que o usuário pode preencher seus dados manualmente, aumentando as chances de que ele siga em frente caso não se sinta confortável com o recurso. Aqueles usuários que já possuem cadastro em um <em>site</em> anteriormente à implantação do <em>sign-in</em> também podem sincronizar as contas, evitando retrabalhos e o gerenciamento de <em>logins</em> diferentes.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>sign-in</em> é composto basicamente por ícone ou imagem e <em>label</em>. É importante notar que os elementos que o compõe, geralmente se repete nas versões e variações de tamanho, podendo assumir outras formas dependendo do tipo escolhido ou da resolução da tela.</p>\n<p>Segue a estrutura básica da anatomia:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Ícone usuário</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Rótulo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Imagem</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Ícone Usuário (Obrigatório)</h4>\n<p>Se fará o uso do ícone de usuário, que deverá ser localizado à esquerda do rótulo, diferentemente do <em>sign-in</em> do tipo externo que não possui ícone e a sua imagem localiza-se à direita do rótulo. No formato circular, é possível utilizar apenas o ícone.</p>\n<h4>2. Rótulo (Obrigatório)</h4>\n<p>Haverá variação do tamanho dos <em>labels</em>, de acordo com a variação das densidades dos <em>sign-ins</em> desenvolvidos já definidos na área de <em>tokens</em>.</p>\n<p>Os textos utilizados no <em>label</em> devem seguir os valores de fonte, tamanho, espessura e entrelinha definidas na documentação de tipografia.</p>\n<h5>Tamanho dos Rótulos</h5>\n<p>Naturalmente as palavras usadas nos rótulos farão a largura dos <em>sign-ins</em> variar bastante de tamanho. O ideal é que sejam utilizadas até três palavras no máximo. Opte por rótulos concisos e diretos.</p>\n<ol>\n<li>Deve-se evitar o uso excessivo de palavras no rotulo;</li>\n<li>Nunca utilizar quebra de linhas nos rótulos do <em>sign-in</em>.</li>\n</ol>\n<p><strong>Atenção:</strong> caso o texto definido para o <em>label</em> do <em>sign-in</em> não traduza totalmente o sentido da ação proposta, um texto de apoio deve ser colocado no <em>title</em> do elemento e ser exibido utilizando o componente <em>tooltip</em>.</p>\n<h4>3. Imagem (Opcional)</h4>\n<p>A área da imagem é destinada à utilização de uma assinatura ou logo institucional. Caso não exista ou opte por não a utilizar, esta área deve ser substituída pelo nome institucional, escrita na mesma tipografia utilizada no rótulo, com a mesma cor, porém, com a espessura da fonte em <em>(black)</em>, a fim de garantir maior contraste.</p>\n<p><strong>Atenção:</strong> as dimensões da assinatura institucional que será utilizada na área da imagem devem seguir as seguintes restrições:</p>\n<ol>\n<li>A largura escolhida precisa ter valor múltiplo 4px e 8px;</li>\n<li>A altura não pode ultrapassar a altura da caixa de texto do rótulo (<em>label</em>) já definidas na área de <em>tokens</em>;</li>\n<li>Na imagem, é recomendada que a altura utilizada para o logo institucional não ultrapasse 20px. Se possível, mantenha a largura da imagem com valores múltiplos de 4px.</li>\n</ol>\n<h4>4. Superfície (Obrigatório)</h4>\n<p>As superfícies do <em>sign-in</em> são elementos obrigatórios e podem sofrer variações de largura, respeitando o tamanho do texto designado para o rótulo, além da largura da imagem. As alturas para cada densidade estão designadas na área de <em>tokens</em>.</p>\n<hr />\n<h2>Tipos</h2>\n<p>Existem três tipos de <em>sign-ins</em>:</p>\n<h3>1. Interno</h3>\n<p>Seu uso é exclusivo, interno ao <em>login</em> gov.br, evitando uma repetição indevida do logo no <em>header</em>.</p>\n<h3>2. Externo</h3>\n<p>Projetado para as demais soluções que utilizam o acesso único gov.br para se autenticarem.</p>\n<h3>3. Icônico</h3>\n<p>Variação circular para ser utilizado apenas com ícones. É comum o uso com redes sociais ou outras possibilidades de acesso alternativo.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Densidade</h3>\n<p>Para conferir uma maior flexibilidade no uso do componente <em>sign-in</em> em diferentes dispositivos e uma melhor adequação visual em tela, é disponibilizada três possibilidades de densidades:</p>\n<ul>\n<li>\n<p><strong>Baixa:</strong> densidade sugerida para uso em <em>layouts</em> com poucos elementos, facilitando a percepção e aumentando a área de interação.</p>\n</li>\n<li>\n<p><strong>Média:</strong> densidade sugerida para uso na maioria dos casos, sem a necessidade de grandes ajustes.</p>\n</li>\n<li>\n<p><strong>Alta:</strong> densidade sugerida para uso em <em>layouts</em> com muitos elementos ou com pouco espaço para diagramação.</p>\n</li>\n</ul>\n<h3>2. Ênfases</h3>\n<p>A escolha da ênfase determinará se o componente terá mais ou menos destaque em relação a outros componentes exibidos na tela.</p>\n<p>A imagem abaixo ilustra as possibilidades de aplicação em relação ao fundo:</p>\n<h3>3. Bloco</h3>\n<p>Assim como os <em>buttons</em>, o componente <em>sign-in</em> padrões pode utilizar o comportamento bloco para alterar sua largura, ocupando todo o espaço disponível na superfície (seja dentro de outro componente, como o <em>header</em> ou de determinado lugar da <em>grid</em>).</p>\n<p>Neste comportamento, o <em>sign-in</em> “empurra” qualquer outro elemento existente para outro espaço disponível.</p>\n<p>O conteúdo deve permanecer sempre centralizado. Veja o exemplo:</p>\n<p><strong>Atenção:</strong> observamos esse comportamento com mais frequência nas <em>grids</em> de 4 colunas.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<p>Visando reduzir possíveis obstáculos na utilização do componente <em>sign-in</em> em diferentes tipos de telas, densidades e dispositivos móveis, seguem algumas sugestões de melhores práticas de uso:</p>\n<h3><em>Sign-in Web</em> - Autenticação Inicial</h3>\n<ul>\n<li>Mantenha o <em>sign-in</em> sempre próximo aos <em>inputs</em> de entrada de texto nas opções de cadastro, mesmo quando utilizado em conjunto com outros métodos de <em>logins</em> alternativos, como <em>logins</em> de redes sociais, por exemplo.</li>\n<li>É importante sempre deixar disponíveis as opções de acesso às dúvidas frequentes, de criação de cadastro e de recuperação de <em>login</em> e senha.</li>\n<li>Toda vez que o componente <em>sign-in</em> for acessado, o sistema deve oferecer imediatamente alguma forma de <em>feedback</em> de interação, melhorando a experiência do usuário e dando-lhe algum tipo de retorno do sistema.</li>\n<li>É importante certificar-se de que os usuários possam navegar e interagir pela(s) página(s) de acesso do <em>sign-in</em> utilizando apenas o teclado. Use as marcações apropriadas para designar a região de <em>login</em> e permitir que os leitores de tela \"pulem\" diretamente para os campos de entrada.</li>\n<li>Apresente, sempre que possível, opções variadas de cadastro e acesso, tais como: validação facial; validação via impressão digital; número de CPF e senha; dados de acesso via <em>Internet Banking</em>; certificado digital de Pessoas Físicas ou Jurídicas e Certificado Digital em Nuvem.</li>\n</ul>\n<h3><em>Sign-in Mobile</em> - Autenticação Inicial (Usuário Anônimo)</h3>\n<ul>\n<li>Garanta informações textuais concisas, tanto para o <em>label</em> quanto para a tela, além de apresentar uma linguagem de fácil compreensão, reduzindo a carga cognitiva e facilitando ao máximo a compreensão das ações a serem tomadas pelo usuário.</li>\n<li>Em suas dimensões, a largura do componente deve sempre se ajustar a <em>grid</em> de 4 colunas, como mostrado no tópico \"responsividade˜.</li>\n<li>Uma forma de otimizar a interação é colocar o <em>sign-in</em> no meio ou na parte de baixo da tela, em uma área de fácil acesso aos dedos dos usuários, minimizando o esforço para executar esta ação e deixando o processo mais fluido, independentemente de fazê-lo com a mão direita ou esquerda.</li>\n<li>O <em>sign-in</em> deve estar na sua versão de baixa densidade, atendendo ao problema da falta de acuracidade das mãos, pois possui uma maior área de toque, reduzindo as chances de erro do usuário.</li>\n<li>Mantenha o <em>sign-in</em> sempre próximo dos campos de <em>input</em> de entrada de texto nas opções de cadastro, mesmo quando utilizado em conjunto com outros métodos <em>logins</em> alternativos, como <em>logins</em> de redes sociais, por exemplo.</li>\n<li>É importante sempre disponibilizar as opções de acesso às dúvidas frequentes, de criação de cadastro e de recuperação de <em>login</em> e senha.</li>\n<li>Toda vez que o componente <em>sign-in</em> for acessado, o sistema deve oferecer alguma forma de <em>feedback</em> de interação apropriada imediatamente, melhorando a experiência do usuário e dando-lhe algum tipo de retorno do sistema.</li>\n<li>Apresente, sempre que possível, opções variadas de cadastro e acesso, tais como: validação facial; validação via impressão digital; número de CPF e Senha; dados de acesso via Internet Banking; certificado digital de Pessoas Físicas ou Jurídicas e Certificado Digital em Nuvem.</li>\n</ul>\n<p>Todos esses pontos são importantes na busca de clareza e facilidade de uso.</p>\n<h4><em>Sign-in Web e Mobile</em> - Confirmação de Acesso (Usuário Logado)</h4>\n<p>Após a autenticação, o usuário será redirecionado à página inicial do sistema solicitado já autenticado, confirmando o seu acesso. Podendo gerenciar seus dados ou realizar <em>logout</em> (sair) do serviço por meio do menu oculto ao lado do avatar no <em>header</em> da versão <em>web</em> ou no menu principal na versão <em>mobile</em>.</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n<th style=\"text-align: center;\">Text-transform</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-bold</code></td>\n<td style=\"text-align: center;\"><code>none</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Icon</th>\n<th>Size</th>\n<th style=\"text-align: center;\">Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Usuário</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-user\"></i></td>\n<td><code>--icon-size-sm</code></td>\n<td style=\"text-align: center;\">fa-user</td>\n</tr>\n</tbody>\n</table>\n<h3>Cores (ênfase primária - fundo claro)</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Usuário</td>\n<td>color</td>\n<td><code>--gray-2</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>color</td>\n<td><code>--gray-2</code></td>\n</tr>\n<tr>\n<td>Imagem</td>\n<td>color</td>\n<td><code>--gray-2</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>background color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores (ênfase primária - fundo escuro)</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Usuário</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Imagem</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>background color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores (ênfase secundária - fundo claro)</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Usuário</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Imagem</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>background color</td>\n<td><code>--gray-2</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores (ênfase secundária - fundo escuro)</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Usuário</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Imagem</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>background color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Densidade</th>\n<th style=\"text-align: center;\">Height</th>\n<th style=\"text-align: center;\">Width</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>Alta</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>Média</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>Baixa</td>\n<td style=\"text-align: center;\"><code>48px</code></td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Imagem</td>\n<td>Todas</td>\n<td style=\"text-align: center;\"><code>max 20px</code></td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Padding-right</th>\n<th>Margin-left</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>(Rótulo+Imagem)</td>\n<td style=\"text-align: center;\">-</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Alinhamento</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Value</th>\n<th>Property</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>(Ícone+Rótulo)</td>\n<td><code>--spacing-vertical-center</code></td>\n<td>Center</td>\n</tr>\n<tr>\n<td>(Ícone+Rótulo)</td>\n<td><code>--spacing-horizontal-center</code></td>\n<td>Center</td>\n</tr>\n<tr>\n<td>(Rótulo+Imagem)</td>\n<td><code>--spacing-vertical-center</code></td>\n<td>Center</td>\n</tr>\n<tr>\n<td>(Rótulo+Imagem)</td>\n<td><code>--spacing-horizontal-center</code></td>\n<td>Center</td>\n</tr>\n</tbody>\n</table>\n<h3>Arredondamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Densidade</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>Alta</td>\n<td>border-radius</td>\n<td><code>16px</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>Padrão</td>\n<td>border-radius</td>\n<td><code>20px</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>Baixa</td>\n<td>border-radius</td>\n<td><code>24px</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Sign-In</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>É recomendado que os botões <em>sign-in</em> possam ser acessados via navegação por teclado através da tecla <code>Tab</code> e possam ser acionados por meio da tecla <code>Space</code> ou <code>Enter</code>.</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Verifique o uso das cores em <code>cor de superfície</code> e <code>cor de leitura</code> no botão <em>sign-in</em> se correspondem às recomendadas na diretriz de design, garantindo um contraste de cores adequado para uma boa acessibilidade;</p>\n</li>\n<li>\n<p>Quando utilizar botões <em>sign-in</em> com apenas ícones, certifique-se de exibir a informação do rótulo através de um <em>tooltip</em>, ao passar o mouse ou focar nele;</p>\n</li>\n<li>\n<p>Em dispositivos mobile utilize ícones fortemente semânticos, aqueles que tragam um entendimento imediato aos usuários. Como estes dispositivos não possuem o recurso de <em>tooltip</em> com uso do <em>hover</em>, o uso de ícones mais conhecidos pode amenizar esta limitação;</p>\n</li>\n<li>\n<p>Em dispositivos mobile certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de <code>44px</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Recomenda-se utilizar a <em>tag</em> <code>&lt;button&gt;</code> como marcação semântica para construção do componente <em>sign-in</em>, apesar de existirem alternativas como <code>&lt;a&gt;</code> ou <code>&lt;input type=\"button\"&gt;</code>;</p>\n</li>\n<li>\n<p>Mantenha <strong>sempre</strong> habilitado o estado foco na configuração do navegador para os elementos focados exibirem os recursos visuais próprios do estado;</p>\n</li>\n<li>\n<p>Caso seja utilizado um ícone decorativo, aquele que é usado como apoio ao lado rótulo do botão <em>sign-in</em>, utilize <code>aria-hidden=true</code> e não utilize atributo <code>title</code>, evitando que os leitores de tela leiam duas vezes a mesma informação;</p>\n</li>\n<li>\n<p>Ao utilizar botões <em>sign-in</em> com apenas ícones, certifique-se de usar os atributos <code>title</code> ou <code>aria-label</code>;</p>\n</li>\n<li>\n<p>Caso sejam utilizados <em>links</em> <code>&lt;a&gt;</code> com formato de botão, recomenda-se configurá-los para aceitar a tecla <code>Space</code> como acionadora, visto que os <em>links</em> são ativados por padrão pela tecla <code>Enter</code>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://guia-wcag.com/\">Guia WCAG</a></li>\n<li><a href=\"https://mayflower.digital.mass.gov/core/index.html?path=/docs/elements-buttons--button-primary\">Mayflower Design System</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/button/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/button/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "br-button",
+      "Container do componente"
+     ],
+     [
+      "class",
+      "sign-in",
+      "Estiliza o botão sign-in"
+     ],
+     [
+      "class",
+      "primary",
+      "Aplica ênfase primária"
+     ],
+     [
+      "class",
+      "secondary",
+      "Aplica ênfase secundária"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "large",
+      "Aplica densidade baixa"
+     ],
+     [
+      "class",
+      "medium",
+      "Aplica densidade média (padrão)"
+     ],
+     [
+      "class",
+      "small",
+      "Aplica densidade alta"
+     ],
+     [
+      "class",
+      "circle",
+      "Aplica sigin tipo icônico"
+     ],
+     [
+      "class",
+      "inverted",
+      "Aplica cor invertida(fundo escuro)"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-sign-in,\n.br-button.sign-in {\n  --button-radius: 100em;\n  --button-xsmall: 24px;\n  --button-small: 32px;\n  --button-medium: 40px;\n  --button-large: 48px;\n  --button-size: var(--button-medium);\n  align-items: center;\n  background-color: transparent;\n  border: 0;\n  border-radius: var(--button-radius);\n  color: var(--interactive);\n  cursor: pointer;\n  display: inline-flex;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-semi-bold);\n  height: var(--button-size);\n  justify-content: center;\n  overflow: hidden;\n  padding: 0 var(--spacing-scale-3x);\n  position: relative;\n  text-align: center;\n  vertical-align: middle;\n  white-space: nowrap;\n  width: auto;\n}\n.br-sign-in.block,\n.br-button.sign-in.block {\n  width: 100%;\n}\n@media (min-width: 576px) {\n  .br-sign-in.block-sm,\n  .br-button.sign-in.block-sm {\n    width: 100%;\n  }\n  .br-sign-in.auto-sm,\n  .br-button.sign-in.auto-sm {\n    width: auto;\n  }\n}\n@media (min-width: 992px) {\n  .br-sign-in.block-md,\n  .br-button.sign-in.block-md {\n    width: 100%;\n  }\n  .br-sign-in.auto-md,\n  .br-button.sign-in.auto-md {\n    width: auto;\n  }\n}\n@media (min-width: 1280px) {\n  .br-sign-in.block-lg,\n  .br-button.sign-in.block-lg {\n    width: 100%;\n  }\n  .br-sign-in.auto-lg,\n  .br-button.sign-in.auto-lg {\n    width: auto;\n  }\n}\n@media (min-width: 1600px) {\n  .br-sign-in.block-xl,\n  .br-button.sign-in.block-xl {\n    width: 100%;\n  }\n  .br-sign-in.auto-xl,\n  .br-button.sign-in.auto-xl {\n    width: auto;\n  }\n}\n.br-sign-in.circle, .br-sign-in[circle], .br-sign-in.is-circle,\n.br-button.sign-in.circle,\n.br-button.sign-in[circle],\n.br-button.sign-in.is-circle {\n  border-radius: 50%;\n  padding: 0;\n  width: var(--button-size);\n}\n.br-sign-in.xsmall, .br-sign-in[xsmall], .br-sign-in.is-xsmall,\n.br-button.sign-in.xsmall,\n.br-button.sign-in[xsmall],\n.br-button.sign-in.is-xsmall {\n  --button-size: var(--button-xsmall);\n}\n.br-sign-in.small, .br-sign-in[small], .br-sign-in.is-small,\n.br-button.sign-in.small,\n.br-button.sign-in[small],\n.br-button.sign-in.is-small {\n  --button-size: var(--button-small);\n}\n.br-sign-in.medium, .br-sign-in[medium], .br-sign-in.is-medium,\n.br-button.sign-in.medium,\n.br-button.sign-in[medium],\n.br-button.sign-in.is-medium {\n  --button-size: var(--button-medium);\n}\n.br-sign-in.large, .br-sign-in[large], .br-sign-in.is-large,\n.br-button.sign-in.large,\n.br-button.sign-in[large],\n.br-button.sign-in.is-large {\n  --button-size: var(--button-large);\n}\n.br-sign-in.primary, .br-sign-in[primary], .br-sign-in.is-primary,\n.br-button.sign-in.primary,\n.br-button.sign-in[primary],\n.br-button.sign-in.is-primary {\n  --interactive-rgb: var(--color-dark-rgb);\n  background-color: var(--interactive-light);\n  color: var(--color-dark);\n}\n.br-sign-in.secondary, .br-sign-in[secondary], .br-sign-in.is-secondary,\n.br-button.sign-in.secondary,\n.br-button.sign-in[secondary],\n.br-button.sign-in.is-secondary {\n  background-color: var(--background-light);\n  border: 1px solid var(--interactive);\n}\n.br-sign-in.danger, .br-sign-in[danger], .br-sign-in.is-danger,\n.br-button.sign-in.danger,\n.br-button.sign-in[danger],\n.br-button.sign-in.is-danger {\n  background-color: var(--danger);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-sign-in.success, .br-sign-in[success], .br-sign-in.is-success,\n.br-button.sign-in.success,\n.br-button.sign-in[success],\n.br-button.sign-in.is-success {\n  background-color: var(--success);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-sign-in.warning, .br-sign-in[warning], .br-sign-in.is-warning,\n.br-button.sign-in.warning,\n.br-button.sign-in[warning],\n.br-button.sign-in.is-warning {\n  background-color: var(--warning);\n  --interactive-rgb: var(--color-light-rgb);\n  color: var(--color-light);\n}\n.br-sign-in.info, .br-sign-in[info], .br-sign-in.is-info,\n.br-button.sign-in.info,\n.br-button.sign-in[info],\n.br-button.sign-in.is-info {\n  background-color: var(--info);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-sign-in:disabled,\n.br-button.sign-in:disabled {\n  cursor: not-allowed;\n}\n.br-sign-in:not(:disabled),\n.br-button.sign-in:not(:disabled) {\n  --focus-offset: var(--spacing-scale-half);\n}\n.br-sign-in:not(:disabled):focus,\n.br-button.sign-in:not(:disabled):focus {\n  outline: none;\n}\n.br-sign-in:not(:disabled).focus-visible, .br-sign-in:not(:disabled):focus-visible,\n.br-button.sign-in:not(:disabled).focus-visible,\n.br-button.sign-in:not(:disabled):focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-sign-in:not(:disabled):not(:disabled):hover,\n.br-button.sign-in:not(:disabled):not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-sign-in:not(:disabled):not(:disabled):active,\n.br-button.sign-in:not(:disabled):not(:disabled):active {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n.br-sign-in.active, .br-sign-in.is-active, .br-sign-in[active],\n.br-button.sign-in.active,\n.br-button.sign-in.is-active,\n.br-button.sign-in[active] {\n  --hover: var(--hover-dark);\n  background-color: var(--active);\n  color: var(--color-dark);\n}\n.br-sign-in.loading,\n.br-button.sign-in.loading {\n  color: transparent !important;\n  cursor: progress;\n}\n.br-sign-in.loading:not(:disabled):hover,\n.br-button.sign-in.loading:not(:disabled):hover {\n  background-image: none;\n}\n.br-sign-in.loading::before,\n.br-button.sign-in.loading::before {\n  border-color: var(--interactive) var(--interactive) transparent;\n  border-style: solid;\n}\n.br-sign-in.loading.primary::before, .br-sign-in.loading.danger::before, .br-sign-in.loading.success::before, .br-sign-in.loading.info::before,\n.br-button.sign-in.loading.primary::before,\n.br-button.sign-in.loading.danger::before,\n.br-button.sign-in.loading.success::before,\n.br-button.sign-in.loading.info::before {\n  border-color: var(--background) var(--background) transparent;\n}\n.br-sign-in.inverted, .br-sign-in.is-inverted, .br-sign-in[inverted], .br-sign-in.dark-mode,\n.br-button.sign-in.inverted,\n.br-button.sign-in.is-inverted,\n.br-button.sign-in[inverted],\n.br-button.sign-in.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n  color: var(--interactive-dark);\n}\n.br-sign-in.inverted.primary, .br-sign-in.inverted[primary], .br-sign-in.inverted.is-primary, .br-sign-in.is-inverted.primary, .br-sign-in.is-inverted[primary], .br-sign-in.is-inverted.is-primary, .br-sign-in[inverted].primary, .br-sign-in[inverted][primary], .br-sign-in[inverted].is-primary, .br-sign-in.dark-mode.primary, .br-sign-in.dark-mode[primary], .br-sign-in.dark-mode.is-primary,\n.br-button.sign-in.inverted.primary,\n.br-button.sign-in.inverted[primary],\n.br-button.sign-in.inverted.is-primary,\n.br-button.sign-in.is-inverted.primary,\n.br-button.sign-in.is-inverted[primary],\n.br-button.sign-in.is-inverted.is-primary,\n.br-button.sign-in[inverted].primary,\n.br-button.sign-in[inverted][primary],\n.br-button.sign-in[inverted].is-primary,\n.br-button.sign-in.dark-mode.primary,\n.br-button.sign-in.dark-mode[primary],\n.br-button.sign-in.dark-mode.is-primary {\n  --interactive-rgb: var(--background-dark-rgb);\n  background-color: var(--interactive-dark);\n  color: var(--background-dark);\n}\n.br-sign-in.inverted.secondary, .br-sign-in.inverted[secondary], .br-sign-in.inverted.is-secondary, .br-sign-in.is-inverted.secondary, .br-sign-in.is-inverted[secondary], .br-sign-in.is-inverted.is-secondary, .br-sign-in[inverted].secondary, .br-sign-in[inverted][secondary], .br-sign-in[inverted].is-secondary, .br-sign-in.dark-mode.secondary, .br-sign-in.dark-mode[secondary], .br-sign-in.dark-mode.is-secondary,\n.br-button.sign-in.inverted.secondary,\n.br-button.sign-in.inverted[secondary],\n.br-button.sign-in.inverted.is-secondary,\n.br-button.sign-in.is-inverted.secondary,\n.br-button.sign-in.is-inverted[secondary],\n.br-button.sign-in.is-inverted.is-secondary,\n.br-button.sign-in[inverted].secondary,\n.br-button.sign-in[inverted][secondary],\n.br-button.sign-in[inverted].is-secondary,\n.br-button.sign-in.dark-mode.secondary,\n.br-button.sign-in.dark-mode[secondary],\n.br-button.sign-in.dark-mode.is-secondary {\n  background-color: var(--background-dark);\n}\n.br-sign-in.inverted.active, .br-sign-in.is-inverted.active, .br-sign-in[inverted].active, .br-sign-in.dark-mode.active,\n.br-button.sign-in.inverted.active,\n.br-button.sign-in.is-inverted.active,\n.br-button.sign-in[inverted].active,\n.br-button.sign-in.dark-mode.active {\n  --hover: var(--hover-light);\n  --interactive-rgb: var(--active-rgb);\n  background-color: var(--background-light);\n  color: var(--active);\n}\n.br-sign-in,\n.br-button.sign-in {\n  --background: var(--gray-2);\n  --sign-in-img: 20px;\n  background-color: var(--background);\n  padding: 0 var(--spacing-scale-2x);\n}\n.br-sign-in img,\n.br-button.sign-in img {\n  max-height: var(--sign-in-img);\n}\n.br-sign-in.inverted, .br-sign-in.is-inverted, .br-sign-in[inverted], .br-sign-in.dark-mode,\n.br-button.sign-in.inverted,\n.br-button.sign-in.is-inverted,\n.br-button.sign-in[inverted],\n.br-button.sign-in.dark-mode {\n  --background: var(--background-dark);\n}\n\n/*# sourceMappingURL=signin.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Ênfase Primária",
+    "arquivo": "signin-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Ênfase  secundária",
+    "arquivo": "signin-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo Icônico Primário",
+    "arquivo": "signin-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Ênfase Primária, Secundária e Tipo Icônico com Fundo Escuro",
+    "arquivo": "signin-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Ênfase Primária, Secundária e Tipo Icônico com Fundo Escuro · variação",
+    "arquivo": "signin-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Ênfase Primária, Secundária e Tipo Icônico com Fundo Escuro · variação",
+    "arquivo": "signin-06.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipos Interno",
+    "arquivo": "signin-07.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipos Externo com Texto",
+    "arquivo": "signin-08.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipos Externo com Imagem",
+    "arquivo": "signin-09.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidade - Alta",
+    "arquivo": "signin-10.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidade - Média",
+    "arquivo": "signin-11.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidade - Baixa",
+    "arquivo": "signin-12.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo Bloco",
+    "arquivo": "signin-13.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": null,
+ "webcomponent": {
+  "principal": {
+   "tag": "br-sign-in",
+   "descricao": "O `br-sign-in` padroniza o botão oficial de autenticação da conta gov.br.\n\nPode ser exibido no formato padrão (bloco com texto) ou no formato circular compacto com `shape=\"circle\"`. Use a propriedade `density` para ajustar a densidade visual.\n\n```html\n<br-sign-in label=\"Entrar com gov.br\"></br-sign-in>\n<br-sign-in shape=\"circle\" aria-label=\"Entrar com gov.br\"></br-sign-in>\n```\n\n### Quando usar\n\n- Ponto de acesso ou login único com a conta Gov.br em serviços públicos federais.\n\n### Quando evitar\n\n- Ações gerais de formulário (salvar, enviar, cancelar): use `br-button`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/signin?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "color-mode",
+     "tipo": "'dark'",
+     "padrao": "",
+     "descricao": "Define se o sign-in usará um esquema de cores escuro, para fundos escuros.\nQuando omitido, ou com valor diferente de `dark`, usa o esquema claro."
+    },
+    {
+     "nome": "density",
+     "tipo": "BrDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita a interação com o componente."
+    },
+    {
+     "nome": "emphasis",
+     "tipo": "SignInEmphasis",
+     "padrao": "'secondary'",
+     "descricao": "Define a ênfase do sign-in, alterando sua aparência para criar hierarquia visual."
+    },
+    {
+     "nome": "shape",
+     "tipo": "SignInShape",
+     "padrao": "'pill'",
+     "descricao": "Define o formato do sign-in."
+    },
+    {
+     "nome": "href",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "URL para onde o usuário será redirecionado ao clicar. Use para login com provedores externos ou em sites tradicionais."
+    },
+    {
+     "nome": "target",
+     "tipo": "BrLinkTarget",
+     "padrao": "'_self'",
+     "descricao": "Define onde abrir o link quando href é fornecido."
+    },
+    {
+     "nome": "navigation-mode",
+     "tipo": "BrNavigationMode",
+     "padrao": "'native'",
+     "descricao": "Controla como o componente integra a navegação mantendo `href` real no elemento navegável.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o rótulo acessível usado por tecnologias assistivas."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para o texto do sign-in."
+    },
+    {
+     "nome": "icon",
+     "descricao": "Slot para ícone personalizado; em `shape=\"circle\"`, o padrão é um SVG local de usuário."
+    },
+    {
+     "nome": "image",
+     "descricao": "Slot para imagem ou ícone ao lado do texto."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brNavigate",
+     "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

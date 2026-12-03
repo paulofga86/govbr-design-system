@@ -1,0 +1,341 @@
+{
+ "id": "checkbox",
+ "tipo": "componente",
+ "titulo": "Checkbox (Caixa de Seleção)",
+ "resumo": "O componente checkbox permite selecionar uma ou mais opções em uma lista de opções.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/checkbox",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>O componente <em>checkbox</em> permite selecionar uma ou mais opções em uma lista de opções.</p>\n<hr />\n<h2>Uso</h2>\n<p>Deve ser utilizado para permitir que o usuário selecione uma ou mais opções em uma lista de opções. Quando a lista de opções permitir a seleção de apenas um único item utilize o componente <em>radiobutton</em>.</p>\n<p>Quando a lista de opções for muito extensa, deve ser avaliada a possibilidade de uso do componente <em>select</em>.</p>\n<p>Cada opção pode ou não ser acompanhada por um texto descritivo que identifica o item a ser selecionado.</p>\n<p>O componente pode ser utilizado sem o texto descritivo para identificar a seleção de um conjunto de itens como em uma linha de tabela, por exemplo; e deverá continuar mantendo suas diretrizes de alinhamento e espaçamento.</p>\n<p>É fundamental que antes de uma lista de opções múltiplas apareça um rótulo e uma breve descrição, orientando ao usuário sobre o que se trata as opções e que podem ser selecionadas mais de uma opção.</p>\n<hr />\n<h2>Tom e voz</h2>\n<ul>\n<li>\n<p>Deve-se utilizar o componente para opções em que a resposta seja sim ou não. Ex.: Lembrar senha?.</p>\n</li>\n<li>\n<p>Quando a resposta for ligado ou desligado (Ex.: Componente habilitado.) pode-se utilizar o componente <em>switch</em> como alternativa.</p>\n</li>\n<li>\n<p>Recomenda-se que o texto do rótulo e o texto descritivo sejam breves, claros e diretos. Utilizar os verbos sempre na terceira pessoa do imperativo afirmativo. Ex.: Selecione os estados contidos no projeto.</p>\n</li>\n<li>\n<p>Dar preferência ao uso do componente em uma coluna, porém pode-se dispor de mais de uma coluna se houver extrema necessidade. Nesse caso, é recomendado manter a mesma largura em todas os itens da mesma coluna e a mesma altura dos itens da mesma linha da lista.</p>\n</li>\n<li>\n<p>Deve-se manter uma coerência entre as larguras dos itens evitando uma largura de linha com mais de 10 palavras ou 56 caracteres em média.</p>\n</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Caixa de opção</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Item de opção</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Item</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Cabeçalho de opções</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Lista de opções</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/list?tab=designer\">List</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Mensagem de <em>feedback</em> contextual</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/message?tab=designer\">Message</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos itens</h2>\n<h3>1. Caixa de opção (Obrigatório)</h3>\n<p>A caixa de opção é composta pelo <em>container</em> e pelo ícone de suporte visual interativo que indicará o estado do componente como selecionado ou válido. Pode ser utilizado de forma independente como em células de tabelas, por exemplo.</p>\n<ol>\n<li><em>Container</em>;</li>\n<li>Ícone de suporte visual.</li>\n</ol>\n<h4>1. <em>Container</em></h4>\n<p>O <em>container</em> do <em>checkbox</em> parte de um quadrado com os cantos levemente arredondados.</p>\n<h4>2. Ícone de suporte visual interativo</h4>\n<p>O Ícone de suporte visual é um elemento que se encontra dentro da área do <em>container</em> e deve ser utilizado para identificar o estado do item <em>checkbox</em> como selecionado ou válido a depender do seu estado.</p>\n<h3>2. Item de opção (Obrigatório)</h3>\n<p>É composto pela caixa de opção à esquerda e o texto descritivo sempre à direita. Este item deve ter uma largura mínima e máxima (ver design tokens).</p>\n<ol>\n<li>Caixa de opção;</li>\n<li>\n<p>Texto descritivo (opcional).</p>\n</li>\n<li>\n<p>Para proporcionar um maior conforto visual ao usuário o texto descritivo deve se posicionar sempre à direita do <em>container</em> respeitando o espaçamento lateral da caixa de opção.</p>\n</li>\n<li>O texto que descreve a opção a ser selecionada pode ser suprimido dependendo da aplicação, como por exemplo em tabelas.</li>\n<li>Deve-se manter uma coerência entre as larguras dos itens evitando um texto descritivo com mais de sete palavras.</li>\n<li>Os textos descritivos deverão ser escritos com sua primeira letra em maiúsculo e o restante em minúsculo. Ex.: Selecione a opção 01.</li>\n<li>Evitar escrever com todas as letras em maiúsculo (<em>ALL CAPS</em>) ou com todas as primeiras letras das palavras em maiúsculo (<em>Camel Case</em>).</li>\n</ol>\n<h3>3. Cabeçalho de opções (Opcional)</h3>\n<p>O cabeçalho de opções é composto pelo rótulo e caso necessário, texto auxiliar. Deve ser o item mais ao topo da lista de opções. Não há restrição de largura ou altura para este item.</p>\n<ol>\n<li>Rótulo;</li>\n<li>Texto auxiliar.</li>\n</ol>\n<h4>1. Rótulo (opcional)</h4>\n<ul>\n<li>Quando o componente é apresentado em uma lista e opções devem ser precedidos de um rótulo que descreva a informação que o usuário deve selecionar.</li>\n<li>O rótulo deve estar posicionado no topo do componente alinhado à esquerda.</li>\n<li>O rótulo deve ser escrito com sua primeira letra em maiúsculo e o restante em minúsculo. Ex.: Selecione a opção 01.</li>\n<li>Evitar escrever com todas as letras em maiúsculo (<em>ALL CAPS</em>) ou com todas as primeiras letras das palavras em maiúsculo (<em>Camel Case</em>).</li>\n</ul>\n<h4>2. Informações Adicionais (opcional)</h4>\n<ul>\n<li>É possível adicionar um texto auxiliar ao rótulo para facilitar o seu entendimento.</li>\n<li>Este texto deve estar posicionado logo abaixo do componente rótulo, sem espaçamentos e alinhado à esquerda.</li>\n<li>Deve ser escrito com sua primeira letra em maiúsculo e o restante em minúsculo. Ex.: Selecione a opção 01.</li>\n<li>Evitar escrever com todas as letras em maiúsculo (<em>ALL CAPS</em>) ou com todas as primeiras letras das palavras em maiúsculo (<em>Camel Case</em>).</li>\n</ul>\n<h3>4. Lista de Opções (Obrigatório)</h3>\n<p>A lista de opções é o conjunto formado pelos itens de opção.\nQuando esta lista possuir mais de um item é recomendado que seja precedida de um cabeçalho de opções.</p>\n<ol>\n<li>Lista de opções.</li>\n</ol>\n<h3>5. Mensagens de feedback contextual (Opcional)</h3>\n<p>O componente mensagem pode ser utilizado para enviar mensagens informativas de alerta, de erro ou validação (<em>feedback</em> contextual). Estas mensagens devem ser o mais sucintas possível e de preferência não ultrapassando uma linha de mesma largura do campo de texto, além de seguir suas diretrizes de componente.\nDeve estar posicionada logo abaixo do último item da lista de opções, alinhado à esquerda e respeitando uma margem superior de acordo com suas diretrizes.</p>\n<ol>\n<li>Mensagem de <em>feedback</em> contextual.</li>\n</ol>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Estados</h3>\n<p>Os itens do componente <em>checkbox</em> se apresentam nos seguintes estados:</p>\n<h4>Estado Não selecionado (estado padrão)</h4>\n<p>Estado padrão do componente. Indica que o usuário não interagiu com o componente.</p>\n<h4>Estado <em>Hover</em></h4>\n<p>Estado que indica que o usuário posicionou o ponteiro do <em>mouse</em> sobre a área do componente. Pode não fazer sentido em dispositivos em que não se utiliza o <em>mouse</em> como recurso.</p>\n<h4>Estado Selecionado</h4>\n<p>Este estado indica que o usuário selecionou um item. Pode ser acionado:</p>\n<ol>\n<li>Pressionando a tecla espaço quando o foco estiver no componente;</li>\n<li>Pelo clique do <em>mouse</em> ou toque na tela na região do componente (incluindo seu texto descritivo, quando houver);</li>\n<li>Ou por meio de outra ação que corresponda ao item desejado pelo usuário como por exemplo recursos de voz.</li>\n</ol>\n<h4>Estado Foco</h4>\n<p>Este estado indica que o item da lista de opções está destacado, so ser usado o método de entrada por teclado (tecla \"Tab\", por exemplo). Este estado é de extrema importância para garantir a acessibilidade do componente na interface.</p>\n<h4>Estado Inválido</h4>\n<p>Este é o estado indicativo de que uma opção não é válida. Pode ser aplicado quando a opção selecionada em um questionário está incorreta ou quando o preenchimento de pelo menos uma opção é obrigatório.</p>\n<h4>Estado Válido</h4>\n<p>Estado indicativo de que a opção é válida. Pode ser aplicado quando a opção selecionada em um questionário está correta, por exemplo.</p>\n<h4>Estado Desabilitado</h4>\n<p>Estado que indica que uma ou mais opções não estão disponíveis para serem selecionadas.</p>\n<h4>Estado Intermediário</h4>\n<p>Este estado é utilizado quando ocorre a \"seleção em lote\", ou seja, quando alguns itens vinculados ao <em>Checkbox Principal</em> estiverem selecionados, porém não todos, este assumirá o <em>Estado Intermediário</em>.</p>\n<p>Funciona da seguinte forma:</p>\n<ul>\n<li>\n<p><strong>1</strong> - Caso o usuário clique no <em>Checkbox Principal</em> no <em>Estado Não Selecionado</em>, o <em>Checkbox Principal</em> assumirá o <em>Estado Selecionado</em> e realizará a seleção de todos os itens que estão vinculados a ele.</p>\n</li>\n<li>\n<p><strong>2</strong> - Caso o usuário clique no <em>Checkbox Principal</em> no <em>Estado Selecionado</em>, o <em>Checkbox Principal</em> assumirá o <em>Estado Não Selecionado</em> e removerá a seleção de todos os itens que estão vinculados a ele.</p>\n</li>\n<li>\n<p><strong>3</strong> - Caso o usuário selecione alguns itens que estejam vinculados ao <em>CheckBox Principal</em>, porém não selecione todos eles, o <em>CheckBox Principal</em> assumirá o <em>Estado Intermediário</em>.</p>\n</li>\n<li>\n<p><strong>4</strong> - Caso o usuário clique no <em>Checkbox Principal</em> no <em>Estado Intermediário</em>, o <em>Checkbox Principal</em> assumirá o <em>Estado Selecionado</em> e realizará a seleção de todos os itens vinculados a ele.</p>\n</li>\n</ul>\n<p><strong>OBS:</strong> Os itens vinculados ao <em>CheckBox Principal</em> não precisam ser necessariamente outros <em>CheckBoxes</em>, poderão ser utilizados outros componentes ou estado que representem a seleção de elementos. Abaixo pode-se observar alguns exemplos de seleção em lote com outros componentes e elementos.</p>\n<h3>2. Espaçamento e Alinhamento</h3>\n<h4>Espaçamento</h4>\n<h5>Caixa de opção</h5>\n<p>A caixa de opção do item do <em>checkbox</em> deve manter uma distância superior e inferior (1) e um espaçamento lateral direito (2) de qualquer outro elemento.</p>\n<h5>Texto descritivo</h5>\n<p>O texto descritivo deve se posicionar sempre à direita a (2) da caixa de opção como indicado acima. Deve manter um espaçamento inferior dos elementos abaixo (3).</p>\n<h5>Item de opção</h5>\n<p>Cada item do <em>checkbox</em>, composto pela caixa de opção à esquerda e seu texto descritivo à direita, deve manter uma distância à direita (4), abaixo (3) e acima (1) entre este e o próximo componente.</p>\n<h5>Cabeçalho de opções</h5>\n<p>O rótulo e o texto auxiliar devem estar localizados no topo do agrupamento. Não há espaçamento além do já previsto em suas diretrizes e um espaçamento inferior a partir do último dos dois elementos (rótulo ou texto auxiliar).</p>\n<h5>Mensagens de <em>feedback</em> contextual</h5>\n<p>Deve ser o elemento mais abaixo de todos na lista de opções do componente. Deve manter o espaçamento superior do último item da lista de opções (2).</p>\n<p>deve haver apenas uma mensagem para todo o conjunto da lista de opções.</p>\n<h5>Disposição vertical</h5>\n<p>No caso de <em>checkbox</em> com disposição vertical com texto descritivo de alturas diferentes ou que ultrapassem uma linha de conteúdo deve-se manter o espaçamento inferior (3) para garantir a distinção dos itens pelo usuário.</p>\n<p>Não há limite de altura ou linhas de texto para os item de opção.</p>\n<p>Para itens de opção com larguras diferentes a lista de opções deve seguir as dimensões do maior item.</p>\n<h5>Disposição horizontal</h5>\n<p>Para <em>checkboxes</em> com disposição horizontal com mais de um item deve-se manter a largura máxima (1) e mínima (2) (ver <em>design tokens</em>).</p>\n<p>No caso de listas horizontais com itens de opção com larguras diferentes, deve-se manter o espaçamento lateral direito de segurança entre os itens (2).</p>\n<p>No caso do item de opção ultrapassar o limite de largura (1), o texto descritivo deverá continuar em uma outra linha mantendo o alinhamento ao texto.</p>\n<p>Não há limite de linhas de texto ou altura de linha para os itens do componente.</p>\n<p>Para itens de opção com alturas diferentes a lista de opções deve seguir as dimensões do maior item.</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Nome</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Caixa de opção</td>\n<td>width</td>\n<td>24px</td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>height</td>\n<td>24px</td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>border-radius</td>\n<td>4px</td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>border-width</td>\n<td>1px</td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Caixa de opção</td>\n<td>padding-right</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>padding-left</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>padding-top</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>padding-bottom</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>padding-right</td>\n<td><code>--spacing-scale-4x</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>padding-left</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>padding-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>padding-top</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Ícone Intermediário</td>\n<td>vertical-align</td>\n<td><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Ícone Intermediário</td>\n<td>text-align</td>\n<td><code>--spacing-horizontal-center</code></td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>Nome</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo</td>\n<td>padding</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Texto auxiliar</td>\n<td>padding</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Cabeçalho de opções</td>\n<td>padding</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Cabeçalho de opções</td>\n<td>padding-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Lista de opções</td>\n<td>padding-top</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Lista de opções</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Lista de opções</td>\n<td>padding-left</td>\n<td><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Lista de opções</td>\n<td>padding-right</td>\n<td><code>--spacing-scale-5x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>family-type</th>\n<th>font-size</th>\n<th>font-weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo</td>\n<td><code>–-font-family-base</code></td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Texto auxiliar</td>\n<td><code>-–font-family-base</code></td>\n<td><code>--font-size-scale-down-01</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td><code>-–font-family-base</code></td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-medium</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Caixa de opção</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Caixa de opção</td>\n<td>border</td>\n<td><code>--gray-20</code></td>\n</tr>\n<tr>\n<td>Caixa de opção (Estado Intermediário)</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-50</code></td>\n</tr>\n<tr>\n<td>Caixa de opção (Estado Intermediário)</td>\n<td>border</td>\n<td><code>--blue-warm-vivid-50</code></td>\n</tr>\n<tr>\n<td>Caixa de opção (Estado Intermediário)</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Texto descritivo</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Informações adicionais</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Estado</th>\n<th>Ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone interativo</td>\n<td>--</td>\n<td><i class=\"fas fa-check\"></i></td>\n<td><code>.icone.size--sm</code></td>\n<td><code>.fa-check</code></td>\n</tr>\n<tr>\n<td>Ícone intermediário</td>\n<td>--</td>\n<td><i class=\"fas fa-minus\"></i></td>\n<td><code>.icone.size--sm</code></td>\n<td><code>.fa-minus</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Checkbox</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>O <em>checkboxes</em> devem ser navegáveis pelo teclado através da tecla <code>Tab</code> e acionados com a tecla <code>Space</code>;</p>\n</li>\n<li>\n<p>Para agrupamento de <em>checkboxes</em>, utilize, quando possível, uma ordem de tabulação significativa para o usuário. Por exemplo: Segunda, Terça, Quarta, etc.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>O <em>checkbox</em> deve ter um rótulo associado que explique seu objetivo e esteja claramente vinculado a ele;</p>\n</li>\n<li>\n<p>Quando houver mudança de estado no <em>checkbox</em>, ofereça <strong>sempre</strong> <em>feedback</em> de <em>status</em> claro e audível para o usuário;</p>\n</li>\n<li>\n<p>Esteja atendo às recomendações na diretriz de design quanto ao uso das cores para este elemento, garantindo um contraste de cor suficiente para serem facilmente lidos por pessoas com dificuldade de visão;</p>\n</li>\n<li>\n<p>Em caso de agrupamento de <em>checkboxes</em> utilize um rótulo para o grupo, tornado claro o propósito do agrupamento e para identificação pelo leitor de tela.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Sempre que possível, recomenda-se utilizar o elemento <code>&lt;input&gt;</code> com o atributo <code>type=\"checkbox\"</code>, para garantir uma boa semântica;</p>\n</li>\n<li>\n<p>Caso contrário, recomenda-se usar os recursos do <code>aria-checked</code> com os valores <code>true</code>, <code>false</code> ou <code>mixed</code> para definir os estados do <em>checkbox</em>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/checkbox/accessibility/\">Carbon Design System</a></li>\n<li><a href=\"https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-checked\">MDN Web Docs</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Especificações",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-checkbox",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Especificações",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "hidden-label",
+      "Esconde texto do label"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Desativado",
+      "class",
+      "disabled"
+     ],
+     [
+      "Inválido",
+      "class",
+      "invalid"
+     ],
+     [
+      "Válido",
+      "class",
+      "valid"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const checkboxList = []\nfor (const brCheckbox of window.document.querySelectorAll('.br-checkbox')) {\n  checkboxList.push(new core.BRCheckbox('br-checkbox', brCheckbox))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-checkbox {\n  --checkbox-padding: var(--spacing-scale-base);\n  --checkbox-size: 24px;\n  display: flex;\n  position: relative;\n}\n.br-checkbox + .br-checkbox {\n  margin-top: var(--spacing-scale-base);\n}\n.br-checkbox input {\n  margin: 0;\n  opacity: 0;\n  position: absolute;\n}\n.br-checkbox input + label {\n  cursor: pointer;\n  display: inline-block;\n  margin-bottom: 0;\n  min-height: var(--checkbox-size);\n  min-width: var(--checkbox-size);\n  padding-left: calc(var(--spacing-scale-base) + var(--checkbox-size));\n  position: relative;\n}\n.br-checkbox input + label::before {\n  background: var(--background-light);\n  border: 1px solid var(--border-color);\n  border-radius: 4px;\n  content: \"\";\n  height: var(--checkbox-size);\n  left: 0;\n  position: absolute;\n  width: var(--checkbox-size);\n}\n.br-checkbox input + label:empty {\n  padding: 0;\n}\n.br-checkbox label {\n  font-weight: var(--font-weight-medium);\n}\n.br-checkbox.hidden-label label {\n  padding-left: calc(var(--checkbox-size) + var(--surface-width-md) * 2);\n  text-indent: -10000px;\n  white-space: nowrap;\n  width: 0;\n}\n.br-checkbox input:checked + label::after, .br-checkbox input:indeterminate + label::after {\n  border: solid var(--selected);\n  border-width: 0 3px 3px 0;\n  content: \"\";\n  height: var(--icon-size-sm);\n  left: 8px;\n  position: absolute;\n  top: 4px;\n  transform: rotate(45deg);\n  width: 8px;\n}\n.br-checkbox input[indeterminate] + label::before,\n.br-checkbox input:indeterminate + label::before {\n  --interactive-rgb: var(--color-rgb);\n  background: var(--selected);\n  border-color: var(--selected);\n}\n.br-checkbox input[indeterminate]:hover:not(:disabled) + label::before,\n.br-checkbox input:indeterminate:hover:not(:disabled) + label::before {\n  --interactive-rgb: var(--color-dark-rgb);\n}\n.br-checkbox input[indeterminate]:checked + label::after,\n.br-checkbox input[indeterminate] + label::after,\n.br-checkbox input:indeterminate:checked + label::after,\n.br-checkbox input:indeterminate + label::after {\n  border-color: var(--background-light);\n  border-width: 0 0 3px;\n  top: 2px;\n  transform: none;\n}\n.br-checkbox.is-invalid input + label::before, .br-checkbox.invalid input + label::before, .br-checkbox[invalid] input + label::before {\n  --border-color: var(--danger);\n}\n.br-checkbox.is-invalid input:focus-visible:checked + label::before,\n.br-checkbox.is-invalid input:focus-visible + label::before, .br-checkbox.is-invalid input.focus-visible:checked + label::before,\n.br-checkbox.is-invalid input.focus-visible + label::before, .br-checkbox.invalid input:focus-visible:checked + label::before,\n.br-checkbox.invalid input:focus-visible + label::before, .br-checkbox.invalid input.focus-visible:checked + label::before,\n.br-checkbox.invalid input.focus-visible + label::before, .br-checkbox[invalid] input:focus-visible:checked + label::before,\n.br-checkbox[invalid] input:focus-visible + label::before, .br-checkbox[invalid] input.focus-visible:checked + label::before,\n.br-checkbox[invalid] input.focus-visible + label::before {\n  --border-color: var(--focus-color);\n}\n.br-checkbox.is-invalid input:checked + label::before, .br-checkbox.invalid input:checked + label::before, .br-checkbox[invalid] input:checked + label::before {\n  --border-color: var(--danger);\n}\n.br-checkbox.is-valid input + label::before, .br-checkbox.valid input + label::before, .br-checkbox[valid] input + label::before {\n  --border-color: var(--success);\n}\n.br-checkbox.is-valid input:focus-visible:checked + label::before,\n.br-checkbox.is-valid input:focus-visible + label::before, .br-checkbox.is-valid input.focus-visible:checked + label::before,\n.br-checkbox.is-valid input.focus-visible + label::before, .br-checkbox.valid input:focus-visible:checked + label::before,\n.br-checkbox.valid input:focus-visible + label::before, .br-checkbox.valid input.focus-visible:checked + label::before,\n.br-checkbox.valid input.focus-visible + label::before, .br-checkbox[valid] input:focus-visible:checked + label::before,\n.br-checkbox[valid] input:focus-visible + label::before, .br-checkbox[valid] input.focus-visible:checked + label::before,\n.br-checkbox[valid] input.focus-visible + label::before {\n  --border-color: var(--focus-color);\n}\n.br-checkbox.is-valid input:checked + label::before, .br-checkbox.valid input:checked + label::before, .br-checkbox[valid] input:checked + label::before {\n  --border-color: var(--success);\n}\n.br-checkbox.is-small input + label, .br-checkbox.small input + label, .br-checkbox[small] input + label {\n  line-height: var(--spacing-scale-2xh);\n  min-height: var(--spacing-scale-2xh);\n}\n.br-checkbox.is-small input + label::before, .br-checkbox.small input + label::before, .br-checkbox[small] input + label::before {\n  height: var(--spacing-scale-2xh);\n  width: var(--spacing-scale-2xh);\n}\n.br-checkbox.is-small input:checked + label::after, .br-checkbox.small input:checked + label::after, .br-checkbox[small] input:checked + label::after {\n  border-width: 0 2px 2px 0;\n  height: var(--icon-size-sm);\n  left: 7px;\n  top: 4px;\n  width: 6px;\n}\n.br-checkbox.is-small input[indeterminate] + label::after, .br-checkbox.is-small input:indeterminate + label::after, .br-checkbox.small input[indeterminate] + label::after, .br-checkbox.small input:indeterminate + label::after, .br-checkbox[small] input[indeterminate] + label::after, .br-checkbox[small] input:indeterminate + label::after {\n  border-color: var(--background-light);\n  border-width: 0 0 3px;\n  left: 7px;\n  top: 1px;\n  transform: none;\n  width: 6px;\n}\n.br-checkbox input:invalid + label::before {\n  --border-color: var(--danger);\n}\n.br-checkbox input:focus-visible:checked + label::before,\n.br-checkbox input:focus-visible + label::before, .br-checkbox input.focus-visible:checked + label::before,\n.br-checkbox input.focus-visible + label::before {\n  border-color: var(--focus) !important;\n  box-shadow: 0 0 0 var(--surface-width-md) var(--focus);\n  outline: none;\n}\n.br-checkbox input:hover:not(:disabled) + label::before {\n  --interactive-rgb: var(--interactive-light-rgb);\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-checkbox:not(.disabled) input:disabled + label {\n  cursor: not-allowed;\n  opacity: var(--disabled);\n}\n.br-checkbox:not(.disabled) input:disabled + label * {\n  pointer-events: none;\n}\n.br-checkbox.inverted,\n.br-checkbox.inverted label, .br-checkbox.dark-mode,\n.br-checkbox.dark-mode label {\n  color: var(--color-dark);\n}\n\n/*# sourceMappingURL=checkbox.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Checkgroup from '../../partial/js/behavior/checkgroup'\n\n/** Classe para instanciar um objeto BRCheckbox*/\nclass BRCheckbox {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setCheckgroupBehavior()\n  }\n\n  /**\n   * Define comportamentos do checkgroup\n   * @private\n   */\n  _setCheckgroupBehavior() {\n    this.component.querySelectorAll('input[type=\"checkbox\"][data-parent]').forEach((trigger) => {\n      const checkgroup = new Checkgroup(trigger)\n      checkgroup.setBehavior()\n    })\n  }\n}\n\nexport default BRCheckbox",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplo completo",
+    "arquivo": "checkbox-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Listagem horizontal",
+    "arquivo": "checkbox-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Estados",
+    "arquivo": "checkbox-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Estado intermediário",
+    "arquivo": "checkbox-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Label oculto",
+    "arquivo": "checkbox-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrCheckbox",
+  "api": {
+   "interface": "BrCheckboxProps",
+   "props": [
+    {
+     "nome": "label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Rótulo para o checkbox."
+    },
+    {
+     "nome": "indeterminate",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o checkbox está no estado indeterminado."
+    },
+    {
+     "nome": "onChange",
+     "tipo": "React.ComponentPropsWithoutRef<\"input\">[\"onChange\"]",
+     "padrao": "",
+     "descricao": "Callback que retorna o evento padrão do input do tipo checkbox."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrCheckbox, { BrCheckboxProps } from \".\";\n\nexport default {\n  title: \"Formulários/Checkbox\",\n  component: BrCheckbox,\n} as Meta<BrCheckboxProps>;\n\nexport const WithoutLabel: Story<BrCheckboxProps> = (args) => <BrCheckbox {...args} />;\nWithoutLabel.storyName = \"Sem rótulo\";\n\nexport const WithLabel: Story<BrCheckboxProps> = (args) => <BrCheckbox {...args} />;\nWithLabel.storyName = \"Com rótulo\";\nWithLabel.args = { label: \"Meu checkbox\" };\n\nexport const DefaultChecked: Story<BrCheckboxProps> = (args) => <BrCheckbox {...args} />;\nDefaultChecked.storyName = \"Pré-selecionado\";\nDefaultChecked.args = { ...WithLabel.args, defaultChecked: true };\n\nexport const Disabled: Story<BrCheckboxProps> = (args) => <BrCheckbox {...args} />;\nDisabled.storyName = \"Desabilitado\";\nDisabled.args = { ...DefaultChecked.args, disabled: true };"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-checkbox",
+   "descricao": "O `br-checkbox` marca ou desmarca uma opção independente. Funciona em formulários como um `<input type=\"checkbox\">`: é enviado com `name` e `value` quando está marcado.\n\n```html\n<br-checkbox name=\"termos\" value=\"aceito\" label=\"Li e aceito os termos\" required></br-checkbox>\n```\n\nUse `indeterminate` para indicar seleção parcial, por exemplo em um \"selecionar todos\" quando só parte dos itens está marcada.\n\n### Quando usar\n\n- Opções em que escolher uma não impede escolher outra.\n- Confirmar uma condição, como aceitar termos.\n\n### Quando evitar\n\n- Só uma opção pode ser escolhida: use `br-radio-group`.\n- A mudança vale na hora, sem enviar formulário: use `br-switch`.\n- Muitas opções em pouco espaço: use `br-select` com `multiple`.\n\nPara várias opções da mesma pergunta, agrupe-as em um `br-checkbox-group`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/checkbox?tab=designer).",
+   "atributos": [
+    {
+     "nome": "indeterminate",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define o estado intermediário do checkbox.\nQuando verdadeiro, exibe uma marcação parcial visual que indica seleção parcial.\nÚtil para representar grupos onde alguns itens estão selecionados, mas não todos.\nAo clicar no checkbox neste estado, ele será automaticamente alterado para marcado."
+    },
+    {
+     "nome": "checked",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define o estado de seleção do checkbox.\nSe definido como verdadeiro, o checkbox estará marcado. Caso contrário, estará desmarcado."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único.\nCaso não seja fornecido, um ID gerado automaticamente será usado."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Desativa o checkbox, tornando-o não interativo."
+    },
+    {
+     "nome": "required",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o checkbox é obrigatório e deve ser marcado antes que o formulário possa ser enviado."
+    },
+    {
+     "nome": "validator",
+     "tipo": "CheckboxValidator",
+     "padrao": "",
+     "descricao": "Regra síncrona ou assíncrona aplicada ao estado booleano do checkbox.\nRetorne uma mensagem para invalidar ou `null` para aceitar o valor."
+    },
+    {
+     "nome": "has-hidden-label",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define se o label associado ao checkbox deve ser oculto.\nSe definido como verdadeiro, o texto do label será oculto, mas o checkbox ainda estará visível e funcional."
+    },
+    {
+     "nome": "label-hidden",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Oculta visualmente o rótulo. Quando informada, tem precedência sobre `hasHiddenLabel`."
+    },
+    {
+     "nome": "label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto descritivo exibido à direita do checkbox.\nCaso um slot seja utilizado para fornecer um texto alternativo, o valor desta propriedade será ignorado."
+    },
+    {
+     "nome": "name",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o nome do checkbox, que é utilizado para agrupar checkboxes em formulários e identificar o campo.\nO valor é obrigatório e deve ser fornecido para garantir o correto funcionamento em formulários."
+    },
+    {
+     "nome": "state",
+     "tipo": "'valid' | 'invalid'",
+     "padrao": "",
+     "descricao": "Indica a validade do checkbox.\nSe não for especificado, o valor padrão é `null`, indicando que a validade não foi definida."
+    },
+    {
+     "nome": "feedback-state",
+     "tipo": "'valid' | 'invalid'",
+     "padrao": "",
+     "descricao": "Estado de feedback. Quando informado, tem precedência sobre `state`."
+    },
+    {
+     "nome": "value",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o valor associado ao checkbox quando ele faz parte de um formulário nativo (`<form>`).\nEsse valor é enviado com o formulário quando o checkbox está selecionado.\n**Nota:** Esta propriedade não deve ser utilizada para determinar se o checkbox está selecionado; para verificar o estado de seleção, use a propriedade `checked`."
+    },
+    {
+     "nome": "is-father",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Indica se o checkbox é pai de um grupo de checkboxes."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para o rótulo do checkbox, como alternativa à propriedade label."
+    },
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de validação, normalmente um `br-message`."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "checkedChange",
+     "descricao": "Disparado depois que o valor do `checked` foi alterado."
+    },
+    {
+     "nome": "indeterminateChange",
+     "descricao": "Disparado depois que o valor do `indeterminate` foi alterado."
+    },
+    {
+     "nome": "brCheckboxValidationChange",
+     "descricao": "Emitido ao iniciar e concluir a validação customizada."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-checkbox-group",
+    "descricao": "O `br-checkbox-group` reúne checkboxes da mesma pergunta e adiciona um checkbox \"Selecionar tudo\" no topo.\n\nO \"Selecionar tudo\" marca ou desmarca todas as opções e fica em estado parcial quando só algumas estão marcadas. O `label` vira a legenda do grupo para leitores de tela.\n\n```html\n<br-checkbox-group label=\"Receber notificações por\">\n  <br-checkbox name=\"canais\" value=\"email\" label=\"E-mail\"></br-checkbox>\n  <br-checkbox name=\"canais\" value=\"sms\" label=\"SMS\"></br-checkbox>\n  <br-checkbox name=\"canais\" value=\"app\" label=\"Aplicativo\"></br-checkbox>\n</br-checkbox-group>\n```\n\nUse `orientation=\"horizontal\"` para as opções lado a lado, e `select-all-label` e `unselect-all-label` para trocar os textos do \"Selecionar tudo\".\n\n### Quando usar\n\n- Várias opções independentes que respondem à mesma pergunta.\n\n### Quando evitar\n\n- Um único checkbox, como aceite de termos: use só o `br-checkbox`.\n- Apenas uma opção pode ser escolhida: use `br-radio-group`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/checkgroup?tab=designer).",
+    "atributos": [
+     {
+      "nome": "disabled",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Desabilita o controlador e os checkboxes contidos no grupo."
+     },
+     {
+      "nome": "label",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Texto descritivo do grupo."
+     },
+     {
+      "nome": "unselect-all-label",
+      "tipo": "",
+      "padrao": "'Desselecionar tudo'",
+      "descricao": "Rótulo para desmarcar todos os checkboxes."
+     },
+     {
+      "nome": "select-all-label",
+      "tipo": "",
+      "padrao": "'Selecionar tudo'",
+      "descricao": "Rótulo para marcar todos os checkboxes."
+     },
+     {
+      "nome": "indeterminate",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Define o estado indeterminado inicial do grupo."
+     },
+     {
+      "nome": "orientation",
+      "tipo": "'horizontal' | 'vertical'",
+      "padrao": "'vertical'",
+      "descricao": "Orientação visual das opções. Valores inválidos usam `vertical`."
+     },
+     {
+      "nome": "custom-id",
+      "tipo": "",
+      "padrao": "",
+      "descricao": "Identificador único do controlador."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Slot para adicionar os checkboxes controlados pelo grupo."
+     }
+    ],
+    "eventos": []
+   }
+  ]
+ }
+}

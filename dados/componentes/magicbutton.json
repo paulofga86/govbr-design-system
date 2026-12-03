@@ -1,0 +1,196 @@
+{
+ "id": "magicbutton",
+ "tipo": "componente",
+ "titulo": "Magic Button (Botão Destaque)",
+ "resumo": "O componente Magic Button é um botão com grande apelo visual.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/magicbutton",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>O componente <em>Magic Button</em> é um botão com grande apelo visual.</p>\n<hr />\n<h2>Uso</h2>\n<p>Use o <em>magic button</em> para iniciar/encerrar fluxos relevantes ou induzir usuários a realizar ações que geram algum tipo de conversão.</p>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Superfície de apoio</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td><em>Label</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Ícone</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Superfície de Apoio (Obrigatório)</h4>\n<p>O <em>magic button</em> possui uma superfície de apoio. Esta superfície pode ser entendida como uma moldura, o que confere algumas vantagens ao <em>magic button</em>:</p>\n<ul>\n<li>\n<p>Possui maior robustez que um botão primário.</p>\n</li>\n<li>\n<p>Garante contraste e destaque visual em qualquer cor de <em>background</em>.</p>\n</li>\n<li>\n<p>Possui sombra para indicar que o componente se encontra elevado em relação ao fundo proporcionando mais destaque.</p>\n</li>\n<li>\n<p>A superfície de apoio funciona como área de proteção quando o <em>magic button</em> tiver o comportamento flutuante.</p>\n</li>\n</ul>\n<h4>2. Superfície (Obrigatório)</h4>\n<p>Trata-se da superfície interna do componente e funciona da mesma maneira que a do <em>button</em>.</p>\n<ul>\n<li>\n<p>É apenas permitida superfície no formato redondo ou pílula.</p>\n</li>\n<li>\n<p>A única cor possível para a superfície é a indicada pela paleta <em>highlight</em>.</p>\n</li>\n</ul>\n<h4>3. <em>Label</em> (Obrigatório)</h4>\n<p>O <em>label</em> do <em>magic button</em> é um pouco mais avantajado que o do <em>button</em>, o que lhe ajuda a conferir um peso visual maior.</p>\n<p>Utilize estratégicas de \"<em>call-to-action</em>\" para elaborar o texto do <em>label</em>. Informe aos usuários qual ação eles realizarão se clicarem no botão. O texto é geralmente <em>curto</em>, mas <em>consistente</em> de modo que pode rapidamente chamar a atenção dos usuários induzindo à ação.</p>\n<h4>4. Ícone (Obrigatório)</h4>\n<p>Tenha cautela ao escolher o ícone que utilizará no <em>magic button</em> redondo. Dê preferência a ícones já popularmente consagrados e reconhecido pelas pessoas em geral.</p>\n<p><strong>Atenção:</strong> não está proibido o uso de ícone no <em>magic button</em> pílula, no entanto é recomendado o uso apenas de texto curto e direto e que cause grande impacto. Tenha em mente que a mensagem de um <em>magic button</em> deve ser tão clara e direta que não haja a necessidade de ícone para reforçar a mensagem.</p>\n<hr />\n<h2>Tipos</h2>\n<p>Estão previstos dois tipos de <em>magic buttons</em>:</p>\n<p>1 - Formato pílula;\n2 - Formato redondo.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. <em>Magic Button</em> x <em>Button</em></h3>\n<p><em>Magic button</em> pode ser frequentemente confundido com <em>buttons</em> (<em>primary</em> e <em>secondary</em>) e isso dependerá da sua função em um determinado contexto. Tenha em mente que o contexto é fundamental para a correta escolha do botão. Para facilitar o entendimento apresentamos algumas situações de uso visando auxiliar na decisão de qual componente será mais eficiente em cada caso.</p>\n<h4>Use <em>Magic Button</em></h4>\n<ul>\n<li>\n<p>Para atrair a atenção do usuário para uma ação de conversão ou geração de <em>leads</em> (em relação ao serviço como todo).</p>\n</li>\n<li>\n<p>Para iniciar e encerrar fluxos relevantes.</p>\n</li>\n<li>\n<p>Como botão flutuante de uma ação que deva ser visível independentemente da rolagem de tela.</p>\n</li>\n<li>\n<p>Como botão que pela relevância da sua ação precise se destacar dos <em>buttons</em>.</p>\n</li>\n</ul>\n<h4>Use <em>button</em></h4>\n<ul>\n<li>\n<p>Como botão que executa uma ação primária em uma tela dando continuidade à navegação.</p>\n</li>\n<li>\n<p>Como botão que executa uma ação secundária (normalmente, em relação a uma ação primária).</p>\n</li>\n<li>\n<p>Como um botão pertencente a um componente.</p>\n</li>\n<li>\n<p>Como botões que dão continuidade a um fluxo com início e fim determinados por <em>magic buttons</em>.</p>\n</li>\n<li>\n<p>Para submeter ao servidor informações ordinárias.</p>\n</li>\n<li>\n<p>para ações corriqueiras de um serviço.</p>\n</li>\n<li>\n<p>para associar páginas ou serviços internos e/ou externos.</p>\n</li>\n</ul>\n<p><strong>Atenção:</strong> tenha em mente que <strong>o button pode substituir o magic button</strong> em todos os contextos porém, o contrário não é permitido.</p>\n<h3>2. Quantidade</h3>\n<p><em>Magic buttons</em> são botões exclusivos e por isso não é recomendável a existência de mais de um <em>magic button</em> em uma tela ou fluxo.</p>\n<p><strong>Atenção:</strong> o mais indicado é que haja apenas um único <em>magic button</em> em todo o <em>site</em>/aplicativo. Desta forma, fica garantida a exclusividade do componente.</p>\n<h3>3. Posicionamento</h3>\n<p>Geralmente o <em>magic button</em> está localizado nas áreas nobres da tela (no topo à direita, em baixo à direita ou embaixo no centro) ou ainda flutuando sobre o conteúdo. No entanto, não se trata de uma regra. O designer deve analisar com bom senso a melhor localização para o <em>magic button</em> ter destaque e não ser confundido com outros componentes.</p>\n<h3>4. Densidade</h3>\n<p>O componente <em>magic button</em> possui as seguintes densidades:</p>\n<h3>5. Estados</h3>\n<p>Os estados possíveis para o <em>magic button</em> são: <em>hover</em>, <em>pressionado</em> e <em>foco</em>.</p>\n<p><strong>Atenção:</strong> jamais utilize o <em>magic button</em> com estado desabilitado. Se for necessário utilizar um botão que possa se tornar desabilitado então este deve ser um botão primário ou secundário.</p>\n<h3>6. Responsividade</h3>\n<p>Em larguras de quatro colunas, utilize o <em>magic button</em> no formato pílula ocupando toda a largura disponível da tela.</p>\n<p>O formato redondo flutuante funciona muito bem em aplicativos móveis, devida à escassez de espaço na tela.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Tenha em mente que apesar de ser um botão, o <em>magic button</em> tem características especiais e exclusivas no <em>layout</em>.</p>\n</li>\n<li>\n<p>Por ter forte apelo visual o <em>magic button</em> se presta perfeitamente à função de <em>call-to-action</em> em um serviço.</p>\n</li>\n<li>\n<p>Use textos curtos porém impactantes nos <em>labels</em> dos <em>magic buttons</em>.</p>\n</li>\n<li>\n<p>O DS não proíbe o uso de <em>tooltips</em> em <em>magics buttons</em>, no entanto tenha em mente que o <em>label</em> ou o ícone do <em>magic button</em> deve ser tão claro e objetivo que não seja necessário o recurso de <em>tooltips</em> para que o usuário possa compreender a ação proposta pelo <em>magic button</em>.</p>\n</li>\n<li>\n<p>Para conferir maior destaque ao <em>magic button</em> crie uma área de respiro para evitar a competição da atenção do usuário com outros componentes, principalmente <em>buttons</em>.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Alinhamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície de apoio</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Icon</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>marging-right/marging-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Icon (dens. alta)</td>\n<td>marging-left/marging-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Icon (dens. media)</td>\n<td>marging-left/marging-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Icon (dens. baixa)</td>\n<td>marging-left/marging-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>family</td>\n<td style=\"text-align: center;\"><code>–-font-family-base</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-up-02</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--icon-size-lg</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>color</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--green-cool-vivid-50</code></td>\n</tr>\n<tr>\n<td>Superfície de Apoio</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--gray-5</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Arredondamento [Formato pílula]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície (dens. alta)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>18px</code></td>\n</tr>\n<tr>\n<td>Superfície (dens. media)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>22px</code></td>\n</tr>\n<tr>\n<td>Superfície (dens. baixa)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>26px</code></td>\n</tr>\n<tr>\n<td>Superfície de apoio (dens. alta)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>28px</code></td>\n</tr>\n<tr>\n<td>Superfície de apoio (dens. media)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n<tr>\n<td>Superfície de apoio (dens. baixa)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>36px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Arredondamento [Formato redondo]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície (dens. alta)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>18px</code></td>\n</tr>\n<tr>\n<td>Superfície (dens. media)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>22px</code></td>\n</tr>\n<tr>\n<td>Superfície (dens. baixa)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>28px</code></td>\n</tr>\n<tr>\n<td>Superfície de apoio (dens. alta)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>28px</code></td>\n</tr>\n<tr>\n<td>Superfície de apoio (dens. media)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n<tr>\n<td>Superfície de apoio (dens. baixa)</td>\n<td>top-left-bottom-right</td>\n<td style=\"text-align: center;\"><code>36px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Densidade [Superfície]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Dens. alta</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4xh</code></td>\n</tr>\n<tr>\n<td>Dens. media</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-5xh</code></td>\n</tr>\n<tr>\n<td>Dens. baixa</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-6xh</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Densidade [Superfície de apoio]</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Dens. alta</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-7x</code></td>\n</tr>\n<tr>\n<td>Dens. media</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-8x</code></td>\n</tr>\n<tr>\n<td>Dens. baixa</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-9x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Token Shadow</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Superfície de apoio</td>\n<td style=\"text-align: center;\"><code>--shadow-sm</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Magic Button</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>O <em>magic button</em> deve ser acessado via navegação por teclado por meio da tecla <code>Tab</code> e acionado por meio da tecla <code>Space</code> ou <code>Enter</code>.</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Verifique se o uso das cores em <code>cor de superfície</code> e <code>cor de leitura</code> no <em>magic button</em> correspondem às recomendadas na diretriz de design, garantindo um contraste adequado para uma boa acessibilidade;</p>\n</li>\n<li>\n<p>Quando utilizar o <em>magic button</em> com apenas ícones, certifique-se de exibir a informação do rótulo através de um <code>Tooltip</code> ao passar o mouse ou focar no botão;</p>\n</li>\n<li>\n<p>Em dispositivos móveis utilize ícones fortemente semânticos, isto é, que tragam um entendimento imediato para os usuários. Como estes dispositivos não possuem o recurso de <code>Tooltip</code> com uso do <code>hover</code>, a escolha de ícones conhecidos pode amenizar esta limitação;</p>\n</li>\n<li>\n<p>Em dispositivos mobile certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de <code>44px</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>É recomendável utilizar a tag <code>&lt;button&gt;</code> como marcação semântica para construção do componente, apesar de existirem alternativas como <code>&lt;a&gt;</code> ou <code>&lt;input type=\"button\"&gt;</code>;</p>\n</li>\n<li>\n<p>Mantenha <strong>sempre</strong> habilitado o estado foco na configuração do navegador, para os elementos focados exibirem os recursos visuais próprios do estado;</p>\n</li>\n<li>\n<p>Caso haja ícone decorativo - aquele que funciona como apoio ao lado rótulo do botão - utilize <code>aria-hidden = true</code> e não utilize atributo <code>title</code>, para evitar que os leitores de tela leiam duas vezes a mesma informação;</p>\n</li>\n<li>\n<p>Ao utilizar o <em>magic button</em> com apenas ícones, certifique-se de usar os atributos <code>title</code> ou <code>aria-label</code>;</p>\n</li>\n<li>\n<p>Caso seja utilizado link com formato do <em>magic button</em>, recomenda-se configurá-lo para aceitar a tecla <code>Space</code> como acionadora, visto que os links são ativados por padrão pela tecla <code>Enter</code>;</p>\n</li>\n<li>\n<p>Para o <em>magic button</em> com ação de alternância, utilize <code>aria-pressed</code> alternando seu valor entre <code>true</code> e <code>false</code> ou alternância de rótulo com texto que seja significativo para o entendimento do usuário (por exemplo: Expandir / Retrair).</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://guia-wcag.com/\">Guia WCAG</a></li>\n<li><a href=\"https://mayflower.digital.mass.gov/core/index.html?path=/docs/elements-buttons--button-primary\">Mayflower Design System</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/button/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/button/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "br-magic-button",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "large",
+      "Aplica densidade baixa"
+     ],
+     [
+      "class",
+      "medium",
+      "Aplica densidade média (padrão)"
+     ],
+     [
+      "class",
+      "small",
+      "Aplica densidade alta"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-magic-button {\n  --magic-size: var(--magic-medium);\n  --magic-small: var(--spacing-scale-4xh);\n  --magic-medium: var(--spacing-scale-5xh);\n  --magic-large: var(--spacing-scale-6xh);\n  --magic-support-size: var(--magic-support-medium);\n  --magic-support-small: var(--spacing-scale-7x);\n  --magic-support-medium: var(--spacing-scale-8x);\n  --magic-support-large: var(--spacing-scale-9x);\n  --magic-z-index: var(--z-index-layer-1);\n  align-items: center;\n  background-color: var(--gray-5);\n  border-radius: 100em;\n  box-shadow: var(--surface-shadow-md);\n  display: inline-flex;\n  height: var(--magic-support-size);\n  padding: calc((var(--magic-support-size) - var(--magic-size)) * 0.5);\n}\n.br-magic-button.small {\n  --magic-size: var(--magic-small);\n  --magic-support-size: var(--magic-support-small);\n}\n.br-magic-button.medium {\n  --magic-size: var(--magic-medium);\n  --magic-support-size: var(--magic-support-medium);\n}\n.br-magic-button.large {\n  --magic-size: var(--magic-large);\n  --magic-support-size: var(--magic-support-large);\n}\n.br-magic-button .svg-inline--fa,\n.br-magic-button .fa,\n.br-magic-button .fab,\n.br-magic-button .fad,\n.br-magic-button .fal,\n.br-magic-button .far,\n.br-magic-button .fas {\n  --icon-size: var(--icon-size-lg);\n}\n.br-magic-button .br-button {\n  --focus-offset: calc((var(--magic-support-size) - var(--magic-size)) * 0.5 + 4px);\n  --button-size: var(--magic-size);\n  background-color: var(--interactive-alternative);\n  color: var(--color-dark);\n  font-size: var(--font-size-scale-up-02);\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-magic-button .br-button:not(:disabled):not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--color-dark-rgb), var(--hover)), rgba(var(--color-dark-rgb), var(--hover)));\n}\n.br-magic-button .br-button:not(:disabled):not(:disabled):active {\n  background-image: linear-gradient(rgba(var(--color-dark-rgb), var(--pressed)), rgba(var(--color-dark-rgb), var(--pressed)));\n}\n\n/*# sourceMappingURL=magicbutton.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Texto",
+    "arquivo": "magicbutton-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Ícone",
+    "arquivo": "magicbutton-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidade - Alta",
+    "arquivo": "magicbutton-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidade - Média",
+    "arquivo": "magicbutton-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidade - Baixa",
+    "arquivo": "magicbutton-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrMagicButton",
+  "api": {
+   "interface": "BrMagicButtonProps",
+   "props": [
+    {
+     "nome": "density",
+     "tipo": "\"large\" | \"small\" | \"medium\"",
+     "padrao": "",
+     "descricao": "Densidade do magic button.  - large: alta - medium: média - small: pequena"
+    },
+    {
+     "nome": "circle",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se o botão é circular."
+    },
+    {
+     "nome": "icon",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Classe de ícone FontAwesome para o botão."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrMagicButton, { BrMagicButtonProps } from \".\";\n\nexport default {\n  title: \"Formulários/MagicButton\",\n  component: BrMagicButton,\n} as Meta;\n\nexport const Simples: Story<BrMagicButtonProps> = (args) => (\n  <BrMagicButton {...args}>Conteúdo</BrMagicButton>\n);"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-magic-button",
+   "descricao": "O `br-magic-button` é o botão de ação flutuante (FAB) que destaca a ação primária ou mais frequente da tela.\n\nPode ser exibido apenas com ícone (formato circular) ou expandido com texto descritivo.\n\n```html\n<br-magic-button icon=\"fa-solid:plus\" aria-label=\"Novo item\"></br-magic-button>\n<br-magic-button icon=\"fa-solid:plus\">Criar documento</br-magic-button>\n```\n\n### Quando usar\n\n- Ação principal e dominante da tela em dispositivos móveis ou interfaces focadas em uma tarefa única.\n\n### Quando evitar\n\n- Múltiplas ações de mesma importância: use `br-button`.\n- Ações secundárias ou destrutivas.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/magic-button?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "label",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Texto do rótulo do botão.\nUtilizado como conteúdo principal quando presente."
+    },
+    {
+     "nome": "icon",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Ícone como identificador Font Awesome 5 Free do cache local (ex.: `fa-solid:star`) ou nome simples\n(ex.: `question`, resolvido como `fa-solid:question`), renderizado pelo `br-icon`.\nPara classes CSS (ex.: Font Awesome) ou SVGs personalizados, use o slot `icon`, a forma preferida.\nUso descontinuado: classes CSS nesta prop (ex.: `fas fa-star`) não são exibidas no Shadow DOM\ne geram aviso."
+    },
+    {
+     "nome": "density",
+     "tipo": "BrDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "circle",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Define se o botão terá formato circular.\nAplica contorno arredondado completo quando `true` e não houver `label`."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Define o rótulo acessível usado por tecnologias assistivas."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Conteúdo interno do botão (texto ou ícone)."
+    },
+    {
+     "nome": "icon",
+     "descricao": "Ícone customizado do botão. Quando utilizado, a prop `icon` é ignorada."
+    }
+   ],
+   "eventos": []
+  },
+  "familia": []
+ }
+}

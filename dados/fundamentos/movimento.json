@@ -1,0 +1,207 @@
+{
+ "id": "movimento",
+ "tipo": "fundamento",
+ "titulo": "Movimento (Motion)",
+ "resumo": "Movimento é qualquer macro ou micro animação que altera os atributos visuais de um objeto na tela durante um tempo determinado podendo ocorrer de forma automática, por meio de uma interação ou pelo controle do usuário.",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/fundamentos-visuais/movimento",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/slide.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo de movimento.</em></p>\n<p>Utilize movimentos para:</p>\n<ul>\n<li>Tornar o <em>layout</em> mais expressivo;</li>\n<li>Ajudar o usuário a avançar em questões complexas;</li>\n<li>Reforçar <em>feedbacks</em> em micro interações que, de outra forma, poderia passar despercebido.</li>\n</ul>\n<hr />\n<h2>Princípios</h2>\n<h3>Experiência Única</h3>\n<p>Muitos componentes do Design System já trazem incorporados algum tipo de micro animações que devem ser consideradas. No entanto, para as macro animações de interações entre componentes ou entre telas o <em>design</em> deve planejar conforme sua necessidade, seguindo as orientações e sugestões deste documento.</p>\n<p>Tenha sempre em mente o conceito de experiência única do usuário e utilize os parâmetros <em>efeito</em>, <em>easing</em> e <em>duração</em> de forma consistente ao longo de todo o projeto.</p>\n<blockquote>\n<p><strong>Exemplo:</strong> é bastante popular nos meios digitais a utilização do recurso de movimento no componente <em>loading</em> para transmitir a ideia de que algo está acontecendo no servidor e o usuário deve aguardar o desfecho do processo.</p>\n</blockquote>\n<h3>Eficiência e Clareza</h3>\n<p>Os movimentos devem transparecer eficiência e clareza e buscar refletir características reais com fluidez e dinamismo trazendo familiaridade ao processo. Deve-se buscar equilíbrio entre o expressivo e o natural e evitar, sempre que possível, a criação de movimentos que causem distrações desnecessárias.</p>\n<p>Os movimentos devem ser informativos destacando as relações entre os elementos, a disponibilidade da ação e os resultados da ação.</p>\n<blockquote>\n<p><strong>Exemplo:</strong> a transição gradativa de uma cor para informar o estado <em>hover</em>.</p>\n</blockquote>\n<h3>Reutilização e Colaboração</h3>\n<p>Os movimentos foram pensados para oferecer uma variedade de atributos que permitam a criação de diversas animações e possibilidades de uso. Prefira as opções disponibilizadas nesse documento, porém, caso haja necessidade, novos atributos podem ser sugeridos para uma maior personalização do movimento.</p>\n<h3>Acessibilidade</h3>\n<p>Esteja atento aos seguintes pilares:</p>\n<ul>\n<li><strong>Compreensível:</strong> qualquer usuário pode entender;</li>\n<li><strong>Robusto:</strong> pode ser utilizável em qualquer plataforma ou tecnologia assistiva;</li>\n<li><strong>Operável:</strong> qualquer usuário pode utilizar;</li>\n<li><strong>Perceptível:</strong> qualquer usuário pode perceber.</li>\n</ul>\n<p>As pessoas de um modo geral experimentam a Internet de várias maneiras e formas. Elas vêm o design visual em uma tela e usam periféricos ou telas sensíveis ao toque para agir com um sistema sem terem maiores dificuldade no uso, ou seja, para elas os sistemas da <em>web</em> são perceptíveis, compreensíveis, operáveis e robustos naturalmente. Entretanto, para as pessoas que possuem limitações físicas, biológicas ou intelectuais, como por exemplo cegos ou com problemas de visão, audição/fala, neuro típicas, que têm distúrbios vestibulares ou dificuldades de compreensão espacial entre outras naturezas restritivas, precisam de recursos de tecnologias assistivas para interagir com um sistema <em>web</em> e também que os sites acessados possuam recursos de acessibilidade.\nOnde a maioria das pessoas acha fácil utilizar um ambiente <em>web</em>, para essas pessoas com limitações, pode ser muito desafiador ou mesmo impossível fazer uso da internet se os <em>sites</em> visitados não atenderem as recomendações mundiais de acessibilidade da <a href=\"https://www.w3.org/WAI/standards-guidelines/wcag/\">WCAG</a> <a href=\"https://www.w3.org/\">(W3C)</a>.\n<em>Motion design</em> não é um recurso decorativo, ao contrário, é um recurso técnico poderoso que favorece positivamente a experiência do usuário. Portanto cada vez mais é utilizado no design de soluções para info produtos da <em>web</em>. No entanto, o <em>motion design</em> por adicionar uma camada de complexidade à solução, traz impactos na acessibilidade que necessitam ser observados e tratados durante a sua concepção e elaboração.</p>\n<p>Esteja atento a algumas dicas:</p>\n<ul>\n<li>Disponibilize o controle do usuário sobre o uso das animações com opção explícita para ativar ou desativar a funcionalidade.</li>\n</ul>\n<p><strong>Motivação principal:</strong> pessoas com distúrbios vestibulares (deficiência no controle do equilíbrio e movimentos oculares) ao experimentarem certos movimentos podem desencadear um desagradável desconforto, náuseas e desorientações em vários graus ao fixarem o olhar na movimentação de objetos na tela.</p>\n<ul>\n<li>Forneça controle de \"pausa\" para qualquer movimento em tela que inicie automaticamente e seja reproduzido por mais de cinco segundos, como por exemplo conteúdos dinâmicos com atualizações automáticas e carrosséis ou micro interações com elementos piscando por mais de três segundos.</li>\n</ul>\n<p><strong>Motivação principal:</strong> exibição de áreas da tela piscando acima do limite descrito pode causar risco de ataques convulsivos em pessoas epiléticas ou com comorbidades semelhantes.</p>\n<ul>\n<li>Não utilize as animações como única fonte de informação devendo-se utilizar paralelamente outro canal de informação como o uso de sons e vibrações.</li>\n</ul>\n<p><strong>Motivação principal:</strong> pessoas cegas ou com problemas visuais não podem identificar informações visuais naturalmente.</p>\n<ul>\n<li>Movimentos que surgem na tela de maneira abrupta podem causar confusão e sobrecarga cognitiva em um usuário.</li>\n</ul>\n<p><strong>Motivação principal:</strong> pessoas com deficit de atenção (TDAH), neuro típicas ou com limitações intelectuais podem não perceber ou se esforçar muito para descobrir o que ocorreu na tela se o movimento se comportar de maneira drástica ou rápida demais não sendo perceptível ou compreensível para eles.</p>\n<ul>\n<li>\n<p>Forneça alternativas para as transições de estados da interface. Considere, sempre que possível, o uso de interação de movimentos simplificados ou reduzidos para celulares de <em>tablets</em>. Certifique-se de que haja sempre uma maneira de comunicar mensagens semelhantes estaticamente sem grandes impactos e acessíveis.</p>\n</li>\n<li>\n<p>Opte, sempre que possível, pelas definições dos componentes nativos pois estes permitem aproveitar os recursos de acessibilidade previamente integrados.</p>\n</li>\n<li>\n<p>Disponibilize, quando for o caso, controles da animação ou opção ativar/desativar.</p>\n</li>\n</ul>\n<hr />\n<h2>Propriedades</h2>\n<p>Para criar um movimento devemos considerar três propriedades:</p>\n<ul>\n<li>Transição;</li>\n<li><em>Easing</em>;</li>\n<li>Tempo.</li>\n</ul>\n<p><strong>Atenção:</strong> o objetivo da animação normalmente ditará o tipo de animação ou transição. Além disso, lembre-se da frequência com que os usuários encontrarão a animação: quanto mais frequente, mais sutil e mais curta você desejará que ela seja.</p>\n<h3>1. Transição</h3>\n<p>Está disponível uma lista de transições que podem ser combinadas entre si para criarem diferentes tipos de efeitos.</p>\n<p>Tenha cautela na escolha das transições que utilizará no movimento. Evite misturar vários tipos de transições. Quanto mais sutil e natural, melhor.</p>\n<h4>a) <em>Opacity</em> (transparência)</h4>\n<p>Trabalha com valores referentes ao atributo do item \"opacidade\" do fundamento superfície. Tem por finalidade alterar a transparência de um objeto em um determinado tempo.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/opacity.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição opacity.</em></p>\n<h5><em>Fade In</em></h5>\n<p>Trata-se de uma transição particular de opacidade em que um objeto parece surgir gradativamente na tela.</p>\n<p><strong>Sugestão de uso</strong>: quando elementos precisam \"entrar\" na tela após uma ação do usuário.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/fadein.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição fade in.</em></p>\n<h5><em>Fade Out</em></h5>\n<p>Ao contrário da transição <em>fade in</em> o efeito <em>fade out</em> sugere que um objeto desaparece gradativamente da tela.</p>\n<p><strong>Sugestão de uso</strong>: quando elementos precisam \"sair\" da tela após uma ação do usuário.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/fadeout.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição fade out.</em></p>\n<p>Para mais informações consulte o documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamentos &gt; Superfície</a>.</p>\n<h4>b) <em>Color</em> (cor)</h4>\n<p>Faz a transição entre duas cores.</p>\n<p><strong>Sugestão de uso</strong>: pode-se utilizar a transição entre cores para chamar a atenção do usuário para uma mudança de estado ou ser substituído por algo novo.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/color.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição color.</em></p>\n<p>Para mais informações consulte o documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/cores\">Fundamentos &gt; Cores</a> para mais detalhes.</p>\n<h4>c) <em>Scale</em> (dimensão)</h4>\n<p>Trabalha a variação da escala de um objeto criando transições entre as dimensões inicial e final.</p>\n<p><strong>Sugestão de uso</strong>: é comum usar esta transição para realçar a relevância de um elemento na tela.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/scale.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo do efeito scale.</em></p>\n<p>Para mais informação consulte o documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamentos &gt; Superfície</a>.</p>\n<h5><em>Fill</em> (preenchimento)</h5>\n<p>Efeito que preenche uma área previamente definida.\nTrata-se de uma combinação do efeito <em>scale</em> e <em>fade in</em>.</p>\n<p><strong>Sugestão de uso</strong>: é usado para transições entre os elementos que não têm um relacionamento forte entre si.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/fill.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição fill.</em></p>\n<h4>d) <em>Slide</em> (Posição)</h4>\n<p>Transição que visa o deslocamento de um objeto de um ponto a outro variando os valores dos eixos X e Y em relação ao seu posicionamento original na tela. É possível deslizar para cima, para baixo, para a direita e para a esquerda.\nEste posicionamento utiliza como referência o ponto de ancoragem que normalmente é utilizado para referenciar suas coordenadas.</p>\n<p><strong>Sugestão de uso</strong>: é usado para transições entre elementos que possuem um relacionamento espacial ou de navegação.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/slide.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição slide deslocando um objeto de baixo para cima e em seguida, da esquerda para a direita.</em></p>\n<h4>e) <em>Elevation</em> (elevação)</h4>\n<p>Refere-se às mudanças aplicadas a valores no eixo Z. Por padrão, reflete na intensidade (<em>blur</em>) da sombra projetada.</p>\n<p><strong>Sugestão de uso</strong>: as transições do eixo Z indicam movimento um nível para cima ou para baixo na hierarquia das camadas de elevação.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/shadow.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição elevation.</em></p>\n<p>Os parâmetros relacionados a esta transição estão descritos no documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/elevacao\">Fundamentos &gt; Elevação</a>.</p>\n<h4>f) <em>Rotate</em> (rotação)</h4>\n<p>Este parâmetro altera a posição de um objeto a partir da mudança da sua angulação, tomando como referência o seu ponto de ancoragem que é geralmente utilizado para referenciar o grau de rotação de um objeto.</p>\n<p>A ancoragem pode ser um ponto específico ou um dos seguintes eixos: X, Y ou Z.</p>\n<p>Seus valores podem variar de 0º a 360º.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/rotate_x.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição rotate no eixo X, muito utilizado para simular o efeito de levantar uma página.</em></p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/rotate_y.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição rotate no eixo Y, muito utilizada para simular o efeito de virar página.</em></p>\n<p>No eixo Z, por padrão o ponto de ancoragem encontra-se no centro do objeto, mas é possível deslocá-lo de posição, caso seja necessário.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/rotate_z1.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição rotate no eixo Z com o ponto de ancoragem no centro, muito utilizado para simular o efeito de girar um objeto.</em></p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/rotate_z2.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição rotate no eixo Z com o ponto de ancoragem no canto inferior direito do objeto.</em></p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/corner.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição rounded corner.</em></p>\n<p>Para mais informações consulte o documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamentos &gt; Superfície</a>.</p>\n<h4>g) <em>Corner</em> (arredondamento)</h4>\n<p>Transição utilizada para alterar o grau de arredondamento dos cantos das bordas de um objeto, alterando-o entre cantos retos e arredondados.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/corner.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição rounded corner.</em></p>\n<p>Para mais informações consulte o documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a>.</p>\n<h4>h) <em>Form</em> (transformação)</h4>\n<p>Transição que altera a forma de um objeto transmutando-o de uma forma inicial a uma forma final.</p>\n<p><strong>Sugestão de uso</strong>: quando for necessário transformar um elemento em outro reforçando a relação entre eles.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/form.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Exemplo da transição form.</em></p>\n<p>Para maiores informações sobre forma consulte o documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamentos &gt; Superfície</a>.</p>\n<h3>2. <em>Easing</em></h3>\n<p><em>Easing</em> é o atributo que define a aceleração e a desaceleração do movimento de um objeto ao longo do tempo. Os valores do <em>easing</em> determinam o quanto natural ou artificial o movimento parecerá.</p>\n<h4>a) <em>Ease-In</em></h4>\n<p>As animações ease-in começam de forma lenta e terminam rapidamente.\nEsse tipo de movimento é como uma pedra pesada caindo, onde começa lentamente e atinge o chão rapidamente.</p>\n<p><strong>Atenção:</strong> de um ponto de vista da interação, os <em>ease-ins</em> podem parecer um pouco incomuns por causa de seu término súbito. Coisas que se movem no mundo real tendem a desacelerar em vez de simplesmente parar repentinamente. <em>Ease-ins</em> também têm o efeito prejudicial de parecerem lentos no início, o que também afeta negativamente a percepção de resposta do <em>site</em> ou aplicativo.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Easing</th>\n<th style=\"text-align: center;\">Easing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Ease-In</td>\n<td style=\"text-align: center;\"><code>--animation-ease-in</code></td>\n</tr>\n</tbody>\n</table>\n<h4>b) <em>Ease-Out</em></h4>\n<p>Os movimentos em <em>ease-out</em> começam mais rapidamente e terminam de forma lenta.\nEsse tipo de movimento é como uma bola chutada que vai lentamente buscando o repouso.</p>\n<p><strong>Atenção:</strong> o <em>ease-out</em> é geralmente melhor para o trabalho na interface do usuário, pois o início rápido dá uma sensação de capacidade de resposta à sua animação, permitindo uma desaceleração natural no final.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Easing</th>\n<th style=\"text-align: center;\">Easing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Ease-Out</td>\n<td style=\"text-align: center;\"><code>--animation-ease-out</code></td>\n</tr>\n</tbody>\n</table>\n<h4>c) <em>Ease-In-Out</em></h4>\n<p>Inicia com movimento acelerado, atinge o movimento normal e termina com movimento desacelerado.\nEsse tipo de movimento é semelhante a um carro acelerando e desacelerando e, se usado com consciência, podem proporcionar um efeito mais dramático do que apenas o <em>ease-out</em>.</p>\n<p><strong>Atenção:</strong> evite criar animações longa demais devido à lentidão do início do <em>ease-in</em> na animação. O intervalo de 0,30-0,50 segundos é geralmente adequado, mas o valor exato depende muito do seu projeto específico. Desta forma, início lento, meio rápido e término lento resultarão em maior contraste da animação, o que pode ser bastante satisfatório para o usuário.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Easing</th>\n<th style=\"text-align: center;\">Easing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Ease-In-Out</td>\n<td style=\"text-align: center;\"><code>--animation-ease-in-out</code></td>\n</tr>\n</tbody>\n</table>\n<h4>d) <em>Ease</em></h4>\n<p>É semelhante ao <em>ease-in-out</em>, exceto que começa um pouco mais rápido do que termina.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Easing</th>\n<th style=\"text-align: center;\">Easing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Ease</td>\n<td style=\"text-align: center;\"><code>--animation-ease</code></td>\n</tr>\n</tbody>\n</table>\n<h4>e) Linear</h4>\n<p>O movimento linear não possui <em>easing</em>, isto é, o movimento é linear e sem aceleração.</p>\n<p>.</p>\n<p>O movimento totalmente linear parece estranho e não natural para os usuários. Um objeto que se move pela tela na mesma velocidade o tempo todo parece menos natural do que um que aumenta ou diminui sutilmente com o tempo. Essa impressão tem muito a ver com a forma como os objetos se movem no mundo físico, onde muitas vezes não vemos coisas se movendo a uma velocidade perfeitamente estável - eles tendem a acelerar e desacelerar quando começam e, respectivamente, param de se mover.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Easing</th>\n<th style=\"text-align: center;\">Easing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Linear</td>\n<td style=\"text-align: center;\"><code>--animation-ease-linear</code></td>\n</tr>\n</tbody>\n</table>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/easing.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Comparação dos easings em uma animação.</em></p>\n<p><strong>Atenção:</strong> observe que o <em>easing</em> é um dos aspectos mais desafiadores para se comunicar com a equipe de desenvolvimento, já que cada plataforma tem diferentes maneiras de especificar uma curva de <em>easing</em> (por exemplo, o formato cúbico-Bezier é usado em CSS, iOS e Android. Adobe After Effects usa valores de porcentagem de entrada e saída).</p>\n<h4>Valores e <em>tokens</em> de <em>easing</em> (cúbico-Bezier)</h4>\n<table>\n<thead>\n<tr>\n<th><em>Easing</em></th>\n<th>CSS</th>\n<th>Easing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>Ease</em></td>\n<td>cubic-bezier (0.25, 0.1, 0.25, 1)</td>\n<td><code>--animation-ease</code></td>\n</tr>\n<tr>\n<td><em>Ease-In</em></td>\n<td>cubic-bezier 0.42, 0, 1, 1)</td>\n<td><code>--animation-ease-in</code></td>\n</tr>\n<tr>\n<td><em>Ease-Out</em></td>\n<td>cubic-bezier (0, 0, 0.58, 1)</td>\n<td><code>--animation-ease-out</code></td>\n</tr>\n<tr>\n<td><em>Ease-In-Out</em></td>\n<td>cubic-bezier (0.42, 0, 0.58, 1)</td>\n<td><code>--animation-ease-in-out</code></td>\n</tr>\n<tr>\n<td>Linear</td>\n<td>cubic-bezier (0,0,1,1)</td>\n<td><code>--animation-ease-linear</code></td>\n</tr>\n</tbody>\n</table>\n<p>É possível customizar o <em>easing</em> com valores diferentes dos da tabela acima se for apropriado para o seu projeto.</p>\n<p>Você pode visualizar e comparar cada um dos <em>easings</em> em: <a href=\"https://cubic-bezier.com/#.17,.67,.83,.67\">https://cubic-bezier.com/#.17,.67,.83,.67</a></p>\n<h3>3. Duração</h3>\n<p>Duração é o parâmetro que considera o tempo que o movimento ocorre. Ao decidir a duração de um movimento considere os parâmetros <em>easing</em> e a <em>área de animação</em> para que o resultado fique o mais natural possível.</p>\n<h4>Área de Animação</h4>\n<p>É a área da tela onde ocorrem os movimentos e podem ser entendidos como micro, média e macro animações.</p>\n<ul>\n<li>\n<p><strong>Micro animação:</strong> trata-se da animação sutil e menos perceptível pelo usuário, porém muito poderoso para transmitir <em>feedbacks</em> em elementos de entrada de dados, estados, etc.</p>\n</li>\n<li>\n<p><strong>Média animação:</strong> trata-se de animações com valores intermediários entre a micro e a macro animação e funciona melhor em elementos expansíveis e de média extensão.</p>\n</li>\n<li>\n<p><strong>Macro animação:</strong> trata-se de animações mais perceptíveis e que geralmente envolvem maior atenção do usuário e deve ser utilizado de forma bastante cautelosa em elementos de grande extensão e importância no sistema.</p>\n</li>\n</ul>\n<p>Sugerimos a escala de tempo como referência para auxiliar a criação de micro e macro animações no Design System:</p>\n<h4>Escala de Tempo</h4>\n<table>\n<thead>\n<tr>\n<th>Tempo (s)</th>\n<th>Tipo</th>\n<th>Área</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0,10 - 0,29</td>\n<td>Muito rápido</td>\n<td>Micro animação</td>\n</tr>\n<tr>\n<td>0,30 - 0,49</td>\n<td>Rápido</td>\n<td>Micro animação</td>\n</tr>\n<tr>\n<td>0,50 - 0,79</td>\n<td>Moderado</td>\n<td>Média animação</td>\n</tr>\n<tr>\n<td>0,80 - 0,99</td>\n<td>Lento</td>\n<td>Macro animação</td>\n</tr>\n<tr>\n<td>1 - *</td>\n<td>Muito lento</td>\n<td>Macro animação</td>\n</tr>\n</tbody>\n</table>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/time.mp4\" type=\"video/mp4\">\n</video>\n\n<p><em>Comparação dos tempos em uma animação.</em></p>\n<p>A duração de uma animação é extremamente importante para a usabilidade - muito rápida, é difícil de ver ou estonteante; muito lenta, torna-se intrusiva e parece um atraso para o usuário.</p>\n<p>Em geral, a duração da maioria das animações deve ser do tipo <em>muito rápido</em> ou <em>rápido</em>, dependendo da complexidade e da distância percorrida pelo elemento. Como regra geral, procure o menor tempo que uma animação pode levar sem parecer chocante.</p>\n<p>Animações de <em>feedback</em> simples, como mostrar <em>checkbox</em> ou um <em>switch</em>, deve ter aproximadamente 0,10 segundos de duração total. Essa duração parece imediata para o usuário e cria a ilusão de manipulação física do objeto.\n0,10 segundos está na extremidade inferior do movimento perceptível, onde quase parece um salto instantâneo de um lugar para outro, mas é o suficiente para tornar o <em>feedback</em> perceptível.\nAbaixo desse valor, o olho humano é incapaz de perceber movimento.</p>\n<p>Quando a animação envolve mudanças substanciais de tela, como quando uma janela modal é exibida, um movimento do tipo <em>rápido</em> pode ser apropriado. Quanto mais um elemento precisa se mover, mais importante é que ele o faça de maneira suave e não chocante (especialmente para pessoas que são sensíveis ao movimento, como usuários com epilepsia ou distúrbios vestibulares).</p>\n<p>Com <em>0,50 segundos</em>, as animações começam parecer entediantes para os usuários - elas se tornam pesadas e irritantes. Na maioria dos casos, uma duração <em>muito rápida</em> ou <em>rápida</em> é apropriada, com <em>0,40 segundos</em> sendo uma animação já começando a entrar no tipo moderado e inconveniente para a maioria dos casos, sendo usado apenas para grandes movimentos em telas grandes.</p>\n<p>Experimente os valores, pois pequenas mudanças, como passar de 0,25 a 0,30 segundos, podem trazer resultados muito diferentes.</p>\n<p>Observe que os objetos animados que aparecem ou entram na tela geralmente precisam de uma duração sutilmente mais longa do que os objetos que desaparecem ou saem da tela: uma janela <em>pop-up</em> pode levar 0,30 segundos para aparecer, mas apenas 0,20 ou 0,25 segundos para desaparecer.\n(Lembre-se, no entanto, de que as janelas <em>pop-up</em> são problemáticas em muitos casos e não recomendamos o uso excessivo delas.)</p>\n<p><strong>Atenção:</strong> utilize as informações deste manual como referência e tenha bom senso na decisão da duração que a animação apresentará na tela.</p>\n<h4><em>Tokens</em> de duração</h4>\n<table>\n<thead>\n<tr>\n<th>Tempo (s)</th>\n<th>Tipo</th>\n<th>Duration Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0,10</td>\n<td>Muito rápido</td>\n<td><code>--duration-very-fast</code></td>\n</tr>\n<tr>\n<td>0,30</td>\n<td>Rápido</td>\n<td><code>--duration-fast</code></td>\n</tr>\n<tr>\n<td>0,50</td>\n<td>Moderado</td>\n<td><code>--duration-moderate</code></td>\n</tr>\n<tr>\n<td>0,80</td>\n<td>Lento</td>\n<td><code>--duration-slow</code></td>\n</tr>\n<tr>\n<td>1</td>\n<td>Muito lento</td>\n<td><code>--duration-very-slow</code></td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Garanta a resposta do servidor para que o movimento desejado seja o suficiente, evitando sobrecarga de páginas longas com irritantes períodos de carregamento.</p>\n</li>\n<li>\n<p>Considere os diferentes dispositivos e resoluções de tela onde os movimentos serão apresentados, assim como as condições físicas em que o usuário acessarão o produto.</p>\n</li>\n<li>\n<p>Não permita que as animações incorporadas no <em>layout</em> chamem mais atenção que o conteúdo e tampouco sejam motivos para distrações. A animação funciona bem para direcionar a visão do usuário para um ponto relevante, portanto não utilize muitas animações ao mesmo tempo em uma tela, mesmo que de forma sutil.</p>\n</li>\n<li>\n<p>A definição do movimento deve corresponder às características da identidade visual planejada para o usuário.</p>\n</li>\n<li>\n<p>As animações funcionam melhor quando parecem fluidas e naturais e não devem incomodar a experiência do usuário. Também não devem ser irrelevantes ou sem função específica. Um movimento só deve ser utilizado se servir para aumentar a compreensão do usuário.</p>\n</li>\n<li>\n<p>Animações sutis em ícones, ilustrações e logotipos de produtos podem adicionar personalidade e diversão à experiência do usuário.</p>\n</li>\n<li>\n<p>Como sempre é recomendado em UX, considere o contexto e teste sempre com o usuário. O que para você pode parecer um movimento sutil e natural no contexto do usuário pode ser um fator de incômodo ou distração.</p>\n</li>\n</ul>",
+  "acessibilidade": "",
+  "tabelas": [
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Ease-In",
+      "--animation-ease-in"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Ease-Out",
+      "--animation-ease-out"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Ease-In-Out",
+      "--animation-ease-in-out"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Ease",
+      "--animation-ease"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Linear",
+      "--animation-ease-linear"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "CSS",
+      "Easing Token"
+     ],
+     [
+      "Ease",
+      "cubic-bezier (0.25, 0.1, 0.25, 1)",
+      "--animation-ease"
+     ],
+     [
+      "Ease-In",
+      "cubic-bezier 0.42, 0, 1, 1)",
+      "--animation-ease-in"
+     ],
+     [
+      "Ease-Out",
+      "cubic-bezier (0, 0, 0.58, 1)",
+      "--animation-ease-out"
+     ],
+     [
+      "Ease-In-Out",
+      "cubic-bezier (0.42, 0, 0.58, 1)",
+      "--animation-ease-in-out"
+     ],
+     [
+      "Linear",
+      "cubic-bezier (0,0,1,1)",
+      "--animation-ease-linear"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "3. Duração",
+    "rows": [
+     [
+      "Tempo (s)",
+      "Tipo",
+      "Área"
+     ],
+     [
+      "0,10 - 0,29",
+      "Muito rápido",
+      "Micro animação"
+     ],
+     [
+      "0,30 - 0,49",
+      "Rápido",
+      "Micro animação"
+     ],
+     [
+      "0,50 - 0,79",
+      "Moderado",
+      "Média animação"
+     ],
+     [
+      "0,80 - 0,99",
+      "Lento",
+      "Macro animação"
+     ],
+     [
+      "1 - *",
+      "Muito lento",
+      "Macro animação"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "3. Duração",
+    "rows": [
+     [
+      "Tempo (s)",
+      "Tipo",
+      "Duration Token"
+     ],
+     [
+      "0,10",
+      "Muito rápido",
+      "--duration-very-fast"
+     ],
+     [
+      "0,30",
+      "Rápido",
+      "--duration-fast"
+     ],
+     [
+      "0,50",
+      "Moderado",
+      "--duration-moderate"
+     ],
+     [
+      "0,80",
+      "Lento",
+      "--duration-slow"
+     ],
+     [
+      "1",
+      "Muito lento",
+      "--duration-very-slow"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [],
+  "exemplos": [
+   {
+    "titulo": "Atenuação e duração",
+    "arquivo": "movimento-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ }
+}

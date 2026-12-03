@@ -1,0 +1,132 @@
+{
+ "id": "checkgroup",
+ "tipo": "utilitario",
+ "titulo": "Checkgroup",
+ "resumo": "O estado indeterminado acontece quando alguns checkboxes filhos estão selecionados e outros não.",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/js/checkgroup",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Como usar</h2>\n<h3>Atributos no checkbox pai</h3>\n<h4>Obrigatórios</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>data-parent=\"tag-group\"</code></td>\n<td>atributo</td>\n<td>Indica que o checkbox é o pai e a tag identifica o grupo</td>\n</tr>\n</tbody>\n</table>\n<h4>Opcionais</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>aria-label=\"label\"</code></td>\n<td>atributo</td>\n<td>Informa a label para a acessibilidade</td>\n</tr>\n<tr>\n<td><code>data-checked-label=\"label-checked\"</code></td>\n<td>atributo</td>\n<td>Label para checkbox selecionado. Default: tag <code>&lt;label&gt;</code></td>\n</tr>\n<tr>\n<td><code>data-unchecked-label=\"label-unchecked\"</code></td>\n<td>atributo</td>\n<td>Label para checkbox desselecionado. Default: tag <code>label</code></td>\n</tr>\n<tr>\n<td><code>checked</code></td>\n<td>atributo</td>\n<td>Indica se o checkbox está selecionado</td>\n</tr>\n<tr>\n<td><code>indeterminate</code></td>\n<td>atributo</td>\n<td>Indica se o checkbox está indeterminado</td>\n</tr>\n</tbody>\n</table>\n<blockquote>\n<p>Os atributos <code>data-checked-label</code> e <code>data-unchecked-label</code> só estão disponíveis em um checkbox pai</p>\n</blockquote>\n<h3>Atributo no checkbox filho</h3>\n<h4>Obrigatórios</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>data-child=\"tag-group\"</code></td>\n<td>atributo</td>\n<td>Indica que o checkbox é filho e a tag indica o grupo a que pertence</td>\n</tr>\n</tbody>\n</table>\n<blockquote>\n<p>Para formar o grupo o valor do <code>data-child</code> deve ser o mesmo do <code>data-parent</code></p>\n</blockquote>\n<h4>Opcionais</h4>\n<table>\n<thead>\n<tr>\n<th>Atributo</th>\n<th>Tipo</th>\n<th>Descrição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>aria-label=\"label\"</code></td>\n<td>atributo</td>\n<td>Informa a label para a acessibilidade</td>\n</tr>\n<tr>\n<td><code>checked</code></td>\n<td>atributo</td>\n<td>Indica se o checkbox está selecionado</td>\n</tr>\n</tbody>\n</table>\n<h3>Estado Indeterminado</h3>\n<blockquote>\n<p>Quando o checkbox pai está no estado indeterminado, ele possui os atributos <code>checked</code> e <code>indeterminate</code></p>\n</blockquote>\n<h3>Checkgroup em Cadeia</h3>\n<p>O comportamento checkgroup pode ser usado em cadeia. Isso acontece quando um checkbox filho é também pai de outro grupo.</p>\n<p>Para que isso aconteça, deve-se adicionar o atributo <code>data-parent</code> no checkbox filho e colocar um outro valor para ele indicando um novo grupo. Os filhos desse checkbox terão esse mesmo valor no atributo <code>data-child</code></p>\n<pre><code class=\"language-HTML\">&lt;div class=&quot;br-checkbox&quot;&gt;\n  &lt;input name=&quot;name&quot; type=&quot;checkbox&quot; aria-label=&quot;label&quot; data-child=&quot;tag-group&quot; data-parent=&quot;tag-group-2&quot; checked/&gt;\n  &lt;label for=&quot;name&quot;&gt;...&lt;/label&gt;\n&lt;/div&gt;\n&lt;div class=&quot;br-checkbox&quot;&gt;\n  &lt;input name=&quot;name&quot; type=&quot;checkbox&quot; aria-label=&quot;label&quot; data-child=&quot;tag-group-2&quot; checked/&gt;\n  &lt;label for=&quot;name&quot;&gt;...&lt;/label&gt;\n&lt;/div&gt;\n</code></pre>\n<h3>JavaScript</h3>\n<p><strong>Para cada checkbox pai (trigger)</strong>, instanciar a classe Checkgroup passando uma referencia ao checkbox pai.</p>\n<p>Em seguida chamar o método setBehavior()</p>\n<pre><code class=\"language-javascript\">this.element.querySelectorAll('input[type=&quot;checkbox&quot;][data-parent]').forEach((trigger) =&gt; {\n  const checkgroup = new core.Checkgroup(trigger)\n  checkgroup.setBehavior()\n})\n</code></pre>\n<blockquote>\n<p><strong>this.element</strong>: elemento DOM onde vai ser instanciado o utilitário</p>\n</blockquote>",
+  "acessibilidade": "",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Atributos no checkbox pai",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "data-parent=\"tag-group\"",
+      "atributo",
+      "Indica que o checkbox é o pai e a tag identifica o grupo"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributos no checkbox pai",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "aria-label=\"label\"",
+      "atributo",
+      "Informa a label para a acessibilidade"
+     ],
+     [
+      "data-checked-label=\"label-checked\"",
+      "atributo",
+      "Label para checkbox selecionado. Default: tag <label>"
+     ],
+     [
+      "data-unchecked-label=\"label-unchecked\"",
+      "atributo",
+      "Label para checkbox desselecionado. Default: tag label"
+     ],
+     [
+      "checked",
+      "atributo",
+      "Indica se o checkbox está selecionado"
+     ],
+     [
+      "indeterminate",
+      "atributo",
+      "Indica se o checkbox está indeterminado"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributo no checkbox filho",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "data-child=\"tag-group\"",
+      "atributo",
+      "Indica que o checkbox é filho e a tag indica o grupo a que pertence"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Atributo no checkbox filho",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "aria-label=\"label\"",
+      "atributo",
+      "Informa a label para a acessibilidade"
+     ],
+     [
+      "checked",
+      "atributo",
+      "Indica se o checkbox está selecionado"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "this.element.querySelectorAll('input[type=\"checkbox\"][data-parent]').forEach((trigger) => {\n  const checkgroup = new core.Checkgroup(trigger)\n  checkgroup.setBehavior()\n})",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Comportamento checkgroup simples",
+    "arquivo": "checkgroup-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Comportamento checkgroup em cadeia",
+    "arquivo": "checkgroup-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ }
+}

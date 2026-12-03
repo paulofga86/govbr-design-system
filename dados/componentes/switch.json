@@ -1,0 +1,253 @@
+{
+ "id": "switch",
+ "tipo": "componente",
+ "titulo": "Switch (Controle Interruptor)",
+ "resumo": "Utilize switches para ajudar usuários a atualizar preferências, configurações e outros tipos de informação que envolvam uma escolha entre duas seleções e os resultados são eficazes e visíveis imediatamente não havendo necessidade de o usuário clicar em um botão de envio.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/switch",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Switches</em> são controles usados para alternar rapidamente entre dois estados possíveis. São usados ​​apenas para ações binárias que ocorrem imediatamente após o usuário “girar” o botão de alternância. São comumente usados ​​para interruptores “liga/desliga”.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize <em>switches</em> para ajudar usuários a atualizar preferências, configurações e outros tipos de informação que envolvam uma escolha entre duas seleções e os resultados são eficazes e visíveis imediatamente não havendo necessidade de o usuário clicar em um botão de envio.</p>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td><em>Label</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td><em>container</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Chave de alternância</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Rótulo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Ícone</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. <em>Label</em> (Opcional)</h3>\n<p><em>Labels</em> são itens opcionais. Muitas vezes <em>switches</em> podem funcionar adequadamente sem <em>labels</em>, porém, se houver necessidade de deixar o entendimento mais claro, não hesite em utilizar <em>labels</em> que devem descrever concisamente o que o componente faz quando a alternância estiver ativada.</p>\n<p>O <em>label</em> pode estar localizado à esquerda, à direita ou acima do <em>switch</em> e a distância entre o <em>label</em> e o <em>switch</em> pode ser determinado pelo <em>layout</em> da tela. Uma vez definido como serão aplicados os <em>labels</em> em seu produto, mantenha sempre a consistência.</p>\n<h3>2. <em>Container</em> (Obrigatório)</h3>\n<p><em>Container</em> é o espaço que contem a chave de alternância e limita as duas posições aceitáveis para a escolha do usuário.</p>\n<h3>3. Chave de alternância (Obrigatório)</h3>\n<p>Chave de alternância é simplesmente o sinalizador que alterna as posições ligado/desligado. Embora o usuário possa interagir clicando em qualquer parte do <em>switch</em>, é por meio da chave que o usuário tem o <em>feedback</em> da ação realizada.</p>\n<h3>4. Rótulo (Opcional)</h3>\n<p>Rótulo são itens opcionais que ajudam a esclarecer as duas possibilidades de escolha do usuário. É recomendável usar rótulos quando for necessário dar maior visibilidade das opções disponíveis.</p>\n<p>Rótulos favorecem a usabilidade, pois auxiliam no entendimento da posição em que a chave se encontra.</p>\n<h3>5. Ícone (Opcional)</h3>\n<p>Ícones podem ser utilizados opcionalmente para reforçar a opção escolhida pelo usuário. Neste caso, a usabilidade é potencializada, pois além da cor e da posição, o ícone auxilia semanticamente a posição que a chave de alternância se encontra.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Densidades</h3>\n<p>O componente <em>switch</em> possui três densidades. Quanto menor for a densidade, maior a área de interação.</p>\n<h3>2. Área interativa</h3>\n<p>O componente <em>switch</em> pode ser interativo em toda a área compreendida pelo elemento <em>container</em> e pelo <em>label</em> correspondente.</p>\n<p><em>Atenção:</em> nos casos em que o label e o <em>container</em> não estejam próximos apenas o <em>container</em> deverá ser interativo.</p>\n<h3>3. Estados</h3>\n<h4>Desabilitado</h4>\n<p>Um <em>switch</em> pode ficar desabilitado quando uma interação for feita pelo usuário anteriormente e que reflita neste <em>switch</em>.</p>\n<p>A seguir apresentamos uma tabela com outros possíveis estados para o componente <em>switches</em>.</p>\n<p><strong>Atenção:</strong> consulte o documento de estados para se informar sobre a aplicação dos estados mencionados no componente <em>switch</em>.</p>\n<h3>4. Agrupamento</h3>\n<p>O componente <em>switch</em>, funciona basicamente como um interruptor de alternância, permitindo aos usuários ligar ou desligar as opções apresentadas. No entanto, quando utilizados de forma agrupada, deverão vir associados a um componente <em>checkbox</em> principal, permitindo ao usuário selecionar e desselecionar todas, além de ter o <em>feedback</em> relacionado ao estado intermediário. Para maiores informações consultar \"Estado Intermediário\" na documentação do componente checkbox.</p>\n<h3>5. Responsividade</h3>\n<p>Não há nenhum comportamento especial previsto para o componente <em>switch</em> quando aplicado em resoluções menores. Apenas esteja atento quanto à área de interação. Em dispositivos <em>touch screen</em> prefira utilizar densidade baixa, pois apresenta uma maior área de interação ao toque.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p><em>Switches</em> devem ter efeito imediato e não devem exigir que o usuário clique em botões de \"Salvar\" ou \"Enviar\" para aplicar o novo estado.</p>\n</li>\n<li>\n<p>Evite incluir <em>switches</em> em formulários longos onde outros tipos de campos de formulário estão presentes e os usuários precisarão clicar no botão \"Enviar\" para que outras alterações tenham efeito. Este cenário confunde os usuários porque eles não podem ter certeza se sua escolha de alternância terá efeito imediato.</p>\n</li>\n<li>\n<p>Mantenha os rótulos dos <em>switches</em> curtos e diretos.</p>\n</li>\n<li>\n<p>Certifique-se de que os <em>switches</em> sejam implementados de forma consistente. A inconsistência força os usuários a gastar mais tempo pensando em como interagir com os componentes.</p>\n</li>\n<li>\n<p>O <em>Switch</em> deve ser posicionado na interface de forma firme e consistente durante o movimento da <em>chave de alternância</em> ou alternância de <em>labels</em> e surgimento de bordas de foco, evitando mudar o posicionamento do seu <em>container</em>. Caso contrário, poderá confundir ou atrapalhar o processo de interação do usuário com o componente.</p>\n</li>\n<li>\n<p>Os rótulos devem descrever o que o <em>switch</em> fará quando a chave estiver ligada ou desligada. Eles não devem ser neutros ou ambíguos.</p>\n</li>\n<li>\n<p>Evite mais de três termos para definir rótulos.</p>\n</li>\n<li>\n<p>Use rótulos sempre na mesma posição em relação ao <em>switch</em>.</p>\n</li>\n<li>\n<p>Evite utilizar rótulo apenas para um estado possível.</p>\n</li>\n</ul>\n<p><em>Atenção:</em> quando utilizar rótulos prefira alinhar o componente reservando espaço pelo rótulo de maior extensão. desta forma, evita-se o deslocamento do componente quando for alterada a chave de alternância.</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Alinhamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-left</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label (depende da posição)</td>\n<td>margin-right/margin-left/margin-botton</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Rótulo (depende da posição)</td>\n<td>margin-right/margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td><em>container</em> (alta)</td>\n<td>padding-all</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td><em>container</em> (média)</td>\n<td>padding-all</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td><em>container</em> (baixa)</td>\n<td>padding-left, padding-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td><em>container</em> (baixa)</td>\n<td>padding-top, padding-botton</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td><em>container</em></td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Chave (ligado)</td>\n<td>horizontal align</td>\n<td style=\"text-align: center;\"><code>right</code></td>\n</tr>\n<tr>\n<td>Chave (desligado)</td>\n<td>horizontal align</td>\n<td style=\"text-align: center;\"><code>left</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensão</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>container</em> (alta)</td>\n<td>width</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td><em>container</em> (alta)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>24px</code></td>\n</tr>\n<tr>\n<td>Chave de alternância (alta)</td>\n<td>width</td>\n<td style=\"text-align: center;\"><code>16px</code></td>\n</tr>\n<tr>\n<td>Chave de alternância (alta)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>16px</code></td>\n</tr>\n<tr>\n<td><em>container</em> (média)</td>\n<td>width</td>\n<td style=\"text-align: center;\"><code>52px</code></td>\n</tr>\n<tr>\n<td><em>container</em> (média)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>30px</code></td>\n</tr>\n<tr>\n<td>Chave de alternância (média)</td>\n<td>width</td>\n<td style=\"text-align: center;\"><code>22px</code></td>\n</tr>\n<tr>\n<td>Chave de alternância (média)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>22px</code></td>\n</tr>\n<tr>\n<td><em>container</em> (baixa)</td>\n<td>width</td>\n<td style=\"text-align: center;\"><code>64px</code></td>\n</tr>\n<tr>\n<td><em>container</em> (baixa)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>36px</code></td>\n</tr>\n<tr>\n<td>Chave de alternância (baixa)</td>\n<td>width</td>\n<td style=\"text-align: center;\"><code>28px</code></td>\n</tr>\n<tr>\n<td>Chave de alternância (baixa)</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>28px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>text</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>text</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>chave de alternância - on</td>\n<td>icon</td>\n<td style=\"text-align: center;\"><code>--blue-warm-vivid-40</code></td>\n</tr>\n<tr>\n<td>chave de alternância - off</td>\n<td>icon</td>\n<td style=\"text-align: center;\"><code>--gray-20</code></td>\n</tr>\n<tr>\n<td>Ícones</td>\n<td>icon</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Ícone</th>\n<th style=\"text-align: center;\">Size</th>\n<th style=\"text-align: center;\">Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Chave de alternância (alta)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-sm</code></td>\n<td style=\"text-align: center;\"><code>fa-circle</code></td>\n</tr>\n<tr>\n<td>Chave de alternância (média)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-lg</code></td>\n<td style=\"text-align: center;\"><code>fa-circle</code></td>\n</tr>\n<tr>\n<td>Chave de alternância (baixa)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-2x</code></td>\n<td style=\"text-align: center;\"><code>fa-circle</code></td>\n</tr>\n<tr>\n<td>Ícone off (alta)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-times-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-xs</code></td>\n<td style=\"text-align: center;\"><code>fa-times-circle</code></td>\n</tr>\n<tr>\n<td>Ícone off (média)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-times-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-sm</code></td>\n<td style=\"text-align: center;\"><code>fa-times-circle</code></td>\n</tr>\n<tr>\n<td>Ícone off (baixa)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-times-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-base</code></td>\n<td style=\"text-align: center;\"><code>fa-times-circle</code></td>\n</tr>\n<tr>\n<td>Ícone on (alta)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-check-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-xs</code></td>\n<td style=\"text-align: center;\"><code>fa-check-circle</code></td>\n</tr>\n<tr>\n<td>Ícone on (média)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-check-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-sm</code></td>\n<td style=\"text-align: center;\"><code>fa-check-circle</code></td>\n</tr>\n<tr>\n<td>Ícone on (baixa)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-check-circle\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-base</code></td>\n<td style=\"text-align: center;\"><code>fa-check-circle</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Switch</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Os usuários devem poder acessar o <em>switch</em> por meio da tecla <code>Tab</code> e alternar seu estado (ligado/desligado) por meio das teclas <code>Space</code> ou <code>Enter</code>;</p>\n</li>\n<li>\n<p>Para que usuários com deficiência visual possam entender completamente a opção selecionada, os leitores de tela devem anunciar o rótulo descritivo e o estado atual do <em>switch</em>.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>O <em>switch</em> deve ter um rótulo claro e de fácil entendimento, que explica seu propósito;</p>\n</li>\n<li>\n<p>Forneça indicação visual de foco conforme a recomendação na diretriz de estados. Isto ajuda os usuários que navegam com o teclado perceber claramente o <em>switch</em> selecionado;</p>\n</li>\n<li>\n<p>Forneça <em>feedback</em> visual e/ou auditivo indicando qual é o estado atual da opção selecionada. Observe as indicações de cores de estado na diretriz do componente;</p>\n</li>\n<li>\n<p>Ofereça uma área ampla o suficiente para que os usuários possam clicar ou tocar facilmente, mesmo para aqueles com deficiência motora.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Utilize o atributo <code>aria-label</code> ou forneça um rótulo associado através da <em>tag</em> <code>&lt;label&gt;</code> e o atributo <code>for</code>;</p>\n</li>\n<li>\n<p>Quando ativado, o elemento <em>switch</em> deve ter o atributo <code>aria-checked</code> definido como <code>true</code> e quando desativado, o atributo <code>aria-checked</code> definido como <code>false</code>;</p>\n</li>\n<li>\n<p>Se o <em>switch</em> for um elemento HTML do tipo <code>&lt;input type=\"checkbox\"&gt;</code> ou <code>&lt;input type=\"radio\"&gt;</code>, recomenda-se usar o atributo <code>checked</code> em vez da propriedade <code>aria-checked</code>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/toggle/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://m3.material.io/components/switch/accessibility\">Material Design System</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/switch/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-switch",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "right ou top",
+      "Modifica alinhamento do label"
+     ],
+     [
+      "class",
+      "string",
+      "icon",
+      "Adiciona ícone na chave de alternância (switch toggle)"
+     ],
+     [
+      "class",
+      "string",
+      "small, medium, ou large",
+      "Modifica densidade do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Desativado",
+      "class",
+      "disabled"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-switch {\n  --switch-height: var(--switch-height-medium);\n  --switch-width: var(--switch-width-medium);\n  --switch-toggle-size: var(--switch-toggle-medium);\n  --switch-icon-size: var(--switch-icon-medium);\n  --switch-height-small: 24px;\n  --switch-height-medium: 30px;\n  --switch-height-large: 36px;\n  --switch-width-small: 40px;\n  --switch-width-medium: 52px;\n  --switch-width-large: 64px;\n  --switch-toggle-small: 16px;\n  --switch-toggle-medium: 22px;\n  --switch-toggle-large: 28px;\n  --switch-icon-small: var(--icon-size-xs);\n  --switch-icon-medium: var(--icon-size-sm);\n  --switch-icon-large: var(--icon-size-base);\n  display: inline-flex;\n  min-height: var(--switch-height);\n}\n.br-switch input {\n  opacity: 0;\n  position: absolute;\n}\n.br-switch input + label {\n  align-items: center;\n  color: var(--color);\n  cursor: pointer;\n  display: inline-flex;\n  font-size: var(--font-size-scale-base);\n  margin-bottom: 0;\n  position: relative;\n}\n.br-switch input + label::before {\n  background: var(--background-light);\n  border: 1px solid var(--border-color);\n  border-radius: 100em;\n  content: \"\";\n  height: var(--switch-height);\n  position: absolute;\n  width: var(--switch-width);\n}\n.br-switch input + label::after {\n  background-color: var(--off);\n  border-radius: 50%;\n  content: \"\";\n  height: var(--switch-toggle-size);\n  position: absolute;\n  transition: all 0.3s ease-in-out;\n  width: var(--switch-toggle-size);\n}\n.br-switch input:checked + label::after {\n  background-color: var(--on);\n}\n.br-switch input + label {\n  padding-right: calc(var(--spacing-scale-2x) + var(--switch-width));\n}\n.br-switch input + label:empty {\n  padding-right: var(--switch-width);\n}\n.br-switch input + label::before {\n  right: 0;\n}\n.br-switch input + label::after {\n  right: calc(4px + var(--switch-toggle-size));\n}\n.br-switch input:checked + label::after {\n  right: 4px;\n}\n.br-switch {\n  /* stylelint-disable no-descending-specificity */\n}\n.br-switch.right input + label {\n  padding-left: calc(var(--spacing-scale-2x) + var(--switch-width));\n  padding-right: 0;\n}\n.br-switch.right input + label::before {\n  left: 0;\n}\n.br-switch.right input + label::after {\n  left: 4px;\n}\n.br-switch.right input:checked + label::after {\n  left: calc(var(--switch-width) - var(--switch-toggle-size) - 4px);\n}\n.br-switch.top {\n  min-height: calc(var(--switch-height) * 2);\n}\n.br-switch.top input + label {\n  align-items: flex-start;\n  padding-right: 0;\n}\n.br-switch.top input + label::before {\n  bottom: 0;\n  left: 0;\n}\n.br-switch.top input + label::after {\n  bottom: 4px;\n  left: 4px;\n}\n.br-switch.top input:checked + label::after {\n  left: calc(var(--switch-width) - var(--switch-toggle-size) - 4px);\n}\n.br-switch {\n  /* stylelint-enable no-descending-specificity */\n}\n.br-switch.small {\n  --switch-height: var(--switch-height-small);\n  --switch-width: var(--switch-width-small);\n  --switch-toggle-size: var(--switch-toggle-small);\n  --switch-icon-size: var(--switch-icon-small);\n}\n.br-switch.medium {\n  --switch-height: var(--switch-height-medium);\n  --switch-width: var(--switch-width-medium);\n  --switch-toggle-size: var(--switch-toggle-medium);\n  --switch-icon-size: var(--switch-icon-medium);\n}\n.br-switch.large {\n  --switch-height: var(--switch-height-large);\n  --switch-width: var(--switch-width-large);\n  --switch-toggle-size: var(--switch-toggle-large);\n  --switch-icon-size: var(--switch-icon-large);\n}\n.br-switch input ~ .switch-data {\n  align-self: center;\n  color: var(--color);\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-regular);\n  margin-left: 8px;\n}\n.br-switch input ~ .switch-data::before {\n  content: attr(data-disabled);\n}\n.br-switch input:checked ~ .switch-data {\n  color: var(--color);\n}\n.br-switch input:checked ~ .switch-data::before {\n  content: attr(data-enabled);\n}\n.br-switch.icon input + label::after {\n  align-items: center;\n  color: var(--color-dark);\n  content: \"\\f00d\";\n  display: inline-flex;\n  font-family: \"Font Awesome 5 Free\", sans-serif;\n  font-size: var(--switch-icon-size);\n  font-weight: var(--font-weight-black);\n  justify-content: center;\n}\n.br-switch.icon input:checked + label::after {\n  content: \"\\f00c\";\n}\n.br-switch input:focus-visible + label::before,\n.br-switch input.focus-visible + label::before {\n  border-color: var(--focus) !important;\n  box-shadow: 0 0 0 var(--surface-width-md) var(--focus);\n  outline: none;\n}\n.br-switch input:hover:not([disabled]):checked + label::before {\n  background-image: linear-gradient(rgba(var(--on-rgb), var(--hover)), rgba(var(--on-rgb), var(--hover)));\n}\n.br-switch input:hover:not([disabled]):not(:checked) + label::before {\n  background-image: linear-gradient(rgba(var(--off-rgb), var(--hover)), rgba(var(--off-rgb), var(--hover)));\n}\n.br-switch input:active:not([disabled]):checked + label::before {\n  background-image: linear-gradient(rgba(var(--on-rgb), var(--pressed)), rgba(var(--on-rgb), var(--pressed)));\n}\n.br-switch input:active:not([disabled]):not(:checked) + label::before {\n  background-image: linear-gradient(rgba(var(--off-rgb), var(--pressed)), rgba(var(--off-rgb), var(--pressed)));\n}\n.br-switch.inverted,\n.br-switch.inverted label, .br-switch.dark-mode,\n.br-switch.dark-mode label {\n  color: var(--color-dark);\n}\n\n/*# sourceMappingURL=switch.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Switch Padrão",
+    "arquivo": "switch-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Alinhamentos",
+    "arquivo": "switch-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Com ícone",
+    "arquivo": "switch-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Com rótulos adicionais",
+    "arquivo": "switch-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "switch-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrSwitch",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrSwitch, { BrSwitchProps } from \".\";\n\nexport default {\n  title: \"Formulários/Switch\",\n  component: BrSwitch,\n  args: {\n    defaultChecked: undefined,\n    label: undefined,\n    alignLabel: undefined,\n    checkedLabel: undefined,\n    uncheckedLabel: undefined,\n    hasIcon: undefined,\n    size: undefined,\n  },\n} as Meta<BrSwitchProps>;\n\nconst Template: Story<BrSwitchProps> = (args) => <BrSwitch {...args} />;\n\nexport const Default = Template.bind({});\n\nexport const WithLabel = Template.bind({});\nWithLabel.storyName = \"Com rótulo\";\nWithLabel.args = {\n  label: \"Rótulo\",\n};\n\nexport const RightLabel = Template.bind({});\nRightLabel.storyName = \"Com rótulo à direita\";\nRightLabel.args = {\n  ...WithLabel.args,\n  alignLabel: \"right\",\n};\n\nexport const TopLabel = Template.bind({});\nTopLabel.storyName = \"Com rótulo no topo\";\nTopLabel.args = {\n  ...WithLabel.args,\n  alignLabel: \"top\",\n};\n\nexport const WithStateLabels = Template.bind({});\nWithStateLabels.storyName = \"Com rótulos de estado\";\nWithStateLabels.args = {\n  ...WithLabel.args,\n  checkedLabel: \"Marcado\",\n  uncheckedLabel: \"Desmarcado\",\n};\n\nexport const WithStateIcons = Template.bind({});\nWithStateIcons.storyName = \"Com ícones de estado\";\nWithStateIcons.args = {\n  ...WithLabel.args,\n  hasIcon: true,\n};\n\nexport const LargeSize = Template.bind({});\nLargeSize.storyName = \"Tamanho grande\";\nLargeSize.args = {\n  ...WithLabel.args,\n  size: \"large\",\n};\n\nexport const SmallSize = Template.bind({});\nSmallSize.storyName = \"Tamanho pequeno\";\nSmallSize.args = {\n  ...WithLabel.args,\n  size: \"small\",\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-switch",
+   "descricao": "O `br-switch` alterna instantaneamente entre os estados ligado e desligado.\n\nDefina o estado em `checked`. Opcionalmente configure os rótulos de estado em `label-on` e `label-off`.\n\n```html\n<br-switch label=\"Receber notificações por e-mail\" checked></br-switch>\n<br-switch label=\"Modo escuro\" label-on=\"Ligado\" label-off=\"Desligado\"></br-switch>\n```\n\nEm formulários HTML, o componente integra-se via `ElementInternals`, participando do submit nativo.\n\n### Quando usar\n\n- Ativar ou desativar uma funcionalidade com efeito imediato na tela ou configuração.\n\n### Quando evitar\n\n- Confirmação de termos em formulários (ex.: \"Li e concordo\"): use `br-checkbox`.\n- Escolha entre alternativas mutuamente exclusivas: use `br-radio`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/switch?tab=designer).",
+   "atributos": [
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Desativa o switch, tornando-o não interativo."
+    },
+    {
+     "nome": "required",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o switch é obrigatório e deve ser ativado antes que o formulário possa ser enviado."
+    },
+    {
+     "nome": "validator",
+     "tipo": "SwitchValidator",
+     "padrao": "",
+     "descricao": "Regra síncrona ou assíncrona aplicada ao estado booleano do switch.\nRetorne uma mensagem para invalidar ou `null` para aceitar o valor."
+    },
+    {
+     "nome": "checked",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Define o estado de seleção do checkbox.\nSe definido como verdadeiro, o checkbox estará marcado. Caso contrário, estará desmarcado."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único; gerado automaticamente quando omitido."
+    },
+    {
+     "nome": "label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto descritivo.\nCaso um slot seja utilizado para fornecer um texto alternativo, o valor desta propriedade será ignorado."
+    },
+    {
+     "nome": "label-position",
+     "tipo": "'right' | 'left' | 'top'",
+     "padrao": "'left'",
+     "descricao": "Posição do rótulo em relação ao switch. Valores inválidos usam `left`."
+    },
+    {
+     "nome": "label-on",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto exibido quando o switch está ativado."
+    },
+    {
+     "nome": "label-off",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto exibido quando o switch está desativado."
+    },
+    {
+     "nome": "has-icon",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Adiciona um ícone ao switch para indicar a mudança de estado."
+    },
+    {
+     "nome": "show-icon",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Exibe o ícone de estado. Quando informada, tem precedência sobre `hasIcon`."
+    },
+    {
+     "nome": "name",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o nome do switch, que é utilizado para agrupar switches em formulários e identificar o campo.\nO valor é obrigatório e deve ser fornecido para garantir o correto funcionamento em formulários."
+    },
+    {
+     "nome": "value",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o valor associado ao switch quando ele faz parte de um formulário nativo (`<form>`).\nEsse valor é enviado com o formulário quando o switch está selecionado.\n**Nota:** Esta propriedade não deve ser utilizada para determinar se o switch está selecionado; para verificar o estado de seleção, use a propriedade `checked`."
+    },
+    {
+     "nome": "density",
+     "tipo": "'large' | 'medium' | 'small'",
+     "padrao": "'medium'",
+     "descricao": "Ajusta a área de interação: `small` é compacto, `medium` é o padrão e `large` é mais espaçado.\nValores inválidos usam `medium`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para o rótulo do switch, com prioridade sobre a propriedade label."
+    },
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de validação, normalmente um `br-message`."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "checkedChange",
+     "descricao": "Disparado depois que o valor do `checked` foi alterado."
+    },
+    {
+     "nome": "brSwitchValidationChange",
+     "descricao": "Emitido ao iniciar e concluir a validação customizada."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

@@ -1,0 +1,633 @@
+[
+ {
+  "ex": [
+   {
+    "html": "<div class=\"bg-blue-10 p-3\">\n  <p class=\"mb-0\">bg-blue-10</p>\n</div>\n<div class=\"bg-violet-vivid-20 p-3\">\n  <p class=\"mb-0\">bg-violet-vivid-20</p>\n</div>\n<div class=\"bg-red-cool-20 p-3\">\n  <p class=\"mb-0\">bg-red-cool-20</p>\n</div>\n<div class=\"bg-indigo-warm-10 p-3\">\n  <p class=\"mb-0\">bg-indigo-warm-10</p>\n</div>\n<div class=\"bg-warning p-3\">\n  <p class=\"mb-0\">bg-warning</p>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<p class=\"text-blue-50\">text-blue-50</p>\n<p class=\"text-violet-vivid-60\">text-violet-vivid-60</p>\n<p class=\"text-red-cool-60\">text-red-cool-60</p>\n<p class=\"text-indigo-warm-50\">text-indigo-warm-50</p>\n<p class=\"text-danger\">text-danger</p><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"d-flex flex-column\" style=\"gap: 0.5rem;\">\n  <div class=\"border-solid-sm border-blue-30 p-3\">\n    <p class=\"mb-0\">border-blue-30</p>\n  </div>\n  <div class=\"border-solid-md border-green-vivid-20 p-3\">\n    <p class=\"mb-0\">border-green-vivid-20</p>\n  </div>\n  <div class=\"border-solid-lg border-red-cool-20 p-3\">\n    <p class=\"mb-0\">border-red-cool-20</p>\n  </div>\n  <div class=\"border-dashed-lg border-indigo-warm-20 p-3\">\n    <p class=\"mb-0\">border-indigo-warm-20</p>\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Cores",
+  "shared": [],
+  "tables": [
+   {
+    "h2": "Função das Cores",
+    "h3": "3. Função Feedback (Estados)",
+    "rows": [
+     [
+      "Legenda",
+      "Recomendação",
+      "Hexadecimal",
+      "Token"
+     ],
+     [
+      "P",
+      "Cor Principal",
+      "#1351B4",
+      "--blue-warm-vivid-70"
+     ]
+    ]
+   },
+   {
+    "h2": "Função das Cores",
+    "h3": "3. Função Feedback (Estados)",
+    "rows": [
+     [
+      "Legenda",
+      "Recomendação",
+      "Hexadecimal",
+      "Token"
+     ],
+     [
+      "P",
+      "Cor Principal",
+      "#C5D4EB",
+      "--blue-warm-20"
+     ]
+    ]
+   },
+   {
+    "h2": "Função das Cores",
+    "h3": "3. Função Feedback (Estados)",
+    "rows": [
+     [
+      "Legenda",
+      "Recomendação",
+      "Hexadecimal",
+      "Token"
+     ],
+     [
+      "P",
+      "Cor Principal",
+      "#155BCB",
+      "--blue-warm-vivid-60"
+     ],
+     [
+      "A",
+      "Cor Alternativa",
+      "#D4E5FF",
+      "--blue-warm-vivid-10"
+     ]
+    ]
+   },
+   {
+    "h2": "Função das Cores",
+    "h3": "3. Função Feedback (Estados)",
+    "rows": [
+     [
+      "Legenda",
+      "Recomendação",
+      "Hexadecimal",
+      "Token"
+     ],
+     [
+      "P",
+      "Cor Principal",
+      "#168821",
+      "--green-cool-vivid-50"
+     ],
+     [
+      "A",
+      "Cor Alternativa",
+      "#E3F5E1",
+      "--green-cool-vivid-5"
+     ]
+    ]
+   },
+   {
+    "h2": "Função das Cores",
+    "h3": "3. Função Feedback (Estados)",
+    "rows": [
+     [
+      "Legenda",
+      "Recomendação",
+      "Hexadecimal",
+      "Token"
+     ],
+     [
+      "P",
+      "Cor Principal",
+      "#FFCD07",
+      "--yellow-vivid-20"
+     ],
+     [
+      "A",
+      "Cor Alternativa",
+      "#FFF5C2",
+      "--yellow-vivid-5"
+     ]
+    ]
+   },
+   {
+    "h2": "Função das Cores",
+    "h3": "3. Função Feedback (Estados)",
+    "rows": [
+     [
+      "Legenda",
+      "Recomendação",
+      "Hexadecimal",
+      "Token"
+     ],
+     [
+      "P",
+      "Cor Principal",
+      "#E52207",
+      "--red-vivid-50"
+     ],
+     [
+      "A",
+      "Cor Alternativa",
+      "#FDE0DB",
+      "--red-vivid-10"
+     ]
+    ]
+   }
+  ],
+  "url": "/ds/fundamentos-visuais/cores"
+ },
+ {
+  "ex": [
+   {
+    "html": "<p class=\"h1\">Título h1</p>\n<p>Lorem ipsum dolor <span class=\"mark\">texto usando mark</span> elit. Ipsam distinctio temporibus <span class=\"code\">texto usando code</span> adipisci, mollitia omnis! Porro eligendi, fuga voluptatem nemo, placeat repudiandae adipisci quam corrupti animi quibusdam similique impedit cum?</p>\n<p class=\"legend\">Configurações (legend)</p>\n<p class=\"mb-base label\">Opções (label)</p>\n<div class=\"br-checkbox\">\n  <input id=\"check-1\" name=\"check-1\" type=\"checkbox\"/>\n  <label for=\"check-1\">Opção 1</label>\n</div>\n<div class=\"br-checkbox\">\n  <input id=\"check-2\" name=\"check-2\" type=\"checkbox\"/>\n  <label for=\"check-2\">Opção 2</label>\n</div>\n<p class=\"legend\">Tema (legend)</p>\n<p class=\"mb-base label\">Cor selecionada (label)</p>\n<div class=\"br-radio\">\n  <input id=\"radio-1\" type=\"radio\" name=\"radio\" value=\"radio-1\"/>\n  <label for=\"radio-1\">Verde</label>\n</div>\n<div class=\"br-radio\">\n  <input id=\"radio-2\" type=\"radio\" name=\"radio\" value=\"radio-2\" checked=\"checked\"/>\n  <label for=\"radio-2\">Azul</label>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<p class=\"text-up-06 text-weight-light\">Simula um h1</p>\n<p class=\"text-up-02 text-weight-bold\">Simula um h3</p><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<code>text-lowercase</code>\n<p class=\"text-lowercase\">Força todas as letras minúsculas</p><code>text-uppercase</code>\n<p class=\"text-uppercase\">Força todas as letras maiúsculas</p><code>text-capitalize</code>\n<p class=\"text-capitalize\">Primeira letra de cada palavra em maiúsculo</p><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<p class=\"border-solid-sm p-base text-left\">text-left</p>\n<div class=\"my-3x\"></div>\n<p class=\"border-solid-sm p-base text-center\">text-center</p>\n<div class=\"my-3x\"></div>\n<p class=\"border-solid-sm p-base text-right\">text-right</p><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-base border-solid-sm\">\n  <div class=\"text-wrap\">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perferendis architecto minus commodi rem voluptates neque quis aut. Odio tenetur laudantium ipsum voluptatum neque! Alias sunt beatae a unde ad quod!</div>\n</div>\n<div class=\"p-base border-solid-sm mt-3x overflow-auto\">\n  <div class=\"text-nowrap\">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perferendis architecto minus commodi rem voluptates neque quis aut. Odio tenetur laudantium ipsum voluptatum neque! Alias sunt beatae a unde ad quod!</div>\n</div>\n<div class=\"p-base border-solid-sm mt-3x\">\n  <div class=\"text-truncate\">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perferendis architecto minus commodi rem voluptates neque quis aut. Odio tenetur laudantium ipsum voluptatum neque! Alias sunt beatae a unde ad quod!</div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Tipografia Rawline",
+  "shared": [],
+  "tables": [],
+  "url": "/ds/fundamentos-visuais/tipografia"
+ },
+ {
+  "ex": [
+   {
+    "html": "<p class=\"h3\">Margin</p>\n<div class=\"d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x m-base\">\n      <p class=\"mb-0 text-nowrap\">m-base</p>\n    </div>\n  </div>\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x m-2x\">\n      <p class=\"mb-0 text-nowrap\">m-2x</p>\n    </div>\n  </div>\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x m-3x\">\n      <p class=\"mb-0 text-nowrap\">m-3x</p>\n    </div>\n  </div>\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x m-4x\">\n      <p class=\"mb-0 text-nowrap\">m-4x</p>\n    </div>\n  </div>\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x m-5x\">\n      <p class=\"mb-0 text-nowrap\">m-5x</p>\n    </div>\n  </div>\n</div>\n<p class=\"h3\">Padding</p>\n<div class=\"d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"border-dashed-lg p-base bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0 text-nowrap\">p-base</p>\n    </div>\n  </div>\n  <div class=\"border-dashed-lg p-2x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0 text-nowrap\">p-2x</p>\n    </div>\n  </div>\n  <div class=\"border-dashed-lg p-3x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0 text-nowrap\">p-3x</p>\n    </div>\n  </div>\n  <div class=\"border-dashed-lg p-4x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0 text-nowrap\">p-4x</p>\n    </div>\n  </div>\n  <div class=\"border-dashed-lg p-5x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0 text-nowrap\">p-5x</p>\n    </div>\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<p class=\"h3\">Margin</p>\n<div class=\"d-flex align-items-center\" style=\"gap: 1rem;\">\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x mt-3x\">\n      <p class=\"mb-0\">mt-3x</p>\n    </div>\n  </div>\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x mr-3x\">\n      <p class=\"mb-0\">mr-3x</p>\n    </div>\n  </div>\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x mb-3x\">\n      <p class=\"mb-0\">mb-3x</p>\n    </div>\n  </div>\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x ml-3x\">\n      <p class=\"mb-0\">ml-3x</p>\n    </div>\n  </div>\n</div>\n<p class=\"h3\">Padding</p>\n<div class=\"d-flex align-items-center\" style=\"gap: 1rem;\">\n  <div class=\"border-dashed-lg pt-3x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0\">pt-3x</p>\n    </div>\n  </div>\n  <div class=\"border-dashed-lg pr-3x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0\">pr-3x</p>\n    </div>\n  </div>\n  <div class=\"border-dashed-lg pb-3x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0\">pb-3x</p>\n    </div>\n  </div>\n  <div class=\"border-dashed-lg pl-3x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0\">pl-3x</p>\n    </div>\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<p class=\"h3\">Margin</p>\n<div class=\"d-flex align-items-center\" style=\"gap: 1rem;\">\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x mx-3x\">\n      <p class=\"mb-0\">mx-3x</p>\n    </div>\n  </div>\n  <div class=\"bg-magenta-20\">\n    <div class=\"border-dashed-lg bg-pure-0 p-3x my-3x\">\n      <p class=\"mb-0\">my-3x</p>\n    </div>\n  </div>\n</div>\n<p class=\"h3\">Padding</p>\n<div class=\"d-flex align-items-center\" style=\"gap: 1rem;\">\n  <div class=\"border-dashed-lg px-3x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0\">px-3x</p>\n    </div>\n  </div>\n  <div class=\"border-dashed-lg py-3x bg-magenta-20\">\n    <div class=\"bg-pure-0 p-3x\">\n      <p class=\"mb-0\">py-3x</p>\n    </div>\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Espaçamento",
+  "shared": [],
+  "tables": [],
+  "url": "/ds/fundamentos-visuais/espacamento"
+ },
+ {
+  "ex": [
+   {
+    "html": "<p>Neste exemplo o conteúdo fica sempre dentro do container.</p>\n<p>Imagens ou cores de fundo não fazem sangria.</p>\n<div class=\"br-checkbox pb-3x\">\n  <input id=\"margem\" name=\"margem\" type=\"checkbox\"/>\n  <label for=\"margem\">Ver a margem</label>\n</div>\n<div class=\"container-fluid\" id=\"container\">\n  <div class=\"bg-pure-0\">\n    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>\n    <div class=\"py-6x px-2x mb-3x\" style=\"background: linear-gradient(to left, transparent, var(--blue-20));\">\n      <p class=\"m-0\">Conteúdo com fundo colorido.</p>\n    </div>\n    <figure class=\"m-0\" style=\"position: relative;\"><img src=\"https://www.gov.br/ds/background-card.98fb75c15858969c.png\" alt=\"Imagem de fundo para fins de demonstração\" style=\"max-height: 200px; width: 100%;\"/>\n      <figcaption>\n        <div class=\"m-2x\" style=\"position: absolute; bottom: 0;\">\n          <p>A legenda da imagem</p>\n        </div>\n      </figcaption>\n    </figure>\n  </div>\n</div>\n<script>\n  const checkbox = document.getElementById('margem');\n  const container = document.getElementById('container');\n  checkbox.addEventListener('change', () => {\n    container.classList.toggle('bg-green-cool-vivid-10', checkbox.checked);\n  });\n</script><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<p>Neste exemplo, alguns bloco tem o fundo com sangria.</p>\n<div class=\"br-checkbox pb-3x\">\n  <input id=\"margem\" name=\"margem\" type=\"checkbox\"/>\n  <label for=\"margem\">Ver a margem</label>\n</div>\n<figure class=\"m-0\" style=\"position: relative;\"><img src=\"https://www.gov.br/ds/background-card.98fb75c15858969c.png\" alt=\"Imagem de fundo para fins de demonstração\" style=\"max-height: 200px; width: 100%;\"/>\n  <figcaption>\n    <div class=\"container\">\n      <div class=\"my-2x\" style=\"position: absolute; bottom: 0;\">\n        <p>A legenda da imagem fica dentro de um container</p>\n      </div>\n    </div>\n  </figcaption>\n</figure>\n<div class=\"container sangria\">\n  <div class=\"bg-pure-0 py-6x\">\n    <p class=\"m-0\">Conteúdo sem sangria.</p>\n  </div>\n</div>\n<div class=\"py-6x bg-blue-10\">\n  <div class=\"container\">\n    <p class=\"m-0\">Conteúdo no fundo azul.</p>\n  </div>\n</div>\n<div class=\"container sangria\">\n  <div class=\"bg-pure-0 py-6x\">\n    <p class=\"m-0\">Outro conteúdo sem sangria.</p>\n  </div>\n</div>\n<div class=\"py-6x bg-yellow-5\">\n  <div class=\"container\">\n    <p class=\"m-0\">Conteúdo no fundo amarelo.</p>\n  </div>\n</div>\n<script>\n  const checkbox = document.getElementById('margem');\n  checkbox.addEventListener('change', () => {\n    document.querySelectorAll('.sangria').forEach(el => {\n      el.classList.toggle('bg-green-cool-vivid-10', checkbox.checked);\n    });\n  });\n</script><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"br-checkbox pb-3x\">\n  <input id=\"toggle\" name=\"toggle\" type=\"checkbox\"/>\n  <label for=\"toggle\">Ver margem e gaps</label>\n</div>\n<div class=\"container-fluid\" id=\"container\">\n  <div class=\"bg-pure-0\">\n    <p class=\"py-3x m-0\">As colunas abaixo dividem em todas as resoluções</p>\n    <div class=\"gap\">\n      <div class=\"row\">\n        <div class=\"col-6\">\n          <div class=\"br-card m-0 bg-pure-0\">\n            <div class=\"card-content\">col-6</div>\n          </div>\n        </div>\n        <div class=\"col-6\">\n          <div class=\"br-card m-0 bg-pure-0\">\n            <div class=\"card-content\">col-6</div>\n          </div>\n        </div>\n      </div>\n    </div>\n    <p class=\"py-3x m-0\">As colunas abaixo dividem a partir de 536px</p>\n    <div class=\"gap\">\n      <div class=\"row\">\n        <div class=\"col-sm-4\">\n          <div class=\"br-card m-0 bg-pure-0\">\n            <div class=\"card-content\">col-sm-4</div>\n          </div>\n        </div>\n        <div class=\"col-sm-4\">\n          <div class=\"br-card m-0 bg-pure-0\">\n            <div class=\"card-content\">col-sm-4</div>\n          </div>\n        </div>\n        <div class=\"col-sm-4\">\n          <div class=\"br-card m-0 bg-pure-0\">\n            <div class=\"card-content\">col-sm-4</div>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</div>\n<script>\n  const toggle = document.getElementById('toggle');\n  const container = document.getElementById('container');\n  toggle.addEventListener('change', () => {\n    container.classList.toggle('bg-green-cool-vivid-10', toggle.checked);\n    document.querySelectorAll('.gap').forEach(el => {\n      el.classList.toggle('bg-blue-cool-vivid-10', toggle.checked);\n    });\n  });\n</script><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"container-fluid\">\n  <div class=\"bg-pure-0\">\n    <p>O card abaixo tem o tamanho de uma coluna <code>col-6</code>.</p>\n    <div class=\"row\">\n      <div class=\"col-6\">\n        <div class=\"br-card\">\n          <div class=\"card-content\">\n            <p class=\"m-0\">lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Grid",
+  "shared": [],
+  "tables": [],
+  "url": "/ds/fundamentos-visuais/grid"
+ },
+ {
+  "ex": [
+   {
+    "html": "<div class=\"d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"border-solid-sm p-2x text-nowrap\">border-solid-sm</div>\n  <div class=\"border-solid-md p-2x text-nowrap\">border-solid-md</div>\n  <div class=\"border-solid-lg p-2x text-nowrap\">border-solid-lg</div>\n</div>\n<div class=\"mt-3x d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"border-dashed-sm p-2x text-nowrap\">border-dashed-sm</div>\n  <div class=\"border-dashed-md p-2x text-nowrap\">border-dashed-mdg</div>\n  <div class=\"border-dashed-lg p-2x text-nowrap\">border-dashed-lg</div>\n</div>\n<div class=\"mt-3x d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"border-solid-lg border-magenta-20 p-2x text-nowrap\">border-solid-lg e border-magenta-20</div>\n  <div class=\"border-dashed-md border-yellow-20 p-2x text-nowrap\">border-dashed-md e border-yellow-20</div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"border-solid-sm rounder-none p-2x text-nowrap\">rounder-none</div>\n  <div class=\"border-solid-sm rounder-sm p-2x text-nowrap\">rounder-sm</div>\n  <div class=\"border-solid-sm rounder-md p-2x text-nowrap\">rounder-md</div>\n  <div class=\"border-solid-sm rounder-lg p-2x text-nowrap\">rounder-lg</div>\n  <div class=\"border-solid-sm rounder-pill p-2x text-nowrap\">rounder-pill</div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"border-solid-sm overflow-hidden\" style=\"position: relative;\">\n    <div class=\"bg-magenta-20 opacity-none\" style=\"position: absolute; inset: 0; z-index: -1;\"></div>\n    <div class=\"p-2x text-nowrap\">opacity-none</div>\n  </div>\n  <div class=\"border-solid-sm overflow-hidden\" style=\"position: relative;\">\n    <div class=\"bg-magenta-20 opacity-xs\" style=\"position: absolute; inset: 0; z-index: -1;\"></div>\n    <div class=\"p-2x text-nowrap\">opacity-xs</div>\n  </div>\n  <div class=\"border-solid-sm overflow-hidden\" style=\"position: relative;\">\n    <div class=\"bg-magenta-20 opacity-sm\" style=\"position: absolute; inset: 0; z-index: -1;\"></div>\n    <div class=\"p-2x text-nowrap\">opacity-sm</div>\n  </div>\n  <div class=\"border-solid-sm overflow-hidden\" style=\"position: relative;\">\n    <div class=\"bg-magenta-20 opacity-md\" style=\"position: absolute; inset: 0; z-index: -1;\"></div>\n    <div class=\"p-2x text-nowrap\">opacity-md</div>\n  </div>\n  <div class=\"border-solid-sm overflow-hidden\" style=\"position: relative;\">\n    <div class=\"bg-magenta-20 opacity-lg\" style=\"position: absolute; inset: 0; z-index: -1;\"></div>\n    <div class=\"p-2x text-nowrap\">opacity-lg</div>\n  </div>\n  <div class=\"border-solid-sm overflow-hidden\" style=\"position: relative;\">\n    <div class=\"bg-magenta-20 opacity-xl\" style=\"position: absolute; inset: 0; z-index: -1;\"></div>\n    <div class=\"p-2x text-nowrap\">opacity-xl</div>\n  </div>\n  <div class=\"border-solid-sm overflow-hidden\" style=\"position: relative;\">\n    <div class=\"bg-magenta-20 opacity-default\" style=\"position: absolute; inset: 0; z-index: -1;\"></div>\n    <div class=\"p-2x text-nowrap\">opacity-default</div>\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<p>Texto original: <em>\"Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, eligendi officia nostrum incidunt odit laboriosam exercitationem ab possimus itaque enim atque suscipit laborum debitis saepe aspernatur veniam reiciendis cumque assumenda!\"</em></p>\n<div class=\"overflow-auto border-solid-sm\" style=\"width: 300px; height: 100px;\">\n  <p class=\"p-base\">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, eligendi officia nostrum incidunt odit laboriosam exercitationem ab possimus itaque enim atque suscipit laborum debitis saepe aspernatur veniam reiciendis cumque assumenda!</p>\n</div>\n<div class=\"mt-3x overflow-hidden border-solid-sm\" style=\"width: 300px; height: 100px;\">\n  <p class=\"p-base\">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, eligendi officia nostrum incidunt odit laboriosam exercitationem ab possimus itaque enim atque suscipit laborum debitis saepe aspernatur veniam reiciendis cumque assumenda!</p>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"d-block border-solid-sm p-2x\">d-block</div>\n<div class=\"my-3x\"></div>\n<div class=\"d-inline-block border-solid-sm p-2x\">d-inline-block</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<p>Botões alinhados horizontalmente</p>\n<div class=\"d-flex flex-row bg-gray-10 p-2x\" style=\"gap: 1rem;\">\n  <button class=\"br-button mr-auto\" type=\"button\">Botão terciário\n  </button>\n  <button class=\"br-button secondary\" type=\"button\">Botão secundário\n  </button>\n  <button class=\"br-button primary\" type=\"button\">Botão primário\n  </button>\n</div>\n<p class=\"mt-5x\">Botões alinhados verticalmente</p>\n<div class=\"d-flex flex-column align-items-sm-center bg-gray-10 p-2x\" style=\"gap: 1rem;\">\n  <button class=\"br-button\" type=\"button\">Botão terciário\n  </button>\n  <button class=\"br-button secondary\" type=\"button\">Botão secundário\n  </button>\n  <button class=\"br-button primary\" type=\"button\">Botão primário\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Superfície",
+  "shared": [],
+  "tables": [
+   {
+    "h2": "Propriedades",
+    "h3": "2. Bordas",
+    "rows": [
+     [
+      "px",
+      "Width Token"
+     ],
+     [
+      "0",
+      "--surface-width-none"
+     ],
+     [
+      "1",
+      "--surface-width-sm"
+     ],
+     [
+      "2",
+      "--surface-width-md"
+     ],
+     [
+      "4",
+      "--surface-width-lg"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Bordas",
+    "rows": [
+     [
+      "Surface Border Token",
+      "Style",
+      "Width",
+      "Color"
+     ],
+     [
+      "--surface-border-solid-none",
+      "solid",
+      "--surface-width-none",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-solid-sm",
+      "solid",
+      "--surface-width-sm",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-solid-md",
+      "solid",
+      "--surface-width-md",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-solid-lg",
+      "solid",
+      "--surface-width-lg",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-dashed-none",
+      "dashed",
+      "--surface-width-none",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-dashed-sm",
+      "dashed",
+      "--surface-width-sm",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-dashed-md",
+      "dashed",
+      "--surface-width-md",
+      "--gray-40"
+     ],
+     [
+      "--surface-border-dashed-lg",
+      "dashed",
+      "--surface-width-lg",
+      "--gray-40"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "3. Cantos",
+    "rows": [
+     [
+      "px",
+      "Rounder Token"
+     ],
+     [
+      "0",
+      "--surface-rounder-none"
+     ],
+     [
+      "4",
+      "--surface-rounder-sm"
+     ],
+     [
+      "8",
+      "--surface-rounder-md"
+     ],
+     [
+      "16",
+      "--surface-rounder-lg"
+     ],
+     [
+      "altura/2",
+      "--surface-rounder-pill"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "4. Opacidade",
+    "rows": [
+     [
+      "Value",
+      "Opacity Token"
+     ],
+     [
+      "0",
+      "--surface-opacity-none"
+     ],
+     [
+      "1",
+      "--surface-opacity-default"
+     ],
+     [
+      "0.16",
+      "--surface-opacity-xs"
+     ],
+     [
+      "0.30",
+      "--surface-opacity-sm"
+     ],
+     [
+      "0.45",
+      "--surface-opacity-md"
+     ],
+     [
+      "0.65",
+      "--surface-opacity-lg"
+     ],
+     [
+      "0.85",
+      "--surface-opacity-xl"
+     ]
+    ]
+   }
+  ],
+  "url": "/ds/fundamentos-visuais/superficie"
+ },
+ {
+  "ex": [
+   {
+    "html": "<p class=\"h3\">Externas</p>\n<div class=\"d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"shadow-sm text-nowrap p-2x\">shadow-sm</div>\n  <div class=\"shadow-md text-nowrap p-2x\">shadow-md</div>\n  <div class=\"shadow-lg text-nowrap p-2x\">shadow-lg</div>\n  <div class=\"shadow-xl text-nowrap p-2x\">shadow-xl</div>\n</div>\n<p class=\"h3\">internas</p>\n<div class=\"d-flex align-items-center flex-wrap\" style=\"gap: 1rem;\">\n  <div class=\"shadow-sm-inset text-nowrap p-2x\">shadow-sm-inset</div>\n  <div class=\"shadow-md-inset text-nowrap p-2x\">shadow-md-inset</div>\n  <div class=\"shadow-lg-inset text-nowrap p-2x\">shadow-lg-inset</div>\n  <div class=\"shadow-xl-inset text-nowrap p-2x\">shadow-xl-inset</div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-5 layer-0 bg-gray-5\">\n  <p>Camada 0</p>\n  <div class=\"p-5 layer-1 bg-blue-10\">\n    <p>Camada 1</p>\n    <div class=\"p-5 layer-2 bg-yellow-10\">\n      <p>Camada 2</p>\n      <div class=\"p-5 layer-3 bg-gray-5\">\n        <p>Camada 3</p>\n        <div class=\"p-5 layer-4 bg-green-10\">\n          <p>Camada 4</p>\n        </div>\n      </div>\n    </div>\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Elevação",
+  "shared": [],
+  "tables": [],
+  "url": "/ds/fundamentos-visuais/elevacao"
+ },
+ {
+  "ex": [
+   {
+    "html": "<p class=\"h3 my-3x\">Tamanhos</p><i class=\"fas fa-home\" aria-hidden=\"true\"></i><i class=\"fas fa-home fa-3x\" aria-hidden=\"true\"></i><i class=\"fas fa-home fa-5x\" aria-hidden=\"true\"></i>\n<p class=\"h3 my-3x\">Rotação nativa do Font Awesome</p><i class=\"fas fa-cog fa-4x fa-spin\" aria-hidden=\"true\"></i>\n<p class=\"h3 my-3x\">Dentro de botão</p>\n<button class=\"br-button circle\" type=\"button\" id=\"olho\" aria-label=\"Alterna entre visualizar e não visualizar\"><i class=\"fas fa-eye\" aria-hidden=\"true\"></i>\n</button>\n<script>\n  document.getElementById('olho').addEventListener('click', function() {\n    // trocar ícone de visualizar para não visualizar\n    const icon = this.querySelector('i');\n    if (icon.classList.contains('fa-eye')) {\n      icon.classList.remove('fa-eye');\n      icon.classList.add('fa-eye-slash');\n    } else {\n      icon.classList.remove('fa-eye-slash');\n      icon.classList.add('fa-eye');\n    }\n  });\n</script><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Iconografia",
+  "shared": [],
+  "tables": [],
+  "url": "/ds/fundamentos-visuais/iconografia"
+ },
+ {
+  "ex": [
+   {
+    "html": "<div class=\"d-flex\" style=\"gap: 3rem;\">\n  <div>\n    <p class=\"label mb-2x\">Atenuação</p>\n    <div class=\"br-radio\">\n      <input id=\"ease\" type=\"radio\" name=\"easing\" value=\"ease\" checked=\"checked\"/>\n      <label for=\"ease\">Ease</label>\n    </div>\n    <div class=\"br-radio\">\n      <input id=\"ease-in\" type=\"radio\" name=\"easing\" value=\"ease-in\"/>\n      <label for=\"ease-in\">Ease-in</label>\n    </div>\n    <div class=\"br-radio\">\n      <input id=\"ease-out\" type=\"radio\" name=\"easing\" value=\"ease-out\"/>\n      <label for=\"ease-out\">Ease-out</label>\n    </div>\n    <div class=\"br-radio\">\n      <input id=\"ease-in-out\" type=\"radio\" name=\"easing\" value=\"ease-in-out\"/>\n      <label for=\"ease-in-out\">Ease-in-out</label>\n    </div>\n    <div class=\"br-radio\">\n      <input id=\"linear\" type=\"radio\" name=\"easing\" value=\"linear\"/>\n      <label for=\"linear\">Linear</label>\n    </div>\n  </div>\n  <div>\n    <p class=\"label mb-2x\">Duração</p>\n    <div class=\"br-radio\">\n      <input id=\"very-fast\" type=\"radio\" name=\"duration\" value=\"very-fast\"/>\n      <label for=\"very-fast\">Muito rápido</label>\n    </div>\n    <div class=\"br-radio\">\n      <input id=\"fast\" type=\"radio\" name=\"duration\" value=\"fast\"/>\n      <label for=\"fast\">Rápido</label>\n    </div>\n    <div class=\"br-radio\">\n      <input id=\"moderate\" type=\"radio\" name=\"duration\" value=\"moderate\" checked=\"checked\"/>\n      <label for=\"moderate\">Moderado</label>\n    </div>\n    <div class=\"br-radio\">\n      <input id=\"slow\" type=\"radio\" name=\"duration\" value=\"slow\"/>\n      <label for=\"slow\">Lento</label>\n    </div>\n    <div class=\"br-radio\">\n      <input id=\"very-slow\" type=\"radio\" name=\"duration\" value=\"very-slow\"/>\n      <label for=\"very-slow\">Muito lento</label>\n    </div>\n  </div>\n</div>\n<button class=\"br-button primary my-3x\" type=\"button\" id=\"trigger\">Clique para ver a animação\n</button>\n<div class=\"bg-gray-10\" id=\"target\">\n  <div class=\"p-2x\">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, iure earum. Eaque illum, ducimus qui aperiam voluptas saepe quis ab magnam placeat architecto expedita iusto facere praesentium et eligendi laborum.</div>\n</div>\n<style>\n  @keyframes slideDown {\n    from { height: 0; }\n    to   { height: var(--target-height); }\n  }\n  @keyframes slideUp {\n    from { height: var(--target-height); }\n    to   { height: 0; }\n  }\n  \n  /* Estado aberto/fechado */\n  #target.opening {\n    overflow: hidden;\n    animation-name: slideDown;\n    animation-fill-mode: forwards;\n  }\n  #target.closing {\n    overflow: hidden;\n    animation-name: slideUp;\n    animation-fill-mode: forwards;\n  }\n  \n</style>\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    const trigger = document.getElementById(\"trigger\");\n    const target  = document.getElementById(\"target\");\n  \n    // Retorna arrays de classes válidas lendo os radios do DOM\n    function getValidClasses() {\n      const easingOptions   = Array.from(document.querySelectorAll('input[name=\"easing\"]')).map(r => r.value);\n      const durationOptions = Array.from(document.querySelectorAll('input[name=\"duration\"]')).map(r => r.value);\n      return { easingOptions, durationOptions };\n    }\n  \n    // Aplica classes de easing e duração com base nos valores selecionados\n    function updateClasses() {\n      const { easingOptions, durationOptions } = getValidClasses();\n  \n      // Remove apenas classes de easing/duração atuais\n      target.classList.forEach(cls => {\n        if (easingOptions.includes(cls) || durationOptions.includes(cls)) {\n          target.classList.remove(cls);\n        }\n      });\n  \n      // Pega os selecionados e aplica\n      const easingChecked   = document.querySelector('input[name=\"easing\"]:checked');\n      const durationChecked = document.querySelector('input[name=\"duration\"]:checked');\n  \n      if (easingChecked)   target.classList.add(easingChecked.value);\n      if (durationChecked) target.classList.add(durationChecked.value);\n    }\n  \n    // Inicializa classes\n    updateClasses();\n  \n    // Atualiza ao trocar radios\n    document.querySelectorAll('input[name=\"easing\"], input[name=\"duration\"]').forEach(radio => {\n      radio.addEventListener(\"change\", updateClasses);\n    });\n  \n    // Como o texto já começa visível, inicializamos como aberto\n    let isOpen = true;\n  \n    trigger.addEventListener(\"click\", () => {\n      const height = target.scrollHeight + \"px\";\n      target.style.setProperty(\"--target-height\", height);\n  \n      if (isOpen) {\n        // Primeira vez → fecha\n        target.classList.remove(\"opening\");\n        target.classList.add(\"closing\");\n        isOpen = false;\n      } else {\n        // Depois alterna para abrir\n        target.classList.remove(\"closing\");\n        target.classList.add(\"opening\");\n        isOpen = true;\n      }\n  \n      // Garante que easing/duração atuais estejam aplicadas\n      updateClasses();\n    });\n  \n    // Opcional: reset para auto após fim da animação\n    target.addEventListener(\"animationend\", (e) => {\n      if (e.animationName === \"slideDown\") {\n        target.style.height = \"auto\";\n      }\n      if (e.animationName === \"slideUp\") {\n        target.style.height = \"0\";\n      }\n    });\n  });\n</script><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Movimento (Motion)",
+  "shared": [],
+  "tables": [
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Ease-In",
+      "--animation-ease-in"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Ease-Out",
+      "--animation-ease-out"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Ease-In-Out",
+      "--animation-ease-in-out"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Ease",
+      "--animation-ease"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "Easing Token"
+     ],
+     [
+      "Linear",
+      "--animation-ease-linear"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "2. Easing",
+    "rows": [
+     [
+      "Easing",
+      "CSS",
+      "Easing Token"
+     ],
+     [
+      "Ease",
+      "cubic-bezier (0.25, 0.1, 0.25, 1)",
+      "--animation-ease"
+     ],
+     [
+      "Ease-In",
+      "cubic-bezier 0.42, 0, 1, 1)",
+      "--animation-ease-in"
+     ],
+     [
+      "Ease-Out",
+      "cubic-bezier (0, 0, 0.58, 1)",
+      "--animation-ease-out"
+     ],
+     [
+      "Ease-In-Out",
+      "cubic-bezier (0.42, 0, 0.58, 1)",
+      "--animation-ease-in-out"
+     ],
+     [
+      "Linear",
+      "cubic-bezier (0,0,1,1)",
+      "--animation-ease-linear"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "3. Duração",
+    "rows": [
+     [
+      "Tempo (s)",
+      "Tipo",
+      "Área"
+     ],
+     [
+      "0,10 - 0,29",
+      "Muito rápido",
+      "Micro animação"
+     ],
+     [
+      "0,30 - 0,49",
+      "Rápido",
+      "Micro animação"
+     ],
+     [
+      "0,50 - 0,79",
+      "Moderado",
+      "Média animação"
+     ],
+     [
+      "0,80 - 0,99",
+      "Lento",
+      "Macro animação"
+     ],
+     [
+      "1 - *",
+      "Muito lento",
+      "Macro animação"
+     ]
+    ]
+   },
+   {
+    "h2": "Propriedades",
+    "h3": "3. Duração",
+    "rows": [
+     [
+      "Tempo (s)",
+      "Tipo",
+      "Duration Token"
+     ],
+     [
+      "0,10",
+      "Muito rápido",
+      "--duration-very-fast"
+     ],
+     [
+      "0,30",
+      "Rápido",
+      "--duration-fast"
+     ],
+     [
+      "0,50",
+      "Moderado",
+      "--duration-moderate"
+     ],
+     [
+      "0,80",
+      "Lento",
+      "--duration-slow"
+     ],
+     [
+      "1",
+      "Muito lento",
+      "--duration-very-slow"
+     ]
+    ]
+   }
+  ],
+  "url": "/ds/fundamentos-visuais/movimento"
+ }
+]

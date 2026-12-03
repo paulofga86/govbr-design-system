@@ -1,0 +1,205 @@
+{
+ "id": "breadcrumb",
+ "tipo": "componente",
+ "titulo": "Breadcrumb (Migalhas de Pão)",
+ "resumo": "Use breadcrumb para melhorar o SEO e para facilitar a identificação de onde o usuário se encontra na estrutura de navegação de um website. Esta funcionalidade não é recomendada para websites que não possuem um agrupamento ou hierarquia de usabilidade.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/breadcrumb",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Breadcrumb</em>, <em>Breadcrumb Navigation</em> ou <em>Breadcrumb Trail</em> (literalmente, navegação por migalhas de pão ou trilha de migalhas de pão, em alusão à história de João e Maria) é um sistema de navegação estrutural usado para proporcionar ao usuário um meio de localização dentro da estrutura de navegação do site ou sistema.</p>\n<hr />\n<h2>Uso</h2>\n<p>Use <em>breadcrumb</em> para melhorar o SEO e para facilitar a identificação de onde o usuário se encontra na estrutura de navegação de um <em>website</em>. Esta funcionalidade não é recomendada para <em>websites</em> que não possuem um agrupamento ou hierarquia de usabilidade.</p>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Botão</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Separador</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Iconografia</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Link</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/estados\">Estados</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Título da página atual</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Tipos</h2>\n<h3>1. Padrão</h3>\n<p>O componente <em>breadcrumb</em> na forma padrão funciona de maneira única, listando a hierarquia de <em>links</em> da tela inicial à tela atual. Cada item do <em>breadcrumb</em> é um <em>link</em>, exceto o último, que define a tela atual em que o usuário se encontra. Ao clicar-se em qualquer <em>link</em> do <em>breadcrumb</em>, o usuário é direcionado à página correspondente. O botão terciário Home direciona sempre para a tela inicial.</p>\n<h3>2. Especial</h3>\n<p>Nos casos das resoluções de 4 colunas (dispositivos móveis), deve-se necessariamente optar pela forma <strong>especial</strong> de <em>breadcrumb</em>. Nesse formato o <em>breadcrumb</em> é apresentado sempre com todos os <em>links</em> deslocados para o menu, exceto a Página Atual.</p>\n<p>Também é permitido utilizar o <em>breadcrumb</em> especial no lugar do padrão. Esta decisão deve ser tomada de acordo com o planejamento de arquitetura do produto mas, uma vez tomada a decisão, jamais poderá reverte-la em um mesmo produto.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<p>A seguir, as recomendações de uso em cada tipo de <em>grid</em> que podem ser utilizados na maioria dos casos:</p>\n<ol>\n<li><strong>Grid de 12 colunas:</strong> prefira o <strong>tipo padrão</strong>;</li>\n<li><strong>Grid de 8 colunas:</strong> prefira o <strong>tipo padrão</strong> em conjunto com o comportamento de <strong>truncamento</strong> ou o tipo especial;</li>\n<li><strong>Grid de 4 colunas:</strong> prefira o <strong>tipo especial</strong>;</li>\n</ol>\n<p><strong>Atenção:</strong> com a diminuição da resolução da tela o espaço disponível para o <em>breadcrumb</em>, em certos casos, pode ser insuficiente. A seguir é detalhado como proceder com a falta de espaço utilizando o recurso de truncamento nos textos.</p>\n<h3>2. Truncamento</h3>\n<p>O <em>breadcrumb</em> pode ser truncado quando não há espaço suficiente para exibir todos os níveis da lista de localização atual ou como uma forma de gerenciar a relevância dos itens visíveis da localização atual em uma hierarquia profundamente aninhada. O truncamento de itens de <em>breadcrumb</em> começa quando não há espaço suficiente para exibir todos os itens ou se houver mais de cinco itens do <em>breadcrumb</em> a serem exibidos. Considere o botão terciário Home e o título como itens.</p>\n<p>Nestes casos, os <em>links</em> intermediários são organizados em forma de <strong>list dropdown</strong> e são acionáveis pelo botão correspondente. Os itens são listados com a hierarquia ordenada de cima para baixo.</p>\n<p><strong>Atenção:</strong> <strong>Não</strong> faça truncamento dos seguintes itens: botão Home, última página ancestral e o Título da página atual.</p>\n<p>Evite nomes de <em>links</em> muito grandes. Procure sempre que possível resumi-lo de modo que fique claro para o usuário o nome da tela a qual se refere.</p>\n<p>Se ainda assim o nome continuar grande, utilize o recurso de truncar parte do nome, conforme o exemplo abaixo:</p>\n<p><strong>Atenção:</strong> utilize o componente <em>tooltip</em> para fornecer ao usuário o nome completo do <em>link</em> truncado.</p>\n<p>Sinta-se livre para truncar os nomes da forma que melhor fizer sentido para o usuário.</p>\n<p>Este recurso pode ser usado também nos nomes dos <em>links</em> que estiverem dentro da <em>list dropdown</em>.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>O Botão terciário Home deve estar sempre presente no <em>breadcrumb</em> (exceto no tipo especial) e direcionado para a tela inicial do <em>website</em> ou sistema.</p>\n</li>\n<li>\n<p>O título do <em>breadcrumb</em> deve ser sempre a tela atual em que o usuário se encontra e deve estar em destaque (<em>semi bold</em>). Todos os demais elementos são interativos exceto os ícones separadores que possuem a função de separar os itens.</p>\n</li>\n<li>\n<p>Posicione os <em>breadcrumb</em> no topo da página imediatamente abaixo do <em>header</em> e use de forma consistente em todas as telas do <em>website</em>.</p>\n</li>\n<li>\n<p><em>Breadcrumbs</em> geralmente são encontrados em <em>websites</em> que possuem uma grande quantidade de conteúdos organizados de forma hierárquica. Também é possível vê-los em aplicações <em>web</em> que têm mais de uma etapa, com uma função semelhante a de uma barra de progresso. No entanto, é um recurso opcional.</p>\n</li>\n<li>\n<p>Não é aconselhável usar <em>breadcrumb</em> em <em>websites</em> que não têm agrupamento ou hierarquia lógica. Uma ótima maneira de determinar se um site se beneficiará com a navegação por <em>breadcrumb</em> é construir um mapa do <em>site</em> ou um diagrama representando sua arquitetura de navegação e analisar se o recurso melhora a capacidade do usuário de navegar dentro e entre as categorias.</p>\n</li>\n<li>\n<p><em>Breadcrumbs</em> devem ser considerados como um recurso extra e não deve substituir o menu principal do <em>website</em> ou aplicativo. É uma característica de conveniência, um regime secundário de navegação que permite aos usuários determinar onde se encontram e deve ser usado como uma forma alternativa ou um auxiliar de navegação.</p>\n</li>\n<li>\n<p><em>Breadcrumbs</em> podem trazer uma série de benefícios para os usuários, como:</p>\n</li>\n<li>\n<p>Dar a usuário um meio secundário de navegação em um <em>website</em>;</p>\n</li>\n<li>Ao invés de usar o botão “Voltar” do navegador ou a navegação principal do site para voltar à página de nível superior, os usuários podem usar o <em>breadcrumb</em> para realizar a mesma ação com um menor número de cliques;</li>\n<li>Geralmente os <em>breadcrumbs</em> são em sentido horizontal e de estilo “<em>clean</em>” ocupando pouquíssimo espaço na página. A vantagem é que eles têm pouco ou nenhum impacto negativo em termos de sobrecarga de conteúdo;</li>\n<li><em>Breadcrumbs</em> podem ser uma ótima maneira de atrair visitantes pela primeira vez para examinar um <em>website</em> depois de ter visto a página de destino. Por exemplo, digamos que um usuário chega a uma página através de uma pesquisa no <em>Google</em>, vendo um <em>breadcrumb</em>, este pode “seduzir” o visitante para as páginas de nível superior para visualizar os tópicos relacionados ao seu interesse. Isso reduz a Taxa de rejeição (<em>bounce rate</em>) do <em>website</em>.</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n<th>Text-transform</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>Links</em></td>\n<td><code>--font-size-scale-down-01</code></td>\n<td><code>--font-weight-medium</code></td>\n<td><code>uppercase</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td><code>--font-size-scale-down-01</code></td>\n<td><code>--font-weight-medium</code></td>\n<td><code>uppercase</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">ícone</th>\n<th>Size</th>\n<th style=\"text-align: center;\">Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Separador</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-chevron-right\"></i></td>\n<td><code>--icon-size-sm</code></td>\n<td style=\"text-align: center;\">fa-chevron-right</td>\n</tr>\n</tbody>\n</table>\n<h3>Botão Terciário</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">ícone</th>\n<th style=\"text-align: center;\">Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Home</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-home\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-sm</code></td>\n<td>fa-home</td>\n</tr>\n<tr>\n<td>Folder-plus</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-folder-plus\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-sm</code></td>\n<td>folder-plus</td>\n</tr>\n<tr>\n<td>Folder-minus</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-folder-minus\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-sm</code></td>\n<td>folder-minus</td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>Links</em></td>\n<td>text color</td>\n<td style=\"text-align: center;\"><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td>text color</td>\n<td style=\"text-align: center;\"><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Botão Terciário Home</td>\n<td>icon</td>\n<td style=\"text-align: center;\"><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Separador</td>\n<td>icon</td>\n<td style=\"text-align: center;\"><code>--gray-20</code></td>\n</tr>\n<tr>\n<td>Botão Terciário Expandir</td>\n<td>icon</td>\n<td style=\"text-align: center;\"><code>--blue-warm-vivid-70</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Type</th>\n<th style=\"text-align: center;\">Spacing Scale Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>breadcrumb</em></td>\n<td><code>padding-top</code></td>\n<td><code>Externo</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-default</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Alinhamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Spacing Horizontal Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>right</td>\n<td>spacing-horizontal</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-left</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Breadcrumb</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Os elementos interativos do <em>breadcrumb</em> devem ser acessados via navegação por teclado. Utilize a tecla <code>Tab</code> para avançar na navegação, a tecla <code>Shift + Tab</code> para retroceder na navegação e a tecla <code>Enter</code> para acionar os itens interativos;</p>\n</li>\n<li>\n<p>A navegação por teclado deve percorrer todos os elementos interativos do <em>breadcrumb</em>, sejam links ou botões. O último elemento é o texto da página atual e não há navegação nele;</p>\n</li>\n<li>\n<p>A navegação por teclado <strong>não</strong> deve percorrer os ícones decorativos <code>chevron-right</code>;</p>\n</li>\n<li>\n<p>Quando houver truncamento do <em>breadcrumb</em>, com o uso do botão <code>folder-plus</code>, este deve seguir a ordem do fluxo de tabulação;</p>\n</li>\n<li>\n<p>Deixe claro para o usuário que existe a opção de abrir o menu flutuante quando a navegação passar pelo botão <code>folder-plus</code>;</p>\n</li>\n<li>\n<p>Quando o menu flutuante for acionado por meio da tecla <code>Enter</code>, o fluxo de navegação deve percorrer os itens do menu e retornar ao fluxo principal dos elementos do <em>breadcrumb</em>.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>O uso do <em>breadcrumb</em> atende a um princípio importante da acessibilidade que é a localização, portanto este deve estar visível e bem posicionado no topo da página de forma que possa ser facilmente utilizado por qualquer pessoa;</p>\n</li>\n<li>\n<p>A página atual ou último elemento do <em>breadcrumb</em>, não deve ser considerado um link, portanto deve possuir a formatação visual correspondente a um texto comum;</p>\n</li>\n<li>\n<p>Para textos muito longos utilize o recurso de truncamento, adicionando reticências ao final do texto e o auxílio de um <em>tooltip</em> para visualização do texto completo;</p>\n</li>\n<li>\n<p>Também utilize o <em>tooltip</em> no caso de uso do botão <code>folder-plus</code>, responsável por abrir o menu flutuante;</p>\n</li>\n<li>\n<p>Em dispositivos mobile, certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de 44px.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Recomenda-se implementar os elementos interativos do <em>breadcrumb</em> como itens de lista não ordenada - <code>&lt;ul&gt;</code> e <code>&lt;li&gt;</code> - para que os leitores de tela possam fornecer mais contexto;</p>\n</li>\n<li>\n<p>Utilize o recurso de <code>aria-label</code> para identificar os botões <code>home</code> e <code>folder-plus</code> respectivamente como <code>Página Inicial</code> e <code>Abrir menu flutuante</code>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://carbondesignsystem.com/components/breadcrumb/accessibility\">Carbon Design System</a></li>\n<li><a href=\"https://guia-wcag.com/\">Guia WCAG</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-breadcrumb",
+      "Container do componente."
+     ],
+     [
+      "class",
+      "string",
+      "crumb-list",
+      "Lista interna de links."
+     ],
+     [
+      "class",
+      "string",
+      "crumb",
+      "Cada item da lista."
+     ],
+     [
+      "class",
+      "string",
+      "home",
+      "Primeiro link da lista."
+     ],
+     [
+      "class",
+      "string",
+      "icon",
+      "Cada separador da lista."
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const breadcrumbList = []\nfor (const brBreadcrumb of window.document.querySelectorAll('.br-breadcrumb')) {\n  breadcrumbList.push(new core.BRBreadcrumb('br-breadcrumb', brBreadcrumb))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-breadcrumb {\n  display: inline-grid;\n  font-size: var(--font-size-scale-down-01);\n  font-weight: var(--font-weight-medium);\n  min-height: var(--spacing-scale-7x);\n  position: relative;\n}\n.br-breadcrumb .crumb-list {\n  align-items: center;\n  border: 0;\n  display: flex;\n  list-style: none;\n  margin: 0;\n  overflow-x: auto;\n  overflow-y: hidden;\n  padding: 0 0 0 var(--spacing-scale-base);\n}\n.br-breadcrumb .crumb {\n  align-items: center;\n  display: flex;\n  height: var(--spacing-scale-5x);\n}\n.br-breadcrumb .crumb .icon {\n  color: var(--border-color);\n  font-size: var(--icon-size-sm);\n  margin-right: -6px;\n}\n.br-breadcrumb .crumb a {\n  max-width: 180px;\n  overflow: hidden;\n  text-decoration: none;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.br-breadcrumb .crumb:last-child span {\n  font-weight: var(--font-weight-medium);\n  margin: 0 var(--spacing-scale-2x) 0 var(--spacing-scale-base);\n  white-space: nowrap;\n}\n.br-breadcrumb .crumb[data-active=active] span:focus:focus, .br-breadcrumb .crumb[data-active=active] span:focus-visible:focus, .br-breadcrumb .crumb[data-active=active] span.focus-visible:focus {\n  outline: none;\n}\n.br-breadcrumb .crumb[data-active=active] span:focus.focus-visible, .br-breadcrumb .crumb[data-active=active] span:focus:focus-visible, .br-breadcrumb .crumb[data-active=active] span:focus-visible.focus-visible, .br-breadcrumb .crumb[data-active=active] span:focus-visible:focus-visible, .br-breadcrumb .crumb[data-active=active] span.focus-visible.focus-visible, .br-breadcrumb .crumb[data-active=active] span.focus-visible:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-breadcrumb .crumb a:not(.br-button) {\n  margin: 0 var(--spacing-scale-base);\n}\n.br-breadcrumb .home,\n.br-breadcrumb .menu-mobil {\n  --focus-offset: calc(var(--spacing-scale-half) * -1);\n  margin: 0 var(--spacing-scale-base) 0 0;\n}\n@media (max-width: 991px) {\n  .br-breadcrumb .crumb a:not(.br-button) {\n    display: block;\n    max-width: 180px;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n  }\n  .br-breadcrumb .menu-mobil,\n  .br-breadcrumb .menu-mobil + .crumb,\n  .br-breadcrumb .home + .crumb {\n    display: flex;\n  }\n}\n.br-breadcrumb .br-card {\n  left: var(--spacing-scale-9x);\n  min-width: fit-content;\n  position: absolute;\n  top: var(--spacing-scale-7x);\n  z-index: var(--z-index-layer-1);\n}\n.br-breadcrumb .br-item {\n  color: var(--color);\n  cursor: pointer;\n  padding: 0;\n}\n.br-breadcrumb .br-item:not(:last-child) {\n  border-bottom: 1px solid var(--border-color);\n}\n.br-breadcrumb .br-item a {\n  --interactive: var(--color);\n  --interactive-rgb: var(--color-rgb);\n  display: block;\n  padding: var(--spacing-scale-2x);\n}\n@media (max-width: 575px) {\n  .br-breadcrumb .menu-mobil > .icon {\n    display: none;\n  }\n  .br-breadcrumb .br-card {\n    left: var(--spacing-scale-base);\n    width: 250px;\n  }\n}\n\n/*# sourceMappingURL=breadcrumb.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "class BRBreadcrumb {\n  /**\n   * Instancia um componente breadcrumb\n   * @param {string} name - nome do componente\n   * @param {object} component - referencia ao objeto do DOM\n   **/\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define os comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setView()\n    window.addEventListener('resize', () => {\n      this._setView()\n    })\n    window.document.addEventListener('click', (event) => {\n      if (!this.component.contains(event.target) && this.component.querySelector('.br-card')) {\n        this.component.querySelector('.br-card').remove()\n      }\n    })\n\n    // window.addEventListener('resize', (event) => {})\n  }\n  /**\n   * Reseta a view do breadcrumb\n   */\n  resetBreadcrumbs() {\n    this._reset()\n\n    const brcardBreadcrumb = this.component.querySelector('.br-card')\n    if (brcardBreadcrumb !== null) {\n      brcardBreadcrumb.remove()\n    }\n    this._setView()\n  }\n\n  /**\n   * Atualiza a visualização do componente\n   * @private\n   */\n  _setView() {\n    this._reset()\n    for (const crumbList of this.component.querySelectorAll('.crumb-list')) {\n      const crumbs = crumbList.querySelectorAll('.crumb:not([data-active])')\n      if (window.innerWidth < 575) {\n        if (crumbs.length !== 1) {\n          crumbs.forEach((crumb) => {\n            crumb.classList.add('d-none')\n          })\n          this._insertExpandButton()\n        }\n      } else {\n        if (crumbList.scrollWidth > crumbList.offsetWidth || crumbs.length > 5) {\n          crumbs.forEach((crumb, index) => {\n            if (index > 0 && index < crumbs.length - 1) {\n              crumb.classList.add('d-none')\n            }\n          })\n          this._insertExpandButton()\n        }\n      }\n    }\n  }\n\n  /**\n   * Insere botao de expandir\n   * @private\n   */\n  _insertExpandButton() {\n    const crumb = this._createCrumb()\n    const crumbList = this.component.querySelector('.crumb-list')\n    const crumbs = crumbList.querySelectorAll('.crumb')\n    crumbList.insertBefore(crumb, crumbs[1])\n\n    for (const itemTabindex of this.component.querySelectorAll('[aria-current=\"page\"]')) {\n      itemTabindex.setAttribute('tabindex', '-1')\n    }\n  }\n\n  /**\n   * Reinicia componente\n   * @private\n   */\n  _reset() {\n    this.component.querySelectorAll('.crumb-list .crumb').forEach((crumb) => {\n      if (crumb.classList.contains('menu-mobil')) {\n        crumb.remove()\n\n        for (const itemTabindex of this.component.querySelectorAll('[aria-current=\"page\"]')) {\n          itemTabindex.setAttribute('tabindex', '0')\n        }\n      } else {\n        crumb.classList.remove('d-none')\n      }\n    })\n  }\n\n  /**\n   * Insere elementos\n   * @private\n   */\n  _createCrumb() {\n    const crumb = document.createElement('li')\n    crumb.classList.add('crumb', 'menu-mobil')\n    crumb.setAttribute('data-toggle', 'dropdown')\n\n    const button = document.createElement('button')\n    button.classList.add('br-button', 'circle')\n    button.setAttribute('aria-label', 'Abrir menu Breadcrumb')\n\n    const span = document.createElement('span')\n    span.classList.add('sr-only')\n    span.innerHTML = 'Botão Menu'\n\n    const folderIcon = document.createElement('i')\n    folderIcon.classList.add('fas', 'fa-folder-plus')\n\n    const chevronIcon = document.createElement('i')\n    chevronIcon.classList.add('icon', 'fas', 'fa-chevron-right')\n\n    crumb.appendChild(chevronIcon)\n    crumb.appendChild(button)\n    button.appendChild(span)\n    button.appendChild(folderIcon)\n\n    crumb.addEventListener('click', () => {\n      let card = this.component.querySelector('.br-card')\n      if (card) {\n        folderIcon.classList.remove('fas', 'fa-folder-minus')\n        folderIcon.classList.add('fas', 'fa-folder-plus')\n        button.setAttribute('aria-label', 'Breadcrumb menu fechado')\n        this.component.querySelector('.br-card').remove()\n      } else {\n        folderIcon.classList.remove('fas', 'fa-folder-plus')\n        folderIcon.classList.add('fas', 'fa-folder-minus')\n        button.setAttribute('aria-label', 'Breadcrumb menu aberto')\n        card = this._createList()\n        this.component.appendChild(card)\n      }\n    })\n\n    return crumb\n  }\n\n  /**\n   * Cria lista\n   * @private\n   */\n  _createList() {\n    const card = document.createElement('nav')\n    card.classList.add('br-card')\n\n    this.component.querySelectorAll('.crumb-list .crumb').forEach((crumb) => {\n      if (crumb.classList.contains('d-none')) {\n        const item = document.createElement('div')\n        item.classList.add('br-item')\n\n        if (!crumb.classList.contains('home')) {\n          item.appendChild(crumb.querySelector('a').cloneNode(true))\n          card.appendChild(item)\n        }\n      }\n    })\n\n    return card\n  }\n}\n\nexport default BRBreadcrumb",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Exemplo padrão",
+    "arquivo": "breadcrumb-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Exemplo com truncamento",
+    "arquivo": "breadcrumb-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrBreadcrumbs",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\nimport BrBreadcrumbs from \".\";\n\nexport default {\n  title: \"Navegação/Breadcrumbs\",\n  component: BrBreadcrumbs,\n} as Meta;\n\nconst bc = [\n  {\n    isHome: true,\n    label: \"home\",\n    onClick: () => {\n      alert(\"home\");\n    },\n  },\n  {\n    label: \"rota\",\n    href: \"#\",\n    onClick: () => {\n      alert(\"rota\");\n    },\n  },\n  {\n    label: \"subrota\",\n    active: true,\n  },\n];\n\nexport const Simples: Story = (args) => <BrBreadcrumbs {...args} />;\nSimples.args = { ...Simples.args, crumbs: bc };"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-breadcrumb",
+   "descricao": "O `br-breadcrumb` mostra o caminho até a página atual e permite voltar aos níveis anteriores.\n\n### Como montar\n\n1. Declare um `br-breadcrumb-item` para cada nível, do início até a página atual.\n2. Use `home` no primeiro item para exibir o ícone de página inicial.\n3. Marque a página atual com `active`: ela aparece sem link e com `aria-current=\"page\"`.\n\n```html\n<br-breadcrumb>\n  <br-breadcrumb-item home label=\"Início\" href=\"/\"></br-breadcrumb-item>\n  <br-breadcrumb-item label=\"Serviços\" href=\"/servicos\"></br-breadcrumb-item>\n  <br-breadcrumb-item label=\"Emitir documento\" active></br-breadcrumb-item>\n</br-breadcrumb>\n```\n\nOs mesmos itens podem ser passados em `crumbs`, como array ou texto JSON. Quando falta espaço, os níveis intermediários são agrupados; `truncate-after` define a partir de quantos itens isso acontece.\n\n### Navegação em SPA\n\nCom `navigation-mode=\"event\"`, o clique em um item emite `brNavigate`. Cancele o evento e passe o endereço para o roteador:\n\n```js\nbreadcrumb.addEventListener('brNavigate', (event) => {\n  event.preventDefault();\n  router.push(event.detail.href);\n});\n```\n\n### Quando usar\n\n- Páginas com dois ou mais níveis de hierarquia.\n\n### Quando evitar\n\n- Navegação sem hierarquia.\n- Etapas de um processo: use `br-wizard` ou `br-step`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/breadcrumb?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "home-url",
+     "tipo": "",
+     "padrao": "'/'",
+     "descricao": "Caso não seja fornecido, o valor padrão será /."
+    },
+    {
+     "nome": "home-href",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "URL padrão da página inicial. Quando informada, tem precedência sobre `homeUrl`."
+    },
+    {
+     "nome": "truncate-after",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Quantidade máxima de crumbs exibidos antes de ativar o modo truncado.\nQuando omitida, o truncamento continua sendo decidido apenas pelo espaço disponível.\nValores inválidos são ignorados."
+    },
+    {
+     "nome": "crumbs",
+     "tipo": "string | BreadcrumbItem[]",
+     "padrao": "",
+     "descricao": "Fornece os nomes e links do breadcrumb.\nUse uma string JSON no atributo HTML ou um array de `BreadcrumbItem` por property binding.\nCada item deve ter `label` string e pode ter `href`, `target`, `home` e `active`.\nItens inválidos são ignorados; se nenhum item válido restar, usa `defaultCrumbs` e avisa no console."
+    },
+    {
+     "nome": "navigation-mode",
+     "tipo": "BrNavigationMode",
+     "padrao": "'native'",
+     "descricao": "Controla como os links do breadcrumb integram a navegação mantendo `href` real nos itens navegáveis.\n- `native` (padrão): preserva o comportamento do navegador, conforme HTML/W3C.\n- `event`: emite `brNavigate`; se o evento for cancelado, bloqueia a navegação nativa para a SPA assumir.\nCliques com modificadores, botão do meio ou `target` diferente de `_self` permanecem nativos.\nValores inválidos usam `native`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Itens de breadcrumb declarados via elementos br-breadcrumb-item. O elemento br-crumb é aceito apenas por compatibilidade."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brNavigate",
+     "descricao": "Evento cancelável emitido em `navigation-mode=\"event\"` para cliques primários sem modificadores em links `_self`.\nChame `event.preventDefault()` no listener para impedir a navegação nativa e entregar `event.detail.href` ao roteador da SPA."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-breadcrumb-item",
+    "descricao": "Representa um nível do `br-breadcrumb`. Use somente dentro dele.\n\nInforme `label` e `href`. Use `home` no primeiro item e `active` na página atual. O conteúdo do item, quando houver, substitui o texto de `label`.\n\nVeja como montar a trilha na documentação do `br-breadcrumb`.",
+    "atributos": [
+     {
+      "nome": "label",
+      "tipo": "",
+      "padrao": "''",
+      "descricao": "Rótulo do item."
+     },
+     {
+      "nome": "href",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "URL do item."
+     },
+     {
+      "nome": "target",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Contexto de navegação."
+     },
+     {
+      "nome": "home",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Identifica o item inicial."
+     },
+     {
+      "nome": "active",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Identifica a página atual."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Conteúdo alternativo do rótulo. Quando usado, substitui o texto fornecido em `label`."
+     }
+    ],
+    "eventos": [
+     {
+      "nome": "brCrumbPropsChange",
+      "descricao": "Protocolo compatível com o listener atual do breadcrumb."
+     }
+    ]
+   }
+  ]
+ }
+}

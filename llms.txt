@@ -1,0 +1,32 @@
+# GovBR Design System
+
+> Documentação do Padrão Digital de Governo, o design system oficial do governo federal
+> brasileiro. Montada pela YouX a partir das fontes oficiais do gov.br. Aplicação de governo
+> precisa estar adequada a este padrão.
+
+Base: versão 4 (pré-lançamento) para texto e diretrizes, com a versão 3 tapando o que a 4 ainda
+não publicou. O estilo que renderiza os componentes é o da versão 3.7.0, a que está em produção
+nos serviços do governo.
+
+## Comece aqui
+
+- [Guia completo para assistentes de código](https://paulofga86.github.io/govbr-design-system/govbr-ds.md): instalação, regras que não mudam, fundamentos, componentes, padrões de tela e acessibilidade
+- [O que falta no padrão oficial](https://paulofga86.github.io/govbr-design-system/FALTANDO.md): buracos conhecidos e o que isso muda na prática
+
+## Documentação navegável
+
+- [Componentes](https://paulofga86.github.io/govbr-design-system/#/componentes): 37 peças, com exemplo rodando, HTML, React, Web Component e acessibilidade
+- [Fundamentos visuais](https://paulofga86.github.io/govbr-design-system/#/fundamentos): cor, tipografia, espaçamento, grid, superfície, elevação, ícones e movimento
+- [Padrões e diretrizes](https://paulofga86.github.io/govbr-design-system/#/padroes): formulário, erro, tela vazia, navegação, densidade, tema e escrita de interface
+- [Variáveis de estilo](https://paulofga86.github.io/govbr-design-system/#/tokens): 2.370 variáveis das duas versões do núcleo
+- [Utilitários CSS](https://paulofga86.github.io/govbr-design-system/#/utilitarios-css) e [Utilitários JS](https://paulofga86.github.io/govbr-design-system/#/utilitarios)
+
+## Dados
+
+- [Índice](https://paulofga86.github.io/govbr-design-system/dados/indice.json)
+- [Variáveis de estilo](https://paulofga86.github.io/govbr-design-system/dados/tokens.json)
+
+## Oficial
+
+- [Padrão Digital de Governo](https://www.gov.br/ds/): a norma
+- [Código no GitLab do governo](https://gitlab.com/govbr-ds): a fonte

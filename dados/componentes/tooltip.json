@@ -1,0 +1,262 @@
+{
+ "id": "tooltip",
+ "tipo": "componente",
+ "titulo": "Tooltip (Alertas Flutuantes)",
+ "resumo": "São alertas flutuantes que proporcionam ao usuário um feedback do sistema, informando sobre algum aspecto da interface que mereça maior atenção.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/tooltip",
+ "obsoleto": "O uso desse componente é <strong>desencorajado</strong> devido as novas diretrizes do <strong>Design System GOV.BR</strong>.<br>Resolvemos manter esse componente no formato atual apenas para fins de compatibilidade, mas em versões futuras esse componente será <strong>removido do projeto</strong>. Sendo assim recomendamos que aguardem o lançamento de nova versão do Design System GOV.BR com o comportamento que irá substituir esse componente.",
+ "html": {
+  "documentacao": "<p>São alertas flutuantes que proporcionam ao usuário um <em>feedback</em> do sistema, informando sobre algum aspecto da interface que mereça maior atenção.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize <em>tooltip</em> quando:</p>\n<ul>\n<li>\n<p>houver necessidade de agregar detalhes de informação a elementos da interface ou qualquer informação visível na tela;</p>\n</li>\n<li>\n<p>houver necessidade de exibição de informação que, em um primeiro momento, não necessita estar visível.</p>\n</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>tooltip</em> é composto pelos seguintes elementos:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Balão Flutuante</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Seta Direcional</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Título</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Conteúdo</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Botão Fechar</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Balão Flutuante (Obrigatório)</h4>\n<p>O balão flutuante é o elemento essencial que contém todo conteúdo informativo do <em>tooltip</em> e possui as seguintes características:</p>\n<ul>\n<li>Posicionamento dinâmico;</li>\n<li>Visibilidade dinâmica;</li>\n<li>Flutua sobre todos os outros elementos da tela.</li>\n</ul>\n<p>Este também pode ser apresentado com configurações de cores diferenciadas dependendo do contexto.</p>\n<p><strong>Atenção:</strong> por ser um elemento flutuante e se encontrar na camada 4 de elevação, o <em>tooltip</em> deve sempre apresentar sombras.</p>\n<p>Consulte o documento de <a href=\"https://www.gov.br/ds/fundamentos-visuais/elevacao\">Fundamentos Visuais &gt; Elevação</a> para mais detalhes.</p>\n<h4>2. Seta Direcional (Obrigatório)</h4>\n<p>A seta direcional é elemento obrigatório, e tem por finalidade indicar o elemento da interface ao qual o <em>tooltip</em> se refere.</p>\n<p>A seta pode ocorrer em qualquer um dos lados do balão flutuante. Este comportamento é útil para melhor ajuste do <em>tooltip</em> em relação à interface.</p>\n<p><strong>Atenção:</strong> caso a seta seja utilizada no topo ou na base do balão flutuante, esta deverá permanecer centralizada horizontalmente com o balão flutuante. Caso a seta seja usada nas laterais do balão flutuante, esta deve permanecer centralizada verticalmente em relação ao balão flutuante.</p>\n<h4>3. Título (Opcional)</h4>\n<p>O título do <em>tooltip</em> pode ser utilizado quando houver a necessidade de conferir mais ênfase à informação apresentada.</p>\n<p><strong>Atenção:</strong> nunca utilize o título com função de texto informativo. Confira a imagem abaixo:</p>\n<h4>4. Conteúdo (Obrigatório)</h4>\n<p>O conteúdo do <em>tooltip</em> deve sempre apresentar o texto informativo como padrão.</p>\n<p>Se for necessário apresentar conteúdos mais complexos, é possível utilizar recursos interativos como <em>buttons</em>, <em>hiperlinks</em> ou elementos gráficos, como imagens e ícones. É possível ainda a formatação de texto com recursos estilísticos como: <em>bold</em>, itálico, etc., assim como alinhamentos de texto variados. Nestes casos, utilize o tipo <em>popover</em>.</p>\n<p><strong>Atenção:</strong> tenha sempre a preocupação de conferir o contraste dos elementos do conteúdo do <em>popover</em>.</p>\n<h4>5. Botão Fechar (Opcional)</h4>\n<p>Utilize o componente <em>button</em> circular com ênfase terciária de densidade alta apenas no tipo <em>popover</em> e posicione-o sempre no canto superior direito do balão flutuante.</p>\n<hr />\n<h2>Tipos</h2>\n<h3>1. Padrão</h3>\n<p><em>Tooltips</em> do tipo padrão são aqueles que surgem automaticamente na tela ao se passar o ponteiro do <em>mouse</em> sobre um elemento (<em>mouse over</em>). São contextuais e devem apresentar informações curtas e concisas.</p>\n<p>Geralmente são utilizados para explicar um ícone ou uma ação relacionada ao elemento relacionado ou trazer um <em>feedback</em> relacionada a uma ação previamente executada.</p>\n<h3>2. <em>Popover</em></h3>\n<p>São <em>tooltips</em> que ficam visíveis na tela até serem fechados pelo usuário. Por isso apresentam sempre um botão para fechá-lo.</p>\n<p>Podem ser acionados por meio de clique ou já serem apresentados automaticamente pelo sistema.</p>\n<p>Podem trazem uma maior complexidade de informação e permitem maior estilização de seu conteúdo, inclusive com a possibilidade de inclusão de elementos interativos e de elementos gráficos.</p>\n<p>Geralmente são utilizados como um complemento da navegação. Como podem ocorrer problemas de acessibilidade, utilize somente quando for indispensável e ofereça sempre alternativas de acesso para o mesmo conteúdo.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<p>O comportamento responsivo do componente <em>tooltip</em> é invariável, com relação às suas dimensões, pois é sempre exibido de forma flutuante sobre a tela e com posicionamento dinâmico. Portanto, as dimensões da tela não afetam sua forma característica.</p>\n<h4><em>Grids</em> de 4 Colunas</h4>\n<p>No <em>grid</em> de 4 colunas, o <em>tooltip</em> também não sofre alterações sobre sua aparência ou dimensões, porém existem restrições a respeito do seu acionamento. Por não haver evento <em>mouse over</em> em dispositivos móveis, o <em>tooltip</em> terá seu acionamento restrito apenas ao clique ou foco. Observe abaixo:</p>\n<ul>\n<li>1- Acionamento por clique;</li>\n<li>2- Acionamento por foco.</li>\n</ul>\n<h3>2. Direções do <em>Tooltip</em></h3>\n<p>Por princípio, as setas direcionais devem estar apontadas para o elemento ao qual o <em>tooltip</em> se refere e o <em>tooltip</em> deve estar posicionado próximo a este elemento.</p>\n<p>Por padrão, o <em>tooltip</em> será localizado no topo do elemento ao qual se refere. Observe abaixo:</p>\n<p>No entanto, o posicionamento do <em>tooltip</em> pode variar conforme a necessidade do <em>layout</em>.</p>\n<p>A posição do <em>tooltip</em> em relação ao elemento varia conforme a posição e os limites da tela.</p>\n<p>Acompanhe a seguir:</p>\n<ul>\n<li>\n<p>1- Caso o elemento esteja próximo ao topo da tela, o <em>tooltip</em> deve estar posicionado abaixo do elemento;</p>\n</li>\n<li>\n<p>2- Caso o elemento esteja próximo à base da tela, o <em>tooltip</em> deve estar posicionado acima do elemento;</p>\n</li>\n<li>\n<p>3- Caso o elemento esteja próximo à lateral esquerda da tela, o <em>tooltip</em> deve estar posicionado à direita do elemento;</p>\n</li>\n<li>\n<p>4- Caso o elemento esteja próximo à lateral direita da tela, o <em>tooltip</em> deve estar posicionado à esquerda do elemento.</p>\n</li>\n</ul>\n<h3>3. Acionamento do <em>Tooltip</em></h3>\n<p>O <em>tooltip</em> pode ser configurado para ser acionado por meio dos seguintes eventos:</p>\n<ul>\n<li>\n<p>1- <em>Mouse over</em>: quando o usuário passa o ponteiro do <em>mouse</em> sobre o elemento. Use somente no tipo padrão;</p>\n</li>\n<li>\n<p>2- Clique: quando o usuário clicar no elemento. Use somente no tipo <em>popover</em>;</p>\n</li>\n<li>\n<p>3- <em>Foco:</em> quando o estado foco for acionado no elemento. Use em todos os tipos.;</p>\n</li>\n<li>\n<p>4- Automaticamente: quando for programado pelo sistema para ser mostrado em determinada situação, independentemente de ação do usuário. Use somente no tipo <em>popover</em>.</p>\n</li>\n</ul>\n<h3>4. Fechamento do <em>Tooltip</em></h3>\n<p>O <em>tooltip</em> pode ser configurado para ser ocultado por meio dos seguintes eventos:</p>\n<ul>\n<li>\n<p>A- <em>Mouse out</em>: quando o usuário retirar o ponteiro do <em>mouse</em> de cima do elemento;</p>\n</li>\n<li>\n<p>B- <em>Clique</em>: ao clicar no <em>button</em> fechar ou clicar em qualquer área da tela fora do <em>tooltip</em>;</p>\n</li>\n<li>\n<p>C- <em>Por tempo determinado:</em> quando for programado para ser ocultado após um tempo predefinido pelo sistema.</p>\n</li>\n</ul>\n<h3>5. Largura do <em>Tooltip</em> x Conteúdo Interno</h3>\n<p>A largura do <em>tooltip</em> cresce conforme aumenta o conteúdo. No entanto, esteja atento às boas práticas e procure utilizar um conteúdo textual curto e objetivo.</p>\n<ul>\n<li>1- Largura mínima do <em>tooltip</em>: corresponde a um conteúdo de texto informativo de 12 caracteres;</li>\n<li>2- Largura ajustável ao texto.</li>\n</ul>\n<p>A altura do <em>tooltip</em> também se ajusta proporcionalmente à quantidade de conteúdo.</p>\n<h3>6. Densidades</h3>\n<p>Pode-se encontrar o componente <em>tooltip</em> nas três densidades abaixo. Utilize a que melhor se adequar ao seu <em>layout</em>.</p>\n<h3>7. Estados</h3>\n<p>O componente <em>tooltip</em> pode ser apresentado nos seguintes estados:</p>\n<h4>Estado Informativo</h4>\n<p>É o estado padrão do <em>tooltip</em>. É utilizado quando o objetivo da mensagem consiste em uma informação neutra.</p>\n<h4>Estado Sucesso</h4>\n<p>Utilize o estado Sucesso quando o objetivo da mensagem for transmitir ideia de conclusão com êxito de uma tarefa ou etapa.</p>\n<h4>Estado Alerta</h4>\n<p>O estado Alerta deve ser utilizado quando o objetivo da mensagem for transmitir uma ideia de advertência ao usuário, geralmente com finalidade de prevenção de erros.</p>\n<h4>Estado Erro</h4>\n<p>Utilize o estado Erro quando o objetivo da mensagem for transmitir a ocorrência de erro por parte do usuário ou do sistema.</p>\n<p><strong>Atenção:</strong> não confie apenas nas cores para transmitir uma mensagem. Utilize o título do <em>tooltip</em> para reforçar que se trata de um <em>tooltip</em> de erro, alerta ou sucesso.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Use <em>tooltips</em> somente quando necessário pois o uso excessivo deste recurso pode ser irritante para a experiência do usuário.</p>\n</li>\n<li>\n<p><em>Tooltips</em> podem ser uma forma útil de introduzir os usuários a novas e importantes funcionalidades, mas quando o usuário aprender a usar essa funcionalidade, esse <em>tooltip</em> deve desaparecer.</p>\n</li>\n<li>\n<p><em>Tooltips</em> devem ser incisivos, informativos e orientados à ação. Se você precisa escrever um texto para explicar aos usuários o que eles precisam fazer, então um <em>tooltip</em> não é a melhor solução. Talvez seja melhor fornecer ao usuário um tutorial em vídeo ou até mesmo um guia interativo.</p>\n</li>\n<li>\n<p>O texto do <em>tooltip</em> deve ser curto e ir direto ao ponto, deve ser informativo e não enrolado e deve ser orientado à ação, indicando ao usuário o que ele precisa e o que ele pode fazer. Ele também pode ser útil para explicar aos usuários como uma funcionalidade específica que eles estão observando os ajudará.</p>\n</li>\n<li>\n<p>Use um <em>tooltip</em> por vez na tela. Por atrair o foco da atenção do usuário para um determinado elemento na tela, não é interessante apresentar mais de um <em>tooltip</em> ao mesmo tempo.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Alinhamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Seta Direcional</td>\n<td>Align</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Seta Direcional</td>\n<td>Align</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Balão Flutuante (dens. baixa)</td>\n<td>padding-top/bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Balão Flutuante (dens. baixa)</td>\n<td>padding-left/right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Balão Flutuante (dens. média)</td>\n<td>padding-top/bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Balão Flutuante (dens. média)</td>\n<td>padding-left/right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Balão Flutuante (dens. alta)</td>\n<td>padding-top/bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Balão Flutuante (dens. alta)</td>\n<td>padding-left/right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Título do Tooltip</td>\n<td>margin-bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>margin-top</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>margin-left/right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Tooltip (em relação ao elemento)</td>\n<td>margin-left/right/top/bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Balão Flutuante</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Balão Flutuante</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Balão Flutuante (largura mínima)</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>108px</code></td>\n</tr>\n<tr>\n<td>Seta Direcional</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>16px</code></td>\n</tr>\n<tr>\n<td>Seta Direcional</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>8px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Título</td>\n<td>size</td>\n<td><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td>font-weight</td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Texto Informativo</td>\n<td>size</td>\n<td><code>--font-size-scale-down-01</code></td>\n</tr>\n<tr>\n<td>Texto Informativo</td>\n<td>font-weight</td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Ícone</th>\n<th>Token Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Botão Fechar</td>\n<td><i class=\"times\"></i></td>\n<td><code>--icon-size-xs</code></td>\n<td><code>times</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores</h3>\n<h4>Cores do Estado Informativo</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Balão Flutuante</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-60</code></td>\n</tr>\n<tr>\n<td>Seta Direcional</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-60</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Texto Informativo</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Cores do Estado Sucesso</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Balão Flutuante</td>\n<td>background</td>\n<td><code>--green-cool-vivid-50</code></td>\n</tr>\n<tr>\n<td>Seta Direcional</td>\n<td>background</td>\n<td><code>--green-cool-vivid-50</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Texto Informativo</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Cores do Estado Alerta</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Balão Flutuante</td>\n<td>background</td>\n<td><code>--yellow-vivid-20</code></td>\n</tr>\n<tr>\n<td>Seta Direcional</td>\n<td>background</td>\n<td><code>--yellow-vivid-20</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Texto Informativo</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>color</td>\n<td><code>--gray-80</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Cores do Estado Erro</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Balão Flutuante</td>\n<td>background</td>\n<td><code>--red-vivid-50</code></td>\n</tr>\n<tr>\n<td>Seta Direcional</td>\n<td>background</td>\n<td><code>--red-vivid-50</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Texto Informativo</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Botão Fechar</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Shadow Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Balão Flutuante</td>\n<td style=\"text-align: center;\"><code>--shadow-xl</code></td>\n</tr>\n<tr>\n<td>Balão Flutuante</td>\n<td style=\"text-align: center;\"><code>--shadow-xl-right</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Tooltip</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Durante a navegação por teclado, <em>tooltips</em> aparecem automaticamente quando um elemento gatilho receber foco;</p>\n</li>\n<li>\n<p><em>Tooltips</em> não devem receber foco durante a navegação por teclado, pois seu conteúdo será lido pelas tecnologias assistivas no elemento gatilho;</p>\n</li>\n<li>\n<p><em>Tooltips</em> desaparecem quando o usuário pressionar a tecla <code>Esc</code> ou quando o foco for removido de seu elemento gatilho.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Use textos claros e objetivos. O objetivo do <em>tooltip</em> é trazer uma orientação de ajuda rápida e útil para o usuário;</p>\n</li>\n<li>\n<p>O texto de conteúdo do <em>tooltip</em> também deve estar presente em seu elemento gatilho para ser lido pelos leitores de tela;</p>\n</li>\n<li>\n<p>Recomenda-se colocar <em>tooltips</em> apenas em elementos HTML que são focáveis com teclado ou interativos, como <em>hyperlinks</em> e campos de formulário;</p>\n</li>\n<li>\n<p>Não dependa só do evento <code>hover</code> como acionador para seu <em>tooltip</em>, isso impossibilitará de serem acionados por usuários de teclado ou usuários mobile.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>Utilize <code>aria-labelledby</code> no elemento gatilho do <em>tooltip</em> para fornecer a descrição de ajuda.</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://carbondesignsystem.com/components/tooltip/accessibility/\">Carbon Design System</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Configurações obrigatórias",
+    "rows": [
+     [
+      "Elemento",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      ".br-tooltip",
+      "classe",
+      "Container do componente"
+     ],
+     [
+      ".text",
+      "classe",
+      "Texto principal a ser exibido"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Configurações obrigatórias (Popover)",
+    "rows": [
+     [
+      "Elemento",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      ".popover",
+      "classe",
+      "Define tooltip para tipo PopOver"
+     ],
+     [
+      ".popover-body",
+      "classe",
+      "Container para texto principal"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Configurações Adicionais",
+    "rows": [
+     [
+      "Elemento",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "place",
+      "attributo",
+      "Define o posicionamento do tooltip (top, bottom, left, right)"
+     ],
+     [
+      "timer",
+      "attributo",
+      "determina após quantos milisegundos o tooltip deve ser automaticamente ocultado"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Configurações Adicionais (Popover)",
+    "rows": [
+     [
+      "Elemento",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      ".popover-header",
+      "classe",
+      "Container para header do popover"
+     ],
+     [
+      ".popover-footer",
+      "classe",
+      "Container para footer do popover"
+     ],
+     [
+      ".popover-image",
+      "classe",
+      "Container para image do popover"
+     ],
+     [
+      ".popover-icon",
+      "classe",
+      "Container para icon do popover"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "active",
+      "attributo",
+      "atributo que pode ser definido quando se deseja que o tooltip apareça no inicio do carregamento"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const tooltipList = []\nfor (const brTooltip of window.document.querySelectorAll('.br-tooltip:not(.utilities)')) {\n  tooltipList.push(new core.BRTooltip('br-tooltip', brTooltip))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-tooltip {\n  align-items: flex-start;\n  background: var(--color-info, #155bcb);\n  border-radius: 4px;\n  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);\n  color: var(--color-secondary-01, #fff);\n  display: flex !important;\n  flex-wrap: wrap;\n  font-size: var(--font-size-scale-down-01, 11.662px);\n  font-weight: var(--font-weight-medium, 500);\n  justify-content: flex-start;\n  max-width: 240px;\n  opacity: 0;\n  padding: var(--spacing-scale-2x);\n  position: absolute !important;\n  visibility: hidden;\n  z-index: 999;\n}\n@keyframes fadeInOpacity {\n  0% {\n    opacity: 0;\n  }\n  100% {\n    opacity: 1;\n  }\n}\n@keyframes fadeOutOpacity {\n  0% {\n    opacity: 1;\n  }\n  100% {\n    opacity: 0;\n  }\n}\n.br-tooltip[data-show] {\n  animation: fadeInOpacity ease-in-out 0.5s;\n  opacity: 1;\n  visibility: visible;\n}\n.br-tooltip[popover] {\n  max-width: 320px;\n  min-width: 240px;\n  overflow-x: hidden;\n  width: auto;\n}\n.br-tooltip[success] {\n  background: var(--color-success, #168821);\n}\n.br-tooltip[success] .arrow {\n  border-color: var(--color-success, #168821);\n}\n.br-tooltip[error] {\n  background: var(--color-danger, #e52207);\n}\n.br-tooltip[error] .arrow {\n  border-color: var(--color-danger, #e52207);\n}\n.br-tooltip[warning] {\n  background: var(--color-warning, #ffcd07);\n  color: var(--color-secondary-08, #333);\n}\n.br-tooltip[warning] .arrow {\n  border-color: var(--color-warning, #ffcd07);\n}\n.br-tooltip[info], .br-tooltip {\n  background: var(--color-info, #155bcb);\n}\n.br-tooltip[info] .arrow, .br-tooltip .arrow {\n  border-color: var(--color-info, #155bcb);\n}\n.br-tooltip .arrow {\n  height: 0 !important;\n  position: absolute !important;\n  width: 0 !important;\n  z-index: -1 !important;\n}\n.br-tooltip[data-popper-placement^=top] > .arrow {\n  border-left: 8px solid transparent;\n  border-right: 8px solid transparent;\n  border-top-style: solid;\n  border-top-width: 8px;\n  bottom: -7px;\n  margin-left: 0;\n}\n.br-tooltip[data-popper-placement^=bottom] > .arrow {\n  border-bottom-style: solid;\n  border-bottom-width: 8px;\n  border-left: 8px solid transparent;\n  border-right: 8px solid transparent;\n  margin-left: 0;\n  top: -8px;\n}\n.br-tooltip[data-popper-placement^=left] > .arrow {\n  border-bottom: 8px solid transparent;\n  border-left-style: solid;\n  border-left-width: 8px;\n  border-top: 8px solid transparent;\n  right: calc(var(--spacing-scale-base) * -1);\n}\n.br-tooltip[data-popper-placement^=right] > .arrow {\n  border-bottom: 8px solid transparent;\n  border-right-style: solid;\n  border-right-width: 8px;\n  border-top: 8px solid transparent;\n  left: calc(var(--spacing-scale-base) * -1);\n}\n.br-tooltip .text,\n.br-tooltip .subtext,\n.br-tooltip .link {\n  display: block;\n  max-width: 100%;\n  min-width: 0;\n}\n.br-tooltip .popover-header {\n  font-size: var(--font-size-scale-base, 14px);\n  margin-bottom: 1em;\n  min-width: 180px;\n  text-align: center;\n  width: 100%;\n}\n.br-tooltip .popover-header .fas,\n.br-tooltip .popover-header .svg-inline--fa {\n  font-size: var(--font-size-scale-up-06, 41.804px);\n  text-align: center;\n}\n.br-tooltip .popover-image {\n  border: 3px solid var(--color-secondary-01, #fff);\n  height: auto;\n  margin-left: -10px;\n  max-height: 120px;\n  max-width: 45%;\n  overflow: hidden;\n  width: auto;\n}\n.br-tooltip .popover-icon {\n  height: auto;\n  margin-left: -10px;\n  margin-top: 10%;\n  max-height: 120px;\n  max-width: 45%;\n  overflow: hidden;\n  width: auto;\n}\n.br-tooltip .popover-body {\n  font-size: var(--font-size-scale-down-01, 11.662px);\n  margin-bottom: 1em;\n  min-width: 180px;\n  width: 100%;\n}\n.br-tooltip .popover-image + div {\n  align-items: flex-start;\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: flex-start;\n  text-align: left;\n  width: 65%;\n}\n.br-tooltip .popover-image + div div {\n  padding-left: var(--spacing-scale-base);\n  text-align: left;\n}\n.br-tooltip .popover-icon + div {\n  align-items: flex-start;\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: flex-start;\n  text-align: left;\n  width: 65%;\n}\n.br-tooltip .popover-icon + div div {\n  padding-left: var(--spacing-scale-base);\n  text-align: left;\n}\n.br-tooltip .popover-footer {\n  font-size: var(--font-size-scale-down-01, 11.662px);\n  min-width: 180px;\n  text-align: center;\n  width: 100%;\n}\n.br-tooltip .text {\n  font-size: var(--font-size-scale-base, 14px);\n  font-weight: var(--font-weight-semi-bold, 600);\n}\n.br-tooltip .subtext {\n  font-size: var(--font-size-scale-down-01, 11.662px);\n  font-weight: var(--font-weight-medium, 500);\n}\n.br-tooltip .link {\n  color: inherit;\n  text-align: right;\n  text-decoration: underline;\n  width: 100%;\n}\n.br-tooltip .close {\n  background: transparent;\n  border: 0;\n  color: inherit;\n  cursor: pointer;\n  margin: 0;\n  padding: 0;\n  position: absolute;\n  right: 10px;\n  top: 10px;\n}\n\n/*# sourceMappingURL=tooltip.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import { createPopper } from '@popperjs/core'\nclass BRTooltip {\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this.activator = component.previousSibling.previousSibling\n    const place = component.getAttribute('place')\n    const positions = ['top', 'right', 'bottom', 'left']\n    this.popover = component.hasAttribute('popover')\n    this.notification = component.classList.contains('br-notification')\n    this.timer = component.getAttribute('timer')\n    const positionNotification = this.notification ? 'bottom' : 'top'\n    this.active = component.hasAttribute('active')\n    this.placement = positions.includes(place) ? place : positionNotification\n    this.popperInstance = null\n    this.showEvents = ['mouseenter', 'click', 'focus']\n    this.hideEvents = ['mouseleave', 'blur']\n    this.closeTimer = null\n\n    this._create()\n    this._setBehavior()\n  }\n\n  _setBehavior() {\n    // Ação de abrir padrao ao entrar no ativador\n\n    if (this.activator) {\n      this.showEvents.forEach((event) => {\n        this.activator.addEventListener(event, (otherEvent) => {\n          this._show(otherEvent)\n        })\n      })\n      // }\n    }\n    // Adiciona ação de fechar ao botao do popover\n    // if (this.popover || this.notification) {\n    if (this.popover) {\n      const closeBtn = this.component.querySelector('.close')\n      closeBtn.addEventListener('click', (event) => {\n        this._hide(event, this.component)\n        this._toggleActivatorIcon()\n      })\n      // Ação de fechar padrao ao sair do ativador\n    } else {\n      this.hideEvents.forEach((event) => {\n        this.activator.addEventListener(event, (otherEvent) => {\n          this._hide(otherEvent, this.component)\n        })\n      })\n    }\n  }\n\n  _create() {\n    this._setLayout()\n\n    // Cria a instancia do popper\n    if (this.notification) {\n      this.component.setAttribute('notification', '')\n\n      this.popperInstance = createPopper(this.activator, this.component, {\n        modifiers: [\n          {\n            name: 'offset',\n            options: {\n              offset: [0, 10],\n            },\n          },\n          {\n            name: 'preventOverflow',\n            options: {\n              altAxis: false,\n              mainAxis: true,\n            },\n          },\n        ],\n        placement: this.placement,\n\n        strategy: 'fixed',\n      })\n    } else {\n      let ac = new DOMRect()\n      const tt = new DOMRect()\n\n      ac = this.activator.getBoundingClientRect()\n\n      const bw = document.body.clientWidth\n      if (this.placement === 'right') {\n        this.placement = ac.x + ac.width + tt.width > bw ? 'top' : this.placement\n      }\n      if (this.placement === 'left') {\n        this.placement = ac.x - tt.width > 0 ? this.placement : 'top'\n      }\n\n      this.popperInstance = createPopper(this.activator, this.component, {\n        modifiers: [\n          {\n            name: 'offset',\n            options: {\n              offset: [0, 8],\n            },\n          },\n          {\n            name: 'preventOverflow',\n            options: {\n              altAxis: true,\n              mainAxis: true,\n              tether: false,\n            },\n          },\n        ],\n        placement: this.placement,\n      })\n    }\n  }\n\n  _show(event) {\n    this.component.style.display = 'unset'\n    this.component.setAttribute('data-show', '')\n    this.component.style.zIndex = 99\n    this._fixPosition()\n\n    // Importante pois \"display: none\" conflitua com a instancia do componente e precisa ser setado aqui já que pelo css ativa o efeito fade no primeiro carregamento\n\n    this.component.style.visibility = 'visible'\n    if (this.timer) {\n      clearTimeout(this.closeTimer)\n\n      this.closeTimer = setTimeout(this._hide, this.timer, event, this.component)\n    }\n  }\n\n  _hide(event, component) {\n    component.removeAttribute('data-show')\n    component.style.zIndex = -1\n    component.style.visibility = 'hidden'\n    clearTimeout(component.closeTimer)\n  }\n\n  _setLayout() {\n    // Cria a setinha que aponta para o item que criou o tooltip\n    const arrow = document.createElement('div')\n    arrow.setAttribute('data-popper-arrow', '')\n\n    if (this.component.querySelectorAll('.arrow').length < 1) {\n      arrow.classList.add('arrow')\n    }\n    this.component.appendChild(arrow)\n    // Cria o icone de fechar do po over\n    if (this.popover) {\n      const close = document.createElement('button')\n      close.setAttribute('type', 'button')\n      close.classList.add('close')\n      const ico = document.createElement('i')\n      ico.classList.add('fas', 'fa-times')\n      close.appendChild(ico)\n      this.component.appendChild(close)\n    }\n  }\n\n  _toggleActivatorIcon() {\n    const icon = this.activator.querySelector('button svg')\n    if (icon) {\n      icon.classList.toggle('fa-angle-down')\n      icon.classList.toggle('fa-angle-up')\n    }\n    this.activator.toggleAttribute('active')\n  }\n\n  _fixPosition() {\n    if (this.notification) {\n      setTimeout(() => {\n        const ac = this.activator.getBoundingClientRect()\n        this.component.style = `position: fixed !important; top: ${\n          ac.top + ac.height + 10\n        }px !important; left: auto; right: 8px; display: unset; bottom: auto;`\n        this.component.querySelector('.arrow').style = `position: absolute; left: auto; right: ${\n          document.body.clientWidth - ac.right + ac.width / 5\n        }px !important;`\n      }, 10)\n    }\n  }\n}\n\nexport default BRTooltip",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Tooltip",
+    "arquivo": "tooltip-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "PopOver",
+    "arquivo": "tooltip-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrTooltip",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrTooltip, { BrTooltipProps } from \".\";\n\nexport default {\n  title: \"Feedback/Tooltip\",\n  component: BrTooltip,\n  args: {\n    children: \"Um texto ou elemento qualquer\",\n  },\n  argTypes: {\n    children: { type: \"string\" },\n    title: { type: \"string\" },\n    subtitle: { type: \"string\" },\n  },\n} as Meta<BrTooltipProps>;\n\nconst Template: Story<BrTooltipProps> = (args) => (\n  <div\n    style={{\n      width: \"100%\",\n      height: 500,\n      display: \"flex\",\n      alignItems: \"center\",\n      justifyContent: \"center\",\n    }}\n  >\n    <BrTooltip {...args} />\n  </div>\n);\n\nexport const OnlyTitle = Template.bind({});\nOnlyTitle.storyName = \"Apenas com título\";\nOnlyTitle.args = {\n  title: \"Título do Tooltip\",\n};\n\nexport const TitleAndSubtitle = Template.bind({});\nTitleAndSubtitle.storyName = \"Com título e subtítulo\";\nTitleAndSubtitle.args = {\n  ...OnlyTitle.args,\n  subtitle: \"Subtítulo do Tooltip\",\n};\n\nexport const PositionBottom = Template.bind({});\nPositionBottom.storyName = \"Posição abaixo do elemento alvo (padrão)\";\nPositionBottom.args = {\n  ...TitleAndSubtitle.args,\n};\n\nexport const PositionTop = Template.bind({});\nPositionTop.storyName = \"Posição acima do elemento alvo\";\nPositionTop.args = {\n  ...TitleAndSubtitle.args,\n  place: \"top\",\n};\n\nexport const PositionRight = Template.bind({});\nPositionRight.storyName = \"Posição à direita do elemento alvo\";\nPositionRight.args = {\n  ...TitleAndSubtitle.args,\n  place: \"right\",\n};\n\nexport const PositionLeft = Template.bind({});\nPositionLeft.storyName = \"Posição à esquerda do elemento alvo\";\nPositionLeft.args = {\n  ...TitleAndSubtitle.args,\n  place: \"left\",\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-tooltip",
+   "descricao": "O `br-tooltip` exibe uma dica rápida e contextual quando o usuário foca ou passa o mouse sobre um elemento.\n\nColoque o texto da dica em `text` ou no slot padrão, e vincule-o ao elemento acionador através de `target` ou colocando o acionador no slot `trigger`.\n\n```html\n<br-button id=\"btn-ajuda\" shape=\"circle\" aria-label=\"Ajuda\">?</br-button>\n<br-tooltip target=\"#btn-ajuda\" text=\"Clique para obter informações\"></br-tooltip>\n```\n\n### Quando usar\n\n- Esclarecer o significado de botões que usam apenas ícones ou rótulos abreviados.\n\n### Quando evitar\n\n- Informações essenciais que todos os usuários precisam ler imediatamente: exiba como texto visível na página.\n- Conteúdos longos com links clicáveis: use `br-message` ou diálogo.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/tooltip?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string | null",
+     "padrao": "null",
+     "descricao": "Nome acessível do popover. Quando omitido, usa o rótulo derivado do estado visual."
+    },
+    {
+     "nome": "position",
+     "tipo": "TooltipPosition",
+     "padrao": "'top'",
+     "descricao": "Posição do tooltip em relação ao acionador. Valores inválidos usam `top`."
+    },
+    {
+     "nome": "type",
+     "tipo": "TooltipType",
+     "padrao": "'standard'",
+     "descricao": "Tipo do tooltip: 'standard' (simples) ou 'popover' (mais rico, com fechamento por interação). Valores inválidos usam `standard`."
+    },
+    {
+     "nome": "interaction",
+     "tipo": "'hover' | 'click'",
+     "padrao": "'hover'",
+     "descricao": "Modo de interação para exibição do tooltip: 'hover' ou 'click'. Valores inválidos usam `hover`."
+    },
+    {
+     "nome": "density",
+     "tipo": "TooltipDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "state",
+     "tipo": "TooltipState",
+     "padrao": "'info'",
+     "descricao": "Estado visual do tooltip: 'info', 'warning', 'error', 'danger' ou 'success'. Valores inválidos usam `info`."
+    },
+    {
+     "nome": "is-auto-visible",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Exibe automaticamente sem interação quando true; caso contrário, depende do acionador."
+    },
+    {
+     "nome": "match-trigger-width",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Faz o conteúdo acompanhar a largura do acionador enquanto estiver visível.\nO valor padrão `false` preserva a largura determinada pelo conteúdo."
+    },
+    {
+     "nome": "show-delay",
+     "tipo": "number | null",
+     "padrao": "null",
+     "descricao": "Atraso em milissegundos antes de exibir. Valores negativos usam `0`."
+    },
+    {
+     "nome": "hide-delay",
+     "tipo": "number | null",
+     "padrao": "null",
+     "descricao": "Atraso em milissegundos antes de ocultar. Valores negativos usam `0`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "trigger",
+     "descricao": "Slot para o elemento que aciona a exibição do tooltip."
+    },
+    {
+     "nome": "content",
+     "descricao": "Slot para o conteúdo exibido no tooltip."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brDidOpen",
+     "descricao": "Emitido quando o tooltip abre."
+    },
+    {
+     "nome": "brDidClose",
+     "descricao": "Emitido quando o tooltip fecha."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

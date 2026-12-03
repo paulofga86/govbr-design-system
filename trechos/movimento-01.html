@@ -1,0 +1,149 @@
+<div class="d-flex" style="gap: 3rem;">
+  <div>
+    <p class="label mb-2x">Atenuação</p>
+    <div class="br-radio">
+      <input id="ease" type="radio" name="easing" value="ease" checked="checked"/>
+      <label for="ease">Ease</label>
+    </div>
+    <div class="br-radio">
+      <input id="ease-in" type="radio" name="easing" value="ease-in"/>
+      <label for="ease-in">Ease-in</label>
+    </div>
+    <div class="br-radio">
+      <input id="ease-out" type="radio" name="easing" value="ease-out"/>
+      <label for="ease-out">Ease-out</label>
+    </div>
+    <div class="br-radio">
+      <input id="ease-in-out" type="radio" name="easing" value="ease-in-out"/>
+      <label for="ease-in-out">Ease-in-out</label>
+    </div>
+    <div class="br-radio">
+      <input id="linear" type="radio" name="easing" value="linear"/>
+      <label for="linear">Linear</label>
+    </div>
+  </div>
+  <div>
+    <p class="label mb-2x">Duração</p>
+    <div class="br-radio">
+      <input id="very-fast" type="radio" name="duration" value="very-fast"/>
+      <label for="very-fast">Muito rápido</label>
+    </div>
+    <div class="br-radio">
+      <input id="fast" type="radio" name="duration" value="fast"/>
+      <label for="fast">Rápido</label>
+    </div>
+    <div class="br-radio">
+      <input id="moderate" type="radio" name="duration" value="moderate" checked="checked"/>
+      <label for="moderate">Moderado</label>
+    </div>
+    <div class="br-radio">
+      <input id="slow" type="radio" name="duration" value="slow"/>
+      <label for="slow">Lento</label>
+    </div>
+    <div class="br-radio">
+      <input id="very-slow" type="radio" name="duration" value="very-slow"/>
+      <label for="very-slow">Muito lento</label>
+    </div>
+  </div>
+</div>
+<button class="br-button primary my-3x" type="button" id="trigger">Clique para ver a animação
+</button>
+<div class="bg-gray-10" id="target">
+  <div class="p-2x">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, iure earum. Eaque illum, ducimus qui aperiam voluptas saepe quis ab magnam placeat architecto expedita iusto facere praesentium et eligendi laborum.</div>
+</div>
+<style>
+  @keyframes slideDown {
+    from { height: 0; }
+    to   { height: var(--target-height); }
+  }
+  @keyframes slideUp {
+    from { height: var(--target-height); }
+    to   { height: 0; }
+  }
+  
+  /* Estado aberto/fechado */
+  #target.opening {
+    overflow: hidden;
+    animation-name: slideDown;
+    animation-fill-mode: forwards;
+  }
+  #target.closing {
+    overflow: hidden;
+    animation-name: slideUp;
+    animation-fill-mode: forwards;
+  }
+  
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const trigger = document.getElementById("trigger");
+    const target  = document.getElementById("target");
+  
+    // Retorna arrays de classes válidas lendo os radios do DOM
+    function getValidClasses() {
+      const easingOptions   = Array.from(document.querySelectorAll('input[name="easing"]')).map(r => r.value);
+      const durationOptions = Array.from(document.querySelectorAll('input[name="duration"]')).map(r => r.value);
+      return { easingOptions, durationOptions };
+    }
+  
+    // Aplica classes de easing e duração com base nos valores selecionados
+    function updateClasses() {
+      const { easingOptions, durationOptions } = getValidClasses();
+  
+      // Remove apenas classes de easing/duração atuais
+      target.classList.forEach(cls => {
+        if (easingOptions.includes(cls) || durationOptions.includes(cls)) {
+          target.classList.remove(cls);
+        }
+      });
+  
+      // Pega os selecionados e aplica
+      const easingChecked   = document.querySelector('input[name="easing"]:checked');
+      const durationChecked = document.querySelector('input[name="duration"]:checked');
+  
+      if (easingChecked)   target.classList.add(easingChecked.value);
+      if (durationChecked) target.classList.add(durationChecked.value);
+    }
+  
+    // Inicializa classes
+    updateClasses();
+  
+    // Atualiza ao trocar radios
+    document.querySelectorAll('input[name="easing"], input[name="duration"]').forEach(radio => {
+      radio.addEventListener("change", updateClasses);
+    });
+  
+    // Como o texto já começa visível, inicializamos como aberto
+    let isOpen = true;
+  
+    trigger.addEventListener("click", () => {
+      const height = target.scrollHeight + "px";
+      target.style.setProperty("--target-height", height);
+  
+      if (isOpen) {
+        // Primeira vez → fecha
+        target.classList.remove("opening");
+        target.classList.add("closing");
+        isOpen = false;
+      } else {
+        // Depois alterna para abrir
+        target.classList.remove("closing");
+        target.classList.add("opening");
+        isOpen = true;
+      }
+  
+      // Garante que easing/duração atuais estejam aplicadas
+      updateClasses();
+    });
+  
+    // Opcional: reset para auto após fim da animação
+    target.addEventListener("animationend", (e) => {
+      if (e.animationName === "slideDown") {
+        target.style.height = "auto";
+      }
+      if (e.animationName === "slideUp") {
+        target.style.height = "0";
+      }
+    });
+  });
+</script>

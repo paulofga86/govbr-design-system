@@ -1,0 +1,326 @@
+{
+ "id": "upload",
+ "tipo": "componente",
+ "titulo": "Upload (Envio de Arquivos)",
+ "resumo": "O componente Upload é geralmente usado dentro de formulários, mas pode eventualmente ser também utilizado como um componente isolado.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/upload",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Upload</em> é um componente que permite ao usuário selecionar um ou mais arquivos e os enviar por meio de um servidor de aplicação.</p>\n<hr />\n<h2>Uso</h2>\n<p>O componente <em>Upload</em> é geralmente usado dentro de formulários, mas pode eventualmente ser também utilizado como um componente isolado.</p>\n<hr />\n<h2>Tom e voz</h2>\n<p>O texto do <em>placeholder</em> e o ícone ilustrativo (fa-upload) são únicos e não podem ser alterados. Já o texto do <em>label</em> deve ser claro, objetivo e informativo seguindo o seguinte padrão: \"Envio de arquivos\", \"Envio de vídeos\", \"Envio de imagens\", \"Envio de documentos\" e assim por diante. Se houver algum motivo especial que justifique a alteração desse padrão a equipe de design responsável pelo <em>Design System</em> deverá ser consultada.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>A seguir é ilustrada a relação de componentes utilizados na construção do componente <em>upload</em>.</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td><em>Label</em> ou rótulo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Superfície (Área de Transferência)</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Ícone Subir Arquivo/<em>Upload</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/iconografia\">Fundamento Iconografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td><em>Placeholder</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td><em>Message</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/message?tab=designer\">Componente Message</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td><em>List</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/list?tab=designer\">Componente List</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Texto auxiliar</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>8</td>\n<td><em>Loading</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/loading?tab=designer\">Componente Loading</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Adição de Arquivos</h3>\n<p>O componente <em>upload</em> serve para o usuário enviar arquivos solicitados pelo sistema e isto pode ser realizado de duas maneiras distintas:</p>\n<ol>\n<li>\n<p>Clicando no componente para acessar a janela de arquivos do sistema operacional;</p>\n</li>\n<li>\n<p>Arrastando os arquivos diretamente para a superfície (área de transferência) do componente.</p>\n</li>\n</ol>\n<p>Neste último caso, a cor da borda do componente muda para verde quando o usuário arrasta o <em>mouse</em> (<em>dragging</em>) com os arquivos selecionados corretamente para a área tracejada. Veja a figura a seguir:</p>\n<p>Se o usuário soltar os arquivos na área correta (ou se ele clicar na área tracejada e selecionar os arquivos desejados) o processo de transferência se inicia e o ícone de <em>loading</em> é mostrado durante o tempo de transferência dos arquivos.</p>\n<p>Após a conclusão da transferência, uma lista com os nomes dos arquivos e seus respectivos tamanhos é disponibilizada logo abaixo do componente <em>upload</em>.</p>\n<p><strong>Atenção:</strong> a lista permite que o usuário possa excluir os arquivos que desejar antes que sejam submetidos para o servidor. O usuário pode ainda clicar no nome do arquivo para abri-lo no seu sistema operacional.</p>\n<h3>2. Selecionar ou Arrastar arquivos</h3>\n<p>O componente <em>upload</em> deve disponibilizar o recurso de arrastar arquivos. Esta funcionalidade deve ser informada ao usuário na mensagem abaixo do campo.</p>\n<h3>3. Mensagem de erro</h3>\n<p>Nos casos em que os arquivos não atendam aos requisitos desejados uma mensagem de erro é apresentada ao usuário.</p>\n<p>Se o usuário mover ou selecionar vários arquivos e um deles não estiver de acordo com o requisito, uma mensagem de erro é apresentada para este arquivo. Os arquivos que estiverem válidos serão aceitos normalmente.</p>\n<p><strong>Atenção:</strong> qualquer tipo de erro como: formato inválido, tamanho excessivo, envio não concluído, etc, deverá ser tratado com <em>feedbacks</em> de mensagens do sistema (consultar diretrizes desse componente).</p>\n<h3>4. Truncamento de texto</h3>\n<p>Nos casos em que o nome do arquivo seja maior que o espaço destinado a ele, deve-se truncar a parte do nome que exceda o espaço definido.</p>\n<p>Veja a imagem a seguir:</p>\n<p><strong>Atenção:</strong> é recomendável o uso de <em>tooltips</em> para apresentar ao usuário o texto completo que foi truncado.</p>\n<h3>5. Envio de 1 arquivo</h3>\n<p>Se o <em>site</em>/sistema permitir o envio de apenas um único arquivo, o <em>label</em> do componente deverá ser alterado para <em>\"Envio de arquivo\"</em> e o <em>placeholder</em> para <em>\"Selecione o arquivo\"</em> (ou variações).</p>\n<p>Nesse caso, o usuário não conseguirá selecionar mais de um arquivo para ser enviado. Se arrastar mais de um arquivo, o componente não aceitará a ação e retornará uma mensagem ao usuário deixando claro que só será permitido realizar <em>upload</em> de um único arquivo.</p>\n<p><strong>Atenção:</strong> se o usuário já enviou um arquivo para a lista e tentar enviar outro, o arquivo mais recente substituirá o mais antigo. Uma mensagem de alerta do sistema deve manter o usuário informado sobre este comportamento.</p>\n<h3>6. Resolução de 4 colunas</h3>\n<p>Em resoluções maiores que 4 colunas o componente <em>Upload</em> não sofre qualquer transformação, mas ao se atingir a resolução de 4 colunas o componente <em>Upload</em> terá sua largura adequada para esta resolução de tela.</p>\n<p>Nestes tipos de dispositivos, não há o recurso de arrastar arquivo, portanto, a única forma do usuário enviar arquivos é por meio do clique no componente <em>upload</em> (ou toque, nos casos de dispositivos <em>mobile</em>).</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size Token</th>\n<th>Weight Token</th>\n<th>Text-transform</th>\n<th>Outros Estilos</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>Label</em></td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n<td>uppercase</td>\n<td>-</td>\n</tr>\n<tr>\n<td><em>Placeholder</em></td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n<td>uppercase</td>\n<td><code>font-style:</code> italic</td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>ícone</th>\n<th>Size Token</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Upload</td>\n<td><i class=\"fas fa-upload\"></i></td>\n<td><code>--icon-size-lg</code></td>\n<td>fa-upload</td>\n</tr>\n<tr>\n<td>Ícone Excluir</td>\n<td><i class=\"fas fa-trash-alt\"></i></td>\n<td><code>--icon-size-sm</code></td>\n<td>fa-trash-alt</td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>Label</em></td>\n<td>text color</td>\n<td><code>--gray-80</code></td>\n</tr>\n<tr>\n<td><em>Placeholder</em></td>\n<td>text color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Ícone Upload</td>\n<td>icon</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Ícone Excluir</td>\n<td>icon</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td><em>container</em></td>\n<td>background-color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td><em>container</em> (borda)</td>\n<td>background-color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td><em>container</em> (borda-sucesso)</td>\n<td>background-color</td>\n<td><code>--green-cool-vivid-50</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>width</td>\n<td>550px</td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>padding-left / padding-right</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>padding-top / padding-bottom</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Superfície</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Message</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Texto Auxiliar</td>\n<td>margin-bottom</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Ícone Upload</td>\n<td>margin-right</td>\n<td><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td><em>Placeholder</em></td>\n<td>margin-left</td>\n<td><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td><em>Loading</em></td>\n<td>margin-top</td>\n<td><code>--spacing-scale-base</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Superfície</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>border</td>\n<td><code>--surface-border-dashed-sm</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Upload</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p><em>Uploads</em> podem ser acessados via navegação por teclado, por meio da tecla <code>Tab</code>, e acionados por meio das teclas <code>Enter</code> ou <code>Space</code>;</p>\n</li>\n<li>\n<p>Quando exibir a lista dos arquivos carregados, o usuário poderá acessá-la por meio da tecla <code>Tab</code> ou setas direcionais <code>arrowUp</code> e <code>arrowDown</code>;</p>\n</li>\n<li>\n<p>Na lista de arquivos carregados o usuário também pode acessar via tecla <code>Tab</code>, o botão excluir presente em cada item, e acioná-los com a tecla <code>Enter</code> ou <code>Space</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Utilize rótulos (<em>labels</em>) claros e descritivos para que o usuário compreenda o propósito do campo de texto;</p>\n</li>\n<li>\n<p>Identifique as mensagens de <em>feedback</em> (informação, sucesso, alerta e erro) associadas ao <em>upload</em> e exibidas pelas tecnologias assistivas.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Utilize a <em>tag</em> semântica <code>&lt;input type=\"file\"/&gt;</code> para construção do componente <em>upload</em>;</p>\n</li>\n<li>\n<p>É importante associar - por meio do código - o botão excluir ao nome do arquivo carregado, para que o usuário entenda qual arquivo será removido.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/file-uploader/accessibility\">Carbon Design System</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-upload",
+      "Container do componente"
+     ],
+     [
+      "class",
+      "string",
+      "upload-label",
+      "Label do componente"
+     ],
+     [
+      "class",
+      "string",
+      "upload-input",
+      "Entrada de arquivo(s)"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "multiple",
+      "atributo",
+      "",
+      "Incluir múltiplos arquivos. Aplicar em upload-input"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Estados",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Desativado",
+      "disabled",
+      ""
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const uploadList = []\n\nfunction uploadTimeout() {\n  return new Promise((resolve) => {\n    // Colocar aqui um upload para o servidor e retirar o timeout\n    return setTimeout(resolve, 3000)\n  })\n}\n\nfor (const brUpload of window.document.querySelectorAll('.br-upload')) {\n  uploadList.push(new core.BRUpload('br-upload', brUpload, uploadTimeout))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-upload input {\n  display: none;\n}\n.br-upload .upload-button {\n  --button-radius: 100em;\n  --button-xsmall: 24px;\n  --button-small: 32px;\n  --button-medium: 40px;\n  --button-large: 48px;\n  --button-size: var(--button-medium);\n  align-items: center;\n  background-color: transparent;\n  border: 0;\n  border-radius: var(--button-radius);\n  color: var(--interactive);\n  cursor: pointer;\n  display: inline-flex;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-semi-bold);\n  height: var(--button-size);\n  justify-content: center;\n  overflow: hidden;\n  padding: 0 var(--spacing-scale-3x);\n  position: relative;\n  text-align: center;\n  vertical-align: middle;\n  white-space: nowrap;\n  width: auto;\n  border: var(--surface-width-sm) dashed var(--interactive);\n  border-radius: var(--surface-rounder-sm);\n  display: block;\n  font-size: var(--font-size-scale-base);\n  font-style: italic;\n  font-weight: var(--font-weight-regular);\n  margin-top: var(--spacing-scale-half);\n  max-width: 550px;\n  min-height: var(--button-size);\n  padding-left: var(--spacing-scale-2x);\n  padding-right: var(--spacing-scale-2x);\n  text-align: left;\n  width: 100%;\n}\n.br-upload .upload-button .svg-inline--fa,\n.br-upload .upload-button .fa,\n.br-upload .upload-button .fab,\n.br-upload .upload-button .fad,\n.br-upload .upload-button .fal,\n.br-upload .upload-button .far,\n.br-upload .upload-button .fas {\n  margin-right: var(--spacing-scale-base);\n}\n.br-upload .upload-list {\n  max-width: 550px;\n  position: relative;\n}\n.br-upload .upload-list .content {\n  align-self: center;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  width: 70%;\n}\n.br-upload .upload-list .support {\n  align-items: center;\n  display: flex;\n}\n.br-upload .br-tooltip {\n  max-width: 93%;\n}\n.br-upload .upload-button:disabled {\n  cursor: not-allowed;\n}\n.br-upload .upload-button:not(:disabled) {\n  --focus-offset: var(--spacing-scale-half);\n}\n.br-upload .upload-button:not(:disabled):focus {\n  outline: none;\n}\n.br-upload .upload-button:not(:disabled).focus-visible, .br-upload .upload-button:not(:disabled):focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-upload .upload-button:not(:disabled):not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-upload .upload-button:not(:disabled):not(:disabled):active {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n.br-upload .upload-button.active, .br-upload .upload-button.is-active, .br-upload .upload-button[active] {\n  --hover: var(--hover-dark);\n  background-color: var(--active);\n  color: var(--color-dark);\n}\n.br-upload .upload-button.loading {\n  color: transparent !important;\n  cursor: progress;\n}\n.br-upload .upload-button.loading:not(:disabled):hover {\n  background-image: none;\n}\n.br-upload .upload-button.loading::before {\n  border-color: var(--interactive) var(--interactive) transparent;\n  border-style: solid;\n}\n.br-upload .upload-button.loading.primary::before, .br-upload .upload-button.loading.danger::before, .br-upload .upload-button.loading.success::before, .br-upload .upload-button.loading.info::before {\n  border-color: var(--background) var(--background) transparent;\n}\n.br-upload.success .upload-button, .br-upload[data-success] .upload-button {\n  border-color: var(--success);\n}\n.br-upload.danger .upload-button, .br-upload[data-danger] .upload-button {\n  border-color: var(--danger);\n}\n.br-upload.warning .upload-button, .br-upload[data-warning] .upload-button {\n  border-color: var(--warning);\n}\n.br-upload.info .upload-button, .br-upload[data-info] .upload-button {\n  border-color: var(--info);\n}\n.br-upload.dragging .upload-button {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n\n/*# sourceMappingURL=upload.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import BRTooltip from '../../components/tooltip/tooltip'\n/** Classe para instanciar um objeto BRUpload */\nclass BRUpload {\n  /**\n   * @param {*} name nome do componente\n   * @param {*} component componente\n   * @param {*} uploadFiles  promisse de status do upload\n   */\n  constructor(name, component, uploadFiles) {\n    this.name = name\n    this.component = component\n    this._inputElement = this.component.querySelector('.upload-input')\n    this._fileList = this.component.querySelector('.upload-list')\n    this._btnUpload = this.component.querySelector('.upload-button')\n    this._label = this.component.querySelector('label')\n    this._textHelp = document.querySelector('.text-base')\n    this._fileArray = []\n    this._uploadFiles = uploadFiles\n    this._setBehavior()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    if (this._inputElement) {\n      const button = document.createElement('button')\n      button.className = 'upload-button'\n      button.setAttribute('type', 'button')\n      button.setAttribute('aria-hidden', 'true')\n      if (this._inputElement.getAttribute('multiple'))\n        button.innerHTML = '<i class=\"fas fa-upload\" aria-hidden=\"true\"></i><span>Selecione o(s) arquivo(s)</span>'\n      else button.innerHTML = '<i class=\"fas fa-upload\" aria-hidden=\"true\"></i><span>Selecione o arquivo</span>'\n\n      this.component.append(this._label)\n      this.component.append(this._inputElement)\n      this.component.appendChild(button)\n      this.component.append(this._fileList)\n      this._btnUpload = this.component.querySelector('.upload-button')\n      this._btnUpload.addEventListener(\n        'click',\n        () => {\n          this._clickUpload()\n        },\n        false\n      )\n      if (this.component.getAttribute('disabled')) {\n        button.setAttribute('disabled', 'disabled')\n        const message = document.createElement('span')\n        message.classList.add('feedback', 'warning', 'mt-1')\n        message.setAttribute('role', 'alert')\n        message.innerHTML = '<i class=\"fas fa-exclamation-triangle\" aria-hidden=\"true\"></i>Upload desabilitado'\n        this.component.after(message)\n      }\n\n      this._fileArray = Array.from(this._inputElement.files)\n      this._inputElement.addEventListener(\n        'change',\n        (event) => {\n          this._handleFiles(event)\n        },\n        false\n      )\n    }\n\n    this._setDragAndDropBehavior()\n  }\n\n  /**\n   * Define comportamento de arrastar(drag) e posicionar(drop)\n   * @private\n   */\n  _setDragAndDropBehavior() {\n    const uploadButton = this.component.querySelector('.upload-button')\n\n    ;['dragenter', 'dragover', 'dragleave', 'drop'].forEach((eventName) => {\n      uploadButton.addEventListener(eventName, this._preventDefaults)\n    })\n    ;['dragenter', 'dragover'].forEach((eventName) => {\n      uploadButton.addEventListener(eventName, this._hightLight.bind(this))\n    })\n    ;['dragleave', 'drop'].forEach((eventName) => {\n      uploadButton.addEventListener(eventName, this._unHightLight.bind(this))\n    })\n\n    uploadButton.addEventListener('drop', this._handleDrop.bind(this))\n  }\n\n  /**\n   * Evita os eventos padrao e propagação de evento\n   * @private\n   * @param {event} event - referencia ao evento\n   */\n  _preventDefaults(event) {\n    event.preventDefault()\n    event.stopPropagation()\n  }\n\n  _hightLight() {\n    this.component.classList.add('dragging')\n  }\n\n  _unHightLight() {\n    this.component.classList.remove('dragging')\n  }\n\n  /**\n   * Ação de posicionar (drop)\n   * @private\n   * @param {event} event - referencia ao evento\n   */\n  _handleDrop(event) {\n    this.component.classList.remove('dragging')\n    const dt = event.dataTransfer\n    const { files } = dt\n    this._handleFiles(files)\n  }\n\n  /**\n   * Testa se o objeto que disparou a ação está desabilitado\n   * @private\n   * @param {event} event - referencia ao evento\n   */\n  _isDisabled(event) {\n    const isDisabled = event.target.getAttribute('disabled')\n    if (isDisabled) {\n      return true\n    } else {\n      return false\n    }\n  }\n\n  /**\n   * Simula ação de clicar no input\n   * @private\n   */\n  _clickUpload() {\n    this._inputElement.click()\n  }\n\n  /**\n   * Limpa mensagem de feedback\n   * @private\n   */\n  _removeMessage() {\n    for (const message of this.component.querySelectorAll('.feedback')) {\n      message.parentNode.removeChild(message)\n      message.innerHTML = ''\n    }\n  }\n\n  /**\n   * Remove mensagem de estado\n   * @private\n   */\n  _removeStatus() {\n    const remStatus = ['danger', 'warning', 'info', 'success']\n    remStatus.forEach((el) => {\n      if (this.component.dataset.hasOwnProperty(el)) this.component.removeAttribute(`data-${el}`)\n    })\n  }\n\n  /**\n   * Define mensagem de feedback\n   * @private\n   * @param {string} status - estados: danger / info / success / warning\n   */\n  _feedback(status, text) {\n    const icone = `<i class=\"fas fa-times-circle\" aria-hidden=\"true\"></i>${text}`\n    const dataStatus = `data-${status}`\n    const message = document.createElement('div')\n    message.classList.add('feedback', status, 'mt-1')\n    message.setAttribute('role', 'alert')\n    message.setAttribute('aria-live', 'assertive')\n    message.setAttribute('aria-label', text)\n    switch (status) {\n      case 'danger':\n        message.innerHTML = icone\n        break\n      case 'info':\n        message.innerHTML = icone.replace('fa-times-circle', 'fa-info-circle')\n        break\n      case 'success':\n        message.innerHTML = icone.replace('fa-times-circle', 'fa-check-circle')\n        break\n      case 'warning':\n        message.innerHTML = icone.replace('fa-times-circle', 'fa-exclamation-triangle')\n        break\n      default:\n        message.innerHTML = ''\n    }\n    this._removeStatus()\n    this.component.setAttribute(dataStatus, dataStatus)\n    this._fileList.before(message)\n  }\n\n  /**\n   * Adiciona arquivos a lista\n   * @private\n   * @param {File[]} files - lista de arquivos\n   */\n  _concatFiles(files) {\n    const newFiles = !files.length ? Array.from(this._inputElement.files) : Array.from(files)\n    this._fileArray = this._fileArray.concat(newFiles)\n  }\n\n  /**\n   * Adiciona arquivos a lista\n   * @private\n   * @param {File[]} files - lista de arquivos\n   */\n  _handleFiles(files) {\n    this._removeMessage()\n    if (!this._inputElement.multiple && files.length > 1) {\n      this._feedback('danger', 'É permitido o envio de somente 1 arquivo.')\n    } else if (!this._inputElement.multiple && this._fileArray.length > 0) {\n      this._fileArray = []\n      this._concatFiles(files)\n      this._updateFileList()\n      this._feedback('warning', 'O arquivo enviado anteriormente foi substituído')\n    } else {\n      this._concatFiles(files)\n      this._updateFileList()\n    }\n  }\n\n  /**\n   * Atualiza lista de arquivos eliminando redundâncias\n   * @private\n   */\n  _updateFileList() {\n    this._removeStatus()\n    if (this.component.nextElementSibling === this._textHelp) {\n      this._textHelp.style.display = 'none'\n    }\n    if (!this._fileArray.length) {\n      this._fileList.innerHTML = ''\n      if (this.component.nextElementSibling === this._textHelp) {\n        this._textHelp.style.display = ''\n      }\n    } else {\n      this._fileList.innerHTML = ''\n\n      for (let i = 0; i < this._fileArray.length; i++) {\n        if ('nowait' in this._fileArray[i]) {\n          if (this._fileArray[i].nowait) {\n            this._renderItem(i)\n          }\n        } else if (!this._fileArray[i].requested) {\n          this.uploadLoading()\n          this.uploadingFile(i)\n        }\n      }\n    }\n  }\n\n  /**\n   * Mostra mensagem de carregamento\n   * @private\n   */\n  uploadLoading() {\n    const loading = document.createElement('div')\n    const carga = document.createElement('span')\n    carga.classList.add('cargas')\n    carga.innerText = 'Carregando...'\n    loading.setAttribute('sm', '')\n    loading.classList.add('my-3')\n    loading.setAttribute('loading', '')\n    loading.appendChild(carga)\n    this._fileList.appendChild(loading)\n  }\n\n  /**\n   * Faz upload de arquivo na posição definida\n   * @private\n   * @param {Number} position - numero do ínidice da posição\n   */\n  uploadingFile(position) {\n    if (this._uploadFiles) {\n      this._fileArray[position].requested = true\n      this._uploadFiles().then(() => {\n        this._fileArray[position].nowait = true\n        this._updateFileList()\n      })\n    }\n  }\n\n  /**\n   * Renderiza item na posição definida\n   * @private\n   * @param {Number} position - numero do ínidice da posição\n   */\n  _renderItem(position) {\n    const li = document.createElement('div')\n    li.className = 'br-item d-flex'\n    this._fileList.appendChild(li)\n    li.innerHTML = ''\n    const name = document.createElement('div')\n    name.className = 'name'\n    li.appendChild(name)\n    this._fileList.appendChild(li)\n    const info = document.createElement('div')\n    info.className = 'content'\n    info.innerHTML = this._fileArray[position].name\n    this._alertAddItemA11y(info, this._fileArray[position].name)\n    const tooltip = document.createElement('div')\n    tooltip.classList.add('br-tooltip')\n    tooltip.setAttribute('role', 'tooltip')\n    tooltip.setAttribute('place', 'top')\n    tooltip.setAttribute('info', 'info')\n    const textTooltip = document.createElement('span')\n    textTooltip.classList.add('text')\n    textTooltip.setAttribute('role', 'tooltip')\n    textTooltip.innerHTML = this._fileArray[position].name\n\n    tooltip.appendChild(textTooltip)\n    li.appendChild(info)\n    li.appendChild(name)\n    li.appendChild(tooltip)\n    info.classList.add('text-primary-default', 'mr-auto')\n\n    const del = document.createElement('div')\n    del.className = 'support mr-n2'\n    const btndel = document.createElement('button')\n    const spanSize = document.createElement('span')\n    spanSize.className = 'mr-1'\n    spanSize.innerHTML = this._calcSize(this._fileArray[position].size)\n\n    del.appendChild(spanSize)\n    btndel.className = 'br-button'\n    btndel.type = 'button'\n    btndel.setAttribute('circle', '')\n\n    btndel.setAttribute('aria-label', 'apagar arquivo' + this._fileArray[position].name)\n    btndel.addEventListener(\n      'click',\n      (event) => {\n        this._removeFile(position, event)\n      },\n      false\n    )\n    const img = document.createElement('i')\n    img.className = 'fa fa-trash'\n    btndel.appendChild(img)\n    del.appendChild(btndel)\n    li.appendChild(del)\n    this._fileArray[position].nowait = true\n    const tooltipList = []\n    for (const brTooltip of this.component.querySelectorAll('.br-tooltip')) {\n      tooltipList.push(new BRTooltip('br-tooltip', brTooltip))\n    }\n  }\n\n  _alertAddItemA11y(elem, fileName) {\n    // elem.setAttribute('aria-label', 'adicionado na lista o arquivo' + fileName)\n    // elem.setAttribute('role', 'alert')\n  }\n\n  /**this.component.querySelector(\".br-tooltip\")\n   * Formata tamanho do arquivo\n   * @private\n   * @param {Number} nBytes - quantidade de bytes do arquivo\n   */\n  _calcSize(nBytes) {\n    if (nBytes < 1024) {\n      return `${nBytes} bytes`\n    }\n\n    let sOutput = ''\n    let aMultiples = ['KB', 'MB', 'GB', 'TB']\n    let nMultiple = 0\n    let nApprox = nBytes / 1024\n\n    while (nApprox >= 1 && nMultiple < aMultiples.length) {\n      sOutput = `${nApprox.toFixed(2)} ${aMultiples[nMultiple]}`\n      nApprox /= 1024\n      nMultiple++\n    }\n\n    return sOutput\n  }\n\n  /**\n   * Remove arquivo na posição definida\n   * @private\n   * @param {Number} index - numero do ínidice da posição\n   * @param {event} event - evento que disparou a ação\n   */\n  _removeFile(index, event) {\n    event.stopPropagation()\n    event.preventDefault()\n    this._removeStatus()\n    this._removeMessage()\n    this._fileArray.splice(index, 1)\n    this._updateFileList()\n\n    if (this._inputElement.multiple) this._inputElement.files = this._updateFileListItems(this._fileArray)\n    if (!this._inputElement.multiple) this._inputElement.value = ''\n  }\n\n  /**\n   * Atualiza arquivos da lista\n   * @private\n   * @param {File[]} files - lista de arquivos\n   */\n  _updateFileListItems(files) {\n    const fileInput = new ClipboardEvent('').clipboardData || new DataTransfer()\n    for (let i = 0, len = files.length; i < len; i++) fileInput.items.add(files[i])\n    return fileInput.files\n  }\n}\n\nexport default BRUpload",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Envio de 1 arquivo",
+    "arquivo": "upload-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Envio de vários arquivo",
+    "arquivo": "upload-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Upload com mensagem de feedback",
+    "arquivo": "upload-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Upload desabilitado",
+    "arquivo": "upload-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrUpload",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrUpload, { BrUploadProps } from \".\";\n\nexport default {\n  title: \"Formulários/Upload\",\n  component: BrUpload,\n  args: {\n    label: \"Rótulo do campo de upload\",\n    multiple: false,\n    buttonLabel: undefined,\n    helpText: undefined,\n    maxFiles: undefined,\n    hideMaxFilesMessage: undefined,\n    maxFileSize: undefined,\n    accept: undefined,\n  },\n  argTypes: {\n    label: { type: \"string\" },\n    helpText: { type: \"string\" },\n    buttonLabel: { type: \"string\" },\n  },\n} as Meta<BrUploadProps>;\n\nconst Template: Story<BrUploadProps> = (args) => <BrUpload {...args} />;\n\nexport const Simple = Template.bind({});\nSimple.storyName = \"Simples\";\n\nexport const Multiple = Template.bind({});\nMultiple.storyName = \"Múltiplo\";\nMultiple.args = {\n  multiple: true,\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-upload",
+   "descricao": "O `br-upload` gerencia a seleção e envio de arquivos em formulários, com suporte a arrastar e soltar (drag and drop).\n\nDefina os tipos aceitos em `accept` e permita múltiplos arquivos com `multiple`. Use a lista de arquivos para exibir o progresso e o botão de exclusão.\n\n```html\n<br-upload label=\"Enviar documento\" accept=\".pdf,.png,.jpg\" multiple></br-upload>\n```\n\nEm formulários HTML, o componente integra-se via `ElementInternals`, enviando a lista de arquivos no submit nativo.\n\n### Quando usar\n\n- Anexar comprovantes, fotos ou documentos em formulários.\n\n### Quando evitar\n\n- Campo de texto ou URL de arquivo remoto: use `br-input`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/upload?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "name",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do campo enviado no formulário."
+    },
+    {
+     "nome": "accept",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Tipos de arquivo permitidos (ex.: 'image/*')."
+    },
+    {
+     "nome": "capture",
+     "tipo": "'' | 'user' | 'environment'",
+     "padrao": "",
+     "descricao": "Sugere a câmera usada na captura de imagem ou vídeo. Valores inválidos são ignorados.\nO navegador pode ignorar a preferência conforme dispositivo e permissões."
+    },
+    {
+     "nome": "label",
+     "tipo": "",
+     "padrao": "'Envio de arquivo'",
+     "descricao": "Rótulo exibido acima do botão de upload."
+    },
+    {
+     "nome": "button-label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto do botão de seleção. Quando omitido, usa \"Selecione o arquivo\" ou,\ncom `multiple`, \"Selecione o(s) arquivo(s)\". O slot padrão tem precedência."
+    },
+    {
+     "nome": "upload-files",
+     "tipo": "string | IUploadFile[]",
+     "padrao": "[]",
+     "descricao": "Lista de arquivos já enviados (para edição ou pré-visualização).\nPode ser uma string JSON ou um array de objetos IUploadFile. Cada item deve ter `name` não vazio e `size` numérico não negativo opcional; itens inválidos são ignorados."
+    },
+    {
+     "nome": "existing-files",
+     "tipo": "string | IUploadFile[]",
+     "padrao": "",
+     "descricao": "Arquivos já existentes. Quando informada, tem precedência sobre `uploadFiles`.\nCada item deve ter `name` não vazio e `size` numérico não negativo opcional.\nUse JSON no atributo HTML ou um array por property binding."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita a interação com o componente."
+    },
+    {
+     "nome": "required",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Se verdadeiro, o input de upload é obrigatório antes que o formulário possa ser enviado."
+    },
+    {
+     "nome": "state",
+     "tipo": "BrFeedbackState",
+     "padrao": "",
+     "descricao": "Estado visual: 'info', 'warning', 'danger' ou 'success'. Valores inválidos não aplicam estado."
+    },
+    {
+     "nome": "feedback-state",
+     "tipo": "BrFeedbackState",
+     "padrao": "",
+     "descricao": "Estado de feedback. Quando informado, tem precedência sobre `state`."
+    },
+    {
+     "nome": "multiple",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Indica se o componente permite a seleção de múltiplos arquivos.\nQuando definido como `true`, o usuário pode selecionar mais de um arquivo para upload."
+    },
+    {
+     "nome": "min-files",
+     "tipo": "number",
+     "padrao": "0",
+     "descricao": "Quantidade mínima de arquivos, incluindo arquivos já enviados. Deve ser um inteiro não negativo; valores inválidos usam `0`."
+    },
+    {
+     "nome": "max-files",
+     "tipo": "number",
+     "padrao": "0",
+     "descricao": "Quantidade máxima de arquivos. Zero significa sem limite. Deve ser um inteiro não negativo; valores inválidos usam `0`."
+    },
+    {
+     "nome": "max-file-size",
+     "tipo": "number",
+     "padrao": "0",
+     "descricao": "Tamanho máximo permitido para cada arquivo, em bytes. Zero significa sem limite. Deve ser um inteiro não negativo; valores inválidos usam `0`."
+    },
+    {
+     "nome": "validator",
+     "tipo": "UploadValidator",
+     "padrao": "",
+     "descricao": "Regra síncrona ou assíncrona aplicada à lista de arquivos selecionados.\nO componente valida `File[]`, mas não envia arquivos nem interpreta a\nresposta do servidor."
+    },
+    {
+     "nome": "upload-handler",
+     "tipo": "UploadHandler",
+     "padrao": "",
+     "descricao": "Função assíncrona opcional fornecida pela aplicação para enviar cada arquivo.\n\nO componente fornece o arquivo, um `AbortSignal` e uma função de progresso,\nmas não conhece endpoint, autenticação nem formato de resposta."
+    },
+    {
+     "nome": "files",
+     "tipo": "FileList | null",
+     "padrao": "null",
+     "descricao": "Lista de arquivos selecionados, equivalente a `HTMLInputElement.files`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Conteúdo personalizado do botão de upload, com precedência sobre `buttonLabel` (use a prop para texto simples)."
+    },
+    {
+     "nome": "upload-list",
+     "descricao": "Permite customizar a área de listagem de arquivos. Se utilizado, substitui a lista padrão gerada pelo componente."
+    },
+    {
+     "nome": "label",
+     "descricao": "Rótulo customizado do upload. Quando utilizado, a prop `label` é ignorada."
+    },
+    {
+     "nome": "helper",
+     "descricao": "Texto auxiliar exibido abaixo da superfície de seleção."
+    },
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de validação, normalmente um `br-message`."
+    },
+    {
+     "nome": "loading",
+     "descricao": "Conteúdo exibido enquanto o handler fornecido pela aplicação envia um arquivo."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "selectedFilesChange",
+     "descricao": "Emitido quando a lista de arquivos selecionados muda."
+    },
+    {
+     "nome": "brRemove",
+     "descricao": "Evento emitido quando um arquivo da lista `uploadFiles` (externos) é removido pelo usuário.\nO objeto emitido contém os dados do arquivo removido."
+    },
+    {
+     "nome": "brUploadRemove",
+     "descricao": "Evento emitido quando um arquivo existente é removido."
+    },
+    {
+     "nome": "brUploadCancel",
+     "descricao": "Emitido quando o usuário fecha a caixa de seleção de arquivos sem escolher nada."
+    },
+    {
+     "nome": "brUploadValidationChange",
+     "descricao": "Emitido ao iniciar e concluir a validação customizada.\nO `detail` contém `validating`, `valid` e `message`."
+    },
+    {
+     "nome": "brUploadStart",
+     "descricao": "Emitido antes de o `uploadHandler` processar um arquivo."
+    },
+    {
+     "nome": "brUploadProgress",
+     "descricao": "Emitido quando o `uploadHandler` informa o progresso de um arquivo."
+    },
+    {
+     "nome": "brUploadSuccess",
+     "descricao": "Emitido quando o `uploadHandler` conclui um arquivo."
+    },
+    {
+     "nome": "brUploadError",
+     "descricao": "Emitido quando o `uploadHandler` falha ao enviar um arquivo."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

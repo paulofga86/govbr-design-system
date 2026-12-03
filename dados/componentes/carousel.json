@@ -1,0 +1,379 @@
+{
+ "id": "carousel",
+ "tipo": "componente",
+ "titulo": "Carousel (Carrossel)",
+ "resumo": "Use o carousel quando houver uma sequência de itens para exibir e um espaço de tela reduzido, permitindo que o usuário se concentre em um ou alguns itens por vez.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/carousel",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Carousel</em> é um componente que permite que vários conteúdos ocupem um único espaço na tela e que o usuário navegue por eles de forma sequencial e controlada.</p>\n<hr />\n<h2>Uso</h2>\n<p>Use o <em>carousel</em> quando houver uma sequência de itens para exibir e um espaço de tela reduzido, permitindo que o usuário se concentre em um ou alguns itens por vez.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>carousel</em> é composto por:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Palco (área de conteúdo)</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Botões de navegação</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Botões de reprodução</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Componente Button</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Indicador de páginas</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/step?tab=designer\">Componente Step</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Palco (Obrigatório)</h3>\n<p>Chamamos de <strong>palco</strong> toda a área que compreende o conteúdo apresentado pelo <em>carousel</em>. Os elementos do <em>carousel</em> podem estar externos à área do palco ou internos. Veja as imagens abaixo:</p>\n<p>É possível ainda a formatação de <em>carousels</em> híbridos, isto é, com elementos internos e externos ao palco. Confira a imagem a seguir:</p>\n<h4>Tipos de Conteúdo</h4>\n<p>O palco permite a exibição de qualquer tipo de conteúdo (imagens, textos, vídeos, componentes, etc.). Chamamos cada conteúdo exibido pelo <em>carousel</em> de <em>página</em>.</p>\n<p><strong>Atenção:</strong> mantenha a consistência visual e semântica entre as páginas apresentadas. Evite variações de dimensão e de tipo de conteúdo em uma mesmo <em>carousel</em>.</p>\n<p>O componente <em>carousel</em> é extremamente flexível ao conteúdo que apresenta e desta forma não existe um tamanho padrão. O <em>carousel</em> pode se adaptar totalmente a qualquer <em>layout</em>, porém, esteja atento ao comportamento do palco com os conteúdos apresentados em diferentes dispositivos e resoluções de telas para que não haja perda de informações relevantes, principalmente no caso de exibição de imagens e vídeos.</p>\n<p><strong>Atenção:</strong> crie variações da mesma imagem adaptadas para cada resolução de tela. Desta forma, há maior controle da informação apresentada quando o <em>site</em> for visualizado em diferentes resoluções.</p>\n<p>Para exibição de imagens com textos é importante estar atento ao contraste e à legibilidade. Verifique questões como cor, tamanho do corpo do texto e contraste com a cor ou imagem de fundo.</p>\n<h3>2. Botões de Navegação (Obrigatório)</h3>\n<p>Os botões de navegação (componentes <em>button</em> circular com ênfase terciária) permitem que o usuário possa navegar de forma sequencial pelo conteúdo do <em>carousel</em>.</p>\n<p><strong>Atenção:</strong> caso seja necessário a ênfase dos botões de navegação pode ser alterada para obter um maior destaque.</p>\n<p>Os botões de navegação podem estar localizados fora ou dentro do palco. Para cada um dos casos há um comportamento específico.</p>\n<h4>Botões de Navegação Localizados Fora da Área do Palco</h4>\n<p>Por padrão, os botões de navegação devem estar localizados fora da área do palco de conteúdo. Isso faz com que os botões sejam mais facilmente visíveis para o usuário.</p>\n<h4>Botões de Navegação Localizados Dentro da Área do Palco</h4>\n<p>Muitas vezes pode ser necessário economizar espaço na tela e nesses casos, uma alternativa é localizar os botões de navegação dentro da área do palco de conteúdo.</p>\n<p>Como nesses casos os botões de navegação podem ficar menos evidentes para o usuário um comportamento extra foi adicionado: <em>áreas de interação diferenciadas.</em></p>\n<p>O botão de navegação ocupa toda a altura do palco e o estado <em>hover</em> é acionado ao se passar o ponteiro do <em>mouse</em> em qualquer área do palco. Veja a imagem abaixo:</p>\n<p><em>Atenção:</em> em ambos os casos, disponha os botões sempre centralizados verticalmente com o palco e use botões com ícones de setas para indicar a direção da navegação.</p>\n<h3>3. Botões de Reprodução (Opcional)</h3>\n<p>Em alguns casos o <em>carousel</em> pode ser automático, isto é, executa a navegação do conteúdo de forma automática. Nestes casos, é importante oferecer ao usuário uma forma de interagir com o conteúdo, pausando-o e reproduzindo-o quando desejar. Disponibilize os botões de reprodução (componentes <em>button</em> circular com ênfase terciária) para esta finalidade.</p>\n<p>No estado normal do <em>carousel</em> os botões de reprodução devem ficar \"invisíveis\" para o usuário. Porém, ao passar o ponteiro do <em>mouse</em> sobre o conteúdo (<em>hover</em>) o botão de reprodução fica disponível para interação. Se o conteúdo estiver passando automaticamente, o botão <em>pause</em> fica disponível. Caso o <em>carousel</em> esteja pausado, o botão <em>play</em> fica disponível.</p>\n<p><em>Atenção:</em> o comportamento automático do <em>carousel</em> será tratado com detalhes mais adiante neste documento.</p>\n<h3>4. Indicador de Páginas (Obrigatório)</h3>\n<p>O <em>carousel</em> é definido por uma lista de conteúdo (páginas) em sequência. Cada passo na navegação possui uma correspondência no indicador de páginas (componente <em>step</em>).</p>\n<p>O indicador de páginas serve basicamente para:</p>\n<ol>\n<li>informar ao usuário quantas páginas há no <em>carousel</em>;</li>\n<li>qual a página está sendo mostrada pelo <em>carousel</em>.</li>\n</ol>\n<p>Opte pelos dois tipos possíveis de indicadores de páginas, conforme a necessidade:</p>\n<ol>\n<li>Simples;</li>\n<li>Textual.</li>\n</ol>\n<h4>Indicador de Páginas Simples</h4>\n<p>Formados pelo componente <em>step</em> simples. Cada indicador do <em>step</em> corresponde a um passo da navegação pelo conteúdo do <em>carousel</em>. Deve haver tantos indicadores de <em>step</em> quanto páginas de conteúdo. A página que está sendo apresentada no momento deve ser indicada pelo indicador do <em>step</em> ativo.</p>\n<p>Quando optar pela utilização do indicador de páginas dentro do palco, considere o recurso da superfície <em>overlay</em> já mencionado na seção <em>Tipos de Conteúdo</em>. Esta técnica ajudará a garantir o contraste entre o indicador de páginas e o conteúdo quando a imagem de fundo obtiver muitos elementos visuais.</p>\n<p><strong>Atenção:</strong> para oferecer uma melhor experiência ao usuário, utilize a dimensão do componente <em>step</em> que melhor se harmoniza com a resolução da tela e com as dimensões do <em>carousel</em>.</p>\n<h4>Indicador de Páginas Textual</h4>\n<p>O indicador de páginas textual é formado por dois números. O primeiro indica a página que está sendo apresentada e o segundo, a quantidade total de páginas que o <em>carousel</em> possui.</p>\n<p>Ao contrário do indicador de páginas simples, o indicador de páginas textual não pode ser aplicado dentro do palco de conteúdo. Mantenha-o sempre centralizado abaixo do palco de conteúdo, conforme a imagem abaixo:</p>\n<p><strong>Atenção:</strong> tenha em mente que a utilização do indicador de páginas no <em>carousel</em> é uma boa prática de usabilidade e sempre que possível deve ser utilizado.</p>\n<p>Para mais informações consulte o documento <a href=\"https://www.gov.br/ds/components/step?tab=designer\">Componentes &gt; Step</a>.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Navegação</h3>\n<p><em>Carousels</em> são componentes de navegação sequencial ou linear, pois cada página do conteúdo é mostrada na ordem em que foi criada no <em>carousel</em>.</p>\n<p>É possível também propor uma navegação em \"<em>looping</em>\". Neste caso, ao se atingir a última página do conteúdo o usuário voltará para a primeira página de forma linear.</p>\n<p><strong>Atenção:</strong> lembre-se de deixar os controles de navegação desabilitados quando for a primeira ou a última página do conteúdo. Exceto quando a navegação for em <em>looping</em>.</p>\n<h3>2. Navegação por Gestos</h3>\n<p>Em dispositivos <em>touch screen</em> a navegação deve ser acionada por gestos (<em>swipe</em>) sobretudo quando utilizada em dispositivos móveis. Nestes casos, o usuário deve deslizar o dedo e arrastar o conteúdo para a direita ou esquerda.</p>\n<p><strong>Atenção:</strong> ao implementar a navegação por gestos não é necessário utilizar os botões de navegação, porém é importante verificar o seu funcionamento com tecnologias assistivas como leitor de telas entre outras oferecendo sempre uma alternativa acessível para o usuário.</p>\n<h3>3. Reprodução Automática</h3>\n<p>O componente <em>carousel</em> também pode exibir os conteúdos de forma automática, alternando-os por um tempo determinado. Nesse caso, deve-se fornecer ao usuário botões que permitam o controle para pausar e reproduzir o movimento.</p>\n<p>Considere sempre o conteúdo exibido. Para conteúdos com muitos textos ou elementos interativos, considere uma duração compatível com o tempo que o usuário necessitará para assimilar o conteúdo. Estime quanto tempo um usuário médio pode levar para ler o texto e processar as imagens do conteúdo. Use três palavras por segundo como orientação.</p>\n<p>Não pare na última página. Use navegação em <em>looping</em> para reproduções automáticas.</p>\n<p><strong>Atenção:</strong> não utilize reprodução automática em dispositivos móveis porque torna a página mais lenta e, além disso, porque as páginas são curtas e os usuários geralmente rolam rapidamente para baixo. Portanto, quando o <em>carousel</em> mudar a página de conteúdo o usuário provavelmente estará olhando abaixo da dobra e não verá a mudança.</p>\n<p><strong>Não utilize reprodução automática se:</strong></p>\n<ul>\n<li>\n<p>Você não tem certeza se pode acertar a duração de tempo correta para que a maioria das pessoas leia e absorva o conteúdo. Às vezes, os carrosséis se movem muito rapidamente e os usuários não conseguem ler as informações, o que pode ser frustrante.</p>\n</li>\n<li>\n<p>o conteúdo se assemelha a anúncios. Os usuários são mais propensos a ignorar um item animado que se parece com um anúncio (se eles não estiverem com uma mentalidade de compras).</p>\n</li>\n</ul>\n<h3>4. Movimento</h3>\n<p>Ao navegar pelo conteúdo do <em>carousel</em> é necessário especificar a maneira como as páginas serão exibidas, isto é, o tipo de movimento que fará com que uma página entre e saia do palco.</p>\n<video controls width=\"320\" height=\"240\" controls type=\"video/mp4\">\n<source src=\"videos/carousel.mp4\" type=\"video/mp4\">\n</video>\n<p><em>Exemplo de movimentos na navegação no carousel</em></p>\n<p>Entendemos que as características do movimento, para se tornar harmônico e natural para o usuário, podem variar com o tamanho do <em>carousel</em> e com o tipo de conteúdo apresentado. Portanto, não deixe de testar os atributos de movimento que melhor se adaptem ao <em>carousel</em> projetado.</p>\n<p>Deixamos algumas dicas de <em>boas práticas</em> para auxiliar na escolha do movimento:</p>\n<ul>\n<li>\n<p>Opte pela <strong>transição slide</strong>, pois trata-se de uma transição de movimento pensada especificamente para o uso no <em>carousel</em>;</p>\n</li>\n<li>\n<p>Prefira movimentos de <strong>duração rápida</strong> (consulte a tabela de duração dos movimentos no <em>link</em> abaixo);</p>\n</li>\n<li>\n<p>Geralmente <em>easing</em> do tipo <em>easing-in-out</em> funciona bem, pois deixa os movimentos de transição das páginas mais naturais e orgânicas;</p>\n</li>\n</ul>\n<p>Para entender melhor os tipos de movimento, consulte o documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/movimento\">Fundamentos &gt; Movimento</a>.</p>\n<h3>5. Múltiplas Páginas</h3>\n<p>É possível exibir múltiplas páginas na área de conteúdo do <em>carousel</em>, ou seja, o palco pode exibir simultaneamente blocos de páginas de conteúdo.</p>\n<p>Tenha o cuidado de manter a consistência no espaçamento entre as páginas de conteúdo de cada bloco. Se possível, evite blocos com mais de três páginas.</p>\n<p>Nos <em>carousels</em> de múltiplas páginas, a navegação pelo conteúdo pode se dar por blocos de páginas ou por páginas individuais. Acompanhe as imagens abaixo:</p>\n<p>Em ambos os casos o indicador do <em>step</em> deve corresponder a cada passo na navegação, isto é, a cada clique nos botões de navegação.</p>\n<p><strong>Atenção:</strong> para um melhor aproveitamento da área na tela, em resoluções menores um <em>carousel</em> de múltiplas páginas pode se converter em um <em>carousel</em> simples e vice-versa.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Evite <em>carousel</em> para exibir apenas um conteúdo. Neste caso, prefira uma imagem estática.</p>\n</li>\n<li>\n<p>Evite exibir excesso de conteúdo em um mesmo <em>carousel</em>. É improvável que o usuário se envolva com mais do que cinco páginas. Mais do que isso pode se tornar cansativo.</p>\n</li>\n<li>\n<p>Indique sempre que possível quantas páginas estão presentes no <em>carousel</em> e onde o usuário está na progressão. Esta prática ajuda os usuários se sentirem no controle.</p>\n</li>\n<li>\n<p>Garanta que o conteúdo do <em>carousel</em> se adequará em qualquer resolução de tela. Escolha conteúdos que possam ser ajustados.</p>\n</li>\n<li>\n<p>Para <em>carousel</em> de exibição automática, observe se o tempo de exibição do conteúdo é suficiente para que o usuário consiga interagir (ler, compreender, preencher, etc.) com o conteúdo.</p>\n</li>\n<li>\n<p>Não utilize o <em>carousel</em> automático se não tem certeza se o usuário conseguirá compreender o conteúdo dentro do tempo especificado. Tenha em mente que se mal projetado, um <em>carousel</em> automático pode atrapalhar mais do que ajudar.</p>\n</li>\n<li>\n<p>Evite a reprodução automática em dispositivos móveis, pois nestes casos, o <em>carousel</em> deve ocupar uma grande espaço na tela e a reprodução automática pode se tornar estressante para certos usuários.</p>\n</li>\n<li>\n<p>É sempre uma boa ideia colocar qualquer informação importante que apareça em um <em>carousel</em> também em outro local na arquitetura da informação do <em>site</em>, para que as pessoas que não interajam com o <em>carousel</em> tenham uma chance de visualizá-la.</p>\n</li>\n<li>\n<p>Se houver uma hierarquia de importância entre os conteúdos do <em>carousel</em> posicione sempre o mais importante na primeira página, pois muitas pessoas não chegam a ver as últimas páginas do <em>carousel</em>.</p>\n</li>\n<li>\n<p>É bastante comum a aplicação de <em>carousels</em> no início da tela com imagens de grande impacto. Porém, tenha em mente que o uso do <em>carousel</em> é polêmico e gera grande discussão na <em>web</em>. <em>Nilsen/Norman Group</em>, os gurus da usabilidade, confirma em testes de uso que pessoas tem \"cegueira\" para conteúdos rotativos. A conversão é mínima e os <em>carousels</em> são frequentemente ignorados pelos usuários.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Spacing Scale Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Botões de navegação</td>\n<td><code>margin-right/left</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Indicador de páginas</td>\n<td><code>margin-top</code></td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Alinhamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Botões de navegação</td>\n<td><code>spacing-vertical</code></td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Indicador de páginas</td>\n<td><code>spacing-horizontal</code></td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n<tr>\n<td>Botões de reprodução</td>\n<td><code>spacing-vertical</code></td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Botões de reprodução</td>\n<td><code>spacing-horizontal</code></td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-center</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Botão de navegação (página anterior)</td>\n<td><i class=\"fas fa-angle-left\"></i></td>\n<td><code>–icon-size-base</code></td>\n<td><code>fa-angle-left</code></td>\n</tr>\n<tr>\n<td>Botão de navegação (página seguinte)</td>\n<td><i class=\"fas fa-angle-right\"></i></td>\n<td><code>–icon-size-base</code></td>\n<td><code>fa-angle-righ</code></td>\n</tr>\n<tr>\n<td>Botão de reprodução (Pause)</td>\n<td><i class=\"fas fa-pause\"></i></td>\n<td><code>–icon-size-base</code></td>\n<td><code>fa-pause</code></td>\n</tr>\n<tr>\n<td>Botão de reprodução (Play)</td>\n<td><i class=\"fas fa-play\"></i></td>\n<td><code>–icon-size-base</code></td>\n<td><code>fa-play</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Movimento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Movimento Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Página</td>\n<td>Transição</td>\n<td><code>slide</code></td>\n</tr>\n<tr>\n<td>Página</td>\n<td>Easing</td>\n<td><code>--animation-ease-in-out</code></td>\n</tr>\n<tr>\n<td>Página</td>\n<td>Duração</td>\n<td><code>--duration-fast</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Carousel</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Ofereça ao usuário navegação via teclado, com o uso das teclas <code>Tab</code> e <code>Shift + Tab</code>, assim como acionamento dos controles interativos por meio das teclas <code>Space</code> ou <code>Enter</code>;</p>\n</li>\n<li>\n<p>Garanta que o conteúdo do <em>carousel</em> se adequará em qualquer resolução de tela. Escolha conteúdos que possam ser ajustados;</p>\n</li>\n<li>\n<p>É sempre uma boa ideia colocar qualquer informação importante que apareça em um <em>carousel</em> também em outro local na arquitetura da informação do site, para que aqueles que não interajam com o <em>carousel</em> tenham a chance de visualizá-la;</p>\n</li>\n<li>\n<p>É bastante comum a aplicação de <em>carousels</em> no início da tela com imagens de grande impacto. Porém, tenha em mente que o uso do <em>carousel</em> é polêmico e gera grande discussão na web. Nilsen/Norman Group, os gurus da usabilidade, confirma em testes de uso que pessoas têm “cegueira” para conteúdos rotativos. A conversão é mínima e os <em>carousels</em> são frequentemente ignorados pelos usuários.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Para exibição de imagens com textos é importante estar atento ao contraste e à legibilidade. Verifique questões como cor, tamanho do corpo do texto e contraste com a cor ou imagem de fundo;</p>\n</li>\n<li>\n<p>Quando houver texto sobre uma imagem, considere utilizar uma superfície <strong>overlay</strong> entre a imagem de fundo e o texto para reforçar o contraste. Consulte o documento <a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamentos Visuais &gt; Superfície</a> para mais detalhes;</p>\n</li>\n<li>\n<p>Crie variações da mesma imagem adaptadas para cada resolução de tela. Desta forma, há maior controle da informação apresentada quando o site for visualizado em diferentes resoluções;</p>\n</li>\n<li>\n<p>Certifique-se que os botões de navegação e os botões de reprodução estejam claramente visíveis e funcionais;</p>\n</li>\n<li>\n<p>Em dispositivos <em>mobile</em> certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de <code>44px</code>;</p>\n</li>\n<li>\n<p>Sempre que possível, indique a quantidade de páginas do carousel e em que página o usuário se encontra;</p>\n</li>\n<li>\n<p>Tenha cuidado com a velocidade de transição entre as páginas. Para mais detalhes, cosulte <a href=\"https://www.gov.br/ds/fundamentos-visuais/movimento\">Fundamentos Visuais &gt; Movimento</a>;</p>\n</li>\n<li>\n<p>Não utilize reprodução automática em dispositivos móveis porque torna a página mais lenta e, além disso, porque as páginas são curtas e os usuários geralmente rolam a tela rapidamente para baixo;</p>\n</li>\n<li>\n<p>Não utilize a reprodução automática se você não tem certeza sobre qual é a duração de tempo correta. Se o <em>carousel</em> se mover muito rapidamente os usuários podem não conseguir ler as informações de forma adequada.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Certifique-se de que as imagens e vídeos do <em>carousel</em> estejam acessíveis, fornecendo textos alternativos com o atributo <code>alt</code> para as imagens e legendas para os vídeos.</p>\n</li>\n<li>\n<p>Recomenda-se usar a tag <code>&lt;picture&gt;</code> e <code>&lt;source&gt;</code> para um melhor controle do uso de imagens para diferentes resoluções de tela. Veja mais informações em <a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture\">MDN Web Docs - Tag Picture</a>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://guia-wcag.com/\">Guia WCAG</a></li>\n<li><a href=\"https://www.nngroup.com/articles/mobile-carousels/\">NN/Group</a></li>\n<li><a href=\"https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture\">MDN Web Docs - Tag Picture</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "br-carousel",
+      "classe",
+      "",
+      "container do componente"
+     ],
+     [
+      "carousel-button",
+      "classe",
+      "",
+      "container dos botões de navegação"
+     ],
+     [
+      "br-button carousel-btn-prev terciary circle",
+      "classe",
+      "",
+      "aplicado ao componente button - botão voltar"
+     ],
+     [
+      "br-button carousel-btn-next terciary circle",
+      "classe",
+      "",
+      "aplicado ao componente button - botão avançar"
+     ],
+     [
+      "carousel-stage",
+      "classe",
+      "",
+      "container do palco"
+     ],
+     [
+      "carousel-page",
+      "classe",
+      "",
+      "container das páginas"
+     ],
+     [
+      "carousel-step",
+      "classe",
+      "",
+      "container do component step"
+     ],
+     [
+      "br-step",
+      "classe",
+      "",
+      "componente step"
+     ],
+     [
+      "data-type",
+      "atributo(string)",
+      "simple",
+      "modificador do step (simple, text)"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "data-mobile-nav",
+      "atributo (boolean)",
+      "*omitido",
+      "aplicada ao container do componente, define se os botões de navegação serão visualidos no breakpoint mobile"
+     ],
+     [
+      "data-stage",
+      "atributo(string)",
+      "*omitido",
+      "aplicada ao container do componente, define as variantes do palco (in, out, hibw, hibh)"
+     ],
+     [
+      "data-circular",
+      "atributo (boolean)",
+      "true",
+      "habilita o carousel do tipo circular"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Elemento",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "active",
+      "atributo",
+      "estado da página atual (“carousel-page”) do palco"
+     ],
+     [
+      "disabled",
+      "atributo",
+      "visual do botão de navegação (“br-buton”) quando chega aos limites do palco (desabilita a ação do botão)"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const carouselList = []\nfor (const brCarousel of window.document.querySelectorAll('.br-carousel')) {\n  carouselList.push(new core.BRCarousel('br-carousel', brCarousel))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": "@charset \"UTF-8\";\n.br-carousel {\n  --carousel-button-margin: var(--spacing-scale-default);\n  --carousel-buton-icon-size: var(--–icon-size-base);\n  --carousel-step-height: 40px;\n  --carousel-step-progress-min-height: 32px;\n  --carousel-full-size: 100%;\n  --carousel-min-height: 400px;\n  --carousel-button-fix-height: 52px;\n  --carousel-button-fix-width: 100px;\n  --carousel-step-progress-background: transparent;\n  display: flex;\n  height: var(--carousel-full-size);\n  min-height: var(--carousel-min-height);\n  position: relative;\n  width: var(--carousel-full-size);\n}\n.br-carousel .carousel-stage {\n  display: block;\n  flex-wrap: nowrap;\n  height: var(--carousel-step-height);\n  overflow: hidden;\n  position: relative;\n  width: var(--carousel-full-width);\n  z-index: 0;\n}\n.br-carousel .carousel-stage .carousel-page {\n  align-items: center;\n  display: flex;\n  flex-wrap: wrap;\n  height: var(--carousel-full-size);\n  justify-content: center;\n  left: var(--carousel-full-size);\n  margin-bottom: var(--spacing-scale-4x);\n  opacity: 0;\n  overflow: hidden;\n  position: absolute;\n  top: 0;\n  transition-delay: 0s;\n  transition-duration: 0.5s;\n  transition-property: all;\n  transition-timing-function: ease-in-out;\n  visibility: hidden;\n  width: var(--carousel-full-size);\n}\n.br-carousel .carousel-stage .carousel-page[active] {\n  height: var(--carousel-full-size);\n  left: 0 !important;\n  opacity: 1;\n  transition-delay: 0s;\n  transition-duration: 0.5s;\n  transition-property: all;\n  transition-timing-function: ease-in-out;\n  visibility: visible;\n}\n.br-carousel .carousel-stage .carousel-page .carousel-content {\n  align-items: center;\n  display: flex;\n  flex-wrap: wrap;\n  height: var(--carousel-full-size);\n  justify-content: center;\n  width: var(--carousel-full-size);\n}\n.br-carousel .carousel-stage .carousel-page .carousel-content .carousel-title {\n  position: absolute;\n}\n.br-carousel .carousel-step {\n  bottom: 8px;\n  height: var(--carousel-step-height);\n  position: absolute;\n  width: var(--carousel-full-size);\n}\n.br-carousel .carousel-step .br-step[data-type=simple] .step-progress,\n.br-carousel .carousel-step .br-step[data-type=text] .step-progress {\n  background: var(--carousel-step-progress-background);\n  min-height: var(--carousel-step-progress-min-height);\n}\n.br-carousel .carousel-step .br-step[data-type=simple] .step-progress .step-progress-btn,\n.br-carousel .carousel-step .br-step[data-type=text] .step-progress .step-progress-btn {\n  top: 0;\n}\n.br-carousel .carousel-step .br-step[data-type=simple] .step-progress .step-progress-btn:hover:not([disabled])::before,\n.br-carousel .carousel-step .br-step[data-type=text] .step-progress .step-progress-btn:hover:not([disabled])::before {\n  background-image: none;\n}\n.br-carousel .carousel-step .br-step[data-type=text] .step-progress .step-progress-btn {\n  cursor: default;\n  margin: 0;\n}\n.br-carousel .carousel-step .br-step[data-type=text] .step-progress .step-progress-btn.focus-visible::before {\n  outline-color: transparent !important;\n}\n.br-carousel .carousel-button {\n  align-items: center;\n  display: flex;\n  height: var(--carousel-full-size);\n  left: unset;\n  position: absolute;\n  right: 0;\n  width: fit-content;\n  z-index: 1;\n}\n.br-carousel .carousel-button:first-child {\n  left: 0;\n  right: unset;\n}\n.br-carousel .carousel-button .carousel-btn-next,\n.br-carousel .carousel-button .carousel-btn-prev {\n  margin: var(--carousel-button-margin);\n  padding: 0;\n}\n.br-carousel .carousel-button .carousel-btn-next i.fas,\n.br-carousel .carousel-button .carousel-btn-prev i.fas {\n  font-size: var(--carousel-buton-icon-size);\n}\n.br-carousel[data-stage=in] .carousel-button {\n  height: var(--carousel-full-size);\n}\n.br-carousel[data-stage=in] .carousel-button .carousel-btn-next,\n.br-carousel[data-stage=in] .carousel-button .carousel-btn-prev {\n  border-radius: 0;\n  height: var(--carousel-full-size);\n  margin: 0;\n  padding: 0 var(--spacing-scale-default);\n}\n.br-carousel[data-stage=in] .carousel-stage {\n  height: var(--carousel-full-size);\n  left: 0;\n  width: var(--carousel-full-size);\n}\n.br-carousel[data-stage=out] .carousel-button, .br-carousel .carousel-button {\n  height: calc(var(--carousel-full-size) - var(--carousel-button-fix-height));\n}\n.br-carousel[data-stage=out] .carousel-stage, .br-carousel .carousel-stage {\n  height: calc(var(--carousel-full-size) - var(--carousel-button-fix-height));\n  left: 50px;\n  width: calc(var(--carousel-full-size) - var(--carousel-button-fix-width));\n}\n.br-carousel[data-stage=hibh] .carousel-button {\n  height: var(--carousel-full-size);\n}\n.br-carousel[data-stage=hibh] .carousel-stage {\n  height: var(--carousel-full-size);\n  left: 50px;\n  width: calc(var(--carousel-full-size) - var(--carousel-button-fix-width));\n}\n.br-carousel[data-stage=hibw] .carousel-button {\n  height: calc(var(--carousel-full-size) - var(--carousel-button-fix-height));\n}\n.br-carousel[data-stage=hibw] .carousel-button .carousel-btn-next,\n.br-carousel[data-stage=hibw] .carousel-button .carousel-btn-prev {\n  border-radius: 0;\n  height: var(--carousel-full-size);\n  margin: 0;\n  padding: 0 var(--spacing-scale-default);\n}\n.br-carousel[data-stage=hibw] .carousel-stage {\n  height: calc(var(--carousel-full-size) - var(--carousel-button-fix-height));\n  left: 0;\n  width: var(--carousel-full-size);\n}\n@media (max-width: 991px) {\n  .br-carousel {\n    max-width: var(--carousel-full-size);\n    width: var(--carousel-full-size);\n  }\n  .br-carousel .carousel-button {\n    height: calc(var(--carousel-full-size) - var(--carousel-button-fix-height));\n  }\n  .br-carousel .carousel-button .carousel-btn-next,\n  .br-carousel .carousel-button .carousel-btn-prev {\n    border-radius: 0;\n    display: none;\n    height: var(--carousel-full-size);\n    margin: 0;\n    padding: 0 var(--spacing-scale-default);\n  }\n  .br-carousel[data-mobile-nav] .carousel-button .carousel-btn-next,\n  .br-carousel[data-mobile-nav] .carousel-button .carousel-btn-prev {\n    display: flex;\n  }\n  .br-carousel .carousel-stage {\n    height: calc(var(--carousel-full-size) - var(--carousel-button-fix-height));\n    left: 0;\n    width: var(--carousel-full-size);\n  }\n  .br-carousel .carousel-step .br-step[data-type=simple] .step-progress,\n  .br-carousel .carousel-step .br-step[data-type=text] .step-progress {\n    padding-top: 0 !important;\n  }\n}\n.br-carousel.inverted, .br-carousel.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-carousel.inverted .br-step, .br-carousel.dark-mode .br-step {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=success], .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=success] {\n  color: var(--success-alternative);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=success] .step-info, .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=success] .step-info {\n  color: var(--success-alternative);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=success] .step-alert::after, .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=success] .step-alert::after {\n  content: var(--step-alert-success-icon);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=info], .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=info] {\n  color: var(--info-alternative);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=info] .step-info, .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=info] .step-info {\n  color: var(--info-alternative);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=info] .step-alert::after, .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=info] .step-alert::after {\n  content: var(--step-alert-info-icon);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=warning] .step-alert::after, .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=warning] .step-alert::after {\n  content: var(--step-alert-warning-icon);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=danger], .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=danger] {\n  color: var(--danger-alternative);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=danger] .step-info, .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=danger] .step-info {\n  color: var(--danger-alternative);\n}\n.br-carousel.inverted .br-step .step-progress-btn[data-alert=danger] .step-alert::after, .br-carousel.dark-mode .br-step .step-progress-btn[data-alert=danger] .step-alert::after {\n  content: var(--step-alert-danger-icon);\n}\n.br-carousel.inverted .br-step .step-progress-btn.active, .br-carousel.inverted .br-step .step-progress-btn[active], .br-carousel.dark-mode .br-step .step-progress-btn.active, .br-carousel.dark-mode .br-step .step-progress-btn[active] {\n  color: var(--color-dark);\n}\n.br-carousel.inverted .br-step .step-progress-btn.active::before, .br-carousel.inverted .br-step .step-progress-btn[active]::before, .br-carousel.dark-mode .br-step .step-progress-btn.active::before, .br-carousel.dark-mode .br-step .step-progress-btn[active]::before {\n  background-color: var(--background-light);\n  border-color: var(--background-light);\n  color: var(--active);\n}\n.br-carousel.inverted .br-step .step-progress-btn.active .step-icon, .br-carousel.inverted .br-step .step-progress-btn[active] .step-icon, .br-carousel.dark-mode .br-step .step-progress-btn.active .step-icon, .br-carousel.dark-mode .br-step .step-progress-btn[active] .step-icon {\n  color: var(--active);\n}\n.br-carousel.inverted .br-step[data-type=void] .step-progress-btn.active .step-alert, .br-carousel.inverted .br-step[data-type=void] .step-progress-btn[active] .step-alert, .br-carousel.dark-mode .br-step[data-type=void] .step-progress-btn.active .step-alert, .br-carousel.dark-mode .br-step[data-type=void] .step-progress-btn[active] .step-alert {\n  border-color: var(--color-dark);\n}\n.br-carousel.inverted .br-step[data-type=text] .step-progress-btn::before, .br-carousel.dark-mode .br-step[data-type=text] .step-progress-btn::before {\n  background-color: transparent;\n  color: var(--color);\n}\n.br-carousel .carousel-page[active]:focus,\n.br-carousel .carousel-page[active]:focus-visible,\n.br-carousel .carousel-page[active]:focus-within {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n\n/*# sourceMappingURL=carousel.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Swipe from '../../partial/js/behavior/swipe'\nimport BRStep from '../step/step'\nclass BRCarousel {\n  constructor(name, component) {\n    /**\n     * Instancia um componente carousel\n     * @param {string} name - Nome do componente\n     * @param {object} component - Objeto referenciando a raiz do componente DOM\n     * @property {number} activeStageNum - Número do palco ativo\n     * @property {array} DOMStrings - instancia dos elementos internos do componente\n     * @property {BRStep} DOMStrings - instancia dos elemento step interno\n     */\n    this.name = name\n    this.component = component\n    this.activeStageNum = 0\n    // Elementos DOM\n    this.DOMstrings = {\n      carouselNextBtn: this.component.querySelector('.carousel-btn-next'),\n      carouselPages: this.component.querySelectorAll('.carousel-page'),\n      carouselPrevBtn: this.component.querySelector('.carousel-btn-prev'),\n      carouselStage: this.component.querySelector('.carousel-stage'),\n      circular: this.component.hasAttribute('data-circular'),\n      step: this.component.querySelector('.br-step'),\n    }\n    this.step = new BRStep('br-step', this.DOMstrings.step)\n    this._setBehavior()\n  }\n\n  /**\n   * Remove os atributos de uma lista de elementos\n   * @param {object} elemSet - Lista de elementos\n   * @param {string} button - Nome do atributo\n   */\n  removeAttributes(elemSet, attrName) {\n    elemSet.forEach((elem) => {\n      elem.removeAttribute(attrName)\n    })\n  }\n\n  /**\n   * Retorna o passo ativo\n   */\n  getActiveStep() {\n    return this.step.activeStepNum\n  }\n\n  /**\n   * Define o passo ativo\n   * @param {number} activeStepNum - número do passo\n   */\n  setActiveStep(activeStepNum) {\n    this.step.setActiveStep(activeStepNum)\n  }\n\n  /**\n   * Retorna o palco ativo\n   */\n  getActiveStage() {\n    let activeStage\n    this.DOMstrings.carouselPages.forEach((stage) => {\n      if (stage.hasAttribute('active')) {\n        activeStage = stage\n      }\n    })\n    return activeStage\n  }\n\n  /**\n   * Define o palco ativo\n   * @param {number} num - número do palco\n   */\n  setActiveStage(num) {\n    // remove active atts from all the stages\n    this.removeAttributes(this.DOMstrings.carouselPages, 'active')\n\n    // show active stage\n    this.DOMstrings.carouselPages.forEach((stage, index) => {\n      // motion efect\n      if (index > num) {\n        stage.style.left = '100%'\n      } else {\n        stage.style.left = '-100%'\n      }\n      // set active attrb\n      if (index === num) {\n        stage.setAttribute('active', '')\n        this.activeStageNum = num\n      }\n    })\n    this.disabledBtns()\n  }\n\n  /**\n   * Desabilita os botões se o carousel não for circular\n   */\n  disabledBtns() {\n    // Disables Carousel Buttons\n    if (!this.DOMstrings.circular) {\n      if (this.activeStageNum === 0) {\n        if (this.DOMstrings.carouselNextBtn) {\n          if (document.activeElement == this.DOMstrings.carouselPrevBtn) this.DOMstrings.carouselNextBtn.focus()\n          this.DOMstrings.carouselPrevBtn.setAttribute('disabled', '')\n        }\n      } else {\n        this.DOMstrings.carouselPrevBtn.removeAttribute('disabled')\n      }\n      if (this.activeStageNum === this.DOMstrings.carouselPages.length - 1) {\n        if (this.DOMstrings.carouselNextBtn) {\n          if (document.activeElement == this.DOMstrings.carouselNextBtn) this.DOMstrings.carouselPrevBtn.focus()\n          this.DOMstrings.carouselNextBtn.setAttribute('disabled', '')\n        }\n      } else {\n        this.DOMstrings.carouselNextBtn.removeAttribute('disabled')\n      }\n    }\n  }\n\n  /**\n   * Muda a página ativa incrementalmente - ações de botões e swap\n   * @param {number} num - incremento\n   */\n  shiftPage(num) {\n    //find active stage\n    const activeStage = this.getActiveStage()\n    const PanelsSize = this.DOMstrings.carouselPages.length - 1\n    let activeStageNum = Array.from(this.DOMstrings.carouselPages).indexOf(activeStage)\n    // set active step and active stage onclick\n    if (num < 0) {\n      // Volta o slide\n      if (this.DOMstrings.circular) {\n        activeStageNum = activeStageNum === 0 ? PanelsSize : (activeStageNum -= 1)\n      } else {\n        activeStageNum -= activeStageNum === 0 ? 0 : 1\n      }\n    } else {\n      // Passar p/ frente o slide\n      if (this.DOMstrings.circular) {\n        activeStageNum = activeStageNum === PanelsSize ? 0 : (activeStageNum += 1)\n      } else {\n        activeStageNum += activeStageNum === PanelsSize ? 0 : 1\n      }\n    }\n    this.setActiveStep(activeStageNum)\n    this.setActiveStage(activeStageNum)\n  }\n\n  /**\n   * Define os comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this.DOMstrings.carouselNextBtn.addEventListener('click', () => {\n      this.shiftPage(1)\n    })\n\n    this.DOMstrings.carouselPrevBtn.addEventListener('click', () => {\n      this.shiftPage(-1)\n    })\n\n    this.DOMstrings.step.addEventListener('click', () => {\n      this.setActiveStage(this.step.activeStepNum)\n    })\n\n    // Swipe\n    const dispatcher = new Swipe(this.DOMstrings.carouselStage)\n    dispatcher.on('SWIPE_LEFT', () => {\n      this.shiftPage(1)\n    })\n    dispatcher.on('SWIPE_RIGHT', () => {\n      this.shiftPage(-1)\n    })\n    this.disabledBtns()\n  }\n}\n\nexport default BRCarousel",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Carousel Padrão (out)",
+    "arquivo": "carousel-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Carousel Circular",
+    "arquivo": "carousel-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Carousel Interno (in)",
+    "arquivo": "carousel-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Carousel Híbrido Horizontal (hibw)",
+    "arquivo": "carousel-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Carousel Híbrido Vertical (hibh)",
+    "arquivo": "carousel-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Carousel com indicador de página textual",
+    "arquivo": "carousel-06.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrCarousel",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrCarousel, { BrCarouselProps } from \".\";\n\nexport default {\n  title: \"Superfícies/Carousel\",\n  component: BrCarousel,\n  args: {\n    children: [\n      <div key=\"content 1\" title=\"Slide 1\">\n        Conteúdo 1\n      </div>,\n      <div key=\"content 2\" title=\"Slide 2\">\n        Conteúdo 2\n      </div>,\n    ],\n    circular: undefined,\n    autoplay: undefined,\n    arrows: undefined,\n    bullets: undefined,\n  },\n  argTypes: {\n    autoplay: { type: \"number\" },\n  },\n} as Meta<BrCarouselProps>;\n\nconst Template: Story<BrCarouselProps> = (args) => <BrCarousel {...args} />;\n\nexport const Default = Template.bind({});\n// Default.args = { children: null };\n\nexport const Circular = Template.bind({});\nCircular.args = {\n  circular: true,\n};\n\nexport const WithAutoplay = Template.bind({});\nWithAutoplay.storyName = \"Com reprodução automática\";\nWithAutoplay.args = {\n  ...Circular.args,\n  autoplay: 5000,\n};\n\nexport const WithImages = Template.bind({});\nWithImages.storyName = \"Com reprodução automática de links com imagens\";\nWithImages.args = {\n  ...WithAutoplay.args,\n  children: [\n    <a key=\"link 1\" href=\"#1\" title=\"Imagem 1\">\n      <img src=\"https://picsum.photos/2500/600?random=1\" />\n    </a>,\n    <a key=\"link 2\" href=\"#2\" title=\"Imagem 2\">\n      <img src=\"https://picsum.photos/2500/600?random=2\" />\n    </a>,\n    <a key=\"link 3\" href=\"#3\" title=\"Imagem 3\">\n      <img src=\"https://picsum.photos/2500/600?random=3\" />\n    </a>,\n  ],\n};\n\nexport const WithoutArrows = Template.bind({});\nWithoutArrows.storyName = \"Sem botões com setas para avançar/retroceder\";\nWithoutArrows.args = {\n  ...Circular.args,\n  arrows: \"off\",\n};\n\nexport const WithouPagination = Template.bind({});\nWithouPagination.storyName = \"Sem botões inferiores de paginação\";\nWithouPagination.args = {\n  ...Circular.args,\n  bullets: \"off\",\n};\n\nexport const WithInternalButtons = Template.bind({});\nWithInternalButtons.storyName = \"Com botões de controle internos\";\nWithInternalButtons.args = {\n  ...Circular.args,\n  arrows: \"in\",\n  bullets: \"in\",\n};\n\nexport const WithoutButtons = Template.bind({});\nWithoutButtons.storyName = \"Sem botões de controle e com reprodução automática\";\nWithoutButtons.args = {\n  ...Circular.args,\n  arrows: \"off\",\n  bullets: \"off\",\n  autoplay: 3000,\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-carousel",
+   "descricao": "O `br-carousel` mostra uma sequência de slides, um por vez, com botões de anterior e próximo e indicadores de posição.\n\nColoque cada slide em um `br-carousel-page` e dê um nome ao carrossel com `aria-label`.\n\n```html\n<br-carousel aria-label=\"Destaques\">\n  <br-carousel-page>\n    <img src=\"/imagens/campanha.jpg\" alt=\"Campanha de vacinação\" />\n  </br-carousel-page>\n  <br-carousel-page>\n    <p>Atualize seu cadastro até 30 de junho.</p>\n  </br-carousel-page>\n</br-carousel>\n```\n\nPara ouvir a troca de slide, use `brCarouselPageChange`; `detail.activePage` começa em 1.\n\n### Quando usar\n\n- Imagens ou avisos com a mesma importância, em espaço limitado.\n\n### Quando evitar\n\n- Informação essencial para a tarefa: mostre tudo de uma vez, por exemplo em uma grade de `br-card`.\n- Etapas de um formulário: use `br-wizard` ou `br-step`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/carousel?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Rótulo acessível do carrossel.\nNão deve conter a palavra \"carrossel\" (W3C APG).\nAtribuído ao `aria-label` do container raiz."
+    },
+    {
+     "nome": "nav-position",
+     "tipo": "CarouselNavPosition",
+     "padrao": "'outside'",
+     "descricao": "Posição dos botões de navegação (prev/next) em relação ao palco.\n- `outside`: botões ficam nas laterais externas ao palco.\n- `inside`: botões ficam sobrepostos dentro do palco, ocupando toda a altura."
+    },
+    {
+     "nome": "indicator-type",
+     "tipo": "CarouselIndicatorType",
+     "padrao": "'simple'",
+     "descricao": "Define o tipo de indicador de páginas renderizado.\n- `simple`: dots usando `br-step` em modo controller.\n- `textual`: texto \"X/N\" com `aria-live`.\n- `none`: sem indicador."
+    },
+    {
+     "nome": "indicator-position",
+     "tipo": "CarouselIndicatorPosition",
+     "padrao": "'outside'",
+     "descricao": "Posição do indicador de páginas em relação ao palco.\nIgnorada quando `indicatorType=\"none\"`.\n- `outside`: indicador fica abaixo do palco.\n- `inside`: indicador fica sobreposto ao conteúdo."
+    },
+    {
+     "nome": "is-circular",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Habilita a navegação circular entre os slides.\nQuando true, os botões \"Anterior\" e \"Próximo\" permanecem sempre habilitados: avançar a partir do último slide retorna ao primeiro, e retroceder a partir do primeiro leva ao último.\nSe autoPlay estiver ativado, o comportamento circular será aplicado automaticamente, independentemente deste valor."
+    },
+    {
+     "nome": "circular",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Habilita navegação circular. Quando informada, tem precedência sobre `isCircular`."
+    },
+    {
+     "nome": "auto-play",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Habilita reprodução automática.\nPausa em hover e foco (W3C). Ativa o loop circular automaticamente.\nNão recomendado em dispositivos móveis."
+    },
+    {
+     "nome": "autoplay",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Habilita reprodução automática. Quando informada, tem precedência sobre `autoPlay`."
+    },
+    {
+     "nome": "interval",
+     "tipo": "number",
+     "padrao": "5000",
+     "descricao": "Intervalo em milissegundos entre cada avanço automático.\nDeve ser um inteiro maior que 0; valores inválidos usam `5000`.\nSó tem efeito quando `autoPlay=true`."
+    },
+    {
+     "nome": "direction",
+     "tipo": "CarouselDirection",
+     "padrao": "'right'",
+     "descricao": "Direção de navegação automática do carrossel.\n- `left`: retrocede (vai para o slide anterior).\n- `right`: avança (vai para o próximo slide).\nSó tem efeito quando `autoPlay=true`."
+    },
+    {
+     "nome": "color-mode",
+     "tipo": "CarouselColorMode",
+     "padrao": "",
+     "descricao": "Aplica esquema de cores escuro ao componente."
+    },
+    {
+     "nome": "mobile-nav",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Exibe botões de navegação em dispositivos móveis.\nPor padrão os botões são ocultados no breakpoint `sm`."
+    },
+    {
+     "nome": "min-height",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Altura mínima do palco do carrossel.\nAceita qualquer valor CSS válido para `min-height` (ex.: `400px`, `50vh`)."
+    },
+    {
+     "nome": "height",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Altura do carrossel.\nAceita qualquer valor CSS válido para `height` (ex.: `400px`, `50vh`)."
+    },
+    {
+     "nome": "max-width",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Largura máxima do carrossel.\nQuando definido, o componente é centralizado horizontalmente.\nAceita qualquer valor CSS válido para `max-width` (ex.: `800px`, `64rem`)."
+    },
+    {
+     "nome": "image-fit",
+     "tipo": "CarouselImageFit",
+     "padrao": "'cover'",
+     "descricao": "Ajuste aplicado a imagens filhas diretas de `br-carousel-page`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para os slides do carrossel. Aceita exclusivamente elementos `br-carousel-page`."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brDidPageChange",
+     "descricao": "Emitido quando o slide ativo muda.\nDisparado por clique nos botões de navegação, clique no indicador de step,\ngesto swipe (apenas em mobile, breakpoint < 576px) ou avanço automático.\n`activePage` é 1-based: o primeiro slide emite `1`, o segundo `2`, e assim por diante."
+    },
+    {
+     "nome": "brCarouselPageChange",
+     "descricao": "Evento emitido quando o slide ativo muda."
+    },
+    {
+     "nome": "brDidAutoPlayStart",
+     "descricao": "Emitido quando a reprodução automática é iniciada ou retomada."
+    },
+    {
+     "nome": "brCarouselAutoplayStart",
+     "descricao": "Evento emitido quando a reprodução automática começa."
+    },
+    {
+     "nome": "brDidAutoPlayPause",
+     "descricao": "Emitido quando a reprodução automática é pausada."
+    },
+    {
+     "nome": "brCarouselAutoplayPause",
+     "descricao": "Evento emitido quando a reprodução automática é pausada."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-carousel-page",
+    "descricao": "Representa um slide do `br-carousel`. Use somente dentro dele.\n\nColoque no slide a imagem, o texto e as ações. Para começar em um slide que não seja o primeiro, marque-o com `active`; depois disso, o `br-carousel` controla o slide ativo.",
+    "atributos": [
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador único customizável do slide.\nQuando definido, é aplicado diretamente ao atributo `id` do elemento host,\ngarantindo que referências ARIA externas, testes automatizados e âncoras funcionem corretamente.\nO `br-carousel` pai detecta este valor e usa-o também no `controls-id` do indicador de tabs,\nmantendo o vínculo ARIA entre tab e tabpanel automaticamente."
+     },
+     {
+      "nome": "active",
+      "tipo": "boolean",
+      "padrao": "false",
+      "descricao": "Marca este slide como visível e acessível.\nPode ser usado declarativamente no HTML para definir o slide inicial:\nEm runtime, o `br-carousel` pai gerencia o estado via `setActive()`."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Qualquer conteúdo: imagens, textos, cards, vídeos, outros componentes do Design System."
+     }
+    ],
+    "eventos": []
+   }
+  ]
+ }
+}

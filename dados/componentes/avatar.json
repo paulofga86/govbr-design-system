@@ -1,0 +1,219 @@
+{
+ "id": "avatar",
+ "tipo": "componente",
+ "titulo": "Avatar",
+ "resumo": "Componente utilizado para representar graficamente um usuário em ambientes virtuais. Pode apresentar-se como ilustração vetorial (avatar icônico), texto (avatar letra) e fotografia (avatar fotográfico).",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/avatar",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>Use avatar quando houver necessidade de representar visualmente um usuário no ambiente virtual, como acontece quando o usuário realiza <em>login</em>.\nPode ser utilizado também em qualquer situação em que seja necessário representar graficamente o usuário como em <em>chats</em> ou mensagens específicas.</p>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Superfície circular</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Representação do usuário</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Superfície circular (Obrigatório)</h3>\n<p>A representação do usuário deve estar contida em uma superfície circular. A dimensão da superfície pode variar em uma escala de três dimensões que será melhor detalhado adiante.</p>\n<p>A superfície, nos casos dos avatares icônico e letra, podem assumir quaisquer cores da paleta cromática do Design System sendo sugerida a utilização das cores de apoio. Tenha em mente a garantia do contraste entre ícone/letra e superfície.</p>\n<h3>2. Representação do usuário (Obrigatório)</h3>\n<p>A representação do usuário é como o usuário deseja ser reconhecido digitalmente. Há três maneiras de fazer isso:</p>\n<ul>\n<li>Por um ícone do sistema;</li>\n<li>Por uma foto escolhida pelo usuário;</li>\n<li>Por um texto com a inicial do usuário.</li>\n</ul>\n<hr />\n<h2>Tipos</h2>\n<h3>1. Avatar Icônico</h3>\n<p>Este tipo de avatar pode ser usado quando o usuário não fez <em>upload</em> de imagem ou é logado pela primeira vez.</p>\n<p>A qualquer momento o usuário poderá alterar este avatar por qualquer um dos demais tipos.</p>\n<h3>2. Avatar Fotográfico</h3>\n<p>O avatar fotográfico exibe uma foto escolhida pelo usuário para representá-lo digitalmente.</p>\n<p>A qualquer momento o usuário poderá alterar este avatar por qualquer um dos demais tipos.</p>\n<h3>3. Avatar Letra</h3>\n<p>O avatar letra mostra a inicial do usuário para representá-lo digitalmente.</p>\n<p>A qualquer momento o usuário poderá alterar este avatar por qualquer um dos demais tipos.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Densidades</h3>\n<p>Existem três densidades de avatar:</p>\n<ul>\n<li>\n<p><strong>Densidade alta</strong>: facilmente incorporado em uma lista de contatos e cenários repetitivos semelhantes;</p>\n</li>\n<li>\n<p><strong>Densidade média</strong>: apropriado para menus personalizados e visualizações;</p>\n</li>\n<li>\n<p><strong>Densidade baixa</strong>: adequado para páginas de perfil.</p>\n</li>\n</ul>\n<p><strong>Atenção:</strong> Apesar das sugestões de uso citados acima, o designer ou desenvolvedor deve contar com bom senso ao optar pela dimensão que melhor se adapta ao <em>layout</em> planejado.</p>\n<h3>2. Acionador <em>Dropdown</em></h3>\n<p>Em algumas situações o <em>Avatar</em> pode ser utilizado como acionador <em>Dropdown</em>, geralmente quando há a necessidade de exibir algum detalhamento ou informação adicional a respeito do usuário representado neste. O usuário pode interagir sobre o <em>Avatar</em> com um <code>clique</code> ou <code>mouseover</code>, exibindo um elemento <em>Dropdown</em>. Observe o exemplo abaixo.</p>\n<p><strong>Importante!</strong> Nesta situação, é opcional o uso de um identificador, reforçando a ideia que este elemento é um acionador <em>Dropdown</em>. Este identificador é posicionado à direita e centralizado verticalmente no <em>Avatar</em>. Consulte mais detalhes em <em>Padrões &gt; Dropdown</em>.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Dê a liberdade para o usuário escolher o avatar que melhor o representa e facilite o fluxo para a troca de imagem.</p>\n</li>\n<li>\n<p>Quando não houver a foto pessoal o usuário poderá optar entre uma imagem neutra de um ícone de usuário ou a sua inicial.</p>\n</li>\n<li>\n<p>Uma boa ideia é associar o avatar ao uso de <em>tooltip</em> para mostrar o nome completo e/ou outras informações do perfil que sejam relevantes.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Dimensão</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície small</td>\n<td>width/height</td>\n<td><code>40px</code></td>\n</tr>\n<tr>\n<td>Superfície medium</td>\n<td>width/height</td>\n<td><code>100px</code></td>\n</tr>\n<tr>\n<td>Superfície Large</td>\n<td>width/height</td>\n<td><code>160px</code></td>\n</tr>\n</tbody>\n</table>\n<h2>Tipografia</h2>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Letra</td>\n<td>family</td>\n<td style=\"text-align: center;\"><code>–-font-family-base</code></td>\n</tr>\n<tr>\n<td>Letra</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-bold</code></td>\n</tr>\n<tr>\n<td>Letra (small)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-up-03</code></td>\n</tr>\n<tr>\n<td>Letra (medium)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-up-07</code></td>\n</tr>\n<tr>\n<td>Letra (large)</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-up-11</code></td>\n</tr>\n</tbody>\n</table>\n<h2>Iconografia</h2>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Ícone</th>\n<th style=\"text-align: center;\">Size</th>\n<th style=\"text-align: center;\">Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone (small)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-user\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-2x</code></td>\n<td style=\"text-align: center;\"><code>fa-user</code></td>\n</tr>\n<tr>\n<td>Ícone (medium)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-user\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-5x</code></td>\n<td style=\"text-align: center;\"><code>fa-user</code></td>\n</tr>\n<tr>\n<td>Ícone (large)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-user\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-8x</code></td>\n<td style=\"text-align: center;\"><code>fa-user</code></td>\n</tr>\n<tr>\n<td>Identificador Dropdown (Fechado)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-caret-down\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-2x</code></td>\n<td style=\"text-align: center;\"><code>fa-caret-down</code></td>\n</tr>\n<tr>\n<td>Identificador Dropdown (Aberto)</td>\n<td style=\"text-align: center;\"><i class=\"fas fa-caret-up\"></i></td>\n<td style=\"text-align: center;\"><code>--icon-size-2x</code></td>\n<td style=\"text-align: center;\"><code>fa-caret-up</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Avatar</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>É recomendado acessar o <em>avatar</em> via navegação por teclado, através da tecla <code>Tab</code>;</p>\n</li>\n<li>\n<p>Quando o <em>avatar</em> for um elemento interativo, recomenda-se usar as teclas <code>Space</code> ou <code>Enter</code> para acioná-lo.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Verifique se o uso das cores em <code>cor de superfície</code> e <code>cor de leitura</code> no avatar do tipo letra correspondem às recomendadas no Fundamento Visual Cor, garantindo um contraste adequado para a leitura de usuários com deficiência visual ou daltonismo;</p>\n</li>\n<li>\n<p>Utilize <strong>tooltip</strong> para indicar o nome completo e/ou outras informações do perfil que sejam relevantes para o usuário;</p>\n</li>\n<li>\n<p>Use tamanhos de avatar adequados para torná-lo legível e distinguível em diferentes tamanhos de tela. É importante que o avatar seja grande o suficiente para ser facilmente identificado, mas não tão grande que obscureça outros elementos na tela.</p>\n</li>\n<li>\n<p>Em dispositivos mobile, certifique-se de projetar a interface com elementos interativos que possuam área mínima de toque de <code>44px</code>;</p>\n</li>\n<li>\n<p>Para o avatar tipo foto, permita que o usuário utilize as principais extensões de arquivo de imagem (jpg, gif, png) e limite o tamanho máximo da imagem (sugestão 1MB) para evitar que sobrecarregue o sistema.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Forneça um texto alternativo descritivo que descreva a imagem do avatar adicionando o atributo <code>alt</code>. Isso é útil para usuários que usam tecnologias assistivas, como leitores de tela;</p>\n</li>\n<li>\n<p>Para o avatar do tipo icônico, recomenda-se usar o <code>aria-hidden = \"true\"</code> no ícone. Também é recomendado usar <code>aria-label = \"nome do usuário\"</code>, caso não seja possível usar essa informação em um <em>tooltip</em>;</p>\n</li>\n<li>\n<p>Mantenha <strong>sempre</strong> habilitado o estado foco na configuração do navegador, para os elementos focados exibirem os recursos visuais próprios do estado.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://guia-wcag.com/\">Guia WCAG</a></li>\n<li><a href=\"https://mayflower.digital.mass.gov/core/index.html?path=/docs/elements-buttons--button-primary\">Mayflower Design System</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/button/accessibility\">Carbon Design System</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-avatar",
+      "Container do componente."
+     ],
+     [
+      "class",
+      "string",
+      "content",
+      "Aplicado no conteúdo interno. Pode conter imagem, ícone ou letra."
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "title",
+      "string",
+      "",
+      "Informa nome do usuário ao apontar o cursor"
+     ],
+     [
+      "class",
+      "string",
+      "medium ou large",
+      "Modifica o tamanho do componente"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-avatar {\n  --avatar-size: var(--avatar-small);\n  --avatar-icon-size: var(--avatar-icon-small);\n  --avatar-text-size: var(--avatar-text-small);\n  --avatar-small: 40px;\n  --avatar-medium: 100px;\n  --avatar-large: 160px;\n  --avatar-icon-small: var(--icon-size-2x);\n  --avatar-icon-medium: var(--icon-size-5x);\n  --avatar-icon-large: var(--icon-size-8x);\n  --avatar-text-small: var(--font-size-scale-up-03);\n  --avatar-text-medium: var(--font-size-scale-up-07);\n  --avatar-text-large: var(--font-size-scale-up-11);\n  align-items: center;\n  background-color: transparent;\n  border: 0;\n  display: inline-flex;\n  font-size: var(--avatar-text-size);\n  font-weight: var(--font-weight-bold);\n  justify-content: center;\n  line-height: var(--avatar-size);\n  vertical-align: middle;\n}\n.br-avatar .content {\n  align-items: center;\n  background-color: var(--blue-10);\n  border-radius: 50%;\n  color: var(--blue-warm-20);\n  display: inline-flex;\n  font-size: var(--avatar-text-size);\n  height: var(--avatar-size);\n  justify-content: center;\n  overflow: hidden;\n  text-align: center;\n  text-transform: uppercase;\n  vertical-align: inherit;\n  width: var(--avatar-size);\n}\n.br-avatar .content img {\n  height: var(--avatar-size);\n  vertical-align: inherit;\n  width: var(--avatar-size);\n}\n.br-avatar .content .svg-inline--fa,\n.br-avatar .content .fa,\n.br-avatar .content .fab,\n.br-avatar .content .fad,\n.br-avatar .content .fal,\n.br-avatar .content .far,\n.br-avatar .content .fas {\n  --icon-size: var(--avatar-icon-size);\n  margin-top: 0.25em;\n}\n.br-avatar.is-small, .br-avatar.small, .br-avatar[small] {\n  --avatar-size: var(--avatar-small);\n  --avatar-icon-size: var(--avatar-icon-small);\n  --avatar-text-size: var(--avatar-text-small);\n}\n.br-avatar.is-medium, .br-avatar.medium, .br-avatar[medium] {\n  --avatar-size: var(--avatar-medium);\n  --avatar-icon-size: var(--avatar-icon-medium);\n  --avatar-text-size: var(--avatar-text-medium);\n}\n.br-avatar.is-large, .br-avatar.large, .br-avatar[large] {\n  --avatar-size: var(--avatar-large);\n  --avatar-icon-size: var(--avatar-icon-large);\n  --avatar-text-size: var(--avatar-text-large);\n}\n.br-avatar-action {\n  background: transparent;\n  border: 0;\n}\n.br-avatar-action:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-avatar-action:focus {\n  outline: none;\n}\n.br-avatar-action.focus-visible, .br-avatar-action:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-avatar[data-toggle=dropdown]:focus {\n  outline: none;\n}\n.br-avatar[data-toggle=dropdown].focus-visible, .br-avatar[data-toggle=dropdown]:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-avatar .image,\n.br-avatar .letter {\n  align-items: center;\n  background-color: var(--blue-10);\n  border-radius: 50%;\n  color: var(--blue-warm-20);\n  display: inline-flex;\n  font-size: var(--avatar-text-size);\n  height: var(--avatar-size);\n  justify-content: center;\n  overflow: hidden;\n  text-align: center;\n  text-transform: uppercase;\n  vertical-align: inherit;\n  width: var(--avatar-size);\n}\n.br-avatar .image img,\n.br-avatar .letter img {\n  height: var(--avatar-size);\n  vertical-align: inherit;\n  width: var(--avatar-size);\n}\n.br-avatar .image .svg-inline--fa,\n.br-avatar .image .fa,\n.br-avatar .image .fab,\n.br-avatar .image .fad,\n.br-avatar .image .fal,\n.br-avatar .image .far,\n.br-avatar .image .fas,\n.br-avatar .letter .svg-inline--fa,\n.br-avatar .letter .fa,\n.br-avatar .letter .fab,\n.br-avatar .letter .fad,\n.br-avatar .letter .fal,\n.br-avatar .letter .far,\n.br-avatar .letter .fas {\n  --icon-size: var(--avatar-icon-size);\n  margin-top: 0.25em;\n}\n\n/*# sourceMappingURL=avatar.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Dropdown from '../../partial/js/behavior/dropdown'\n\n/**\n * Classe para o exemplo do comportamento dropdown\n */\nclass BRAvatar {\n  /**\n   * Instancia um exemplo de comportamento dropdown\n   * @param {string} name - Nome do componente\n   * @param {object} component - Referência ao objeto do DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define os comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setDropdownBehavior()\n  }\n\n  /**\n   * Define os comportamentos do dropdown\n   * @private\n   */\n  _setDropdownBehavior() {\n    if (this.component.parentElement.dataset.toggle === 'dropdown') {\n      const config = {\n        iconToHide: 'fa-caret-up',\n        iconToShow: 'fa-caret-down',\n        trigger: this.component.parentElement,\n        useIcons: true,\n      }\n      const dropdown = new Dropdown(config)\n      dropdown.setBehavior()\n    }\n  }\n}\n\nexport default BRAvatar",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Tipo icônico",
+    "arquivo": "avatar-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo fotográfico",
+    "arquivo": "avatar-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo letra",
+    "arquivo": "avatar-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Com dropdown",
+    "arquivo": "avatar-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrAvatar",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrAvatar, { BrAvatarProps } from \".\";\n\nexport default {\n  title: \"Utilidades/Avatar\",\n  component: BrAvatar,\n} as Meta;\n\nexport const Simples: Story<BrAvatarProps> = (args) => <BrAvatar {...args} />;\n\nexport const Fotografico: Story<BrAvatarProps> = (args) => <BrAvatar {...args} />;\nFotografico.args = {\n  src: \"https://picsum.photos/id/823/400\",\n  type: \"image\",\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-avatar",
+   "descricao": "O `br-avatar` representa uma pessoa ou entidade de forma compacta: mostra uma foto, a primeira letra de um nome ou um ícone de usuário.\n\n### Como o conteúdo é escolhido\n\n1. Com `iconic`, mostra sempre o ícone de usuário.\n2. Com `text`, mostra a primeira letra do texto em maiúscula.\n3. Com `src`, mostra a imagem. Se ela não carregar, mostra o ícone.\n4. Sem nenhum deles, mostra o ícone.\n\n```html\n<br-avatar src=\"/fotos/maria.jpg\" alt=\"Foto de Maria Souza\"></br-avatar>\n<br-avatar text=\"Maria\"></br-avatar>\n<br-avatar iconic></br-avatar>\n```\n\nPara indicar disponibilidade, ative `status`. A cor fica em `status-bg-color` e o texto lido pelo leitor de tela, em `status-label`. Para outro indicador, use o slot `status`.\n\n### Quando usar\n\n- Identificar a pessoa autenticada no cabeçalho ou no menu.\n- Mostrar autores, contatos ou participantes em listas.\n\n### Quando evitar\n\n- Imagens grandes ou ilustrativas: use `<img>`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/avatar?tab=designer).",
+   "atributos": [
+    {
+     "nome": "density",
+     "tipo": "AvatarDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "src",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "URL da imagem a ser exibida no avatar do tipo 'fotográfico'.\nDeve ser uma URL válida que aponta para a imagem desejada."
+    },
+    {
+     "nome": "alt",
+     "tipo": "",
+     "padrao": "'Foto de perfil do usuário'",
+     "descricao": "Texto alternativo (alt) associado à imagem do avatar. Essencial para acessibilidade.\nDeve descrever de forma clara e concisa o conteúdo da imagem, por exemplo: \"Foto de perfil de João Silva\"."
+    },
+    {
+     "nome": "is-iconic",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Força a exibição do ícone padrão, sobrescreve outras opções (texto ou imagem).\nÚtil para manter consistência visual ou quando se deseja um avatar neutro independente do conteúdo disponível."
+    },
+    {
+     "nome": "iconic",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Exibe a variação icônica. Quando informada, tem precedência sobre `isIconic`."
+    },
+    {
+     "nome": "text",
+     "tipo": "",
+     "padrao": "''",
+     "descricao": "Conteúdo textual do avatar.\nApenas o primeiro caractere será exibido em maiúscula."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita a interação com o componente."
+    },
+    {
+     "nome": "bg-color",
+     "tipo": "",
+     "padrao": "'#DBE8FB'",
+     "descricao": "Permite definir a cor de fundo do componente.\nAceita os seguintes formatos de cor:\n- Cores nomeadas do CSS: 'red', 'blue', 'green', 'yellow', etc.\n- Códigos hexadecimais: '#ff0000', '#00ff00', '#0000ff', etc.\n- Valores RGB: 'rgb(255, 0, 0)', 'rgb(0, 255, 0)', etc.\n- Valores RGBA: 'rgba(255, 0, 0, 0.5)', 'rgba(0, 255, 0, 0.8)', etc.\n- Valores HSL: 'hsl(0, 100%, 50%)', 'hsl(120, 100%, 50%)', etc.\n- Valores HSLA: 'hsla(0, 100%, 50%, 0.5)', 'hsla(240, 100%, 50%, 0.7)', etc.\nSe não especificada, usa a cor padrão do tema."
+    },
+    {
+     "nome": "status",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Exibe um indicador de status no avatar."
+    },
+    {
+     "nome": "status-bg-color",
+     "tipo": "",
+     "padrao": "'rgb(22, 136, 33)'",
+     "descricao": "Cor de fundo do indicador de status padrão."
+    },
+    {
+     "nome": "status-label",
+     "tipo": "",
+     "padrao": "'Status do usuário'",
+     "descricao": "Rótulo acessível do indicador de status padrão."
+    },
+    {
+     "nome": "status-size",
+     "tipo": "",
+     "padrao": "'12px'",
+     "descricao": "Tamanho do indicador de status padrão."
+    },
+    {
+     "nome": "status-position",
+     "tipo": "AvatarStatusPosition",
+     "padrao": "'top-right'",
+     "descricao": "Posição do indicador de status sobre o avatar. Aceita `top-right`, `bottom-right`, `top-left` ou `bottom-left`.\nValores inválidos usam `top-right`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "status",
+     "descricao": "Conteúdo customizado para o indicador de status. Quando usado, substitui a tag padrão."
+    }
+   ],
+   "eventos": []
+  },
+  "familia": []
+ }
+}

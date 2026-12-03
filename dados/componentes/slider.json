@@ -1,0 +1,218 @@
+{
+ "id": "slider",
+ "tipo": "componente",
+ "titulo": "Slider (Controle Deslizante)",
+ "resumo": "Utilize sliders quando:",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/slider",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Sliders</em> são controles deslizantes de entrada de dados que permite ao usuário selecionar um valor limitado por um intervalo.</p>\n<p>Utilize <em>sliders</em> quando:</p>\n<ul>\n<li>\n<p><em>o alcance for mais importante do que a precisão.</em>\n  Por exemplo, pode ser mais importante para um seletor de preços comunicar onde o preço-alvo está dentro de um determinado intervalo do que o valor exato do produto.</p>\n</li>\n<li>\n<p><em>quando um valor relativo é mais importante do que um valor exato.</em>\n  Por exemplo, um controle deslizante de volume é normalmente mais focado no volume relativo da saída do áudio que no nível específico de decibéis.</p>\n</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Trilha</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td><em>Label</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Referências</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Alça de Controle</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Etiqueta de Valor</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Caixa de Entrada</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/input?tab=designer\">Componente Input</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Gradações</td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Trilha (Obrigatório)</h3>\n<p>Trilha é o eixo horizontal ou vertical por onde o usuário desliza a alça de controle.</p>\n<p>É importante proporcionar <em>feedback</em> visual para o usuário auxiliando-o a visualizar o espaço percorrido pela alça de controle na trilha.</p>\n<p><strong>Atenção:</strong> o comprimento da trilha do <em>slider</em> pode ser personalizado de acordo com o contexto, mas procure evitar trilhas muito longas, pois isso pode dificultar a interação.</p>\n<h3>2. <em>Label</em> (Opcional)</h3>\n<p>O <em>label</em> especifica o assunto de que se trata o <em>slider</em> e deve estar posicionado sempre alinhado à esquerda e acima da trilha.</p>\n<p>Em casos raros em que o contexto é suficiente, o <em>label</em> pode ser omitido.</p>\n<h3>3. Referências (Opcional)</h3>\n<p>As referências podem ser posicionadas nas extremidades da trilha ou abaixo dela, no <em>slider</em> horizontal e à direita, no <em>slider</em> vertical.</p>\n<p>Embora sejam opcionais, é importante informar ao usuário os valores máximo e mínimo disponíveis para as referências. Algumas vezes é conveniente informar também o <em>valor médio</em> e/ou <em>valores intermediários</em>.</p>\n<p><strong>Atenção:</strong> os valores intermediários das referências devem estar necessariamente posicionados abaixo da trilha, no <em>slider</em> horizontal e à direita da trilha, no <em>slider</em> vertical. Nestes casos, prefira posicionar os valores mínimos e máximos também abaixo ou à direita para manter a coerência na leitura.</p>\n<p>As referências podem ser <em>textuais</em>, <em>icônicas</em> ou <em>interativas</em> (componente interativo).</p>\n<p>Se utilizar um elemento interativo como referência, prefira <em>buttons</em> com densidade alta.</p>\n<p><strong>Atenção:</strong> às vezes, uma referência precisa ser formatada para localização ou para comunicação mais clara (por exemplo: moedas ou porcentagens). A formatação pode envolver arredondamentos, transformações matemáticas, formatação de números ou exibição de um prefixo ou sufixo (por exemplo: “+/-” ou “px”). Analise se é preciso repensar o posicionamento das referências.</p>\n<h3>4. Alça de Controle (Obrigatório)</h3>\n<p>A alça de controle é o elemento interativo que o usuário desliza para alcançar um valor. Sempre exibida selecionando um dos valores dentro da distribuição disponível.</p>\n<p>Pode ser encontrado em três tamanhos (veja mais adiante Comportamento&gt; Densidade) e é representado graficamente por uma \"círculo\" com estado <em>selecionado</em>, deslizando sobre a trilha.</p>\n<h3>5. Etiqueta de Valor (Opcional)</h3>\n<p>A etiqueta de valor indica o valor exato que o usuário está selecionando. Para isso, utiliza-se o componente <em>tooltip</em> e, embora seja um elemento opcional, é sempre uma boa ideia utilizá-lo.</p>\n<p>A etiqueta de valor deve estar posicionada preferencialmente acima da alça (no <em>slider</em> horizontal) ou à esquerda da alça (no <em>slider</em> vertical).</p>\n<p>Nos casos em que a etiqueta de valor seja utilizada, certifique-se de que o <em>design</em> visual do elemento não prejudique a usabilidade. Para telas sensíveis ao toque, considere onde o dedo do usuário será colocado na tela - e quais áreas da tela serão cobertas pelo dedo - enquanto manipula o componente. Embora as etiquetas colocadas diretamente abaixo do controle deslizante possam funcionar em designs de <em>desktop</em> usados ​​com um cursor do <em>mouse</em>, a mesma colocação de etiquetas não funciona bem para dispositivos móveis e outros designs de tela sensível ao toque porque as etiquetas podem ser ocultadas pelo dedo do usuário enquanto eles estão interagindo com o <em>slider</em>.</p>\n<p><strong>Atenção:</strong> a etiqueta deve ficar visível todo o momento em que o usuário estiver interagindo com o componente <em>slider</em>.</p>\n<h3>6. Caixa de Entrada (Opcional)</h3>\n<p>Em algumas situações pode ser interessante disponibilizar uma forma alternativa para o usuário entrar com valores. Nestes casos, disponibilize uma caixa de entrada com o componente <em>input</em> integrado ao <em>slider</em>.</p>\n<p>Conforme a alça de controle é deslizada o valor correspondente é mostrado na caixa de entrada. Da mesma forma, se o usuário optar por digitar o valor na caixa de entrada, a alça de controle desliza para o valor correspondente na trilha.</p>\n<h3>7. Gradações (Opcional)</h3>\n<p>Gradações são pequenos espaços na trilha que determinam os valores que podem ser selecionados pelo usuário.</p>\n<p>As gradações \"forçam\" a alça de controle a \"saltar\" por cada valor previamente definido, impossibilitando que o usuário possa selecionar valores aleatórios.</p>\n<hr />\n<h2>Tipos</h2>\n<p>O componente <em>slider</em> pode ser encontrado nos tipos <em>simples</em> e <em>composto</em> e nos formatos <em>horizontal</em> e <em>vertical</em>. A escolha do tipo e formato mais apropriado deve-se à função e ao <em>layout</em>.</p>\n<h3>1. Simples</h3>\n<p><em>Slider</em> simples é composto por uma única alça de controle e permite a escolha de um valor pertence a um intervalo definido.</p>\n<p><strong>Atenção:</strong> geralmente o tipo simples é mais utilizado quando é necessário definir um valor único como: medida, temperatura, volume, etc.</p>\n<h3>2. Composto</h3>\n<p><em>Slider</em> composto é formado por duas alças de controle e permite a escolha de dois valores pertencentes a um intervalo definido.</p>\n<p>No tipo composto, o <em>feedback</em> visual da trilha deve ocorrer no intervalo entre os dois valores selecionados.</p>\n<p><strong>Atenção:</strong> geralmente o tipo composto é mais utilizado quando é necessário definir uma faixa de valores como: datas, preços, etc.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Interação</h3>\n<p>Há diversas maneiras para o usuário interagir, isto é, selecionar um valor por meio de <em>sliders</em>:</p>\n<h4>A. Deslizando a alça de controle</h4>\n<p>Trata-se da forma mais comum de interação. Basta clicar em cima da alça de controle e deslizá-la para qualquer uma das direções sugeridas pela trilha.</p>\n<h4>B. Por meio do teclado</h4>\n<p>O <em>slider</em> deve ser sempre acessível para o uso por meio de teclas.</p>\n<ul>\n<li>\n<p>As teclas ↑ → <em>aumentam</em> o valor selecionado.</p>\n</li>\n<li>\n<p>As teclas ↓ ← <em>diminuem</em> o valor selecionado.</p>\n</li>\n</ul>\n<h4>C. Por meio de componente</h4>\n<p>É permitido utilizar componentes interativos como referências para facilitar a escolha de valores precisos. Geralmente <em>buttons</em> circulares com ênfase terciária* podem ser úteis.</p>\n<p>Clicando nos <em>buttons</em> o usuário pode aumentar ou diminuir o valor tendo um maior controle da alça de valor.</p>\n<p><strong>Atenção:</strong> embora possa ser utilizado em qualquer ocasião, <em>buttons</em> funcionam melhor quando a trilha está construída com valores pré-definidos (<em>steps</em>).</p>\n<h4>D. Inserindo o valor exato no campo de entrada</h4>\n<p>É possível ainda associar um campo de <em>input</em> ao componente <em>slider</em>. Desta forma, o usuário tem a opção de selecionar o valor desejado por meio do deslocamento da alça de controle (conforme descrito no item 1) ou simplesmente digitando diretamente o valor desejado no campo de entrada.</p>\n<p><strong>Atenção:</strong> neste último caso não é necessário o uso de etiqueta de valor, pois o próprio campo de entrada já retorna os valores selecionados.</p>\n<h4>E. Utilizando valores pré-definidos</h4>\n<p>É possível definir gradações (valores pré-definidos) no componente <em>slider</em>. Essa é uma boa maneira de conduzir o usuário para selecionar os valores permitidos.</p>\n<h4>F. Utilizando valores negativos</h4>\n<p>O <em>slider</em> também pode apresentar valores negativos. Nesse caso, é interessante referenciar o ponto zero na metade da trilha.</p>\n<p><strong>Atenção:</strong> como padrão o <em>slider</em> deve vir marcado com valor zero.</p>\n<h3>2. Estados</h3>\n<p>Os estados previstos para o <em>slider</em> são os listados na imagem abaixo. Com exceção do estado desabilitado, todos os demais estados são representados apenas na alça de controle do <em>slider</em>.</p>\n<h3>3. Densidades</h3>\n<p>A densidade do <em>slider</em> se resume ao tamanho da alça de controle. A figura seguinte ilustra todas as possibilidades:</p>\n<p><strong>Atenção:</strong> procure utilizar densidade baixa em dispositivos móveis, pois a área de interação com o dedo do usuário é maior tornando-se mais fácil o manuseio.</p>\n<h3>4. Área de Interação</h3>\n<p>Para facilitar ainda mais a utilização do componente pelo usuário, a trilha também deve ser interativa. Caso o usuário clique em qualquer parte da trilha, a alça de controle se desloca imediatamente para a posição correspondente.</p>\n<p>Para cada densidade da alça de controle há uma mesma área de interação. Isso auxilia a utilização do componente principalmente em dispositivos com recursos de toque.</p>\n<p>Confira em Especificação o valor mínimo (x) sugerido.</p>\n<h3>5. Dispositivos Móveis</h3>\n<p>Em dispositivos móveis, como telefones e outros aparelhos que possuem o toque como método principal de interação, a alça de controle do <em>sliders</em> deve possuir densidade baixa (maior dimensão) para acomodar o uso do dedo ao invés do cursor do <em>mouse</em>.</p>\n<h3>6. Fundo Escuro</h3>\n<p>A imagem a seguir ilustra a representação do componente <em>slider</em> em fundos escuros. Confira os <em>tokens</em> no final desse documento para o uso correto das cores.</p>\n<h3>7. Acessibilidade</h3>\n<p>Controles deslizantes funcionam melhor quando o valor específico não é tão importante para o usuário, sendo um valor aproximado o suficiente. <strong>Sempre que o valor exato for importante, o slider pode não funcionar tão bem.</strong></p>\n<p>Por exemplo, se você precisar inserir quantidades como idade ou peso em um formulário, um controle deslizante não seria apropriado, a não ser que venha acompanhado com um campo de <em>input</em>.</p>\n<p>Outra questão importante ao projetar uma interface de toque é considerar como seria desafiador interagir com um controle deslizante para usuários com dificuldades motoras.</p>\n<p>Eles seriam capazes de selecionar o valor exato que desejam? Quanto esforço e quantas tentativas eles precisariam?</p>\n<p>Muitos usuários idosos têm mãos menos estáveis ​ e podem encontrar dificuldades em realizar gestos precisos exigidos pelo <em>slider</em>.</p>\n<p>Não esqueça de permitir que o <em>slider</em> seja operado também por meio do teclado.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<ul>\n<li>\n<p>Selecionar um valor preciso usando um <em>slider</em> pode ser uma tarefa difícil em certas ocasiões e requer alguma habilidade motora. Se a escolha de um valor exato for importante para o objetivo da interface, estude as alternativas para tornar a tarefa mais simples.</p>\n</li>\n<li>\n<p>Quanto mais amplo ou mais denso for o intervalo selecionável por meio do <em>slider</em>, mais difícil será selecionar um valor preciso.</p>\n</li>\n<li>\n<p>Quando o intervalo for muito pequeno (exemplo: 1-3), prefira utilizar outro componente, como <em>radio</em> ou <em>select</em>. Se for uma configuração binária, use o <em>switch</em>.</p>\n</li>\n<li>\n<p>Devida à sua versatilidade, o componente <em>slider</em> pode ser adaptado à diversas necessidades específicas e funciona bem integrado a outros componentes. Sinta-se livre para testar e assim criar novos componentes mistos.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Alinhamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Alça de controle</td>\n<td>Vertical</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Referências</td>\n<td>Horizontal</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-left</code> / <code>--spacing-horizontal-right</code></td>\n</tr>\n<tr>\n<td>Referências</td>\n<td>Vertical</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-bottom</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Referências</td>\n<td>margin-right/margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>margin-botton</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Caixa de Entrada</td>\n<td>margin-right/margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Gradações</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>1px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensão</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Alça de controle (densidade alta)</td>\n<td>width/height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Alça de controle (densidade média)</td>\n<td>width/height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2xh</code></td>\n</tr>\n<tr>\n<td>Alça de controle (densidade baixa)</td>\n<td>width/height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n<tr>\n<td>Trilha</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Área mínima de interação (x)</td>\n<td>width/height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-4x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n<th style=\"text-align: center;\">Opacity</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Alça de controle</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-50</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Alça de controle (fundo escuro)</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-50</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Trilha</td>\n<td>background</td>\n<td><code>--gray-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Trilha (fundo escuro)</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Trilha marcada</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-50</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-md</code></td>\n</tr>\n<tr>\n<td>Trilha marcada (fundo escuro)</td>\n<td>background</td>\n<td><code>–--blue-warm-vivid-50</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-md</code></td>\n</tr>\n<tr>\n<td>Label / Referências</td>\n<td>text</td>\n<td><code>--gray-80</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Label / Referências (fundo escuro)</td>\n<td>text</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Ícones</td>\n<td>icon</td>\n<td><code>--gray-80</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Ícones (fundo escuro)</td>\n<td>icon</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Label</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Label</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Referências</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Referências</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [],
+  "exemplos": []
+ },
+ "react": null,
+ "webcomponent": {
+  "principal": {
+   "tag": "br-slider",
+   "descricao": "O `br-slider` seleciona um valor ou uma faixa de valores numéricos em uma trilha graduada.\n\nUse `min`, `max`, `step` e `value` para definir os limites e o valor. Para selecionar um intervalo (faixa com duas alças), use `range` e `range-value`.\n\n```html\n<br-slider min=\"0\" max=\"100\" value=\"50\" label=\"Volume\"></br-slider>\n<br-slider min=\"0\" max=\"1000\" range range-value=\"[200, 800]\" label=\"Faixa de preço\"></br-slider>\n```\n\n### Quando usar\n\n- Ajuste gradual de quantidades contínuas (volume, brilho, zoom).\n- Filtros de intervalos numéricos ou de preços.\n\n### Quando evitar\n\n- Entrada numérica exata arbitrária: use `br-input` com `type=\"number\"`.\n- Poucas escolhas fixas discretas: use `br-radio` ou `br-select`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/slider?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único.\nCaso não seja fornecido, um ID gerado automaticamente será usado."
+    },
+    {
+     "nome": "name",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do campo, utilizado em formulários nativos (`<form>`)."
+    },
+    {
+     "nome": "label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Texto descritivo associado ao slider para acessibilidade."
+    },
+    {
+     "nome": "min",
+     "tipo": "number",
+     "padrao": "0",
+     "descricao": "Valor mínimo aceito pelo slider. Valores inválidos usam `0`."
+    },
+    {
+     "nome": "max",
+     "tipo": "number",
+     "padrao": "100",
+     "descricao": "Valor máximo aceito pelo slider. Deve ser maior que `min`; valores inválidos usam `100` e relações inválidas usam `min + 100`."
+    },
+    {
+     "nome": "step",
+     "tipo": "number",
+     "padrao": "1",
+     "descricao": "Incremento aplicado a cada passo. Deve ser maior que `0`; valores inválidos usam `1`."
+    },
+    {
+     "nome": "validator",
+     "tipo": "SliderValidator",
+     "padrao": "",
+     "descricao": "Regra síncrona ou assíncrona aplicada ao número ou intervalo selecionado.\nNo modo `range`, recebe um objeto com `start` e `end`."
+    },
+    {
+     "nome": "value",
+     "tipo": "number",
+     "padrao": "0",
+     "descricao": "Valor atual do slider (alça inicial no modo composto). Valores não finitos usam o limite mínimo;\nvalores fora do intervalo são limitados."
+    },
+    {
+     "nome": "value-end",
+     "tipo": "number",
+     "padrao": "NaN",
+     "descricao": "Valor da alça final no modo composto (`range`).\nQuando não fornecido em modo composto, assume o valor de `max`. Valores não finitos usam `max`,\nvalores fora do intervalo são limitados."
+    },
+    {
+     "nome": "range-value",
+     "tipo": "SliderRangeValue",
+     "padrao": "",
+     "descricao": "Valor estruturado das duas alças no modo `range`.\nDeve conter `start` e `end` finitos; valores inválidos mantêm o último valor efetivo.\nPasse o objeto por property binding."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Desativa o slider, tornando-o não interativo."
+    },
+    {
+     "nome": "vertical",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Exibe o slider na orientação vertical."
+    },
+    {
+     "nome": "orientation",
+     "tipo": "'horizontal' | 'vertical'",
+     "padrao": "",
+     "descricao": "Orientação padrão. Quando informada, tem precedência sobre `vertical`; valores inválidos usam `horizontal`."
+    },
+    {
+     "nome": "range",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Ativa o modo composto com duas alças para seleção de faixa."
+    },
+    {
+     "nome": "show-label",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Exibe etiqueta com o valor atual acima da alça (horizontal) ou à esquerda (vertical).\nIgnorado quando `show-input` está ativo."
+    },
+    {
+     "nome": "show-input",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Exibe um `br-input` numérico sincronizado com a alça.\nNo modo `range`, exibe um campo para o início e outro para o fim; na\norientação horizontal ficam nas extremidades esquerda e direita, e na\nvertical ficam acima e abaixo da trilha. Quando ativo, a etiqueta de valor\nnão é exibida."
+    },
+    {
+     "nome": "show-ticks",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Exibe gradações na trilha como pequenos espaços que indicam os steps disponíveis,\nforçando a alça de controle a saltar entre os valores predefinidos e\nimpossibilitando a seleção de valores aleatórios."
+    },
+    {
+     "nome": "show-tick-labels",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Exibe os valores das marcações derivadas de `min`, `max` e `step`."
+    },
+    {
+     "nome": "show-bounds",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Exibe os limites nas referências inicial e final: `min` no início e `max` no fim\n(limites fixos), tanto em modo simples quanto em modo composto (`range`). O valor\nselecionado por cada alça é exibido na etiqueta (`show-label`), não nas referências.\nQuando ativo, sobrescreve o conteúdo dos slots `ref-start` e `ref-end`."
+    },
+    {
+     "nome": "density",
+     "tipo": "SliderDensity",
+     "padrao": "'medium'",
+     "descricao": "Densidade visual do componente.\nAltera exclusivamente as dimensões da alça de controle (thumb).\nValores aceitos: 'small' (16px), 'medium' (20px - padrão), 'large' (24px).\n'high' e 'low' são aceitos como sinônimos de 'small' e 'large'."
+    },
+    {
+     "nome": "thumb-icon",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do ícone a ser exibido no interior da alça de controle (thumb).\nNo modo `range`, aplica-se a ambas as alças caso `thumbStartIcon` ou `thumbEndIcon` não sejam especificados.\nExemplo: 'fa-solid:arrows-alt-h', 'fa-solid:circle'."
+    },
+    {
+     "nome": "thumb-start-icon",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do ícone da alça inicial (no modo `range`, alça à esquerda/inferior)."
+    },
+    {
+     "nome": "thumb-end-icon",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Nome do ícone da alça final (no modo `range`, alça à direita/superior)."
+    },
+    {
+     "nome": "gradient",
+     "tipo": "string | boolean",
+     "padrao": "",
+     "descricao": "Habilita gradiente de cores na trilha e sincroniza dinamicamente a cor da alça (thumb)\ne da etiqueta de valor (tooltip) com a cor correspondente à posição atual.\nPode ser um booleano (usa gradiente padrão verde -> amarelo -> vermelho)\nou uma string com cores/gradiente customizado (ex.: '#168821, #ffcd07, #e52207' ou 'linear-gradient(...)')."
+    },
+    {
+     "nome": "steps",
+     "tipo": "SliderStep[] | string",
+     "padrao": "",
+     "descricao": "Lista de passos customizados para o slider.\nCada passo pode definir `value`, `label` (texto exibido no tooltip e/ou abaixo da trilha)\ne `icon` (nome do ícone exibido abaixo da marcação do passo).\nAceita array de objetos `SliderStep[]`, array de strings `string[]`, ou string JSON."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "ref-start",
+     "descricao": "Conteúdo exibido como referência inicial abaixo da trilha."
+    },
+    {
+     "nome": "ref-end",
+     "descricao": "Conteúdo exibido como referência final abaixo da trilha."
+    },
+    {
+     "nome": "feedback",
+     "descricao": "Mensagem de validação, normalmente um `br-message`."
+    },
+    {
+     "nome": "thumb-icon",
+     "descricao": "Ícone customizado na alça de controle em modo simples."
+    },
+    {
+     "nome": "thumb-start-icon",
+     "descricao": "Ícone customizado na alça inicial em modo composto."
+    },
+    {
+     "nome": "thumb-end-icon",
+     "descricao": "Ícone customizado na alça final em modo composto."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brDidChangeValue",
+     "descricao": "Disparado após alteração do valor da alça inicial."
+    },
+    {
+     "nome": "brDidChangeValueEnd",
+     "descricao": "Disparado após alteração do valor da alça final (modo composto)."
+    },
+    {
+     "nome": "brSliderValidationChange",
+     "descricao": "Emitido ao iniciar e concluir a validação customizada."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

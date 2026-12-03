@@ -1,0 +1,307 @@
+{
+ "id": "pagination",
+ "tipo": "componente",
+ "titulo": "Pagination (Paginação)",
+ "resumo": "O Pagination é um Componente de interface que tem a função de organizar conteúdo de dados em páginas sequenciais, trazendo maior usabilidade durante o consumo da informação pelo usuário.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/pagination",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>O <em>Pagination</em> é um <em>Componente</em> de interface que tem a função de organizar conteúdo de dados em páginas sequenciais, trazendo maior usabilidade durante o consumo da informação pelo usuário.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize o <em>Pagination</em> quando:</p>\n<ul>\n<li>O volume de dados carregados na tela for bastante extenso e houver a necessidade de organizá-lo em partes menores, ou seja, <em>Páginas Sequenciais</em>;</li>\n<li>Melhorar a usabilidade e organização de conteúdos em listas.</li>\n</ul>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>Pagination</em> contém os componentes: <em>Botão Circular</em>, <em>Lista</em> e <em>Separadores</em>, além de outros elementos específicos, e é organizado nos seguintes módulos:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Setas de Navegação</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Identificadores de Páginas</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Botão Reticências</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/button?tab=designer\">Button</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Módulo de Exibição</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/select?tab=designer\">Select</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Módulo de Informação</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Módulo de Atalho</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/select?tab=designer\">Select</a></td>\n<td>Opcional</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Setas de Navegação (Obrigatório)</h4>\n<p>Constituem um <em>Botão</em> para esquerda e outro para direita. A cada clique, o usuário poderá navegar página por página de forma crescente ou decrescente (direita / esquerda).</p>\n<h4>2. Identificadores de Páginas (Obrigatório)</h4>\n<p>Os <em>Identificadores de Páginas</em> também são interativos. O usuário poderá clicar diretamente na página para qual deseja acessar. Neste elemento só será permitido caracteres numéricos.</p>\n<h4>3. Botão Reticências (Opcional)</h4>\n<p>O <em>Botão de Reticências</em> indica que há mais páginas entre o número inicial e final. O objetivo deste elemento é tornar o <em>Pagination</em> mais compacto e resumido. Para acessar todas as páginas ocultas basta clicar no botão e acessá-las através de uma lista por <em>dropdown</em>.</p>\n<p>Se a Lista for bastante extensa, deve-se utilizar Barra de Rolagem que por padrão deverá ser acionada quando existir uma lista acima de 4 itens a serem apresentados. No entanto, esse valor poderá ser personalizado de acordo com as necessidades visuais e técnicas do projeto. Observe o exemplo abaixo:</p>\n<h4>4. Módulo de Exibição (Opcional)</h4>\n<p>Este é um módulo opcional. O <em>Componente Pagination</em> poderá ser configurado para exibi-lo ou não. Sua utilidade é oferecer ao usuário a possibilidade de configurar quantos itens deverão aparecer na listagem do <em>Pagination</em>.</p>\n<h4>5. Módulo de Informação (Opcional)</h4>\n<p>Este módulo é opcional e sua função é mostrar ao usuário o intervalo de páginas que está sendo exibido no momento e o total de páginas que existem no <em>Pagination</em>.</p>\n<h4>6. Módulo de Atalho (Opcional)</h4>\n<p>Este módulo também é opcional e sua função é oferecer ao usuário um atalho para acessar qualquer página. É exibido o número da página ativa e se o usuário clicar nele abrirá uma lista do componente <em>select</em> com todas as páginas restantes. Se a lista trouxer muitas páginas, deve-se utilizar a <em>Barra de Rolagem</em>. É bastante útil e evita obrigar o usuário navegar página por página até encontrar a desejada.</p>\n<p>Por padrão, a barra de rolagem, deverá ser acionada quando existir uma lista acima de 4 itens a serem apresentados. No entanto, esse valor poderá ser personalizado de acordo com as necessidades visuais e técnicas do projeto.</p>\n<hr />\n<h2>Tipos</h2>\n<h3>1. Tipo Padrão</h3>\n<p>É a paginação padrão, aparece sempre no final do conteúdo da tela. As páginas são acessadas rapidamente e são facilmente reconhecíveis aos usuários, a sequência dos <em>Identificadores de Páginas</em> ficam sempre visíveis na tela.</p>\n<h3>2. Tipo Contextual</h3>\n<p>É utilizada integrada a outros componentes, como por exemplo <em>Cards</em> ou <em>Tabelas</em> e visa controlar a sequência de paginação dos <em>Componentes</em> aos quais se relacionam. Neste tipo, o <em>Pagination</em> apresenta apenas as <em>Setas de Navegação</em>, além de poder utilizar também o <em>Módulo de Exibição</em>, <em>Módulo de Informação</em> e o <em>Módulo de Atalho</em>.</p>\n<p>Neste tipo, apenas as <em>Setas de Navegação</em> são obrigatórias, os demais elementos são opcionais e poderão ser usados conforme a necessidade.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Responsividade</h3>\n<p>A <em>Paginação Padrão</em> permanecerá centralizada às <em>Grids</em> de 12, 8 e 4 <em>Colunas</em>. Na <em>Grid</em> de 4 colunas recomenda-se utilizar a <em>Paginação</em> com <em>Densidade Baixa</em> com a finalidade de proporcionar maior área de <em>Touch</em>.</p>\n<h4>Responsividade dos Identificadores de Páginas</h4>\n<p>Em decorrência da redução da tela, caso não seja possível exibir todos os <em>Identificadores de Páginas</em>, o <em>Componente Pagination</em> deverá ocultar quantos <em>Identificadores</em> forem necessários utilizando o <em>Botão Reticências</em>. Observe o exemplo abaixo:</p>\n<p>A <em>Paginação Contextual</em> poderá ser ajustada às colunas da <em>Grid</em> e seu tamanho e disposição poderão variar conforme a necessidade.</p>\n<p>Na <em>Grid de 4 Colunas</em>, caso seja necessário, pode-se ocultar alguns módulos menos relevantes de forma a obter mais espaço.</p>\n<h3>2. Posição e Alinhamento</h3>\n<h4><em>Pagination</em> Tipo Padrão</h4>\n<p>O <em>Pagination Tipo Padrão</em> posiciona-se sempre centralizado à tela.</p>\n<h4><em>Pagination</em> Tipo Contextual</h4>\n<p>O <em>Pagination Tipo Contextual</em> possui posição e alinhamento configuráveis para seus módulos. O <em>Componente</em> permitirá que cada módulo possa ser alinhado à esquerda ou à direita. Isto proporcionará bastante flexibilidade e tornará o Componente flexível às necessidades de diferentes projetos de layout. Abaixo seguem algumas sugestões de posicionamento:</p>\n<h3>3. Visualização dos Módulos</h3>\n<p>O <em>Componente Pagination</em> do <em>Tipo Contextual</em> também permite a configuração da visualização de cada módulo, independentemente. Cada módulo poderá ser usado ou não, conforme a necessidade.</p>\n<p>Neste exemplo estão sendo utilizados apenas o <em>Módulo de Exibição</em> e as <em>Setas de Navegação</em>.</p>\n<p>Já neste exemplo são utilizadas as <em>Setas de Navegação</em> e o <em>Módulo de Informação</em>.</p>\n<p>Aqui são utilizados todos os módulos.</p>\n<p><strong>Importante:</strong> Nas visualizações dos módulos, sempre nos lugares que permitem escolhas com opções, deve-se utilizar o componente <em>select</em> personalizado, onde o seu <em>input</em> (Campo de Entrada de Texto) estará em densidade alta, sem contorno e pré definido e não terá uma de largura mínima pré-definida. A largura deverá se adaptar de acordo com os elementos que o compõe. O rótulo ou <em>label</em> que do componente <em>select</em> deverá ser apresentado ao lado do <em>input</em>, em outro estilo tipográfico (–font-size-scale-base)</p>\n<h3>4. Número de Páginas Customizável</h3>\n<p>O número de <em>Identificadores de Páginas</em> utilizados no <em>Componente Pagination</em> é customizável. Esta customização permite adequar melhor o <em>Componente Pagination</em> em diversos espaços e resoluções diferenciadas. Veja os exemplos abaixo:</p>\n<p><strong>Atenção:</strong> Quando houver a necessidade de utilizar o botão de reticências em um Componente <em>Pagination</em>, para um tamanho mínimo recomenda-se, limitar os Identificadores de Páginas a quatro no total.</p>\n<h3>5. Uso do Botão Reticências</h3>\n<p>O <em>Botão Reticências</em> poderá ser utilizado:</p>\n<ul>\n<li>No Início - logo após a primeira página;</li>\n<li>No Final - imediatamente antes da última página;</li>\n<li>Em ambas situações.</li>\n</ul>\n<h4>Botão Reticências no Início</h4>\n<p>Este aparecerá no início quando a configuração do número de páginas a serem exibidas for menor que o total de páginas e o <em>Página Ativa</em> estiver no intervalo de páginas próximo ao final.</p>\n<h4>Botão Reticências no Final</h4>\n<p>Este aparecerá no final quando a configuração do número de páginas a serem exibidas for menor que o total de páginas e a <em>Página Ativa</em> estiver no intervalo de páginas próximo ao início.</p>\n<h4>Botão Reticências no Início e no Final</h4>\n<p>Este aparecerá no início e no final quando a configuração do número de páginas a serem exibidas for menor que o total de páginas e o <em>Página Ativa</em> estiver num intervalo de páginas intermediário.</p>\n<p>Para acessar as páginas ocultas basta clicar no botão e acessá-las através de uma lista por <em>dropdown</em>.</p>\n<h4>Navegando por Páginas Subsequentes</h4>\n<p>Ao selecionar uma página subsequente à página ativa, o <em>Componente Pagination</em> mantém sua configuração original, alterando apenas o número de página ativa. Veja a seguir:</p>\n<p>A - A página ativa é a primeira e o usuário seleciona a segunda página;</p>\n<p>B - O <em>Pagination</em> mantém a configuração original e altera a página selecionada para o <em>Estado Ativo</em>;</p>\n<p>C - O mesmo ocorre sempre que o usuário selecionar uma página subsequente à página ativa.</p>\n<h4>Navegando através do Botão Reticências</h4>\n<p>Ao selecionar uma página através do <em>Botão Reticências</em>, o <em>Componente Pagination</em> trará nova configuração dos <em>Identificadores de Páginas</em> contendo o <em>Identificador da Página Ativo</em> centralizado ao <em>Componente</em>. Observe abaixo:</p>\n<p>A - A página ativa é a primeira;</p>\n<p>B - O usuário seleciona outra página através do <em>Botão Reticências</em>;</p>\n<p>C - O <em>Pagination</em> é reconfigurado exibindo a página ativa selecionada centralizada ao <em>Componente</em>.</p>\n<h3>6. Número de caracteres</h3>\n<p>Quando o número de caracteres no <em>Identificador da Página</em> for igual ou superior a 3, este deverá assumir o formato de pílula e crescerá na horizontal, caso a quantidade de caracteres aumente.</p>\n<h3>7. Densidade</h3>\n<h4>Densidade Baixa</h4>\n<p>Utilize <em>Densidade Baixa</em> quando o projeto de layout permitir mais espaço ou quando quando houver necessidade de dar mais destaque ao <em>Componente Pagination</em>, ou ainda quando houver necessidade de utilizar o <em>Pagination</em> em resolução de 4 colunas, onde é necessário mais área para interação através do <em>Touch</em>.</p>\n<h4>Densidade Média</h4>\n<p>É a forma comum do <em>Componente Pagination</em>. Oferece um espaçamento interno adequado e equilibrado para vários tipos de projetos. Importante se atentar ao fato que a densidade média é a densidade para uso padrão.</p>\n<h4>Densidade Alta</h4>\n<p>Utilize <em>Densidade Alta</em> quando for necessário usar o <em>Componente Pagination</em> em espaços mais restritos, ou dentro de outros elementos.</p>\n<h3>8. Estados</h3>\n<p>O <em>Componente Pagination</em> pode ser apresentado nos seguintes estados:</p>\n<h4>Estado Interativo</h4>\n<p>É o estado comum no qual o <em>Componente Pagination</em> se apresenta.</p>\n<h4>Estado Hover</h4>\n<p>Este estado ocorre quando o usuário passa o <em>Mouse</em> sobre os elementos interativos, como por exemplo, as <em>Setas Laterais</em> e os <em>Botões</em>.</p>\n<h4>Estado Ativo</h4>\n<p>O <em>Estado Ativo</em> informa ao usuário que um elemento foi acionado e encontra-se em estado ativo ou em evidência.</p>\n<h4>Estado Pressionado</h4>\n<p>O <em>Estado Pressionado</em> ocorre quando o usuário clica sobre o elemento interativo.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<h3>Paginação Vertical com Botão</h3>\n<p>Quando houver a necessidade de uma navegação vertical e contínua, recomenda-se utilizar o <em>Componente Botão</em> ao final da tela. Neste caso, a paginação ocorre como um comportamento, mas o <em>Componente</em> utilizado é o <em>Botão Ênfase Secundária</em>.</p>\n<p>O usuário clica no <em>Botão</em> e enquanto os dados são carregados, o <em>Componente Loading</em> substitui a lista. Após o carregamento dos dados, a lista é atualizada. Observe abaixo:</p>\n<h4>Paginação Vertical com Rolagem Automática</h4>\n<p>Há também outra forma de <em>Paginação Vertical</em> sem utilização de <em>Botão</em>. É a <em>Paginação com Rolagem Automática</em>. Nesta situação, o usuário apenas rola a tela para baixo, e quando o conteúdo chega ao fim, mais dados são carregados na tela automaticamente. Observe abaixo:</p>\n<hr />\n<h2>Especificações</h2>\n<h3>Cores</h3>\n<h4>Estado - Interativo</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Setas de Navegação</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n</tr>\n<tr>\n<td>Texto Módulos</td>\n<td>color</td>\n<td><code>--color-secondary-08</code></td>\n</tr>\n<tr>\n<td>Texto Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Texto Interativo Módulos</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Texto Interativo Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n<tr>\n<td>Botões Módulos</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Botões Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Estado - Hover</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n<th style=\"text-align: center;\">Opacity</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Setas de Navegação</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Setas de Navegação</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-xs</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-sm</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Texto Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Texto Interativo Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-xs</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-sm</code></td>\n</tr>\n<tr>\n<td>Botões Módulos</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Botões Módulos</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-xs</code></td>\n</tr>\n<tr>\n<td>Botões Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Botões Módulos Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-sm</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Estado - Pressionado</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n<th style=\"text-align: center;\">Opacity</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Setas de Navegação</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Setas de Navegação Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Setas de Navegação</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-md</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-lg</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Identificadores de Páginas Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-md</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas Fundo Escuro</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-lg</code></td>\n</tr>\n<tr>\n<td>Botões Módulos</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Botões Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Botões Módulos</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-md</code></td>\n</tr>\n<tr>\n<td>Botões Módulos Fundo Escuro</td>\n<td>background</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\"><code>--surface-opacity-lg</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Estado - Ativo</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n<th style=\"text-align: center;\">Opacity</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Setas de Navegação Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Texto Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Texto Interativo Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-20</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Identificadores de Páginas Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Identificadores de Páginas Fundo Escuro</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Botões Módulos</td>\n<td>color</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Botões Módulos</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-90</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Botões Módulos Fundo Escuro</td>\n<td>color</td>\n<td><code>--blue-warm-vivid-90</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n<tr>\n<td>Botões Módulos Fundo Escuro</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n<td style=\"text-align: center;\">-</td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Size</th>\n<th>Weight</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Texto Módulos</td>\n<td><code>--font-size-scale-base</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Texto Botões Páginas</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Identificador de página</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Identificador de página (página selecionada)</td>\n<td><code>--font-size-scale-up-01</code></td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Ícone</th>\n<th>Token Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Seta Lateral Esquerda</td>\n<td><i class=\"angle-left\"></i></td>\n<td><code>--icone-size-base</code></td>\n<td>angle-left</td>\n</tr>\n<tr>\n<td>Seta Lateral Direita</td>\n<td><i class=\"angle-right\"></i></td>\n<td><code>--icone-size-base</code></td>\n<td>angle-right</td>\n</tr>\n<tr>\n<td>Seta Seleção de Lista</td>\n<td><i class=\"angle-down\"></i></td>\n<td><code>--icone-size-base</code></td>\n<td>angle-down</td>\n</tr>\n<tr>\n<td>Seta Seleção de Lista Ativa</td>\n<td><i class=\"angle-up\"></i></td>\n<td><code>--icone-size-base</code></td>\n<td>angle-up</td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Setas de Navegação - Densidade Média</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação - Densidade Média</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas - Densidade Média</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas - Densidade Média</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n<tr>\n<td>Botões Seleção de Lista - Densidade Média</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n<tr>\n<td>Botões Seleção de Lista - Densidade Média</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>32px</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação - Densidade Baixa</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação - Densidade Baixa</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas - Densidade Baixa</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas - Densidade Baixa</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td>Botões Seleção de Lista - Densidade Baixa</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td>Botões Seleção de Lista - Densidade Baixa</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>40px</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação - Densidade Alta</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>24px</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação - Densidade Alta</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>24px</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas - Densidade Alta</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>24px</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas - Densidade Alta</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>24px</code></td>\n</tr>\n<tr>\n<td>Botões Seleção de Lista - Densidade Alta</td>\n<td>Width</td>\n<td style=\"text-align: center;\"><code>24px</code></td>\n</tr>\n<tr>\n<td>Botões Seleção de Lista - Densidade Alta</td>\n<td>Height</td>\n<td style=\"text-align: center;\"><code>24px</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Setas de Navegação</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Setas de Navegação</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Identificadores de Páginas</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Módulo de Exibição</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Módulo de Exibição</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Módulo de Informação</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Módulo de Informação</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Módulo de Atalho</td>\n<td>margin-left</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Módulo de Atalho</td>\n<td>margin-right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Pagination</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Torne o componente <em>pagination</em> acessível via navegação por teclado. Certifique-se de que o usuário possa usar as teclas <code>Tab</code> e <code>Shift + Tab</code> para avançar ou retroceder na navegação;</p>\n</li>\n<li>\n<p>Configure as teclas <code>Enter</code> ou <code>Space</code> para ser possível o acionamento dos botões de paginação pelo teclado;</p>\n</li>\n<li>\n<p>Quando navegar pelos atalhos, em listas de seleção, o usuário poderá fazê-lo por meio das teclas direcionais <code>arrowUp</code> e <code>arrowDown</code>;</p>\n</li>\n<li>\n<p>Utilize a tecla <code>Esc</code> para fechar as listas de seleção.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Forneça aos usuários de leitores de tela, textos descritivos mais claros nos botões de paginação. Por exemplo, em vez de apenas números ou símbolos <code>\"1\"</code>, use <code>\"Ir para a página 1\"</code>;</p>\n</li>\n<li>\n<p>Forneça atalhos para que o usuário possa acessar uma página desejada sem ter que passar por todas as páginas intermediárias. Por exemplo, permita que o usuário consiga saltar para a última página ou diretamente para uma página qualquer;</p>\n</li>\n<li>\n<p>Utilize as cores de estado <code>(ativo, hover, foco, etc)</code> recomendadas na diretriz do componente, para fornecer ao usuário um <em>feedback</em> visual claro sobre a página atual e o progresso de navegação.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Recomenda-se usar marcadores semânticos para estruturar o componente <em>pagination</em>, as <em>tags</em> <code>&lt;nav&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code> e <code>&lt;li&gt;</code>;</p>\n</li>\n<li>\n<p>Para os links de paginação utilize a <em>tag</em> <code>&lt;a&gt;</code> e para os botões de ação a <em>tag</em> <code>&lt;button&gt;</code>;</p>\n</li>\n<li>\n<p>Para os atalhos de navegação, utilize o componente <em>select</em>.</p>\n</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/pagination/accessibility\">Carbon Design System</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-pagination",
+      "Container do componente"
+     ],
+     [
+      "class",
+      "string",
+      "data-total",
+      "Total de páginas"
+     ],
+     [
+      "class",
+      "string",
+      "data-current",
+      "Página ativa"
+     ],
+     [
+      "class",
+      "string",
+      "data-previous-page",
+      "Navega para página anterior"
+     ],
+     [
+      "class",
+      "string",
+      "data-next-page",
+      "Navega para página seguinte"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "small ou large",
+      "Modifica a densidade"
+     ],
+     [
+      "class",
+      "string",
+      "dark-mode",
+      "Usar em fundos escuros"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const paginationList = []\nfor (const brPagination of window.document.querySelectorAll('.br-pagination')) {\n  paginationList.push(new core.BRPagination('br-pagination', brPagination))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-pagination {\n  --pagination-margin: var(--spacing-scale-base);\n  --pagination-select-width: 88px;\n  --pagination-size: var(--pagination-medium);\n  --pagination-small: 24px;\n  --pagination-medium: 32px;\n  --pagination-large: 40px;\n  color: var(--color);\n  display: flex;\n  flex-wrap: wrap;\n  font-weight: var(--font-weight);\n  justify-content: center;\n}\n.br-pagination ul {\n  align-items: center;\n  display: flex;\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}\n.br-pagination li {\n  padding: 0;\n}\n.br-pagination.dark-mode .page {\n  color: var(--color-dark);\n}\n.br-pagination.dark-mode .br-select .br-item label {\n  color: var(--color-dark);\n}\n.br-pagination .page:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-pagination .page {\n  align-items: center;\n  border: 1px solid transparent;\n  border-radius: 100em;\n  color: var(--interactive);\n  display: inline-flex;\n  justify-content: center;\n  margin: 0 calc(var(--pagination-margin) * 0.5);\n  min-height: var(--pagination-size);\n  min-width: var(--pagination-size);\n  padding: 0 var(--spacing-scale-base);\n  white-space: nowrap;\n}\n.br-pagination .page.active {\n  background: var(--active);\n  color: var(--color-dark);\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-pagination .pagination-ellipsis {\n  margin: 0 calc(var(--pagination-margin) * 0.5);\n  position: relative;\n}\n.br-pagination .pagination-ellipsis .br-button {\n  --button-size: var(--pagination-size);\n}\n.br-pagination .pagination-ellipsis .br-list::-webkit-scrollbar {\n  height: var(--spacing-scale-base);\n  width: var(--spacing-scale-base);\n}\n.br-pagination .pagination-ellipsis .br-list::-webkit-scrollbar-track {\n  background: var(--gray-10);\n}\n.br-pagination .pagination-ellipsis .br-list::-webkit-scrollbar-thumb {\n  background: var(--gray-30);\n}\n.br-pagination .pagination-ellipsis .br-list:hover::-webkit-scrollbar-thumb {\n  background: var(--gray-40);\n}\n.br-pagination .pagination-ellipsis .br-list {\n  max-height: 220px;\n  min-width: 4em;\n  overflow-y: auto;\n  z-index: var(--z-index-layer-1);\n}\n.br-pagination.small {\n  --pagination-size: var(--pagination-small);\n}\n.br-pagination.medium {\n  --pagination-size: var(--pagination-medium);\n}\n.br-pagination.large {\n  --pagination-size: var(--pagination-large);\n}\n.br-pagination .pagination-information {\n  align-items: center;\n  display: flex;\n}\n.br-pagination .pagination-per-page,\n.br-pagination .pagination-go-to-page {\n  align-items: center;\n  display: flex;\n}\n.br-pagination .pagination-per-page .br-input,\n.br-pagination .pagination-go-to-page .br-input {\n  align-items: center;\n  display: flex;\n}\n.br-pagination .pagination-per-page .br-input label,\n.br-pagination .pagination-go-to-page .br-input label {\n  font-weight: var(--font-weight-regular);\n  margin-bottom: 0;\n  margin-right: var(--spacing-scale-base);\n  padding-bottom: 0;\n}\n.br-pagination .pagination-per-page .br-input input,\n.br-pagination .pagination-go-to-page .br-input input {\n  --input-size: var(--pagination-medium);\n  padding-left: var(--spacing-scale-base);\n  padding-right: calc(var(--spacing-scale-baseh) + 32px);\n  text-align: right;\n  width: var(--pagination-select-width);\n}\n.br-pagination .pagination-per-page .br-input input:not(:focus),\n.br-pagination .pagination-go-to-page .br-input input:not(:focus) {\n  border-color: transparent;\n}\n.br-pagination .pagination-per-page .br-list,\n.br-pagination .pagination-go-to-page .br-list {\n  min-width: 5em;\n  right: 0;\n  width: auto;\n}\n.br-pagination .pagination-arrows {\n  align-items: center;\n  display: flex;\n}\n.br-pagination .br-select .br-input .br-button {\n  bottom: auto;\n  margin-top: 0;\n  position: absolute;\n  right: var(--spacing-scale-half);\n  top: auto;\n  transform: none;\n}\n.br-pagination .br-divider {\n  border-right-width: var(--divider-size);\n  border-top: 0;\n}\n.br-pagination.inverted, .br-pagination.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n.br-pagination.inverted.inverted .br-input,\n.br-pagination.inverted.inverted .br-input label, .br-pagination.inverted.dark-mode .br-input,\n.br-pagination.inverted.dark-mode .br-input label, .br-pagination.dark-mode.inverted .br-input,\n.br-pagination.dark-mode.inverted .br-input label, .br-pagination.dark-mode.dark-mode .br-input,\n.br-pagination.dark-mode.dark-mode .br-input label {\n  --color: var(--color-dark);\n  --focus-color: var(--focus-color-dark);\n}\n.br-pagination.inverted .page.active, .br-pagination.dark-mode .page.active {\n  --interactive-rgb: var(--active-rgb);\n  background-color: var(--background-light);\n  color: var(--active);\n}\n.br-pagination .input-group .input-icon {\n  display: none;\n}\n\n/*# sourceMappingURL=pagination.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "/** Classe para instanciar um objeto BRPagination*/\nclass BRPagination {\n  /**\n   * Instancia do objeto\n   * @param {string} name - Nome do componente em minúsculo\n   * @param {object} component - Objeto referenciando a raiz do componente DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this.currentPage = 1\n    this._setBehaviors()\n    this._adaptSelectAccessibility()\n  }\n\n  /**\n   * Define comportamentos do componente\n   * @private\n   */\n  _setBehaviors() {\n    this._setKeybordBehavior()\n    this._setActive()\n    this._dropdownBehavior()\n  }\n\n  /**\n   * Define o comportamento de algumas teclas\n   * @private\n   */\n  _setKeybordBehavior() {\n    this._setDefaultPaginationKeybordBehavior()\n    this._setContextualPaginationKeyboardBehavior()\n  }\n\n  _setDefaultPaginationKeybordBehavior() {\n    this.component.querySelectorAll('li *:first-child').forEach((element) => {\n      element.addEventListener('keydown', (event) => {\n        if (event.key === 'ArrowLeft' && !element.hasAttribute('data-previous-page')) {\n          element.parentElement.previousElementSibling.children[0].focus()\n        }\n        if (event.key === 'ArrowRight' && !element.hasAttribute('data-next-page')) {\n          element.parentElement.nextElementSibling.children[0].focus()\n        }\n        if (event.key === 'ArrowDown' && element.nextElementSibling?.classList.contains('br-list')) {\n          element.nextElementSibling.children[0].focus()\n        }\n      })\n    })\n  }\n\n  _setContextualPaginationKeyboardBehavior() {\n    this.component.querySelectorAll('.pagination-per-page .br-list').forEach((element) => {\n      element.addEventListener('keydown', (event) => {\n        if (event.key === 'Escape') {\n          event.currentTarget.parentElement.focus()\n        }\n      })\n    })\n  }\n\n  /**\n   * Define visual do componente\n   * @private\n   */\n  // eslint-disable-next-line complexity\n  _setLayout() {\n    const ul = this.component.querySelector('ul')\n    const pages = this.component.querySelectorAll('.page')\n    pages.forEach((page) => {\n      if (page.classList.contains('active')) {\n        this.currentPage = parseInt(page.innerText)\n      }\n      page.classList.remove('d-none')\n    })\n\n    if (this.currentPage === 1) {\n      ul.querySelector('[data-previous-page]').setAttribute('disabled', '')\n    } else {\n      ul.querySelector('[data-previous-page]').removeAttribute('disabled')\n    }\n\n    if (this.currentPage === pages.length) {\n      ul.querySelector('[data-next-page').setAttribute('disabled', '')\n    } else {\n      ul.querySelector('[data-next-page]').removeAttribute('disabled')\n    }\n\n    if (pages.length > 9) {\n      if (this.currentPage < 6) {\n        if (ul.querySelector('[data-previous-interval]')) {\n          ul.querySelector('[data-previous-interval]').remove()\n        }\n        for (let page = 7; page < pages.length - 1; page++) {\n          pages[page].classList.add('d-none')\n        }\n        if (!ul.querySelector('[data-next-interval]')) {\n          ul.insertBefore(this._createIntervalElement('next'), ul.children[ul.children.length - 2])\n        }\n      }\n      if (this.currentPage >= 6 && this.currentPage < pages.length - 4) {\n        for (let page = this.currentPage - 4; page > 0; page--) {\n          pages[page].classList.add('d-none')\n        }\n        if (!ul.querySelector('[data-previous-interval]')) {\n          ul.insertBefore(this._createIntervalElement('previous'), ul.children[2])\n        }\n        for (let page = this.currentPage + 2; page < pages.length - 1; page++) {\n          pages[page].classList.add('d-none')\n        }\n        if (!ul.querySelector('[data-next-interval]')) {\n          ul.insertBefore(this._createIntervalElement('next'), ul.children[ul.children.length - 2])\n        }\n      }\n      if (this.currentPage >= pages.length - 4) {\n        if (ul.querySelector('[data-next-interval]')) {\n          ul.querySelector('[data-next-interval]').remove()\n        }\n        for (let page = pages.length - 8; page > 0; page--) {\n          pages[page].classList.add('d-none')\n        }\n        if (!ul.querySelector('[data-previous-interval]')) {\n          ul.insertBefore(this._createIntervalElement('previous'), ul.children[2])\n        }\n      }\n    }\n  }\n\n  /**\n   * Cria elemento no intervalo\n   * @param {string} type - nome do tipo do elmento\n   * @private\n   */\n  _createIntervalElement(type) {\n    const interval = document.createElement('li')\n    interval.setAttribute(`data-${type}-interval`, '')\n\n    const a = document.createElement('a')\n    a.setAttribute('href', 'javascript:void(0)')\n\n    const icon = document.createElement('i')\n    icon.classList.add('fas', 'fa-ellipsis-h')\n\n    a.appendChild(icon)\n    interval.appendChild(a)\n\n    return interval\n  }\n\n  /**\n   * Cria ação de clique na página\n   * @private\n   */\n  _setActive() {\n    for (const page of this.component.querySelectorAll('.page')) {\n      if (this.currentPage === Number(page.innerText)) {\n        page.setAttribute('aria-current', 'page')\n      } else {\n        page.removeAttribute('aria-current')\n      }\n\n      page.addEventListener('click', (event) => {\n        this._selectPage(event.currentTarget)\n      })\n    }\n    // debugger\n    for (const page of this.component.querySelectorAll('.pagination-ellipsis .br-item')) {\n      page.addEventListener('click', (event) => {\n        this._selectPage(event.currentTarget)\n      })\n    }\n  }\n\n  _initializeDropdownItems() {\n    this.component.querySelectorAll('.br-list').forEach((list) => {\n      const dropdownItems = Array.from(list.querySelectorAll('.br-item'))\n\n      dropdownItems.forEach((item) => {\n        item.addEventListener('keydown', (event) => {\n          const { key } = event\n          const currentIndex = dropdownItems.indexOf(item)\n          const lastIndex = dropdownItems.length - 1\n\n          switch (key) {\n            case 'ArrowUp':\n              event.preventDefault()\n              const prevIndex = (currentIndex - 1 + dropdownItems.length) % dropdownItems.length\n              dropdownItems[prevIndex].focus()\n              break\n            case 'ArrowDown':\n              event.preventDefault()\n              const nextIndex = (currentIndex + 1) % dropdownItems.length\n              dropdownItems[nextIndex].focus()\n              break\n            default:\n              break\n          }\n        })\n      })\n    })\n  }\n\n  /**\n   * Cria comportamentos do dropdown\n   * @private\n   */\n  _dropdownBehavior() {\n    for (const dropdown of this.component.querySelectorAll('[data-toggle=\"dropdown\"]')) {\n      this._dropdownInit(dropdown)\n      this._dropdownToggle(dropdown)\n    }\n  }\n\n  /**\n   * Cria ação de clique no dropdown\n   * @param {object} element - referencia ao objeto DOM\n   * @private\n   */\n  _dropdownToggle(element) {\n    element.addEventListener('click', () => {\n      if (element.getAttribute('aria-expanded') === 'false') {\n        this._dropdownOpen(element)\n        return\n      }\n      this._dropdownClose(element)\n    })\n\n    window.document.addEventListener('click', (event) => {\n      if (!this.component.contains(event.target)) {\n        this._dropdownClose(element)\n      }\n    })\n\n    /**\n     * Adiciona um ouvinte de eventos ao documento para capturar a tecla \"Esc\" pressionada.\n     *\n     * @param {HTMLElement} element - O elemento associado ao dropdown que deve ser fechado.\n     */\n    element.nextElementSibling.addEventListener('keydown', (event) => {\n      if (event.key === 'Escape') {\n        this._dropdownClose(element)\n        const buttonInsideLi = element.parentElement.querySelector('button')\n        if (buttonInsideLi) {\n          buttonInsideLi.focus()\n        }\n      }\n      if (event.key === 'Tab') {\n        const items = event.currentTarget.querySelectorAll('.br-item')\n        if (items[items.length - 1].hasAttribute('data-focus-visible-added')) {\n          this._dropdownClose(element)\n        }\n      }\n    })\n  }\n\n  /**\n   * Inicializa elemento de dropdown\n   * @param {object} element - referencia ao objeto DOM\n   * @private\n   */\n  _dropdownInit(element) {\n    element.parentElement.classList.add('dropdown')\n    element.nextElementSibling.setAttribute('role', 'menu')\n    element.setAttribute('aria-haspopup', 'true')\n    this._dropdownClose(element)\n    this._initializeDropdownItems()\n  }\n\n  /**\n   * Ação de abrir dropdown\n   * @param {object} element - referencia ao objeto DOM\n   * @private\n   */\n  _dropdownOpen(element) {\n    element.setAttribute('aria-expanded', 'true')\n    element.nextElementSibling.removeAttribute('hidden')\n  }\n\n  /**\n   * Ação de fechar dropdown\n   * @param {object} element - referencia ao objeto DOM\n   * @private\n   */\n  _dropdownClose(element) {\n    element.setAttribute('aria-expanded', 'false')\n    element.nextElementSibling.setAttribute('hidden', '')\n  }\n\n  /**\n   * Define página ativa\n   * @param {object} currentPage - referencia ao objeto DOM\n   * @private\n   */\n  _selectPage(currentPage) {\n    this.component.querySelectorAll('.page').forEach((page) => {\n      page.classList.remove('active')\n      page.removeAttribute('aria-current')\n    })\n    this.component.querySelectorAll('.br-item').forEach((page) => {\n      page.classList.remove('active')\n      page.removeAttribute('aria-current')\n    })\n\n    currentPage.classList.add('active')\n    currentPage.setAttribute('aria-current', 'page')\n\n    this._setLayout()\n  }\n\n  _adaptSelectAccessibility() {\n    window.addEventListener('load', () => {\n      this.component.querySelectorAll('.pagination-per-page .br-select .br-list').forEach((element) => {\n        element.setAttribute('role', 'menu')\n        element.querySelectorAll('.br-item').forEach((item) => {\n          item.setAttribute('role', 'menuitem')\n        })\n      })\n    })\n  }\n}\n\nexport default BRPagination",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Paginação padrão",
+    "arquivo": "pagination-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Botão Reticências",
+    "arquivo": "pagination-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "pagination-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo Contextual",
+    "arquivo": "pagination-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Em fundo escuro",
+    "arquivo": "pagination-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrPagination",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\nimport BrPagination, { BrPaginationProps } from \".\";\n\nexport default {\n  title: \"Navegação/Pagination\",\n  component: BrPagination,\n  args: {\n    total: undefined,\n    current: undefined,\n    perPage: undefined,\n    perPageOptions: undefined,\n    perPageOptionsDisabled: undefined,\n    disabled: undefined,\n    showTotalizers: undefined,\n    showGoToPage: undefined,\n    showPageNumberLinks: undefined,\n    maxPageNumberLinks: undefined,\n    itemTitleSingular: undefined,\n    itemTitlePlural: undefined,\n    darkMode: undefined,\n    firstPageLabel: undefined,\n    lastPageLabel: undefined,\n    previousPageLabel: undefined,\n    nextPageLabel: undefined,\n  },\n} as Meta<BrPaginationProps>;\n\nconst Template: Story<BrPaginationProps> = (args) => <BrPagination {...args} />;\n\nexport const Simple = Template.bind({});\nSimple.storyName = \"Simples\";\nSimple.args = {\n  total: 50,\n  current: 1,\n  perPage: 20,\n};\n\nexport const Complete = Template.bind({});\nComplete.storyName = \"Completa\";\nComplete.args = {\n  total: 100,\n  current: 3,\n  perPage: 10,\n  perPageOptions: [10, 20, 30, 50],\n  showTotalizers: true,\n  showGoToPage: true,\n  showPageNumberLinks: true,\n  maxPageNumberLinks: 3,\n};\n\nexport const Numeric = Template.bind({});\nNumeric.storyName = \"Apenas links numéricos\";\nNumeric.args = {\n  showPageNumberLinks: true,\n  perPage: 2,\n  total: 40,\n  current: 6,\n  maxPageNumberLinks: 5,\n};\n\nexport const WithoutNumeric = Template.bind({});\nWithoutNumeric.storyName = \"Sem links numéricos\";\nWithoutNumeric.args = {\n  ...Complete.args,\n  showPageNumberLinks: undefined,\n  maxPageNumberLinks: undefined,\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-pagination",
+   "descricao": "O `br-pagination` divide grandes volumes de dados em páginas numeradas sequenciais.\n\nInforme a quantidade total de itens em `total` e a página atual em `current`. Ouça o evento `brPaginationPageChange` para carregar a página solicitada. Para permitir alterar itens por página, use a variante contextual ou defina `per-page`.\n\n```html\n<br-pagination total=\"100\" per-page=\"10\" current=\"1\"></br-pagination>\n```\n\n### Quando usar\n\n- Paginação de tabelas (`br-table`) ou listas extensas.\n\n### Quando evitar\n\n- Poucos itens (menos de 20 itens) que cabem em uma visualização direta.\n- Etapas sequenciais de um formulário ou cadastro: use `br-step` ou `br-wizard`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/pagination?tab=designer).",
+   "atributos": [
+    {
+     "nome": "color-mode",
+     "tipo": "PaginationColorMode",
+     "padrao": "",
+     "descricao": "Define se a paginação usará um esquema de cores escuro. Valores inválidos são ignorados.\nQuando definido como `dark`, aplica a classe `dark-mode` ao container principal."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por `generateUniqueId()`.\n\n> **Uso compartilhado:** mantenha esta descrição idêntica em todos os componentes que usam `customId`."
+    },
+    {
+     "nome": "total",
+     "tipo": "",
+     "padrao": "1",
+     "descricao": "Quantidade total de páginas (inteiro mínimo 1). Valores inválidos usam 1."
+    },
+    {
+     "nome": "total-pages",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Quantidade total de páginas. Tem precedência sobre `total`; valores inválidos usam 1."
+    },
+    {
+     "nome": "current",
+     "tipo": "",
+     "padrao": "1",
+     "descricao": "Página atual (inteira e 1-indexada). Valores inválidos usam 1; valores fora do intervalo são ajustados."
+    },
+    {
+     "nome": "current-page",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Página atual. Tem precedência sobre `current`; valores inválidos usam 1."
+    },
+    {
+     "nome": "aria-label",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Define o rótulo acessível usado por tecnologias assistivas.\n\n> **Uso compartilhado:** mantenha esta descrição idêntica em todos os componentes que usam `ariaLabel`."
+    },
+    {
+     "nome": "previous-label",
+     "tipo": "",
+     "padrao": "'Voltar página'",
+     "descricao": "Rótulo acessível do botão de página anterior."
+    },
+    {
+     "nome": "next-label",
+     "tipo": "",
+     "padrao": "'Página seguinte'",
+     "descricao": "Rótulo acessível do botão de próxima página."
+    },
+    {
+     "nome": "ellipsis-label",
+     "tipo": "",
+     "padrao": "'Abrir ou fechar a lista de paginação'",
+     "descricao": "Rótulo acessível do botão de reticências que abre a lista de páginas ocultas."
+    },
+    {
+     "nome": "density",
+     "tipo": "PaginationDensity",
+     "padrao": "'medium'",
+     "descricao": "Define a densidade visual do componente.\n\n- `small`: Alta densidade (componente menor, mais compacto e com menos espaçamento).\n- `medium`: Densidade intermediária, padrão recomendado para a maioria dos casos.\n- `large`: Baixa densidade (componente maior, mais espaçamento e altura).\n\n> **Uso compartilhado:** mantenha esta descrição idêntica em todos os componentes que usam `density`.\nValores inválidos usam `medium`."
+    },
+    {
+     "nome": "variant",
+     "tipo": "PaginationVariant",
+     "padrao": "'default'",
+     "descricao": "Variante de renderização do componente. Valores inválidos usam `default`.\n- `default`: paginação numérica (padrão)\n- `contextual`: paginação contextual com seletores e informação de itens"
+    },
+    {
+     "nome": "controlled",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Mantém `current` e `perPage` sob controle da aplicação.\n\nQuando ativo, interações apenas emitem a intenção de mudança. A aplicação\ndeve atualizar a propriedade correspondente após concluir seu processamento."
+    },
+    {
+     "nome": "loading",
+     "tipo": "boolean",
+     "padrao": "false",
+     "descricao": "Indica que a página solicitada ainda está sendo carregada pelo consumidor."
+    },
+    {
+     "nome": "total-items",
+     "tipo": "number",
+     "padrao": "",
+     "descricao": "Total de itens (inteiro não negativo, aplicável na variante contextual). Valores inválidos usam 0."
+    },
+    {
+     "nome": "per-page",
+     "tipo": "",
+     "padrao": "10",
+     "descricao": "Itens por página (inteiro positivo, aplicável na variante contextual). Valores inválidos usam 10."
+    },
+    {
+     "nome": "per-page-options",
+     "tipo": "number[]",
+     "padrao": "[10, 20, 30]",
+     "descricao": "Opções disponíveis de itens por página na variante `contextual`.\nPasse o array por property binding; atributos HTML não representam arrays."
+    },
+    {
+     "nome": "per-page-label",
+     "tipo": "",
+     "padrao": "'Exibir'",
+     "descricao": "Rótulo do seletor de itens por página (variante contextual)."
+    },
+    {
+     "nome": "go-to-page-label",
+     "tipo": "",
+     "padrao": "'Página'",
+     "descricao": "Rótulo do seletor \"ir para página\" (variante contextual)."
+    },
+    {
+     "nome": "items-text",
+     "tipo": "",
+     "padrao": "'itens'",
+     "descricao": "Sufixo textual para a informação de quantidade de itens (variante contextual)."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "pagination-info",
+     "descricao": "Informação customizada da paginação contextual. Quando utilizado, o texto padrão de contagem é substituído."
+    },
+    {
+     "nome": "loading",
+     "descricao": "Indicador exibido enquanto uma página é carregada."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "pageChange",
+     "descricao": "Solicita uma página por interação do usuário ou pelo método público.\n\nEm `controlled`, o evento informa a página solicitada, mas `current` só\nmuda quando a aplicação confirma o resultado. O componente não faz\nchamadas remotas nem cancela a consulta do consumidor."
+    },
+    {
+     "nome": "brPaginationPageChange",
+     "descricao": "Evento para iniciar o carregamento de uma página.\nO `detail` contém `{ page }`; o evento não é cancelável."
+    },
+    {
+     "nome": "perPageChange",
+     "descricao": "Solicita uma quantidade de itens por página (variante contextual).\nEm `controlled`, a aplicação confirma a mudança atribuindo `perPage`."
+    },
+    {
+     "nome": "brPaginationPerPageChange",
+     "descricao": "Evento para iniciar o carregamento de uma nova quantidade de\nitens. O `detail` contém `{ perPage }`; o evento não é cancelável."
+    }
+   ]
+  },
+  "familia": []
+ }
+}

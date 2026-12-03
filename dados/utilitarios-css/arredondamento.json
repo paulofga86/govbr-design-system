@@ -1,0 +1,18 @@
+{
+ "id": "arredondamento",
+ "tipo": "utilitario-css",
+ "titulo": "arredondamento",
+ "resumo": "As classes foram criadas baseadas no [Fundamento Superfície](fundamentos-visuais/superficie).",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/css/arredondamento",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<ul>\n<li><code>rounder-none</code>: Sem arredondamento</li>\n<li><code>rounder-sm</code>: Arredondamento pequeno</li>\n<li><code>rounder-md</code>: Arredondamento médio</li>\n<li><code>rounder-lg</code>: Arredondamento grande</li>\n<li><code>rounder-pill</code>: Formato de pílula</li>\n</ul>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [],
+  "exemplos": []
+ }
+}

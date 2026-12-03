@@ -1,0 +1,18 @@
+{
+ "id": "cores",
+ "tipo": "utilitario-css",
+ "titulo": "cores",
+ "resumo": "As classes de cores foram criadas de acordo com o [Fundamento Cores](fundamentos-visuais/cores).",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/css/cores",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<ul>\n<li>Para aplicar <strong>cor de fundo</strong> use o prefixo <code>bg-*</code>.</li>\n<li>Para aplicar <strong>cor de texto</strong> use o prefixo <code>text-*</code></li>\n<li>Para aplicar <strong>cor de borda</strong> use o prefixo <code>border-*</code></li>\n</ul>\n<p>Substitua o asterísco (*) pela cor desejada.</p>\n<p><strong>Atenção</strong>! A classe de cor de borda só deve ser aplicado em elementos que possuam borda.</p>\n<p>Exemplo de uso:</p>\n<pre><code class=\"language-html\">&lt;!-- Aplica cor de fundo violet-60 --&gt;\n&lt;div class=&quot;bg-violet-60&quot;&gt;\n  &lt;!-- Aplica cor de texto violet-10 --&gt;\n  &lt;p class=&quot;text-violet-10&quot;&gt;Conteúdo&lt;/p&gt;\n&lt;/div&gt;\n</code></pre>\n<h2>Cores de estado</h2>\n<p>Estão disponíveis as seguintes cores de estados para uso:</p>\n<ul>\n<li><code>interactive</code></li>\n<li><code>danger</code></li>\n<li><code>warning</code></li>\n<li><code>success</code></li>\n<li><code>info</code></li>\n</ul>\n<p>Exemplo de uso:</p>\n<pre><code class=\"language-html\">&lt;!-- Aplica cor de fundo danger --&gt;\n&lt;div class=&quot;bg-danger&quot;&gt;\n  &lt;!-- Aplica cor de texto pure-0 --&gt;\n  &lt;p class=&quot;text-pure-0&quot;&gt;Conteúdo&lt;/p&gt;\n&lt;/div&gt;\n</code></pre>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [],
+  "exemplos": []
+ }
+}

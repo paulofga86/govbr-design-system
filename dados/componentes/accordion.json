@@ -1,0 +1,74 @@
+{
+ "id": "accordion",
+ "tipo": "componente",
+ "titulo": "Accordion",
+ "resumo": "O accordion serve para que o usuário visualize mais informações sobre um conteúdo, já que permite que o item inicialmente exibido na tela em forma de sentença, seja expandindo mostrando o detalhamento daquele item.",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/accordion",
+ "obsoleto": "O uso desse componente é <strong>desencorajado</strong> devido as novas diretrizes do <strong>Design System GOV.BR</strong>.<br>Utilize o <a href='/ds/utilitarios/js/accordion'>Utilitário JS > Accordion</a> e leia a documentação visual em <a href='/ds/padroes/design/collapse'>Padrões > Collapse</a>.",
+ "html": {
+  "documentacao": "<h2>Uso</h2>\n<p>Seu uso é indicado em conteúdos extensos, especialmente em interfaces de dispositivos móveis, a fim de diminuir a densidade de informações para o usuário.</p>\n<p>Recomenda=se evitar o uso de acordeões dentro de outros, pois esse tipo vai contra as melhores práticas de UX. O acordeão do Design System permite que várias seções sejam expandidas simultaneamente. Um ícone de sinal de angle-down ” é utilizado para indicar a ação “expandir e de “angle-up“ para recolher, embora toda a área de um item da lista seja clicável.</p>\n<p>O Acordeão do Design System permite que várias seções sejam expandidas simultaneamente. Um ícone de sinal de angle-down ” é utilizado para indicar a ação “expandir e de “angle-up“ para recolher, embora toda a área de um item da lista seja clicável.</p>\n<h2>Tipos de Accordion</h2>\n<p>1 | Accordion Positivo\nO accordion positivo pode ser aplicado em sistemas e também no Portal Único. Ele se apresenta sobre background claro e se apresenta da seguinte forma:</p>\n<p>1 | Accordion Negativo\nEle se apresenta sobre background escuro e se apresenta da seguinte forma:</p>\n<h2>Estados do Accordion</h2>\n<p>Os estados dos accordion servem para dar feedback ao usuário sobre a intereção do usuário ao expandir, recolher, ou passar o mouse por cima de um item da lista.</p>\n<p>Os estados servem para dar feedback ao usuário sobre a interação do usuário ao expandir, recolher, ou passar o mouse por cima de um item da lista.</p>\n<p>O estado inicial do Accordion, como ele é exibido na interface. Acompanhado do ícone de expandir (angle-down) que indica ao usuário que há itens a serem clicados.</p>\n<p><strong>B | Ativo</strong>\nAcontece quando o item está ativo/aberto/expandido. Nessa situação o texto fica semibold e assume cor Primary Darken 01. O ícone \"angle-down” é substituído pelo de “angle-up“ indicando ao usuário, que o clique nos elementos do item expandido terá a ação de esconder o conteúdo.</p>\n<p><strong>C | Hover</strong>\nQuando o cursor do mouse está sobre o item a ser expandido ou recolhido. Nesse caso, o item recebe tratamento gráfico de hover, (um background azul claro aparece embaixo do item) sinalizando ao usuário a interação.</p>\n<h3>Positivo</h3>\n<h3>Negativo</h3>\n<p>Sobre background negativo o hover deve seguir o padrão gráfico sobre fundo escuro.</p>\n<h2>Anatomia</h2>\n<h3>Tom de Voz do Accordion</h3>\n<p>O tom de voz do accordion é, essencialmente, como ele vai comunicar qual assunto se trata, deixando claro para o usuário que assunto ele vai encontrar em cada detalhamento dos itens.</p>\n<p>Recomenda-se, sempre que possível, a utilização de uma sentença, clara e sucinta, um resumo que determine de forma objetiva qual conteúdo será exibido. Evitar uso de siglas ou expressões que não são reconhecidas ao público em geral. <strong>Não exceder uma linha de texto.</strong> O detalhe de cada item deve aparecer quando o item for expandido.</p>\n<h3>Formatação do Texto</h3>\n<p>Os textos dos itens foram formatados em letras minúsculas com a primeira letra maiúscula no estilo medium. Ao ser clicado o item passa a se apresentar no estilo semibold para informar ao usuário que aquele item está ativo.</p>\n<h3>Alinhamento</h3>\n<p>Os itens aparecem separados por uma linha de contorno cinza e os ícones de retrair e expandir aparecem alinhados entre si à esquerda, antes do texto.</p>\n<h4>1 | Accordion Positivo</h4>\n<h4>2 | Accordion Negativo</h4>\n<h3>Espaçamentos</h3>\n<p>Seguem as métricas definidas para os espaçamentos dos acordeões. Todas as medidas foram definidas com valores múltiplos de 4px.</p>\n<h3>Tipografia e Cor</h3>\n<h4>1 | Positivo</h4>\n<p>A cor da fonte deve seguir a cor do estado ativo, pois é importante criar essa uniformidade com os outros componentes ativos da interface.</p>\n<h4>2 | Negativo</h4>\n<p>Por questões de acessibilidae, no accordion negativo a cor da fonte passa a ser Secondary 01 (branca), mas os estilos seguem o mesmo padrão adotado no positivo.</p>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [
+   {
+    "code": "const accordionList = []\nfor (const brAccordion of window.document.querySelectorAll('.br-accordion')) {\n  accordionList.push(Object.create(new core.BRAccordion('br-accordion', brAccordion)))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-accordion {\n  background: var(--bg-color);\n  border-top: 1px solid var(--color-secondary-04);\n}\n.br-accordion .item {\n  border-bottom: 1px solid var(--color-secondary-04);\n  display: flex;\n  flex-direction: column;\n}\n.br-accordion .item[active] {\n  border-bottom: 0;\n}\n.br-accordion .item[active] .header {\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-accordion .item[active] + .content {\n  border-bottom: 1px solid var(--color-secondary-04);\n  display: block;\n}\n.br-accordion .header {\n  --bg-color: transparent;\n  background: var(--bg-color);\n  border: 0;\n  color: var(--interactive);\n  display: flex;\n  font-size: var(--font-size-scale-up-01);\n  justify-content: space-between;\n  outline: none;\n  padding: var(--spacing-scale-2x) 0;\n  text-align: left;\n  text-decoration: none;\n  width: 100%;\n}\n.br-accordion .header .icon {\n  margin: 0 var(--spacing-scale-2x) 0 var(--spacing-scale-baseh);\n}\n.br-accordion .header .title {\n  flex: 1;\n  margin: 0;\n}\n.br-accordion .header:focus {\n  outline: none;\n}\n.br-accordion .header.focus-visible, .br-accordion .header:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-accordion .header:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-accordion .content {\n  color: var(--text-color);\n  display: none;\n  font-size: var(--font-size-scale-base);\n  margin: 0 var(--spacing-scale-base);\n  padding: var(--spacing-scale-base) var(--spacing-scale-8x) var(--spacing-scale-2x);\n}\n.br-accordion .content *:last-child {\n  margin-bottom: 0;\n}\n.br-accordion[negative] {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n  --bg-color: var(--background-dark);\n}\n\n/*# sourceMappingURL=accordion.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "class BRAccordion {\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  _setBehavior() {\n    for (const button of this.component.querySelectorAll('button.header')) {\n      button.addEventListener('click', (event) => {\n        this._collapse(event)\n        this._changeIcon(event)\n      })\n    }\n  }\n\n  // eslint-disable-next-line complexity\n  _collapse(event) {\n    if (this.component.hasAttribute('single')) {\n      for (const field of this.component.querySelectorAll('.item')) {\n        if (field === event.currentTarget.parentNode) {\n          if (field.hasAttribute('active')) {\n            field.removeAttribute('active')\n          } else {\n            field.setAttribute('active', '')\n          }\n        } else {\n          if (field.hasAttribute('active')) {\n            field.removeAttribute('active')\n          }\n        }\n      }\n    } else {\n      for (const field of this.component.querySelectorAll('.item')) {\n        if (field === event.currentTarget.parentNode) {\n          if (field.hasAttribute('active')) {\n            field.removeAttribute('active')\n          } else {\n            field.setAttribute('active', '')\n          }\n        }\n      }\n    }\n  }\n\n  _changeIcon() {\n    for (const field of this.component.querySelectorAll('.item')) {\n      if (field.hasAttribute('active')) {\n        for (const icon of field.querySelectorAll('.icon')) {\n          icon.children[0].classList.remove('fa-angle-down')\n          icon.children[0].classList.add('fa-angle-up')\n        }\n      } else {\n        for (const icon of field.querySelectorAll('.icon')) {\n          icon.children[0].classList.remove('fa-angle-up')\n          icon.children[0].classList.add('fa-angle-down')\n        }\n      }\n    }\n  }\n}\n\nexport default BRAccordion",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Comportamento padrão",
+    "arquivo": "accordion-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Comportamento padrão - Escuro",
+    "arquivo": "accordion-02.html",
+    "fundo": "escuro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Único item por vez",
+    "arquivo": "accordion-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Único item por vez - Escuro",
+    "arquivo": "accordion-04.html",
+    "fundo": "escuro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrAccordion",
+  "api": null,
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrAccordion, { BrAccordionProps } from \".\";\n\nexport default {\n  title: \"Superfícies/Accordion\",\n  component: BrAccordion,\n  args: {\n    sections: [\n      {\n        title: \"Título 1\",\n        content: \"Conteúdo 1\",\n      },\n      {\n        title: \"Título 2\",\n        content: \"Conteúdo 2\",\n      },\n      {\n        title: \"Título 3\",\n        content: \"Conteúdo 3\",\n      },\n    ],\n    darkMode: undefined,\n    unique: undefined,\n  },\n} as Meta<BrAccordionProps>;\n\nexport const Padrao: Story<BrAccordionProps> = (args) => <BrAccordion {...args} />;\nPadrao.storyName = \"Padrão\";\n\nexport const UniqueExpand: Story<BrAccordionProps> = (args) => <BrAccordion {...args} />;\nUniqueExpand.storyName = \"Expansão única\";\nUniqueExpand.args = {\n  unique: true,\n};\n\nexport const DarkMode: Story<BrAccordionProps> = (args) => <BrAccordion {...args} />;\nDarkMode.storyName = \"Modo escuro\";\nDarkMode.args = {\n  darkMode: true,\n};"
+ },
+ "webcomponent": null
+}

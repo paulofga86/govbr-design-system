@@ -1,0 +1,18 @@
+{
+ "id": "movimento",
+ "tipo": "utilitario-css",
+ "titulo": "movimento",
+ "resumo": "As classes de textos foram criadas baseadas no [Fundamento Movimento](fundamentos-visuais/movimento).",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/css/movimento",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<h3>Easing</h3>\n<p>Easing é o atributo que define a aceleração e a desaceleração do movimento de um objeto ao longo do tempo. Os valores do easing determinam o quanto natural ou artificial o movimento parecerá.</p>\n<table>\n<thead>\n<tr>\n<th>Classe</th>\n<th>Movimento</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>ease</code></td>\n<td>cubic-bezier(0.25, 0.1, 0.25, 1)</td>\n</tr>\n<tr>\n<td><code>ease-in</code></td>\n<td>cubic-bezier(0.42, 0, 1, 1)</td>\n</tr>\n<tr>\n<td><code>ease-out</code></td>\n<td>cubic-bezier(0, 0, 0.58, 1)</td>\n</tr>\n<tr>\n<td><code>ease-in-out</code></td>\n<td>cubic-bezier(0.42, 0, 0.58, 1)</td>\n</tr>\n<tr>\n<td><code>ease-linear</code></td>\n<td>cubic-bezier(0, 0, 1, 1)</td>\n</tr>\n</tbody>\n</table>\n<h3>Duração</h3>\n<p>Duração é o parâmetro que considera o tempo que o movimento ocorre.</p>\n<table>\n<thead>\n<tr>\n<th>Classe</th>\n<th>Tempo (s)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>very-fast</code></td>\n<td>0,10</td>\n</tr>\n<tr>\n<td><code>fast</code></td>\n<td>0,30</td>\n</tr>\n<tr>\n<td><code>moderate</code></td>\n<td>0,50</td>\n</tr>\n<tr>\n<td><code>slow</code></td>\n<td>0,80</td>\n</tr>\n<tr>\n<td><code>very-slow</code></td>\n<td>1,0</td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [],
+  "exemplos": []
+ }
+}

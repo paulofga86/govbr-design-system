@@ -1,0 +1,18 @@
+{
+ "id": "bordas",
+ "tipo": "utilitario-css",
+ "titulo": "bordas",
+ "resumo": "As classes foram criadas baseadas no [Fundamento Superfície](fundamentos-visuais/superficie).",
+ "origem": {
+  "conteudo": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/utilitarios/css/bordas",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<table>\n<thead>\n<tr>\n<th>Borda sólida</th>\n<th>Borda tracejada</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>border-solid-none</code></td>\n<td><code>border-dashed-none</code></td>\n</tr>\n<tr>\n<td><code>border-solid-sm</code></td>\n<td><code>border-dashed-sm</code></td>\n</tr>\n<tr>\n<td><code>border-solid-md</code></td>\n<td><code>border-dashed-md</code></td>\n</tr>\n<tr>\n<td><code>border-solid-lg</code></td>\n<td><code>border-dashed-lg</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "",
+  "tabelas": [],
+  "compartilhado": [],
+  "exemplos": []
+ }
+}

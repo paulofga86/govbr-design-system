@@ -1,0 +1,365 @@
+[
+ {
+  "ex": [
+   {
+    "html": "<div class=\"br-accordion\" id=\"accordion2-negative\" negative=\"negative\">\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id16\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Assuntos</span></button>\n  </div>\n  <div class=\"content\" id=\"id16\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id17\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Serviços</span></button>\n  </div>\n  <div class=\"content\" id=\"id17\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id18\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Canais de atendimento</span></button>\n  </div>\n  <div class=\"content\" id=\"id18\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id19\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Galeria de aplicativos</span></button>\n  </div>\n  <div class=\"content\" id=\"id19\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id20\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Centrais de conteúdo</span></button>\n  </div>\n  <div class=\"content\" id=\"id20\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id21\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Navegação</span></button>\n  </div>\n  <div class=\"content\" id=\"id21\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id22\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Planalto</span></button>\n  </div>\n  <div class=\"content\" id=\"id22\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"br-accordion\" id=\"accordion3\" single=\"single\" negative=\"negative\">\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"ids23\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Assuntos</span></button>\n  </div>\n  <div class=\"content\" id=\"ids23\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"ids24\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Serviços</span></button>\n  </div>\n  <div class=\"content\" id=\"ids24\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"ids25\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Canais de atendimento</span></button>\n  </div>\n  <div class=\"content\" id=\"ids25\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"ids26\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Galeria de aplicativos</span></button>\n  </div>\n  <div class=\"content\" id=\"ids26\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"ids27\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Centrais de conteúdo</span></button>\n  </div>\n  <div class=\"content\" id=\"ids27\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"ids28\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Navegação</span></button>\n  </div>\n  <div class=\"content\" id=\"ids28\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"ids29\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Planalto</span></button>\n  </div>\n  <div class=\"content\" id=\"ids29\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"br-accordion\" id=\"accordion4-negative\" single=\"single\">\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"idsn30\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Assuntos</span></button>\n  </div>\n  <div class=\"content\" id=\"idsn30\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"idsn31\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Serviços</span></button>\n  </div>\n  <div class=\"content\" id=\"idsn31\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"idsn32\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Canais de atendimento</span></button>\n  </div>\n  <div class=\"content\" id=\"idsn32\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"idsn33\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Galeria de aplicativos</span></button>\n  </div>\n  <div class=\"content\" id=\"idsn33\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"idsn34\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Centrais de conteúdo</span></button>\n  </div>\n  <div class=\"content\" id=\"idsn34\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"idsn35\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Navegação</span></button>\n  </div>\n  <div class=\"content\" id=\"idsn35\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"idsn36\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Planalto</span></button>\n  </div>\n  <div class=\"content\" id=\"idsn36\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"br-accordion\" id=\"accordion1\">\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id9\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Assuntos</span></button>\n  </div>\n  <div class=\"content\" id=\"id9\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id10\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Serviços</span></button>\n  </div>\n  <div class=\"content\" id=\"id10\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id11\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Canais de atendimento</span></button>\n  </div>\n  <div class=\"content\" id=\"id11\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id12\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Galeria de aplicativos</span></button>\n  </div>\n  <div class=\"content\" id=\"id12\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id13\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Centrais de conteúdo</span></button>\n  </div>\n  <div class=\"content\" id=\"id13\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id14\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Navegação</span></button>\n  </div>\n  <div class=\"content\" id=\"id14\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n  <div class=\"item\">\n    <button class=\"header\" type=\"button\" aria-controls=\"id15\"><span class=\"icon\"><i class=\"fas fa-angle-down\" aria-hidden=\"true\"></i></span><span class=\"title\">Planalto</span></button>\n  </div>\n  <div class=\"content\" id=\"id15\">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Accordion",
+  "shared": [
+   {
+    "code": "const accordionList = []\nfor (const brAccordion of window.document.querySelectorAll('.br-accordion')) {\n  accordionList.push(Object.create(new core.BRAccordion('br-accordion', brAccordion)))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-accordion {\n  background: var(--bg-color);\n  border-top: 1px solid var(--color-secondary-04);\n}\n.br-accordion .item {\n  border-bottom: 1px solid var(--color-secondary-04);\n  display: flex;\n  flex-direction: column;\n}\n.br-accordion .item[active] {\n  border-bottom: 0;\n}\n.br-accordion .item[active] .header {\n  font-weight: var(--font-weight-semi-bold);\n}\n.br-accordion .item[active] + .content {\n  border-bottom: 1px solid var(--color-secondary-04);\n  display: block;\n}\n.br-accordion .header {\n  --bg-color: transparent;\n  background: var(--bg-color);\n  border: 0;\n  color: var(--interactive);\n  display: flex;\n  font-size: var(--font-size-scale-up-01);\n  justify-content: space-between;\n  outline: none;\n  padding: var(--spacing-scale-2x) 0;\n  text-align: left;\n  text-decoration: none;\n  width: 100%;\n}\n.br-accordion .header .icon {\n  margin: 0 var(--spacing-scale-2x) 0 var(--spacing-scale-baseh);\n}\n.br-accordion .header .title {\n  flex: 1;\n  margin: 0;\n}\n.br-accordion .header:focus {\n  outline: none;\n}\n.br-accordion .header.focus-visible, .br-accordion .header:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-accordion .header:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-accordion .content {\n  color: var(--text-color);\n  display: none;\n  font-size: var(--font-size-scale-base);\n  margin: 0 var(--spacing-scale-base);\n  padding: var(--spacing-scale-base) var(--spacing-scale-8x) var(--spacing-scale-2x);\n}\n.br-accordion .content *:last-child {\n  margin-bottom: 0;\n}\n.br-accordion[negative] {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n  --bg-color: var(--background-dark);\n}\n\n/*# sourceMappingURL=accordion.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "class BRAccordion {\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  _setBehavior() {\n    for (const button of this.component.querySelectorAll('button.header')) {\n      button.addEventListener('click', (event) => {\n        this._collapse(event)\n        this._changeIcon(event)\n      })\n    }\n  }\n\n  // eslint-disable-next-line complexity\n  _collapse(event) {\n    if (this.component.hasAttribute('single')) {\n      for (const field of this.component.querySelectorAll('.item')) {\n        if (field === event.currentTarget.parentNode) {\n          if (field.hasAttribute('active')) {\n            field.removeAttribute('active')\n          } else {\n            field.setAttribute('active', '')\n          }\n        } else {\n          if (field.hasAttribute('active')) {\n            field.removeAttribute('active')\n          }\n        }\n      }\n    } else {\n      for (const field of this.component.querySelectorAll('.item')) {\n        if (field === event.currentTarget.parentNode) {\n          if (field.hasAttribute('active')) {\n            field.removeAttribute('active')\n          } else {\n            field.setAttribute('active', '')\n          }\n        }\n      }\n    }\n  }\n\n  _changeIcon() {\n    for (const field of this.component.querySelectorAll('.item')) {\n      if (field.hasAttribute('active')) {\n        for (const icon of field.querySelectorAll('.icon')) {\n          icon.children[0].classList.remove('fa-angle-down')\n          icon.children[0].classList.add('fa-angle-up')\n        }\n      } else {\n        for (const icon of field.querySelectorAll('.icon')) {\n          icon.children[0].classList.remove('fa-angle-up')\n          icon.children[0].classList.add('fa-angle-down')\n        }\n      }\n    }\n  }\n}\n\nexport default BRAccordion",
+    "lang": "javascript"
+   }
+  ],
+  "tables": [],
+  "url": "/ds/components/accordion"
+ },
+ {
+  "ex": [
+   {
+    "html": "<span class=\"br-avatar mr-3\" title=\"Fulano da Silva\"><span class=\"content\"><i class=\"fas fa-user\" aria-hidden=\"true\"></i></span></span><span class=\"br-avatar medium mr-3\" title=\"Fulano da Silva\"><span class=\"content\"><i class=\"fas fa-user\" aria-hidden=\"true\"></i></span></span><span class=\"br-avatar large mr-3\" title=\"Fulano da Silva\"><span class=\"content\"><i class=\"fas fa-user\" aria-hidden=\"true\"></i></span></span><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<span class=\"br-avatar mr-3\" title=\"Fulano da Silva\"><span class=\"content\"><img src=\"https://picsum.photos/id/1005/400\" alt=\"Avatar\"/></span></span><span class=\"br-avatar medium mr-3\" title=\"Fulano da Silva\"><span class=\"content\"><img src=\"https://picsum.photos/id/287/400\" alt=\"Avatar\"/></span></span><span class=\"br-avatar large mr-3\" title=\"Fulano da Silva\"><span class=\"content\"><img src=\"https://picsum.photos/id/357/400\" alt=\"Avatar\"/></span></span><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<span class=\"br-avatar mr-3\" title=\"Fulano da Silva\"><span class=\"content bg-violet-50 text-pure-0\">W</span></span><span class=\"br-avatar medium mr-3\" title=\"Fulano da Silva\"><span class=\"content bg-orange-50 text-pure-0\">A</span></span><span class=\"br-avatar large mr-3\" title=\"Fulano da Silva\"><span class=\"content bg-green-50 text-pure-0\">H</span></span><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<style>\n  #avatar-dropdown-trigger {\n    height: auto;\n    padding: var(--spacing-scale-base);\n  }\n</style>\n<div>\n  <button class=\"br-sign-in\" type=\"button\" id=\"avatar-dropdown-trigger\" data-toggle=\"dropdown\" data-target=\"avatar-menu\" aria-label=\"Olá, Fulano\"><span class=\"br-avatar\" title=\"Fulano da Silva\"><span class=\"content bg-orange-vivid-30 text-pure-0\">F</span></span><span class=\"ml-2 text-gray-80 text-weight-regular\">Olá, <span class=\"text-weight-semi-bold\">Fulano</span></span><i class=\"fas fa-caret-down\" aria-hidden=\"true\"></i>\n  </button>\n  <div class=\"br-list\" id=\"avatar-menu\" hidden=\"hidden\" role=\"menu\" aria-labelledby=\"avatar-dropdown-trigger\"><a class=\"br-item\" href=\"javascript:void(0)\" role=\"menuitem\">Dados pessoais</a><a class=\"br-item\" href=\"javascript:void(0)\" role=\"menuitem\">Privacidade</a><a class=\"br-item\" href=\"javascript:void(0)\" role=\"menuitem\">Notificações</a><a class=\"br-item\" href=\"javascript:void(0)\" role=\"menuitem\">Perguntas frequentes</a>\n  </div>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Avatar",
+  "shared": [
+   {
+    "code": ".br-avatar {\n  --avatar-size: var(--avatar-small);\n  --avatar-icon-size: var(--avatar-icon-small);\n  --avatar-text-size: var(--avatar-text-small);\n  --avatar-small: 40px;\n  --avatar-medium: 100px;\n  --avatar-large: 160px;\n  --avatar-icon-small: var(--icon-size-2x);\n  --avatar-icon-medium: var(--icon-size-5x);\n  --avatar-icon-large: var(--icon-size-8x);\n  --avatar-text-small: var(--font-size-scale-up-03);\n  --avatar-text-medium: var(--font-size-scale-up-07);\n  --avatar-text-large: var(--font-size-scale-up-11);\n  align-items: center;\n  background-color: transparent;\n  border: 0;\n  display: inline-flex;\n  font-size: var(--avatar-text-size);\n  font-weight: var(--font-weight-bold);\n  justify-content: center;\n  line-height: var(--avatar-size);\n  vertical-align: middle;\n}\n.br-avatar .content {\n  align-items: center;\n  background-color: var(--blue-10);\n  border-radius: 50%;\n  color: var(--blue-warm-20);\n  display: inline-flex;\n  font-size: var(--avatar-text-size);\n  height: var(--avatar-size);\n  justify-content: center;\n  overflow: hidden;\n  text-align: center;\n  text-transform: uppercase;\n  vertical-align: inherit;\n  width: var(--avatar-size);\n}\n.br-avatar .content img {\n  height: var(--avatar-size);\n  vertical-align: inherit;\n  width: var(--avatar-size);\n}\n.br-avatar .content .svg-inline--fa,\n.br-avatar .content .fa,\n.br-avatar .content .fab,\n.br-avatar .content .fad,\n.br-avatar .content .fal,\n.br-avatar .content .far,\n.br-avatar .content .fas {\n  --icon-size: var(--avatar-icon-size);\n  margin-top: 0.25em;\n}\n.br-avatar.is-small, .br-avatar.small, .br-avatar[small] {\n  --avatar-size: var(--avatar-small);\n  --avatar-icon-size: var(--avatar-icon-small);\n  --avatar-text-size: var(--avatar-text-small);\n}\n.br-avatar.is-medium, .br-avatar.medium, .br-avatar[medium] {\n  --avatar-size: var(--avatar-medium);\n  --avatar-icon-size: var(--avatar-icon-medium);\n  --avatar-text-size: var(--avatar-text-medium);\n}\n.br-avatar.is-large, .br-avatar.large, .br-avatar[large] {\n  --avatar-size: var(--avatar-large);\n  --avatar-icon-size: var(--avatar-icon-large);\n  --avatar-text-size: var(--avatar-text-large);\n}\n.br-avatar-action {\n  background: transparent;\n  border: 0;\n}\n.br-avatar-action:not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-avatar-action:focus {\n  outline: none;\n}\n.br-avatar-action.focus-visible, .br-avatar-action:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-avatar[data-toggle=dropdown]:focus {\n  outline: none;\n}\n.br-avatar[data-toggle=dropdown].focus-visible, .br-avatar[data-toggle=dropdown]:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-avatar .image,\n.br-avatar .letter {\n  align-items: center;\n  background-color: var(--blue-10);\n  border-radius: 50%;\n  color: var(--blue-warm-20);\n  display: inline-flex;\n  font-size: var(--avatar-text-size);\n  height: var(--avatar-size);\n  justify-content: center;\n  overflow: hidden;\n  text-align: center;\n  text-transform: uppercase;\n  vertical-align: inherit;\n  width: var(--avatar-size);\n}\n.br-avatar .image img,\n.br-avatar .letter img {\n  height: var(--avatar-size);\n  vertical-align: inherit;\n  width: var(--avatar-size);\n}\n.br-avatar .image .svg-inline--fa,\n.br-avatar .image .fa,\n.br-avatar .image .fab,\n.br-avatar .image .fad,\n.br-avatar .image .fal,\n.br-avatar .image .far,\n.br-avatar .image .fas,\n.br-avatar .letter .svg-inline--fa,\n.br-avatar .letter .fa,\n.br-avatar .letter .fab,\n.br-avatar .letter .fad,\n.br-avatar .letter .fal,\n.br-avatar .letter .far,\n.br-avatar .letter .fas {\n  --icon-size: var(--avatar-icon-size);\n  margin-top: 0.25em;\n}\n\n/*# sourceMappingURL=avatar.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Dropdown from '../../partial/js/behavior/dropdown'\n\n/**\n * Classe para o exemplo do comportamento dropdown\n */\nclass BRAvatar {\n  /**\n   * Instancia um exemplo de comportamento dropdown\n   * @param {string} name - Nome do componente\n   * @param {object} component - Referência ao objeto do DOM\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define os comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setDropdownBehavior()\n  }\n\n  /**\n   * Define os comportamentos do dropdown\n   * @private\n   */\n  _setDropdownBehavior() {\n    if (this.component.parentElement.dataset.toggle === 'dropdown') {\n      const config = {\n        iconToHide: 'fa-caret-up',\n        iconToShow: 'fa-caret-down',\n        trigger: this.component.parentElement,\n        useIcons: true,\n      }\n      const dropdown = new Dropdown(config)\n      dropdown.setBehavior()\n    }\n  }\n}\n\nexport default BRAvatar",
+    "lang": "javascript"
+   }
+  ],
+  "tables": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-avatar",
+      "Container do componente."
+     ],
+     [
+      "class",
+      "string",
+      "content",
+      "Aplicado no conteúdo interno. Pode conter imagem, ícone ou letra."
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "title",
+      "string",
+      "",
+      "Informa nome do usuário ao apontar o cursor"
+     ],
+     [
+      "class",
+      "string",
+      "medium ou large",
+      "Modifica o tamanho do componente"
+     ]
+    ]
+   }
+  ],
+  "url": "/ds/components/avatar"
+ },
+ {
+  "ex": [
+   {
+    "html": "<nav class=\"br-breadcrumb\" aria-label=\"Breadcrumbs\">\n  <ol class=\"crumb-list\" role=\"list\">\n    <li class=\"crumb home\"><a class=\"br-button circle\" href=\"javascript:void(0)\"><span class=\"sr-only\">Página inicial</span><i class=\"fas fa-home\"></i></a></li>\n    <li class=\"crumb\"><i class=\"icon fas fa-chevron-right\"></i><a href=\"javascript:void(0)\">Página Ancestral 01</a>\n    </li>\n    <li class=\"crumb\"><i class=\"icon fas fa-chevron-right\"></i><a href=\"javascript:void(0)\">Página Ancestral 02</a>\n    </li>\n    <li class=\"crumb\"><i class=\"icon fas fa-chevron-right\"></i><a href=\"javascript:void(0)\">Página Ancestral 03</a>\n    </li>\n    <li class=\"crumb\" data-active=\"active\"><i class=\"icon fas fa-chevron-right\"></i><span tabindex=\"0\" aria-current=\"page\">Página atual</span>\n    </li>\n  </ol>\n</nav><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<nav class=\"br-breadcrumb\" aria-label=\"Breadcrumbs\">\n  <ol class=\"crumb-list\" role=\"list\">\n    <li class=\"crumb home\"><a class=\"br-button circle\" href=\"javascript:void(0)\"><span class=\"sr-only\">Página inicial</span><i class=\"fas fa-home\"></i></a></li>\n    <li class=\"crumb\"><i class=\"icon fas fa-chevron-right\"></i><a href=\"javascript:void(0)\">Página Ancestral 01</a>\n    </li>\n    <li class=\"crumb\"><i class=\"icon fas fa-chevron-right\"></i><a href=\"javascript:void(0)\">Página Ancestral 02</a>\n    </li>\n    <li class=\"crumb\"><i class=\"icon fas fa-chevron-right\"></i><a href=\"javascript:void(0)\">Página Ancestral 03</a>\n    </li>\n    <li class=\"crumb\"><i class=\"icon fas fa-chevron-right\"></i><a href=\"javascript:void(0)\">Página Ancestral Com Título Grande</a>\n      <div class=\"br-tooltip\" role=\"tooltip\" info=\"info\" place=\"top\"><span class=\"text\" role=\"tooltip\">Página Ancestral Com Título Grande</span>\n      </div>\n    </li>\n    <li class=\"crumb\" data-active=\"active\"><i class=\"icon fas fa-chevron-right\"></i><span tabindex=\"0\" aria-current=\"page\">Página atual</span>\n    </li>\n  </ol>\n</nav><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Breadcrumb (Migalhas de Pão)",
+  "shared": [
+   {
+    "code": "const breadcrumbList = []\nfor (const brBreadcrumb of window.document.querySelectorAll('.br-breadcrumb')) {\n  breadcrumbList.push(new core.BRBreadcrumb('br-breadcrumb', brBreadcrumb))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-breadcrumb {\n  display: inline-grid;\n  font-size: var(--font-size-scale-down-01);\n  font-weight: var(--font-weight-medium);\n  min-height: var(--spacing-scale-7x);\n  position: relative;\n}\n.br-breadcrumb .crumb-list {\n  align-items: center;\n  border: 0;\n  display: flex;\n  list-style: none;\n  margin: 0;\n  overflow-x: auto;\n  overflow-y: hidden;\n  padding: 0 0 0 var(--spacing-scale-base);\n}\n.br-breadcrumb .crumb {\n  align-items: center;\n  display: flex;\n  height: var(--spacing-scale-5x);\n}\n.br-breadcrumb .crumb .icon {\n  color: var(--border-color);\n  font-size: var(--icon-size-sm);\n  margin-right: -6px;\n}\n.br-breadcrumb .crumb a {\n  max-width: 180px;\n  overflow: hidden;\n  text-decoration: none;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.br-breadcrumb .crumb:last-child span {\n  font-weight: var(--font-weight-medium);\n  margin: 0 var(--spacing-scale-2x) 0 var(--spacing-scale-base);\n  white-space: nowrap;\n}\n.br-breadcrumb .crumb[data-active=active] span:focus:focus, .br-breadcrumb .crumb[data-active=active] span:focus-visible:focus, .br-breadcrumb .crumb[data-active=active] span.focus-visible:focus {\n  outline: none;\n}\n.br-breadcrumb .crumb[data-active=active] span:focus.focus-visible, .br-breadcrumb .crumb[data-active=active] span:focus:focus-visible, .br-breadcrumb .crumb[data-active=active] span:focus-visible.focus-visible, .br-breadcrumb .crumb[data-active=active] span:focus-visible:focus-visible, .br-breadcrumb .crumb[data-active=active] span.focus-visible.focus-visible, .br-breadcrumb .crumb[data-active=active] span.focus-visible:focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-breadcrumb .crumb a:not(.br-button) {\n  margin: 0 var(--spacing-scale-base);\n}\n.br-breadcrumb .home,\n.br-breadcrumb .menu-mobil {\n  --focus-offset: calc(var(--spacing-scale-half) * -1);\n  margin: 0 var(--spacing-scale-base) 0 0;\n}\n@media (max-width: 991px) {\n  .br-breadcrumb .crumb a:not(.br-button) {\n    display: block;\n    max-width: 180px;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n  }\n  .br-breadcrumb .menu-mobil,\n  .br-breadcrumb .menu-mobil + .crumb,\n  .br-breadcrumb .home + .crumb {\n    display: flex;\n  }\n}\n.br-breadcrumb .br-card {\n  left: var(--spacing-scale-9x);\n  min-width: fit-content;\n  position: absolute;\n  top: var(--spacing-scale-7x);\n  z-index: var(--z-index-layer-1);\n}\n.br-breadcrumb .br-item {\n  color: var(--color);\n  cursor: pointer;\n  padding: 0;\n}\n.br-breadcrumb .br-item:not(:last-child) {\n  border-bottom: 1px solid var(--border-color);\n}\n.br-breadcrumb .br-item a {\n  --interactive: var(--color);\n  --interactive-rgb: var(--color-rgb);\n  display: block;\n  padding: var(--spacing-scale-2x);\n}\n@media (max-width: 575px) {\n  .br-breadcrumb .menu-mobil > .icon {\n    display: none;\n  }\n  .br-breadcrumb .br-card {\n    left: var(--spacing-scale-base);\n    width: 250px;\n  }\n}\n\n/*# sourceMappingURL=breadcrumb.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "class BRBreadcrumb {\n  /**\n   * Instancia um componente breadcrumb\n   * @param {string} name - nome do componente\n   * @param {object} component - referencia ao objeto do DOM\n   **/\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Define os comportamentos do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setView()\n    window.addEventListener('resize', () => {\n      this._setView()\n    })\n    window.document.addEventListener('click', (event) => {\n      if (!this.component.contains(event.target) && this.component.querySelector('.br-card')) {\n        this.component.querySelector('.br-card').remove()\n      }\n    })\n\n    // window.addEventListener('resize', (event) => {})\n  }\n  /**\n   * Reseta a view do breadcrumb\n   */\n  resetBreadcrumbs() {\n    this._reset()\n\n    const brcardBreadcrumb = this.component.querySelector('.br-card')\n    if (brcardBreadcrumb !== null) {\n      brcardBreadcrumb.remove()\n    }\n    this._setView()\n  }\n\n  /**\n   * Atualiza a visualização do componente\n   * @private\n   */\n  _setView() {\n    this._reset()\n    for (const crumbList of this.component.querySelectorAll('.crumb-list')) {\n      const crumbs = crumbList.querySelectorAll('.crumb:not([data-active])')\n      if (window.innerWidth < 575) {\n        if (crumbs.length !== 1) {\n          crumbs.forEach((crumb) => {\n            crumb.classList.add('d-none')\n          })\n          this._insertExpandButton()\n        }\n      } else {\n        if (crumbList.scrollWidth > crumbList.offsetWidth || crumbs.length > 5) {\n          crumbs.forEach((crumb, index) => {\n            if (index > 0 && index < crumbs.length - 1) {\n              crumb.classList.add('d-none')\n            }\n          })\n          this._insertExpandButton()\n        }\n      }\n    }\n  }\n\n  /**\n   * Insere botao de expandir\n   * @private\n   */\n  _insertExpandButton() {\n    const crumb = this._createCrumb()\n    const crumbList = this.component.querySelector('.crumb-list')\n    const crumbs = crumbList.querySelectorAll('.crumb')\n    crumbList.insertBefore(crumb, crumbs[1])\n\n    for (const itemTabindex of this.component.querySelectorAll('[aria-current=\"page\"]')) {\n      itemTabindex.setAttribute('tabindex', '-1')\n    }\n  }\n\n  /**\n   * Reinicia componente\n   * @private\n   */\n  _reset() {\n    this.component.querySelectorAll('.crumb-list .crumb').forEach((crumb) => {\n      if (crumb.classList.contains('menu-mobil')) {\n        crumb.remove()\n\n        for (const itemTabindex of this.component.querySelectorAll('[aria-current=\"page\"]')) {\n          itemTabindex.setAttribute('tabindex', '0')\n        }\n      } else {\n        crumb.classList.remove('d-none')\n      }\n    })\n  }\n\n  /**\n   * Insere elementos\n   * @private\n   */\n  _createCrumb() {\n    const crumb = document.createElement('li')\n    crumb.classList.add('crumb', 'menu-mobil')\n    crumb.setAttribute('data-toggle', 'dropdown')\n\n    const button = document.createElement('button')\n    button.classList.add('br-button', 'circle')\n    button.setAttribute('aria-label', 'Abrir menu Breadcrumb')\n\n    const span = document.createElement('span')\n    span.classList.add('sr-only')\n    span.innerHTML = 'Botão Menu'\n\n    const folderIcon = document.createElement('i')\n    folderIcon.classList.add('fas', 'fa-folder-plus')\n\n    const chevronIcon = document.createElement('i')\n    chevronIcon.classList.add('icon', 'fas', 'fa-chevron-right')\n\n    crumb.appendChild(chevronIcon)\n    crumb.appendChild(button)\n    button.appendChild(span)\n    button.appendChild(folderIcon)\n\n    crumb.addEventListener('click', () => {\n      let card = this.component.querySelector('.br-card')\n      if (card) {\n        folderIcon.classList.remove('fas', 'fa-folder-minus')\n        folderIcon.classList.add('fas', 'fa-folder-plus')\n        button.setAttribute('aria-label', 'Breadcrumb menu fechado')\n        this.component.querySelector('.br-card').remove()\n      } else {\n        folderIcon.classList.remove('fas', 'fa-folder-plus')\n        folderIcon.classList.add('fas', 'fa-folder-minus')\n        button.setAttribute('aria-label', 'Breadcrumb menu aberto')\n        card = this._createList()\n        this.component.appendChild(card)\n      }\n    })\n\n    return crumb\n  }\n\n  /**\n   * Cria lista\n   * @private\n   */\n  _createList() {\n    const card = document.createElement('nav')\n    card.classList.add('br-card')\n\n    this.component.querySelectorAll('.crumb-list .crumb').forEach((crumb) => {\n      if (crumb.classList.contains('d-none')) {\n        const item = document.createElement('div')\n        item.classList.add('br-item')\n\n        if (!crumb.classList.contains('home')) {\n          item.appendChild(crumb.querySelector('a').cloneNode(true))\n          card.appendChild(item)\n        }\n      }\n    })\n\n    return card\n  }\n}\n\nexport default BRBreadcrumb",
+    "lang": "javascript"
+   }
+  ],
+  "tables": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-breadcrumb",
+      "Container do componente."
+     ],
+     [
+      "class",
+      "string",
+      "crumb-list",
+      "Lista interna de links."
+     ],
+     [
+      "class",
+      "string",
+      "crumb",
+      "Cada item da lista."
+     ],
+     [
+      "class",
+      "string",
+      "home",
+      "Primeiro link da lista."
+     ],
+     [
+      "class",
+      "string",
+      "icon",
+      "Cada separador da lista."
+     ]
+    ]
+   }
+  ],
+  "url": "/ds/components/breadcrumb"
+ },
+ {
+  "ex": [
+   {
+    "html": "<div class=\"p-3\">\n  <button class=\"br-button primary mr-3\" type=\"button\">Primário\n  </button>\n  <button class=\"br-button secondary mr-3\" type=\"button\">Secundário\n  </button>\n  <button class=\"br-button\" type=\"button\">Terciário\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-3 bg-blue-warm-vivid-90\">\n  <button class=\"br-button circle primary dark-mode mr-3\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n  <button class=\"br-button circle secondary dark-mode mr-3\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n  <button class=\"br-button circle dark-mode\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-3 bg-blue-warm-vivid-90\">\n  <button class=\"br-button primary dark-mode mr-3\" type=\"button\">Primário\n  </button>\n  <button class=\"br-button secondary dark-mode mr-3\" type=\"button\">Secundário\n  </button>\n  <button class=\"br-button dark-mode\" type=\"button\">Terciário\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-3\">\n  <button class=\"br-button block primary mb-3\" type=\"button\">Primário\n  </button>\n  <button class=\"br-button block secondary mb-3\" type=\"button\">Secundário\n  </button>\n  <button class=\"br-button block\" type=\"button\">Terciário\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-3 bg-blue-warm-vivid-90\">\n  <button class=\"br-button block primary dark-mode mb-3\" type=\"button\">Primário\n  </button>\n  <button class=\"br-button block secondary dark-mode mb-3\" type=\"button\">Secundário\n  </button>\n  <button class=\"br-button block dark-mode\" type=\"button\">Terciário\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-3\">\n  <button class=\"br-button secondary large mr-3\" type=\"button\">Baixa densidade\n  </button>\n  <button class=\"br-button secondary mr-3\" type=\"button\">Padrão\n  </button>\n  <button class=\"br-button secondary small\" type=\"button\">Alta densidade\n  </button>\n</div>\n<div class=\"p-3\">\n  <button class=\"br-button circle secondary large mr-3\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n  <button class=\"br-button circle secondary mr-3\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n  <button class=\"br-button circle secondary small\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-3\">\n  <button class=\"br-button primary mr-3\" type=\"button\" disabled=\"disabled\">Desativado\n  </button>\n  <button class=\"br-button primary active mr-3\" type=\"button\">Ativado\n  </button>\n  <button class=\"br-button primary loading\" type=\"button\">Carregando\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   },
+   {
+    "html": "<div class=\"p-3\">\n  <button class=\"br-button circle primary mr-3\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n  <button class=\"br-button circle secondary mr-3\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n  <button class=\"br-button circle\" type=\"button\" aria-label=\"Ícone ilustrativo\"><i class=\"fas fa-city\" aria-hidden=\"true\"></i>\n  </button>\n</div><link rel=\"stylesheet\" href=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core.css\"><link rel=\"stylesheet\" href=\"assets/fonts/rawline/css/rawline.css\"><link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css\"><script src=\"https://docs-ds.estaleiro.serpro.gov.br/govbr-ds-core/dist/core-init.js\"></script><style>body{padding:1rem;}</style>",
+    "label": ""
+   }
+  ],
+  "h1": "Button (Botão)",
+  "shared": [
+   {
+    "code": ".br-button {\n  --button-radius: 100em;\n  --button-xsmall: 24px;\n  --button-small: 32px;\n  --button-medium: 40px;\n  --button-large: 48px;\n  --button-size: var(--button-medium);\n  align-items: center;\n  background-color: transparent;\n  border: 0;\n  border-radius: var(--button-radius);\n  color: var(--interactive);\n  cursor: pointer;\n  display: inline-flex;\n  font-size: var(--font-size-scale-up-01);\n  font-weight: var(--font-weight-semi-bold);\n  height: var(--button-size);\n  justify-content: center;\n  overflow: hidden;\n  padding: 0 var(--spacing-scale-3x);\n  position: relative;\n  text-align: center;\n  vertical-align: middle;\n  white-space: nowrap;\n  width: auto;\n}\n.br-button.block {\n  width: 100%;\n}\n@media (min-width: 576px) {\n  .br-button.block-sm {\n    width: 100%;\n  }\n  .br-button.auto-sm {\n    width: auto;\n  }\n}\n@media (min-width: 992px) {\n  .br-button.block-md {\n    width: 100%;\n  }\n  .br-button.auto-md {\n    width: auto;\n  }\n}\n@media (min-width: 1280px) {\n  .br-button.block-lg {\n    width: 100%;\n  }\n  .br-button.auto-lg {\n    width: auto;\n  }\n}\n@media (min-width: 1600px) {\n  .br-button.block-xl {\n    width: 100%;\n  }\n  .br-button.auto-xl {\n    width: auto;\n  }\n}\n.br-button.circle, .br-button[circle], .br-button.is-circle {\n  border-radius: 50%;\n  padding: 0;\n  width: var(--button-size);\n}\n.br-button.xsmall, .br-button[xsmall], .br-button.is-xsmall {\n  --button-size: var(--button-xsmall);\n}\n.br-button.small, .br-button[small], .br-button.is-small {\n  --button-size: var(--button-small);\n}\n.br-button.medium, .br-button[medium], .br-button.is-medium {\n  --button-size: var(--button-medium);\n}\n.br-button.large, .br-button[large], .br-button.is-large {\n  --button-size: var(--button-large);\n}\n.br-button.primary, .br-button[primary], .br-button.is-primary {\n  --interactive-rgb: var(--color-dark-rgb);\n  background-color: var(--interactive-light);\n  color: var(--color-dark);\n}\n.br-button.secondary, .br-button[secondary], .br-button.is-secondary {\n  background-color: var(--background-light);\n  border: 1px solid var(--interactive);\n}\n.br-button.danger, .br-button[danger], .br-button.is-danger {\n  background-color: var(--danger);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-button.success, .br-button[success], .br-button.is-success {\n  background-color: var(--success);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-button.warning, .br-button[warning], .br-button.is-warning {\n  background-color: var(--warning);\n  --interactive-rgb: var(--color-light-rgb);\n  color: var(--color-light);\n}\n.br-button.info, .br-button[info], .br-button.is-info {\n  background-color: var(--info);\n  --interactive-rgb: var(--color-dark-rgb);\n  color: var(--color-dark);\n}\n.br-button:disabled {\n  cursor: not-allowed;\n}\n.br-button:not(:disabled) {\n  --focus-offset: var(--spacing-scale-half);\n}\n.br-button:not(:disabled):focus {\n  outline: none;\n}\n.br-button:not(:disabled).focus-visible, .br-button:not(:disabled):focus-visible {\n  outline-color: var(--focus);\n  outline-offset: var(--focus-offset);\n  outline-style: var(--focus-style);\n  outline-width: var(--focus-width);\n}\n.br-button:not(:disabled):not(:disabled):hover {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-button:not(:disabled):not(:disabled):active {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--pressed)), rgba(var(--interactive-rgb), var(--pressed)));\n}\n.br-button.active, .br-button.is-active, .br-button[active] {\n  --hover: var(--hover-dark);\n  background-color: var(--active);\n  color: var(--color-dark);\n}\n.br-button.loading {\n  color: transparent !important;\n  cursor: progress;\n}\n.br-button.loading:not(:disabled):hover {\n  background-image: none;\n}\n.br-button.loading::before {\n  border-color: var(--interactive) var(--interactive) transparent;\n  border-style: solid;\n}\n.br-button.loading.primary::before, .br-button.loading.danger::before, .br-button.loading.success::before, .br-button.loading.info::before {\n  border-color: var(--background) var(--background) transparent;\n}\n.br-button.inverted, .br-button.is-inverted, .br-button[inverted], .br-button.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n  color: var(--interactive-dark);\n}\n.br-button.inverted.primary, .br-button.inverted[primary], .br-button.inverted.is-primary, .br-button.is-inverted.primary, .br-button.is-inverted[primary], .br-button.is-inverted.is-primary, .br-button[inverted].primary, .br-button[inverted][primary], .br-button[inverted].is-primary, .br-button.dark-mode.primary, .br-button.dark-mode[primary], .br-button.dark-mode.is-primary {\n  --interactive-rgb: var(--background-dark-rgb);\n  background-color: var(--interactive-dark);\n  color: var(--background-dark);\n}\n.br-button.inverted.secondary, .br-button.inverted[secondary], .br-button.inverted.is-secondary, .br-button.is-inverted.secondary, .br-button.is-inverted[secondary], .br-button.is-inverted.is-secondary, .br-button[inverted].secondary, .br-button[inverted][secondary], .br-button[inverted].is-secondary, .br-button.dark-mode.secondary, .br-button.dark-mode[secondary], .br-button.dark-mode.is-secondary {\n  background-color: var(--background-dark);\n}\n.br-button.inverted.active, .br-button.is-inverted.active, .br-button[inverted].active, .br-button.dark-mode.active {\n  --hover: var(--hover-light);\n  --interactive-rgb: var(--active-rgb);\n  background-color: var(--background-light);\n  color: var(--active);\n}\n\na.br-button {\n  font-weight: var(--font-weight-semi-bold);\n  text-decoration: none !important;\n}\n\n/*# sourceMappingURL=button.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "tables": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-button",
+      "Container do componente."
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "primary ou secondary",
+      "Modifica a ênfase."
+     ],
+     [
+      "class",
+      "string",
+      "circle ou block",
+      "Modifica o tipo."
+     ],
+     [
+      "class",
+      "string",
+      "large ou small",
+      "Modifica a densidade."
+     ],
+     [
+      "class",
+      "string",
+      "dark-mode",
+      "Usar em fundos escuros."
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Estados",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Desativado",
+      "disabled",
+      ""
+     ],
+     [
+      "Ativado",
+      "class",
+      "active"
+     ],
+     [
+      "Carregando",
+      "class",
+      "loading"
+     ]
+    ]
+   },
+   {
+    "h2": "Informações adicionais",
+    "h3": "Botão bloco",
+    "rows": [
+     [
+      "classe",
+      "Descrição"
+     ],
+     [
+      "block",
+      "Aplica o Botão bloco para qualquer breakpoint"
+     ],
+     [
+      "block-sm",
+      "Aplica o Botão bloco a partir de --grid-breakpoint-sm"
+     ],
+     [
+      "block-md",
+      "Aplica o Botão bloco a partir de --grid-breakpoint-md"
+     ],
+     [
+      "block-lg",
+      "Aplica o Botão bloco a partir de --grid-breakpoint-lg"
+     ],
+     [
+      "block-xl",
+      "Aplica o Botão bloco a partir de --grid-breakpoint-xl"
+     ],
+     [
+      "auto-sm",
+      "Remove o Botão bloco a partir de --grid-breakpoint-sm"
+     ],
+     [
+      "auto-md",
+      "Remove o Botão bloco a partir de --grid-breakpoint-md"
+     ],
+     [
+      "auto-lg",
+      "Remove o Botão bloco a partir de --grid-breakpoint-lg"
+     ],
+     [
+      "auto-xl",
+      "Remove o Botão bloco a partir de --grid-breakpoint-xl"
+     ]
+    ]
+   }
+  ],
+  "url": "/ds/components/button"
+ }
+]

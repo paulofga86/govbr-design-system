@@ -1,0 +1,237 @@
+{
+ "id": "skiplink",
+ "tipo": "componente",
+ "titulo": "Skip Link (Atalhos Acessíveis)",
+ "resumo": "O componente skip link consiste em uma lista de itens que auxiliam os usuários a navegarem por uma página com o auxílio do teclado, sendo extremamente útil ou até mesmo indispensável para aqueles que dependem do teclado para a navegação.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/skiplink",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p>O componente <em>skip link</em> consiste em uma lista de itens que auxiliam os usuários a navegarem por uma página com o auxílio do teclado, sendo extremamente útil ou até mesmo indispensável para aqueles que dependem do teclado para a navegação.</p>\n<hr />\n<h2>Uso</h2>\n<p>Utilize o componente <em>skip link</em> em todas as páginas do seu <em>site</em> para torná-las mais acessíveis aos usuários que navegam utilizando o teclado.</p>\n<hr />\n<h2>Tom e Voz</h2>\n<p>Utilize <em>labels</em> com textos curtos e diretos.</p>\n<hr />\n<h2>Anatomia</h2>\n<p>O <em>skip link</em> é composto pelos seguintes elementos:</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Item</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Componente Item</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td><em>Tag</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/tag?tab=designer\">Componente Tag</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Rótulo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h3>Detalhamento dos Itens</h3>\n<h4>1. Superfície (Obrigatório)</h4>\n<p>A superfície é a área onde são organizados os componentes. A diagramação dos componentes dentro dessa área é livre, porém, deve-se levar em conta as características de cada componente.</p>\n<h4>2. Item (Obrigatório)</h4>\n<p>O <em>skip link</em> é formado por uma lista de itens. São eles que fornecem atalhos para navegação via teclado e com isso, evitam que o usuário necessite navegar por todos os elementos interativos da tela podendo ir diretamente para uma seção específica.</p>\n<h4>3. <em>Tag</em> (Opcional)</h4>\n<p>Pode-se utilizar dentro do <em>item</em> uma <em>tag</em> do tipo texto, com o número da tecla correspondente ao <em>link</em>, tornando o processo mais visual, porém, o mais importante, é que o leitor de telas interprete o número indicado e o usuário possa por meio das teclas numéricas navegar diretamente para a seção desejada.</p>\n<h4>4. Rótulo (Obrigatório)</h4>\n<p>É um elemento de descrição textual que apresenta formatação específica e tem por finalidade nomear cada item da lista.</p>\n<hr />\n<h2>Tipos</h2>\n<p>O componente <em>skip link</em> pode ser simples ou composto e deve ser utilizado de acordo com a necessidade de cada projeto.</p>\n<h3>1. Simples</h3>\n<p>É apresentado apenas uma opção de item por vez. Ocupa menos espaço em tela e funciona melhor em resoluções menores.</p>\n<p>O tipo simples deve ter suas dimensões fixas, baseadas no item de maior dimensão.</p>\n<p><strong>Atenção:</strong> ao navegar com a tecla <em>TAB</em> as opções de itens de atalho devem ser apresentadas na mesma posição do item anterior.</p>\n<p>Como só é apresentado um item por vez, é recomendável acrescentar no <em>label</em> a informação de quantos itens estão disponíveis no componente. Para isso, utilize a notação (1/4), (2/4), (3/4), (4/4) e assim por diante.</p>\n<h3>2. Composto</h3>\n<p>O tipo composto, ao contrário do tipo simples, apresenta simultaneamente todas a opções da lista.</p>\n<p>Utilize no máximo quatro itens. Se houver necessidade de uma quantidade maior é recomendável utilizar o tipo simples descrito anteriormente.</p>\n<p>O tipo composto apresenta apenas a altura fixa. As larguras variam de acordo com o tamanho de cada conteúdo (<em>label</em>).</p>\n<hr />\n<h2>Comportamentos</h2>\n<p>Algumas pessoas utilizam a tecla <em>TAB</em> para navegação por <em>hyperlinks</em> e elementos de formulário em uma página <em>web</em>. Incluir o componente <em>skip link</em> oferece aos usuários uma opção de ignorar os <em>hyperlinks</em> de navegação de nível superior (menu principal) e saltar para o conteúdo principal ou qualquer outra seção de seu interesse no <em>site</em>. Portanto, é muito útil para aqueles que preferem utilizar o teclado como forma padrão de navegação, além de indispensáveis para aqueles que possuem algum tipo de deficiência visual sendo dependentes de leitor de telas.</p>\n<p>O componente <em>skip link</em> se encontra visualmente oculto até que a tecla <em>TAB</em> seja pressionada e, então, é disponibilizado para que o usuário possa navegar pelos seus itens via teclado, indo diretamente para a seção de seu interesse. Ao sair do <em>skip link</em> ele deve voltar ao estado oculto.</p>\n<p>O atalho <em>CTRL+TAB</em> permite que a navegação seja feita no sentido oposto.</p>\n<p><strong>Atenção:</strong> sempre que possível, divida as áreas mais importantes de seu <em>site</em> em blocos de informações que façam sentido, por exemplo: menu principal, conteúdo, rodapé, etc. O <em>skip link</em> deve dirigir o usuário para cada um desses blocos de informação.</p>\n<h3>Estados</h3>\n<p>O componente <em>skip link</em> apresenta os seguintes estados:</p>\n<p><strong>Atenção:</strong> jamais utilize o estado desabilitado no componente <em>skip link</em>.</p>\n<hr />\n<h2>Melhores práticas</h2>\n<ul>\n<li>\n<p><em>Skip links</em> se tornam essenciais em <em>sites</em> com grandes quantidades de informação e menus com muitos itens.</p>\n</li>\n<li>\n<p>Os usuários que navegam por auxílio de teclado devem ser capazes de acessar todos os elementos interativos, não apenas a navegação principal ou <em>hyperlinks</em>. Isso significa que os elementos do formulário, menus suspensos, botões, caixas de diálogo e outros <em>widgets</em> devem ser acessíveis por meio de tabulação na interface. Este componente deve estar logo após a <em>tag body</em> (deve ser a primeira coisa que um usuário de teclado acessaria em sua página).</p>\n</li>\n<li>\n<p>Existem milhares de pessoas no mundo com algum tipo de deficiência. Ao possibilitar que naveguem em seu <em>site</em> por meio do <em>skip link</em> aumentará a visibilidade, a acessibilidade e atenderá a um maior número de usuários.</p>\n</li>\n<li>\n<p>Lembre-se que a acessibilidade é também um fator muito importante para ranqueamento do Google.</p>\n</li>\n<li>\n<p>Implementar o <em>skip links</em> em seu <em>site</em> demonstra que seu serviço se preocupa com a inclusão, ajudando a conquistar novos potenciais clientes.</p>\n</li>\n</ul>\n<hr />\n<h2>Especificações</h2>\n<h3>Alinhamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo</td>\n<td>Align</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Tag</td>\n<td>Align</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Skip link</td>\n<td>Align</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-left</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamentos</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Item</td>\n<td>padding-top/bottom</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-baseh</code></td>\n</tr>\n<tr>\n<td>Item</td>\n<td>padding-left/right</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Entre os item</td>\n<td>spacing</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-default</code></td>\n</tr>\n<tr>\n<td>Skip link</td>\n<td>spacing</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n<tr>\n<td>Skip link</td>\n<td>spacing</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-half</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Dimensões</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Item</td>\n<td>width</td>\n<td style=\"text-align: center;\"><code>variável</code></td>\n</tr>\n<tr>\n<td>Item</td>\n<td>height</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-7x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rótulo</td>\n<td>size</td>\n<td><code>--font-size-scale-up-01</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>weight</td>\n<td><code>--font-weight-semi-bold</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cores</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Item</td>\n<td>background</td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>text</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n<tr>\n<td>Tag</td>\n<td>background</td>\n<td><code>--blue-warm-vivid-70</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Elevação</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Elevation Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Item</td>\n<td style=\"text-align: center;\"><code>--z-index-layer-4</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Shadow Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Item</td>\n<td style=\"text-align: center;\"><code>--surface-offset-xl</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Skip Link</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p><em>Skip link</em> é fundamental para os usuários que não utilizam o <em>mouse</em> para a navegação, portanto, certifique-se de testar seu funcionamento pelo teclado e se os <em>links</em> de atalhos estão levando aos destinos corretos;</p>\n</li>\n<li>\n<p>O <em>skip link</em> deve ser o primeiro elemento a receber o foco na navegação por teclado e deve ser exibido imediatamente para o usuário;</p>\n</li>\n<li>\n<p>Por meio da tecla <code>Tab</code> o usuário poderá acionar a exibição do <em>skip link</em>, assim como navegar pelas suas opções de atalho;</p>\n</li>\n<li>\n<p>Para acionar os <em>links</em> de atalho, o usuário pode utilizar as teclas <code>Enter</code> ou <code>Space</code>;</p>\n</li>\n<li>\n<p>Utilize a tecla <code>Esc</code> para recolher o <em>skip link</em>;</p>\n</li>\n<li>\n<p>Ao criar teclas de atalho, é importante estar atento ao padrão de combinação de teclas utilizadas nativamente em cada tipo ou versão de navegador.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>O <em>skip link</em> deve estar posicionado no topo da página. Esta prática facilita o acesso para usuários de leitores de tela ou teclado e agiliza o fluxo de navegação na busca pelo conteúdo;</p>\n</li>\n<li>\n<p>Use uma linguagem descritiva e clara. Evite textos longos ou jargões técnicos. O objetivo é fornecer ao usuário um entendimento rápido e fácil do conteúdo de atalho. Por exemplo: \"Pular para o conteúdo principal\";</p>\n</li>\n<li>\n<p>O <em>skip link</em> também precisa estar visível para usuários que navegam com <em>mouse</em>, pois pode ser útil para os atalhos de navegação.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>\n<p>Os <em>skip links</em> são âncoras de navegação que auxiliam os usuários a acessarem diretamente um conteúdo específico na página. Sendo assim, é importante lembrar que toda estrutura da página <code>HTML</code> deve ser pensada de forma semântica, usando as marcações recomendadas nas regiões de referência, que serão alvos para os <em>skip links</em>. Por exemplo:</p>\n</li>\n<li>\n<p>Use <code>&lt;header&gt;</code> para marcação do cabeçalho da página;</p>\n</li>\n<li>Use <code>&lt;nav&gt;</code> para marcação da seção de navegação principal da página;</li>\n<li>Use <code>&lt;main&gt;</code> para marcação da seção principal do conteúdo da página;</li>\n<li>Use<code>&lt;footer&gt;</code> para marcação do rodapé da página;</li>\n<li>Para os links do <em>skip Link</em> use a <em>tag</em> <code>&lt;a&gt;</code>, podendo estruturar um conjunto deles em listas de navegação, com <em>tags</em> <code>&lt;nav&gt;</code>, <code>&lt;ul&gt;</code> e <code>&lt;li&gt;</code>, por exemplo.</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n<li><a href=\"https://www.ufrgs.br/acessibilidadedigital/pular-links/\">Acessibilidade Digital - UFRGS</a></li>\n<li><a href=\"https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/\">ARIA Authoring Practices Guide (APG)</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "br-skiplink",
+      "Container do componente"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "href",
+      "",
+      "Id do atalho"
+     ],
+     [
+      "accesskey",
+      "",
+      "Número do atalho"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Valor padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "full",
+      "Aplica versão composta"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-skiplink {\n  --skiplink-layer: var(--z-index-layer-4);\n  --skiplink-margin: var(--spacing-scale-2x);\n  --skiplink-min-width: 300px;\n  --skiplink-shadow: var(--surface-shadow-lg);\n  --skiplink-duration: 150ms;\n  --skiplink-timing-function: ease-out;\n  display: inline-flex;\n  flex-direction: column;\n  left: var(--skiplink-margin);\n  position: fixed;\n  top: 0;\n  z-index: var(--skiplink-layer);\n}\n.br-skiplink a {\n  align-items: center;\n  background-color: var(--background);\n  box-shadow: var(--skiplink-shadow);\n  display: inline-flex;\n  min-width: var(--skiplink-min-width);\n  position: absolute;\n  top: -100vh;\n  transition: top var(--skiplink-duration) var(--skiplink-timing-function);\n  white-space: nowrap;\n  width: auto;\n}\n.br-skiplink a:focus, .br-skiplink a:focus-visible {\n  top: 0;\n}\n.br-skiplink .br-tag {\n  background: var(--interactive);\n}\n.br-skiplink.full {\n  box-shadow: var(--skiplink-shadow);\n  flex-direction: row;\n  top: -100vh;\n  transition: top var(--skiplink-duration) var(--skiplink-timing-function);\n}\n.br-skiplink.full a {\n  box-shadow: none;\n  min-width: 0;\n  position: relative;\n  top: 0;\n}\n.br-skiplink.full:focus-within {\n  top: 0;\n}\n\n/*# sourceMappingURL=skiplink.css.map*/",
+    "lang": "css"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Tipo Simples",
+    "arquivo": "skiplink-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Tipo Composto",
+    "arquivo": "skiplink-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrSkipLink",
+  "api": {
+   "interface": "BrSkipLinkProps",
+   "props": [
+    {
+     "nome": "data",
+     "tipo": "ISkipLink[]",
+     "padrao": "",
+     "descricao": "Lista de elementos do skiplink."
+    },
+    {
+     "nome": "full",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se é do tipo composto."
+    }
+   ]
+  },
+  "exemplos": "import { Meta, Story } from \"@storybook/react\";\n\nimport BrSkipLink, { BrSkipLinkProps } from \".\";\n\nexport default {\n  title: \"Utilidades/SkipLink\",\n  component: BrSkipLink,\n} as Meta;\n\nexport const Simples: Story<BrSkipLinkProps> = (args) => (\n  <BrSkipLink {...args}>Conteúdo</BrSkipLink>\n);\nSimples.args = {\n  data: [\n    {\n      label: \"Ir para o conteúdo (1/4)\",\n      link: \"#main-component\",\n    },\n    {\n      label: \"Ir para o conteúdo (2/4)\",\n      link: \"#main-component\",\n    },\n    {\n      label: \"Ir para o conteúdo (3/4)\",\n      link: \"#main-component\",\n    },\n    {\n      label: \"Ir para o conteúdo (4/4)\",\n      link: \"#main-component\",\n    },\n  ],\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-skip-link",
+   "descricao": "O `br-skip-link` fornece atalhos acessíveis de teclado no topo da página para saltar blocos repetitivos de conteúdo.\n\nPosicione no início da página. Declare os atalhos usando elementos `br-skip-link-item` no slot padrão, apontando cada destino em `target`.\n\n```html\n<br-skip-link>\n  <br-skip-link-item target=\"#conteudo-principal\">Ir para o conteúdo</br-skip-link-item>\n  <br-skip-link-item target=\"#menu-navegacao\">Ir para o menu</br-skip-link-item>\n</br-skip-link>\n```\n\nO componente permanece oculto e se torna visível automaticamente assim que recebe o foco do teclado (Tab).\n\n### Quando usar\n\n- No topo de todas as páginas para cumprir as diretrizes de acessibilidade (WCAG 2.4.1).\n\n### Quando evitar\n\n- Links de navegação comuns no corpo do texto: use `br-link`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/skip-link?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "open",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Controla se o skip link está aberto."
+    },
+    {
+     "nome": "variant",
+     "tipo": "SkipLinkVariant",
+     "padrao": "'compound'",
+     "descricao": "Define se o skip link apresenta um ou múltiplos itens visíveis.\n- 'simple': Exibe apenas um item por vez.\n- 'compound': Exibe uma lista com múltiplos itens.\nValores inválidos usam 'compound'."
+    },
+    {
+     "nome": "position",
+     "tipo": "SkipLinkPosition",
+     "padrao": "'top-left'",
+     "descricao": "Define a posição do skip link na tela.\n- 'top-left': Posicionado no canto superior esquerdo.\n- 'top-center': Posicionado no centro superior.\n- 'top-right': Posicionado no canto superior direito.\nValores inválidos usam 'top-left'."
+    },
+    {
+     "nome": "z-index",
+     "tipo": "number | null",
+     "padrao": "null",
+     "descricao": "Define o z-index do componente.\nControla a ordem de empilhamento do componente na página.\nDeve ser um inteiro entre 0 e Number.MAX_SAFE_INTEGER; valores inválidos usam 0."
+    },
+    {
+     "nome": "show-item-count",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Exibe a contagem de itens no formato (1/4), (2/4), etc.\nQuando `true`, cada item mostrará sua posição relativa ao total de itens.\nPor padrão, é `true` para o modo simple e `false` para o modo compound."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para inserir os itens de navegação rápida (br-skip-link-item). A tag br-skiplink-item é aceita por compatibilidade."
+    }
+   ],
+   "eventos": [
+    {
+     "nome": "brSkiplinkNavigation",
+     "descricao": "Evento emitido quando um item do skiplink é ativado.\nO evento contém informações sobre o item acionado e o elemento target."
+    },
+    {
+     "nome": "brSkipLinkNavigate",
+     "descricao": "Evento emitido quando um destino é ativado."
+    },
+    {
+     "nome": "brDidShow",
+     "descricao": "Evento emitido quando o skiplink se torna visível."
+    },
+    {
+     "nome": "brSkipLinkShow",
+     "descricao": "Evento emitido ao exibir o componente."
+    },
+    {
+     "nome": "brDidHide",
+     "descricao": "Evento emitido quando o skiplink se torna oculto."
+    },
+    {
+     "nome": "brSkipLinkHide",
+     "descricao": "Evento emitido ao ocultar o componente."
+    }
+   ]
+  },
+  "familia": [
+   {
+    "tag": "br-skip-link-item",
+    "descricao": "Representa um atalho de salto dentro do `br-skip-link`.\n\nAponte em `target` o seletor ou `id` do elemento de destino (ex.: `#conteudo`). Coloque o texto no slot padrão.\n\n```html\n<br-skip-link-item target=\"#conteudo\">Ir para o conteúdo principal</br-skip-link-item>\n```",
+    "atributos": [
+     {
+      "nome": "target",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "ID ou seletor CSS de destino."
+     },
+     {
+      "nome": "key-number",
+      "tipo": "number",
+      "padrao": "",
+      "descricao": "Número inteiro de 1 a 9 do atalho de teclado; valores inválidos são ignorados."
+     },
+     {
+      "nome": "custom-id",
+      "tipo": "string",
+      "padrao": "",
+      "descricao": "Identificador encaminhado ao item legado."
+     },
+     {
+      "nome": "hide-tag",
+      "tipo": "",
+      "padrao": "false",
+      "descricao": "Oculta a indicação visual do atalho."
+     }
+    ],
+    "slots": [
+     {
+      "nome": "default",
+      "descricao": "Texto do link de navegação rápida."
+     },
+     {
+      "nome": "tag",
+      "descricao": "Conteúdo da indicação do atalho."
+     }
+    ],
+    "eventos": []
+   }
+  ]
+ }
+}

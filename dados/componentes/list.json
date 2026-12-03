@@ -1,0 +1,320 @@
+{
+ "id": "list",
+ "tipo": "componente",
+ "titulo": "List (Lista)",
+ "resumo": "Apesar de possuir uma altura padrão, seu container pode sofrer alteração na altura quando botões são adicionados.",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/list",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Lists</em> são estruturas compostas por itens em sequência vertical ou horizontal que podem conter imagens, ícones e elementos interativos. Utilize <em>lists</em> quando precisar organizar conteúdos semelhantes em forma sequencial.</p>\n<hr />\n<h2>Uso</h2>\n<hr />\n<h2>Anatomia</h2>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td><em>Header</em></td>\n<td style=\"text-align: center;\">---</td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Item</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/item?tab=designer\">Componente Item</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Rótulo</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/tipografia\">Fundamento Tipografia</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>4</td>\n<td><em>Divider</em></td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/components/divider?tab=designer\">Componente Divider</a></td>\n<td>Opcional</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Fundamento Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. <em>Header</em> (Opcional)</h3>\n<p><em>Lists</em> podem opcionalmente possuir títulos. O <em>header</em> possui uma área textual para o título da <em>list</em> e outra para conter ações relacionadas a <em>list</em> (uso de botões por exemplo).\nApesar de possuir uma altura padrão, seu <em>container</em> pode sofrer alteração na altura quando botões são adicionados.</p>\n<ol>\n<li><strong>Header</strong> com altura padrão;</li>\n<li><strong>Header</strong> com altura alterada pela inserção de botões.</li>\n</ol>\n<h3>2. Item (Obrigatório)</h3>\n<p>Um item corresponde à unidade de uma <em>list</em> que, ao ser repetido, forma uma lista. Consulte o documento do componente item para mais detalhes.</p>\n<p>De uma forma geral, um item pode ser criado contendo uma infinidade de componentes mas, como boas práticas, é recomendável mantê-lo o mais organizado e enxuto possível e dividi-lo em áreas lógicas.\nSão sugeridas três áreas distintas:</p>\n<ol>\n<li><strong>Suporte Visual</strong> (<em>opcional</em>): exibe os recursos visuais (geralmente ícones, avatares e mídias);</li>\n<li><strong>Área Principal</strong>: exibe o conteúdo principal (geralmente textual);</li>\n<li><strong>Suporte Complementar</strong> (<em>opcional</em>): exibe os metadados, elementos interativos (geralmente botões e <em>links</em>) e informações que complementam o conteúdo principal.</li>\n</ol>\n<p>Pode-se utilizar as três áreas sugeridas em conjunto ou isoladamente. É permitida ainda a criação de novas áreas ou utilizar qualquer uma delas isoladamente. No entanto, esteja atento em manter a formatação e consistência dentro de uma mesma <em>list</em>.</p>\n<p>Os itens podem possuir alturas fixas ou flexíveis determinadas pela quantidade de linhas de conteúdo. No entanto, apesar dessa variação, recomendamos que todos os itens de uma <em>list</em> deva possuir a mesma altura, independentemente do comportamento aplicado.</p>\n<p>Na ilustração seguinte podemos observar diferentes alturas dos itens de acordo com a quantidade de linhas do conteúdo:</p>\n<p><strong>Atenção:</strong> os itens de uma <em>list</em> podem apresentar a quantidade de conteúdo que for necessária e consequentemente a altura deve variar de acordo com o conteúdo. Tenha cuidado ao utilizar alturas flexíveis de itens em uma mesma <em>list</em>.</p>\n<h4>Área Principal</h4>\n<p>A área principal suporta o conteúdo principal da <em>list</em> que geralmente é representado por textos. Podemos organizar o texto pensando na hierarquia da informação e para isso é recomendado utilizar as sugestões abaixo:</p>\n<ol>\n<li><strong>Subtítulo</strong>: texto opcional que possui a maior ênfase entre os textos. Deve ser usado somente quando há necessidade de ter um conteúdo com ênfase maior que o texto principal. É sugerido o uso de letras maiúsculas;</li>\n<li><strong>Texto Principal</strong>: texto obrigatório, onde o conteúdo principal da <em>list</em> será exibido;</li>\n<li><strong>Texto Secundário</strong>: texto opcional que possui a menor ênfase entre os textos.</li>\n</ol>\n<p><strong>Atenção:</strong> é permitida a criação de <em>layouts</em> de texto mais específico para determinado produto, porém esteja sempre atento às boas práticas descritas neste documento.</p>\n<h4>Recurso Visual ou Complementar</h4>\n<p>Recursos visuais ou complementar são representados por ícones, imagens, avatares, botões e elementos interativos em geral. São exibidos nas áreas de suporte (visual/complementar) do item.</p>\n<p><strong>Atenção:</strong> mantenha a consistência de uma lista em relação ao posicionamento e tipos de recursos visuais/interativos utilizados.</p>\n<h5>Recursos Visuais</h5>\n<p>Os recursos visuais são definidos por quaisquer elementos que dão apoio visual ao conteúdo. Podem ser ícones, avatares e mídias em geral.</p>\n<p>Quando existirem, devem estar localizados na área de <em>suporte visual</em>.</p>\n<h5>Recursos Complementares</h5>\n<p>Recursos complementares são quaisquer componentes interativos, metadados ou informações adicionais que podem ser utilizados em conjunto com <em>lists</em>. Quando aparecerem, devem estar localizados na área de <em>suporte complementar</em> do item.</p>\n<p>Reflita sempre se o uso de determinado recurso complementar é necessário e faz sentido dentro de uma <em>list</em>.</p>\n<h5>Metadados</h5>\n<p>Metadados são informações complementares ao conteúdo principal e têm como objetivo informar-nos sobre eles para tornar mais fácil a sua organização e compreensão.</p>\n<p>Quando existir, é recomendado que fique localizado na área de <em>suporte complementar</em> do item e alinhado verticalmente ao centro. Pode eventualmente vir acompanhado de um ícone ou botão.</p>\n<h3>3. Rótulo (Opcional)</h3>\n<p>É um item com uma formatação específica com a finalidade de nomear os grupos das lists. Veja o comportamento <em>Agrupamento</em> para maiores detalhes.</p>\n<h3>4. <em>Dividers</em> e Espaçamento (Opcional)</h3>\n<p><em>Dividers</em> são recursos opcionais que auxiliam visualmente a percepção do final do item de uma <em>list</em> favorecendo a distinção dos seus itens. Quando presentes, devem, estar localizados sempre abaixo da borda inferior de cada item, quando se tratar de uma <em>list</em> vertical ou após a borda direita, no caso de <em>lists</em> horizontais. <em>Dividers</em> podem ser utilizados também como agrupadores.</p>\n<p><em>Lists</em> podem ser criadas com diferentes espaçamentos entre seus itens e esta decisão deve ser direcionada pelo <em>layout</em> e tomada com equilíbrio e bom senso.</p>\n<p><strong>Atenção:</strong> os espaçamentos devem seguir as orientações especificadas no documento de Fundamentos/Espaçamentos.</p>\n<h4>Boas práticas no uso do <em>dividers</em></h4>\n<ul>\n<li>\n<p>Não é permitido variar o espaçamento dos itens dentro de uma mesma <em>list</em>.</p>\n</li>\n<li>\n<p>A leitura de uma <em>list</em> com grande quantidade de conteúdo pode ficar confusa. <em>Dividers</em> podem auxiliar a separação dos itens e tornar a <em>list</em> mais estruturada. Tenha sempre bom senso no uso dos <em>dividers</em>.</p>\n</li>\n</ul>\n<hr />\n<h2>Tipos</h2>\n<h3>1. Vertical</h3>\n<p>São as mais utilizadas quando o objetivo for listar itens de forma ordenada. Os itens podem estar dispostos em ordem alfabética, conceitual, cronológica ou por qualquer outro critério lógico.</p>\n<h3>2. Horizontal</h3>\n<p><em>Lists</em> horizontais são menos comuns que as verticais. Podem ser utilizadas quando se quer aproveitar o espaço horizontal da tela. Tem função semelhante às abas e menus horizontais.</p>\n<hr />\n<h2>Comportamentos</h2>\n<h3>1. Densidades e Alturas</h3>\n<p>A densidade de uma <em>list</em> é definida de acordo com o <em>padding-top-bottom</em> (espaçamento interno) de seu conteúdo e desta forma determina-se a altura dos itens da <em>list</em>. O texto principal é o elemento base para definir o <em>padding</em>.</p>\n<p>Os itens de uma <em>list</em> podem ter densidades <em>alta</em>, <em>média</em> ou <em>baixa</em>.</p>\n<p>Já as alturas dos itens podem ser <em>fixas</em> ou <em>flexíveis</em>. Na altura fixa a altura é determinada por um valor fixo em pixels. Quando utilizar altura flexível a quantidade de conteúdo irá determinar a altura do item.</p>\n<p><strong>Atenção:</strong> para resoluções abaixo de 4 colunas evite a utilização de densidade alta.</p>\n<h3>2. Agrupamento</h3>\n<p>Algumas <em>lists</em> podem conter muitos itens. Um recurso para torná-las mais organizadas é agrupar os itens por afinidades. Os agrupamentos podem ser feitos de três maneiras:</p>\n<p><strong>1. Com rótulos:</strong>\nSub-itens são agrupados por agrupadores que funcionam como títulos de um grupo.</p>\n<p><strong>2. Com separadores:</strong>\nSub-itens são agrupados por afinidades e cada grupo é destacado por <em>dividers</em>.</p>\n<p><strong>3. Com expansão:</strong>\nSub-itens são agrupados e ocultados pelo recurso de expansão. Podem ser acessados por meio do clique no item desejado. Esse comportamento será explicado com mais detalhes neste documento.</p>\n<p><strong>Atenção:</strong> os exemplos acima podem ser combinados entre si para dar mais ênfase aos agrupamentos.</p>\n<p>Os rótulos nada mais são que itens utilizados como títulos de agrupamentos. Por isso devem utilizar a mesma regra de densidade explicada acima.</p>\n<p>Referimo-nos a sub-itens quando temos itens agrupados de alguma maneira. Podemos afirmar que sub-itens são itens agrupados, conforme é visualizado na imagem anterior. Evite criar <em>lists</em> com mais de um sub-nível.</p>\n<h3>3. Responsividade</h3>\n<p>Quando uma tela é redimensionada, a largura da área principal de um item sofre alteração de acordo com a nova resolução adotada pelo dispositivo, enquanto as demais áreas (suporte visual e suporte interativo) continuam fixas.</p>\n<h3>4. Expansão</h3>\n<p>Os itens podem exibir ou esconder conteúdos de diversos tipos, empurrando ou puxando verticalmente os demais conteúdos da <em>list</em>. Esta é uma boa maneira de organizar hierarquicamente conteúdos, deixando oculto o que é menos importante.</p>\n<ol>\n<li>Rótulo expandido;</li>\n<li>Itens de sub-nível;</li>\n<li>Botão de acionamento do recurso de expansão.</li>\n</ol>\n<p>Em <em>list</em> horizontais o comportamento de expansão funciona da mesma forma. O exemplo a seguir ilustra esse caso:</p>\n<p><strong>Atenção:</strong> Quando necessário, utilize <em>dividers</em> ou elementos visuais (como sombra) para destacar os rótulos ou itens expansíveis. A superfície do conteúdo expandido pode opcionalmente assumir uma cor distinta para diferenciar da <em>list</em> principal, mas tenha atenção de não utilizar uma cor já definida para os estados, pois isso pode gerar confusão semântica. Respeite a usabilidade garantindo a taxa mínima de contraste entre a cor do texto e a cor do fundo.</p>\n<h3>5. Ordenação</h3>\n<p><em>Lists</em> podem oferecer recursos de reordenação pelo usuário, ou até deslocamentos de itens de <em>lists</em> diferentes. Quando este recurso estiver ativado deve-se utilizar as definições do estado arrastado (ver documento de Fundamentos/Estados).</p>\n<p>Itens também podem ser deslocados entre diferentes <em>lists</em>. A sequência de imagens abaixo ilustra os passos desse comportamento:</p>\n<ol>\n<li>Item escolhido para ser removido da <em>list</em>;</li>\n<li><em>List</em> que receberá um novo item deslocado da primeira lista;</li>\n<li>A primeira <em>list</em> tem um item removido;</li>\n<li>Item sendo arrastado;</li>\n<li>Primeira <em>list</em> sem seu item de origem;</li>\n<li>Segunda <em>list</em> com um item inserido.</li>\n</ol>\n<hr />\n<h2>Especificações</h2>\n<h3>Espaçamento</h3>\n<h4>Alinhamento</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Spacing Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Textos</td>\n<td style=\"text-align: center;\"><code>--spacing-vertical-center</code></td>\n</tr>\n<tr>\n<td>Textos</td>\n<td style=\"text-align: center;\"><code>--spacing-horizontal-left</code></td>\n</tr>\n</tbody>\n</table>\n<h4>Spacing</h4>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th style=\"text-align: center;\">Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Item - densidade alta</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-base</code></td>\n</tr>\n<tr>\n<td>Item - densidade média</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-2x</code></td>\n</tr>\n<tr>\n<td>Item - densidade baixa</td>\n<td style=\"text-align: center;\"><code>--spacing-scale-3x</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Color Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td>background</td>\n<td style=\"text-align: center;\"><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Textos</td>\n<td>text</td>\n<td style=\"text-align: center;\"><code>--pure-100</code></td>\n</tr>\n<tr>\n<td>Texto secundário</td>\n<td>text</td>\n<td style=\"text-align: center;\"><code>--gray-70</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>text</td>\n<td style=\"text-align: center;\"><code>--pure-100</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Tipografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th style=\"text-align: center;\">Token/Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Título</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Item</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-down-01</code></td>\n</tr>\n<tr>\n<td>Texto principal</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-base</code></td>\n</tr>\n<tr>\n<td>Texto secundário</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-down-01</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>size</td>\n<td style=\"text-align: center;\"><code>--font-size-scale-down-01</code></td>\n</tr>\n<tr>\n<td>Título</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-bold</code></td>\n</tr>\n<tr>\n<td>Item</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-semi-bold</code></td>\n</tr>\n<tr>\n<td>Texto principal</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Texto secundário</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-regular</code></td>\n</tr>\n<tr>\n<td>Rótulo</td>\n<td>font-weight</td>\n<td style=\"text-align: center;\"><code>--font-weight-semi-bold</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Iconografia</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Estado</th>\n<th>Ícone</th>\n<th>Size</th>\n<th>Class (Font Awesome)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ícone Expandir</td>\n<td>--</td>\n<td><i class=\"fas fa-chevron-down\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>.fa-chevron-down</code></td>\n</tr>\n<tr>\n<td>Ícone Retrair</td>\n<td>--</td>\n<td><i class=\"fas fa-chevron-up\"></i></td>\n<td><code>--icon-size-base</code></td>\n<td><code>.fa-chevron-up</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no List</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>\n<p>Os usuários devem poder navegar pelo <em>list</em> através do teclado, usando as teclas <code>Tab</code> e <code>Shift + Tab</code> ou usar as teclas direcionais <code>arrowUp</code> e <code>arrowDown</code> como alternativa;</p>\n</li>\n<li>\n<p>Certifique-se de que os elementos interativos dentro do <em>list</em> sejam acessíveis por teclado, com o uso das teclas <code>Space</code> ou <code>Enter</code>.</p>\n</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Forneça informações claras e concisas que sejam de fácil entendimento para os usuários;</p>\n</li>\n<li>\n<p>Garanta que a ordem dos itens na lista tenha um sentido lógico;</p>\n</li>\n<li>\n<p>Certifique-se de que o <em>list</em> seja legível para usuários que têm dificuldades de visão. Use cores recomendadas na diretriz do componente;</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>Se houver imagens no <em>list</em>, ofereça textos descritivos para elas com o atributo <code>alt</code>;</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://www.w3.org/\">W3C World Wide Web Consortium</a></li>\n<li><a href=\"https://www.w3.org/TR/WCAG21/\">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Configurações obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "br-list",
+      "classe",
+      "Container do componente List"
+     ],
+     [
+      "br-item",
+      "classe",
+      "Container do componente Item"
+     ],
+     [
+      "group",
+      "classe",
+      "Container para a lista horizontal com expansão"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Configurações Adicionais",
+    "rows": [
+     [
+      "Elemento",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "horizontal",
+      "classe",
+      "Ativa o agrupamento horizontal da lista"
+     ],
+     [
+      "data-toggle",
+      "atributo",
+      "Indica o item acionador do comportamento collapse"
+     ],
+     [
+      "data-target",
+      "atributo",
+      "Indica o alvo do comportamento collapse"
+     ],
+     [
+      "header",
+      "classe",
+      "Área de cabeçalho"
+     ],
+     [
+      "br-divider",
+      "classe",
+      "Separador de itens"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "Tipo",
+      "Descrição"
+     ],
+     [
+      "selected",
+      "classe",
+      "Aplica estado selecionado em listas de controle"
+     ],
+     [
+      "disabled",
+      "classe",
+      "Usado para desabilitar um item de uma lista"
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": "const listList = []\nfor (const brList of window.document.querySelectorAll(('.br-list')) {\n  listList.push(new core.BRList('br-list', brList))\n}",
+    "lang": "javascript"
+   },
+   {
+    "code": ".br-list.horizontal {\n  display: flex;\n  flex-wrap: wrap;\n}\n.br-list.horizontal > .header {\n  flex-grow: 1;\n  width: 100%;\n}\n.br-list.horizontal > .header + .br-divider {\n  border-top: 1px solid var(--border-color);\n  width: 100%;\n}\n.br-list.horizontal > .br-item + .br-divider,\n.br-list.horizontal > .group + .br-divider {\n  border-width: 0 1px 0 0;\n  width: 1px;\n}\n.br-list.horizontal > .br-item,\n.br-list.horizontal > .group {\n  flex: 1;\n  height: auto;\n  min-height: 56px;\n  width: auto;\n}\n.br-list.horizontal > .br-item.one-line > .content,\n.br-list.horizontal > .group.one-line > .content {\n  height: 56px;\n}\n.br-list.horizontal > .br-item.two-lines > .content,\n.br-list.horizontal > .group.two-lines > .content {\n  height: 72px;\n}\n.br-list.horizontal > .br-item.three-lines > .content,\n.br-list.horizontal > .group.three-lines > .content {\n  height: 6em;\n}\n.br-list.horizontal[data-toggle] > .br-item, .br-list.horizontal.toggle > .br-item {\n  display: block;\n}\n.br-list {\n  background-color: var(--background);\n}\n.br-list .br-item {\n  text-align: left;\n  width: 100%;\n}\n.br-list .br-item .svg-inline--fa,\n.br-list .br-item .fa,\n.br-list .br-item .fab,\n.br-list .br-item .fad,\n.br-list .br-item .fal,\n.br-list .br-item .far,\n.br-list .br-item .fas {\n  text-align: center;\n}\n.br-list .br-item > .content {\n  align-items: var(--spacing-vertical-top);\n  display: flex;\n}\n.br-list .br-item > .content > .content {\n  flex: 1;\n}\n.br-list .br-item .content:hover button.br-button {\n  background-image: linear-gradient(rgba(var(--interactive-rgb), var(--hover)), rgba(var(--interactive-rgb), var(--hover)));\n}\n.br-list .br-item[data-toggle] {\n  cursor: pointer;\n}\n.br-list .br-item[data-toggle] ~ .br-list .br-item {\n  padding: var(--spacing-scale-base) var(--spacing-scale-3x);\n}\n.br-list .br-list {\n  overflow: hidden;\n  transition: all 400ms ease-in-out;\n}\n.br-list .header {\n  align-items: var(--spacing-vertical-center);\n  display: flex;\n  font-size: var(--font-size-scale-base);\n  font-weight: var(--font-weight-bold);\n  justify-content: space-between;\n  padding: var(--spacing-scale-base) var(--spacing-scale-2x);\n}\n.br-list[data-one-line] .br-item, .br-list[data-one-line] .br-list .br-item {\n  height: 2em;\n}\n.br-list[data-one-line] .br-item .content, .br-list[data-one-line] .br-list .br-item .content {\n  height: auto;\n  overflow: hidden;\n  padding: 0 var(--spacing-scale-2x);\n  text-overflow: unset;\n  white-space: initial;\n}\n.br-list[data-two-lines] .br-item, .br-list[data-two-lines] .br-list .br-item {\n  height: 4em;\n}\n.br-list[data-two-lines] .br-item .content, .br-list[data-two-lines] .br-list .br-item .content {\n  height: auto;\n  overflow: hidden;\n  padding: 0 var(--spacing-scale-2x);\n  text-overflow: unset;\n  white-space: initial;\n}\n.br-list[data-three-lines] .br-item, .br-list[data-three-lines] .br-list .br-item {\n  height: 6em;\n}\n.br-list[data-three-lines] .br-item .content, .br-list[data-three-lines] .br-list .br-item .content {\n  height: auto;\n  overflow: hidden;\n  padding: 0 var(--spacing-scale-2x);\n  text-overflow: unset;\n  white-space: initial;\n}\n\n/*# sourceMappingURL=list.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Collapse from '../../partial/js/behavior/collapse'\n/**\n * Classe do componente BRList\n */\nclass BRList {\n  /**\n   * Instancia um componente BRList\n   * @param {string} name - Nome do componente (br-list)\n   * @param {object} component - Objeto que referencia o elemento DOM do componente\n   */\n  constructor(name, component) {\n    this.name = name\n    this.component = component\n    this._setBehavior()\n  }\n\n  /**\n   * Controla os comportamentos da list\n   * @private\n   */\n  _setBehavior() {\n    this._setCollapseBehavior()\n  }\n\n  /**\n   * Trata do comportamento de collapse da list\n   * @private\n   */\n  _setCollapseBehavior() {\n    // data-toggle=\"data-toggle\"\n    // debugger\n\n    // this.component.querySelectorAll('.br-list').forEach((trigger) => {\n    //   // trigger.style.display = 'none'\n    // })\n    this.component.querySelectorAll('[data-toggle=\"collapse\"]').forEach((trigger) => {\n      const config = {\n        iconToHide: 'fa-chevron-up',\n        iconToShow: 'fa-chevron-down',\n        trigger,\n        useIcons: true,\n      }\n      const collapse = new Collapse(config)\n      collapse.setBehavior()\n    })\n  }\n}\nexport default BRList",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Lista Vertical",
+    "arquivo": "list-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Lista Vertical · variação",
+    "arquivo": "list-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades",
+    "arquivo": "list-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades · variação",
+    "arquivo": "list-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Densidades · variação",
+    "arquivo": "list-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Agrupamentos",
+    "arquivo": "list-06.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Agrupamentos · variação",
+    "arquivo": "list-07.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Agrupamentos · variação",
+    "arquivo": "list-08.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Lista Horizontal",
+    "arquivo": "list-09.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Lista Horizontal · variação",
+    "arquivo": "list-10.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrList",
+  "api": {
+   "interface": "BrListProps",
+   "props": [
+    {
+     "nome": "title",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Título da lista, opcional."
+    },
+    {
+     "nome": "horizontal",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se a lista é horizontal."
+    },
+    {
+     "nome": "hidden",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Se a lista está escondida inicialmente."
+    },
+    {
+     "nome": "expanded",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Expandida ou não"
+    }
+   ]
+  },
+  "exemplos": "import BrItem from \"@/components/BrItem\";\nimport { Meta, Story } from \"@storybook/react\";\n\nimport BrList, { BrListProps } from \".\";\n\nexport default {\n  title: \"Superfícies/List\",\n  component: BrList,\n  args: {\n    title: \"Lista de Itens\",\n  },\n} as Meta;\n\nexport const Simples: Story<BrListProps> = (args) => (\n  <BrList {...args}>\n    <BrItem>Item 1</BrItem>\n    <BrItem>Item 2</BrItem>\n  </BrList>\n);"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-list",
+   "descricao": "O `br-list` organiza coleções verticais de itens homogêneos ou relacionados, como listas de contatos, tarefas ou configurações.\n\nAdicione os itens (como `br-item`) no slot padrão. Se precisar de um título ou ações no topo da lista, use o slot `header` ou a propriedade `title`.\n\n```html\n<br-list title=\"Configurações\">\n  <br-item interactive>Notificações</br-item>\n  <br-item interactive>Segurança</br-item>\n</br-list>\n```\n\n### Quando usar\n\n- Sequências verticais de itens com leitura linear.\n- Listas de opções simples ou links agrupados.\n\n### Quando evitar\n\n- Dados em linhas e colunas com ordenação: use `br-table`.\n- Menu lateral de navegação da página: use `br-menu`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/list?tab=designer).",
+   "atributos": [
+    {
+     "nome": "header",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "Define o texto do cabeçalho da lista.\nQuando definido, também é usado como `aria-label` do elemento `role=\"list\"`,\nfornecendo um nome acessível que leitores de tela anunciam ao entrar na lista."
+    },
+    {
+     "nome": "is-horizontal",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Indica se a lista será horizontal. Por padrão, a lista é vertical."
+    },
+    {
+     "nome": "orientation",
+     "tipo": "'horizontal' | 'vertical'",
+     "padrao": "",
+     "descricao": "Orientação padrão. Quando informada, tem precedência sobre `isHorizontal`; valores inválidos usam `vertical`."
+    },
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "hide-header-divider",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Indica que o divider para o título da lista estará oculto."
+    },
+    {
+     "nome": "divider",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Indica se a lista possui divisores (divider) entre os itens."
+    },
+    {
+     "nome": "collapse",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Torna a lista recolhível: o corpo é envolvido por um `br-collapse` interno\nque abre e fecha ao acionar o cabeçalho. Começa recolhida.\n\nRequer um cabeçalho (atributo `header` ou slot `header`) — ele é o acionador.\nSem cabeçalho não há como recolher.\n\nPara \"apenas uma aberta por vez\" entre listas, use `accordion`."
+    },
+    {
+     "nome": "accordion",
+     "tipo": "string",
+     "padrao": "null",
+     "descricao": "Título do grupo de accordion. `br-list` irmãs (mesmo elemento-pai) com o\nmesmo valor formam um grupo e mantêm apenas uma aberta por vez — abrir uma\nfecha as demais do grupo.\n\nSozinha já torna a lista recolhível (não precisa de `collapse`) e, como o\n`collapse`, exige um cabeçalho (`header` ou slot `header`) como acionador.\nComeça recolhida."
+    },
+    {
+     "nome": "list-role",
+     "tipo": "'list' | 'group'",
+     "padrao": "'list'",
+     "descricao": "Semântica do host quando o conteúdo não representa itens de lista. Valores inválidos usam `list`."
+    },
+    {
+     "nome": "density",
+     "tipo": "'small' | 'medium' | 'large' | null",
+     "padrao": "null",
+     "descricao": "Modificador de densidade da lista. Aceita `small`, `medium` ou `large`.\nValores inválidos usam `medium`. Quando omitida ou `null`, nenhuma densidade é aplicada."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para os itens da lista."
+    },
+    {
+     "nome": "header",
+     "descricao": "Slot para ações ou conteúdo do cabeçalho da lista."
+    }
+   ],
+   "eventos": []
+  },
+  "familia": []
+ }
+}

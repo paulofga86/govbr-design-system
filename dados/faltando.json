@@ -1,0 +1,13 @@
+{
+ "itens": [
+  "accordion: o proprio gov.br desencoraja o uso",
+  "accordion: sem Web Component",
+  "cookiebar: sem versao React",
+  "scrim: sem versao React",
+  "signin: sem versao React",
+  "slider: sem exemplo HTML",
+  "slider: sem versao React",
+  "step: sem versao React",
+  "tooltip: o proprio gov.br desencoraja o uso"
+ ]
+}

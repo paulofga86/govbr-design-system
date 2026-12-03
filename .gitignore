@@ -1,0 +1,12 @@
+# fontes oficiais baixadas por gerar/baixar.py
+fonte/docs-v4/
+fonte/docs-v3/
+fonte/react/
+fonte/npm/
+fonte/site-config.json
+
+.DS_Store
+__pycache__/
+
+# configuração local do editor
+.claude/

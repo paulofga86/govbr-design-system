@@ -1,0 +1,212 @@
+{
+ "id": "card",
+ "tipo": "componente",
+ "titulo": "Card",
+ "resumo": "Os cards devem ser fáceis de verificar informações relevantes e acionáveis. Elementos, como texto e mídias, devem ser colocados sobre eles de maneira a indicar claramente a hierarquia. Podem ser bastante simples (contendo apenas um componente) ou complexos (contendo vários componentes).",
+ "origem": {
+  "conteudo": "v4",
+  "acessibilidade": "v4"
+ },
+ "urlOficial": "https://www.gov.br/ds/components/card",
+ "obsoleto": null,
+ "html": {
+  "documentacao": "<p><em>Cards</em> são cartões (ou superfícies) que contêm conteúdo e ações diversas sobre um único assunto (ou tópico).</p>\n<hr />\n<h2>Uso</h2>\n<p>Os <em>cards</em> devem ser fáceis de verificar informações relevantes e acionáveis. Elementos, como texto e mídias, devem ser colocados sobre eles de maneira a indicar claramente a hierarquia. Podem ser bastante simples (contendo apenas um componente) ou complexos (contendo vários componentes).</p>\n<hr />\n<h2>Anatomia</h2>\n<p>Para construir um <em>card</em> é necessária uma superfície branca com sombra e uma área com no mínimo um conteúdo contido.</p>\n<table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Nome</th>\n<th style=\"text-align: center;\">Referência</th>\n<th>Uso</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Superfície</td>\n<td style=\"text-align: center;\"><a href=\"https://www.gov.br/ds/fundamentos-visuais/superficie\">Superfície</a></td>\n<td>Obrigatório</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Área</td>\n<td style=\"text-align: center;\">---</td>\n<td>Obrigatório</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Detalhamento dos Itens</h2>\n<h3>1. Superfície (Obrigatório)</h3>\n<p>São formas indivisíveis que podem conter um ou mais elementos definidas que apresentam informações em detalhes sobre algo. Nele, você pode dispor suas informações como desejar, com links, imagens e outros elementos.</p>\n<h3>2. Área (Obrigatório)</h3>\n<p>Podemos dividir a área da superfície do <em>card</em> em três áreas distintas (ou blocos) que podem conter determinados componentes:</p>\n<p><strong>1. Área de títulos:</strong> exclusivo para títulos, subtítulos, ícones, avatares e <em>tags</em>.</p>\n<p><strong>2. Área de conteúdo:</strong> qualquer componente é aceitável, exceto componentes relacionados à navegação, como: carrossel, paginação, abas e menu.</p>\n<p><strong>3. Área de ações:</strong> exclusivo para botões e <em>links</em>.</p>\n<p><strong>Atenção:</strong> embora as áreas mencionadas sejam apresentadas em uma ordem lógica, é permitida a criação de <em>cards</em> em que as áreas sejam utilizadas em qualquer ordem ou até mesmo a não utilização das três áreas. Isso permite que os <em>cards</em> sejam componentes totalmente customizáveis e adaptáveis a diversos <em>layouts</em>.</p>\n<hr />\n<h2>Layout e Estrutura</h2>\n<p>Como explicado anteriormente, o componente <em>card</em> pode ser simples ou complexo, de acordo com o número de componentes utilizados na sua composição. Por isso, é bastante flexível, no entanto alguns cuidados devem ser observados.\nA seguir, são apresentadas algumas regras para orientação na criação dos <em>cards</em>:</p>\n<h3>1. Blocos formatados</h3>\n<p>A fim de facilitar a criação dos <em>cards</em>, o <em>Design System</em> já disponibiliza blocos pré-formatados das três áreas que compõe um <em>card</em> (título, conteúdo e ação). Fica muito fácil juntar as partes e montar um <em>card</em> do zero sem se preocupar com regras de diagramação.</p>\n<p><strong>Atenção 1:</strong> o <em>Design System</em> oferece inicialmente um <em>kit</em> de cinco blocos formatados para cada uma das áreas do <em>card</em>. Conforme a necessidade, este kit poderá ser atualizado e expandido.</p>\n<p><strong>Atenção 2:</strong> recomendamos a utilização dos blocos formatados pois é garantida que todas as regras de composição descritas neste guia estão sendo respeitadas. Caso os blocos formatados não atendam uma necessidade específica, um <em>card</em> pode ser construído do zero respeitando as regras e orientações deste <em>Design System</em>. Também é possível utilizar os blocos como base e alterar os elementos neles contidos.</p>\n<p><strong>Atenção:</strong> os blocos formatados são transparentes. Eles foram acrescentados com fundo branco na ilustração acima meramente para facilitar a visualização.</p>\n<h3>2. Margens</h3>\n<p>Os componentes dentro dos <em>cards</em> devem respeitar as margens definida nos <em>tokens</em> entre cada um dos lados da superfície. Na imagem abaixo podemos perceber que a área branca é a área em que os componentes estão contidos.</p>\n<p><strong>Exceção 1:</strong> alguns componentes podem \"sangrar\" (extrapolar) os limites do <em>card</em>, como por exemplo: mídias (fotografias, ilustrações, vídeos) e <em>tags</em>.</p>\n<p><strong>Exceção 2:</strong> em <em>cards</em> com dimensões mais reduzidas os ícones ou botões terciários podem estar mais próximos das margens de acordo com a definição nos <em>tokens</em>.</p>\n<p>Neste exemplo, pode-se ver um ícone (vermelho) respeitando uma margem menor. Um componente genérico (azul), respeitando a margem padrão. E uma imagem (verde) \"sangrando\".</p>\n<p>Os <em>cards</em> devem possuir ainda uma <strong>área de respiro</strong>, isto é, o espaço mínimo entre dois <em>cards</em> ou qualquer outro componente próximo.</p>\n<h3>3 - Dimensões</h3>\n<p>As dimensões da <strong>área de conteúdo</strong> do <em>card</em> podem ter dois comportamentos distintos, conforme a necessidade do <em>layout</em>:</p>\n<ul>\n<li>Flexível;</li>\n<li>Fixa.</li>\n</ul>\n<h4>Fixa</h4>\n<p>É definida pelo <em>design</em> e não importando a quantidade de conteúdo que a área possua. Se as dimensões forem maiores que a quantidade de conteúdo, haverá espaços vazios no <em>card</em>. Se as dimensões forem menores que a quantidade de conteúdo, haverá <em>content overflow</em>.</p>\n<p><strong>Atenção:</strong> esse caso é mais recomendado quando se quer padronizar o tamanho de vários <em>cards</em> que se relacionam entre si no <em>layout</em> evitando desnivelamento das dimensões.</p>\n<h4>Flexível</h4>\n<p>É determinada pelo conteúdo contido no <em>card</em>. Quanto maior o conteúdo, maiores as dimensões da área de conteúdo do <em>card</em>.</p>\n<p><strong>Atenção:</strong> esse caso é mais recomendado quando não se tem o controle do conteúdo do <em>card</em> e a suas dimensões não influem no <em>layout</em>.</p>\n<p>Já a largura do <em>card</em> deve estar preferencialmente contida na <em>grid</em>.</p>\n<p><strong>Atenção 1:</strong> a largura mínima permitida são três colunas. Não há largura máxima, porém, deve-se avaliar a real necessidade de um <em>card</em> excessivamente grande.</p>\n<p><strong>Atenção 2:</strong> devida a largura de tela reduzida dos dispositivos móveis, um <em>card</em> deve estar localizado sempre abaixo de outro (nunca ao lado) respeitando a distância da área de respiro.</p>\n<hr />\n<h2>Comportamentos</h2>\n<p><em>Cards</em> podem possuir diversos comportamentos próprios. A seguir, listamos os mais usuais:</p>\n<h3>1. Conteúdos Ocultos</h3>\n<h4>Expandindo</h4>\n<p>Uma maneira de adicionar informações no <em>card</em> sem necessitar alterar suas dimensões é por meio do recurso de expansão. Ao clicar no botão terciário \"expandir\", uma superfície complementar do <em>card</em> é apresentada com mais informações relacionadas. É bastante útil quando for necessário apresentar informações complementares que não necessitem estar visíveis e podem ser acionadas com um simples clique.</p>\n<p>Um <em>card</em> em hipótese alguma deve possuir rolagens. O <em>card</em> é flexível o suficiente para se adequar à quantidade de conteúdo necessário.</p>\n<p><strong>Atenção:</strong> use este recurso com moderação. Avalie se realmente é necessário. lembre-se sempre do <strong>Princípio da Simplicidade</strong> ao se projetar um <em>card</em>.</p>\n<h4>Alternando</h4>\n<p>Os <em>cards</em> podem comportar algum tipo de conteúdo adicional no seu verso, geralmente um texto complementar.\nEsse recurso é útil quando é necessário destacar uma informação mais relevante e vincular informações complementares menos relevantes.</p>\n<p>É interessante utilizar recursos de movimento para alterar o conteúdo do <em>card</em> como um efeito de giro (<em>flip</em>) ou efeito de <em>fade in/fade out</em>. Considere utilizar um elemento identificador (ícone ou <em>button</em>, por exemplo) para reforçar a existência de conteúdos ocultos, caso contrário o mesmo poderá passar despercebido pelo usuário. Esta ação pode ser provocada pelo clique no elemento identificador ou no próprio <em>card</em>, dependendo do projeto e respeitando as regras de usabilidade e acessibilidade.</p>\n<p><strong>Atenção:</strong> pode ser interessante utilizar uma cor de fundo diferente para o conteúdo oculto do <em>card</em> para facilitar o entendimento de que se trata de outra área de conteúdo acionada. Neste caso, esteja atento para o contraste entre fundo e conteúdo.</p>\n<p>Para mais detalhes dos tipos de movimento que podem ser utilizados, consulte o documento Fundamentos &gt; Movimento.</p>\n<h3>2. Estados</h3>\n<p>Os <em>cards</em> podem apresentar apenas os estados: <strong>desabilitado</strong>, <strong>arrastando</strong> e <strong>hover</strong>. Todos os componentes contidos devem herdar o mesmo comportamento do <em>card</em>.</p>\n<hr />\n<h2>Melhores Práticas</h2>\n<p>Quando se usa <em>cards</em> tudo parece limpo e arrumado, pois ele possui a finalidade de melhorar o engajamento, organizar bem o conteúdo e ajudar os usuários a entender rapidamente uma página.</p>\n<p>A seguir são enumerados alguns princípios que devem ser considerados na criação dos <em>cards</em>:</p>\n<ol>\n<li>\n<p><strong>Simplicidade:</strong>\n   Como o <em>card</em> pode conter vários elementos distintos, é necessário ter cuidado para que sejam sobre um único assunto. Isso permite que os usuários selecionem a parte do conteúdo que desejam consumir, compartilhar ou interagir.</p>\n</li>\n<li>\n<p><strong>Independente</strong>\n   Um <em>card</em> pode ficar sozinho, sem depender dos elementos circundantes para o contexto. Não use <em>cards</em> dentro de <em>cards</em>.</p>\n</li>\n<li>\n<p><strong>Individual</strong>\n   Um <em>card</em> não pode ser mesclado com outro <em>card</em> ou dividido em vários <em>cards</em>.</p>\n</li>\n<li>\n<p><strong>White Space:</strong>\n   <em>Cards</em> são representados por conteúdo individual altamente coerente, divididos em pequenos blocos. Por isso é essencial dar um espaço para cada bloco do <em>card</em>, assim pode ser lido e entendido com maior facilidade. Acrescente também <em>white space</em> ao redor de cada bloco (área de respiro).</p>\n</li>\n<li>\n<p><strong>Limite de conteúdo:</strong>\n   O <em>card</em> deve conter apenas informações essenciais e oferecer um caminho para mais detalhes, em vez de detalhes completos logo de cara. Evite ao máximo colocar muito conteúdo em um único <em>card</em>, ele pode ficar muito grande ou muito longo e, por sua vez, perdendo sua conexão original com a metáfora do “cartão”.</p>\n</li>\n<li>\n<p><strong>Crie hierarquia de conteúdo:</strong>\n   A hierarquia dentro dos <em>cards</em> ajuda a direcionar a atenção dos usuários para as informações mais importantes. Coloque o título na parte superior do <em>card</em> e o conteúdo principal no centro. Elementos interativos como botões e ícones funcionam melhor na parte inferior do <em>card</em>.</p>\n</li>\n</ol>\n<hr />\n<h2>Especificações</h2>\n<h3>Cor</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Superfície</td>\n<td><code>background</code></td>\n<td><code>--pure-0</code></td>\n</tr>\n<tr>\n<td>Superfície (verso)</td>\n<td><code>background</code></td>\n<td><code>--gray-2</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Sombra</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">Name</th>\n<th style=\"text-align: center;\">Token Shadow</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Superfície</td>\n<td style=\"text-align: center;\"><code>--shadow-sm</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Estado</h3>\n<table>\n<thead>\n<tr>\n<th>Property</th>\n<th>Status</th>\n<th>Token</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><em>container</em> (superfície)</td>\n<td><code>desativado</code></td>\n<td><code>--status-disabled-background</code></td>\n</tr>\n<tr>\n<td><em>container</em> (superfície)</td>\n<td><code>arrastado</code></td>\n<td><code>--status-dragged-background</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Espaçamento</h3>\n<table>\n<thead>\n<tr>\n<th>Name</th>\n<th>Property</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Conteúdo (geral)</td>\n<td><code>padding</code></td>\n<td><code>16px</code></td>\n</tr>\n<tr>\n<td>Ícones</td>\n<td><code>padding</code></td>\n<td><code>8px</code></td>\n</tr>\n</tbody>\n</table>",
+  "acessibilidade": "<h1>Acessibilidade no Card</h1>\n<h2>Navegação e Comportamento</h2>\n<ul>\n<li>Ofereça aos usuários a opção de navegação por meio do teclado. Os usuários devem poder navegar usando a tecla <code>Tab</code> e <code>Shift + Tab</code> e acionar os controles interativos por meio das teclas <code>Space</code> ou <code>Enter</code>.</li>\n</ul>\n<h2>Recomendações para Estilo e Design</h2>\n<ul>\n<li>\n<p>Certifique-se de que o tamanho do <em>card</em> seja adequado ao seu conteúdo e ao tamanho de exibição da tela, pois isso pode afetar a legibilidade do conteúdo para algumas pessoas;</p>\n</li>\n<li>\n<p>Deixe claro quais elementos contidos no <em>card</em> são interativos e se o próprio <em>card</em> é interativo;</p>\n</li>\n<li>\n<p>Certifique-se de que o <em>card</em> (e todos elementos contidos no <em>card</em>) possam ser navegados facilmente usando apenas o teclado. Faça com que cada elemento contido no <em>card</em> receba foco em uma ordem lógica antes de passar para o <em>card</em> seguinte.</p>\n</li>\n</ul>\n<h2>Recomendações para Código</h2>\n<ul>\n<li>É importante fornecer uma descrição alternativa com o atributo <code>alt</code> em imagens usadas no <em>card</em>, ou fornecendo uma descrição textual no conteúdo. Isto ajudará pessoas com deficiência visual que usam leitores de tela.</li>\n</ul>\n<h2>Referências</h2>\n<ul>\n<li><a href=\"https://guia-wcag.com/?\">Guia-WCAG</a></li>\n<li><a href=\"https://m3.material.io/components/cards/accessibility\">Material Design 3</a></li>\n<li><a href=\"https://carbondesignsystem.com/components/button/accessibility\">Carbon Design System</a></li>\n</ul>",
+  "tabelas": [
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades obrigatórias",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "br-card",
+      "Container do componente"
+     ],
+     [
+      "class",
+      "string",
+      "card-content",
+      "Conteúdo do Card"
+     ]
+    ]
+   },
+   {
+    "h2": "Como usar",
+    "h3": "Propriedades Adicionais",
+    "rows": [
+     [
+      "Atributo",
+      "Tipo",
+      "Valor Padrão",
+      "Descrição"
+     ],
+     [
+      "class",
+      "string",
+      "card-header",
+      "Área de cabeçalho"
+     ],
+     [
+      "class",
+      "string",
+      "card-footer",
+      "Área de rodapé"
+     ],
+     [
+      "class",
+      "string",
+      "hover",
+      "Habilita o estado hover"
+     ],
+     [
+      "class",
+      "string",
+      "h-fixed",
+      "Habilita altura fixa e ativa barra de rolagem"
+     ]
+    ]
+   },
+   {
+    "h2": "Estados",
+    "h3": "",
+    "rows": [
+     [
+      "Estado",
+      "atributo",
+      "Valores"
+     ],
+     [
+      "Desativado",
+      "disabled",
+      ""
+     ]
+    ]
+   }
+  ],
+  "compartilhado": [
+   {
+    "code": ".br-card {\n  --card-padding: var(--spacing-scale-2x);\n  --card-height-fixed: 250px;\n  background: var(--background);\n  box-shadow: var(--surface-shadow-sm);\n  color: var(--color);\n  margin-bottom: var(--spacing-scale-2x);\n}\n.br-card .card-content,\n.br-card .front .content {\n  padding: var(--card-padding);\n}\n.br-card .card-content *:last-child,\n.br-card .front .content *:last-child {\n  margin-bottom: 0;\n}\n.br-card .front .header,\n.br-card .card-header {\n  padding: var(--card-padding) var(--card-padding) 0;\n}\n.br-card .front .footer,\n.br-card .card-footer {\n  padding: 0 var(--card-padding) var(--card-padding);\n}\n.br-card.h-fixed .card-content {\n  max-height: var(--card-height-fixed);\n  overflow-y: auto;\n}\n.br-card.h-fixed .card-content::-webkit-scrollbar {\n  height: var(--spacing-scale-base);\n  width: var(--spacing-scale-base);\n}\n.br-card.h-fixed .card-content::-webkit-scrollbar-track {\n  background: var(--gray-10);\n}\n.br-card.h-fixed .card-content::-webkit-scrollbar-thumb {\n  background: var(--gray-30);\n}\n.br-card.h-fixed .card-content:hover::-webkit-scrollbar-thumb {\n  background: var(--gray-40);\n}\n.br-card.h-fixed .card-footer {\n  padding-top: var(--card-padding);\n}\n.br-card.hover:hover {\n  background-image: linear-gradient(rgba(var(--color-rgb), var(--hover)), rgba(var(--color-rgb), var(--hover)));\n}\n.br-card.inverted, .br-card.dark-mode {\n  --color: var(--color-dark);\n  --color-rgb: var(--color-dark-rgb);\n  --text-color: var(--color-dark);\n  --interactive: var(--interactive-dark);\n  --interactive-rgb: var(--interactive-dark-rgb);\n  --visited: var(--visited-dark);\n  --hover: var(--hover-dark);\n  --pressed: var(--pressed-dark);\n  --focus-color: var(--focus-color-dark);\n  --focus: var(--focus-color-dark);\n}\n\n/*# sourceMappingURL=card.css.map*/",
+    "lang": "css"
+   },
+   {
+    "code": "import Collapse from '../../partial/js/behavior/collapse'\n\n/** Classe para instanciar um objeto BRCard */\nclass BRCard {\n  /**\n   * Instancia do componente\n   * @property {string} name - Nome do componente em minúsculo\n   * @property {object} component - Objeto referenciando a raiz do componente DOM\n   * @property {string} id - nome da id do ocmponente\n   */\n  constructor(name, component, id) {\n    this.name = name\n    this.component = component\n    this.component.setAttribute('id', `card${id}`)\n    this._setBehavior()\n  }\n\n  /**\n   * Define o comportamento do componente\n   * @private\n   */\n  _setBehavior() {\n    this._setFlipBehavior()\n    // this._setExpandBehavior()\n    this._setDragBehavior()\n    this._setDisableBehavior()\n    this._collpaseBehavior()\n  }\n\n  /**\n   * Define o comportamento de comprimir (collapse)\n   * @private\n   */\n  _collpaseBehavior() {\n    this.component.querySelectorAll('[data-toggle=\"collapse\"]').forEach((trigger) => {\n      const config = {\n        iconToHide: 'fa-chevron-up',\n        iconToShow: 'fa-chevron-down',\n        trigger,\n        useIcons: true,\n      }\n      const collapse = new Collapse(config)\n      collapse.setBehavior()\n    })\n  }\n\n  /**\n   * Desabilita o componente\n   * @private\n   */\n  _setDisableBehavior() {\n    if (this.component.classList.contains('disabled')) {\n      this.component.setAttribute('aria-hidden', 'true')\n      const buttons = this.component.querySelectorAll('button')\n      const inputs = this.component.querySelectorAll('input')\n      const selects = this.component.querySelectorAll('select')\n      const textareas = this.component.querySelectorAll('textarea')\n      for (const button of buttons) {\n        button.setAttribute('disabled', 'disabled')\n      }\n      for (const input of inputs) {\n        input.setAttribute('disabled', 'disabled')\n      }\n      for (const select of selects) {\n        select.setAttribute('disabled', 'disabled')\n      }\n      for (const textarea of textareas) {\n        textarea.setAttribute('disabled', 'disabled')\n      }\n    }\n  }\n\n  /**\n   * Define o comportamento de girar (flip)\n   * @private\n   */\n  _setFlipBehavior() {\n    for (const flip of this.component.querySelectorAll('button.flip')) {\n      flip.addEventListener('click', () => {\n        if (this.component.getAttribute('flipped') === 'off') {\n          this.component.setAttribute('flipped', 'on')\n        } else {\n          this.component.setAttribute('flipped', 'off')\n        }\n      })\n    }\n  }\n\n  /**\n   * Define o comportamento de arrastar (drag)\n   * @private\n   */\n  _setDragBehavior() {\n    for (const img of this.component.querySelectorAll('img')) {\n      img.setAttribute('draggable', 'false')\n    }\n    for (const link of this.component.querySelectorAll('a')) {\n      link.setAttribute('draggable', 'false')\n    }\n    this.component.addEventListener('dragstart', (event) => {\n      event.stopPropagation()\n      event.dataTransfer.setData('text/plain', this.component.getAttribute('id'))\n      event.dropEffect = 'move'\n    })\n  }\n}\n\nexport default BRCard",
+    "lang": "javascript"
+   }
+  ],
+  "exemplos": [
+   {
+    "titulo": "Card simples e completo",
+    "arquivo": "card-01.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Card com collapse",
+    "arquivo": "card-02.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Card desativado",
+    "arquivo": "card-03.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Card com hover",
+    "arquivo": "card-04.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   },
+   {
+    "titulo": "Card com altura fixa",
+    "arquivo": "card-05.html",
+    "fundo": "claro",
+    "precisa": [
+     "fontawesome",
+     "core-init"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "componente": "BrCard",
+  "api": null,
+  "exemplos": "import BrButton from \"@/components/BrButton\";\nimport { Meta, Story } from \"@storybook/react\";\nimport BrCard, { BrCardProps } from \".\";\n\nexport default {\n  title: \"Superfícies/Card\",\n  component: BrCard,\n} as Meta;\n\nconst Template: Story<BrCardProps> = (args) => <BrCard {...args} />;\n\nexport const Simples = Template.bind({});\nSimples.args = {\n  children: \"Conteúdo do card simples\",\n  onClick: undefined,\n};\n\nexport const Completo = Template.bind({});\nCompleto.args = {\n  title: \"Título\",\n  subtitle: \"Subtítulo\",\n  children: \"Conteúdo do card completo\",\n  avatar: { src: \"https://picsum.photos/id/823/400\", type: \"image\" },\n  hover: true,\n  onClick: () => console.log(\"clique no card\"),\n  menuActions: [\n    {\n      label: \"Ação 1\",\n      onClick: () => console.log(\"Ação 1\"),\n    },\n    {\n      label: \"Ação 2 (mantém menu aberto)\",\n      onClick: () => console.log(\"Ação 2\"),\n      keepExpanded: true,\n    },\n  ],\n  footer: (\n    <BrButton\n      primary\n      onClick={(e) => {\n        e.stopPropagation();\n        console.log(\"clique no botão do rodapé\");\n      }}\n    >\n      Conteúdo Rodapé\n    </BrButton>\n  ),\n};"
+ },
+ "webcomponent": {
+  "principal": {
+   "tag": "br-card",
+   "descricao": "O `br-card` agrupa conteúdos sobre um mesmo assunto em um bloco destacado, como um serviço, uma notícia ou um resultado de busca.\n\nOrganize o conteúdo nos slots `media`, `header`, `content` e `footer`, ou coloque tudo no slot padrão.\n\n```html\n<br-card>\n  <img slot=\"media\" src=\"/imagens/servico.jpg\" alt=\"\" />\n  <h3 slot=\"header\">Carteira de Trabalho Digital</h3>\n  <p slot=\"content\">Consulte seus vínculos de emprego.</p>\n  <br-button slot=\"footer\" emphasis=\"secondary\">Acessar</br-button>\n</br-card>\n```\n\nUse `interactive` quando o card inteiro for clicável, para dar o retorno visual ao passar o mouse.\n\n### Quando usar\n\n- Blocos independentes exibidos em grade ou lista.\n- Conteúdo que combina imagem, título, texto e ações.\n\n### Quando evitar\n\n- Dados para comparar em linhas e colunas: use `br-table`.\n- Uma lista simples de textos ou links: use `br-list`.\n\nConsulte as [diretrizes de design do GovBR](https://www.gov.br/ds/components/card?tab=designer).",
+   "atributos": [
+    {
+     "nome": "custom-id",
+     "tipo": "string",
+     "padrao": "",
+     "descricao": "Identificador único do componente.\nQuando omitido, um valor é gerado automaticamente.\n\n> **Padrão:** valor único gerado por generateUniqueId()."
+    },
+    {
+     "nome": "disabled",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Desabilita a interação com o componente."
+    },
+    {
+     "nome": "hover",
+     "tipo": "",
+     "padrao": "false",
+     "descricao": "Define se o card tem hover interativo.\nQuando true, o card terá efeitos visuais ao passar o mouse."
+    },
+    {
+     "nome": "interactive",
+     "tipo": "boolean",
+     "padrao": "",
+     "descricao": "Habilita indicação visual de interatividade. Quando informada, tem precedência sobre `hover`."
+    }
+   ],
+   "slots": [
+    {
+     "nome": "default",
+     "descricao": "Slot para conteúdo livre do card, quando não usar a estrutura de slots nomeados."
+    },
+    {
+     "nome": "media",
+     "descricao": "Slot para conteúdo de mídia exibido antes do cabeçalho."
+    },
+    {
+     "nome": "header",
+     "descricao": "Slot para o conteúdo do cabeçalho do card."
+    },
+    {
+     "nome": "content",
+     "descricao": "Slot para o corpo principal do card ao usar a estrutura de slots."
+    },
+    {
+     "nome": "footer",
+     "descricao": "Slot para o conteúdo do rodapé do card."
+    }
+   ],
+   "eventos": []
+  },
+  "familia": []
+ }
+}
